@@ -1,0 +1,56 @@
+
+name: NovaFeed Automated Update
+
+on:
+  schedule:
+    - cron: '30 0 * * *'
+    - cron: '30 12 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: novafeed-pipeline
+  cancel-in-progress: false
+
+jobs:
+  update-feed:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Run NovaFeed pipeline
+        env:
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+        run: python pipeline.py
+
+      - name: Copy updated feed to frontend
+        run: cp data/feed.json frontend/public/feed.json
+
+      - name: Commit and push updated data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add data/feed.json data/pending.json data/seen.json frontend/public/feed.json
+
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: automated NovaFeed update"
+            git push
+          else
+            echo "No changes to commit."
+          fi
