@@ -37,7 +37,7 @@
     ],
     "published_at": "2026-12-18T00:00:00-05:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 58.79,
+    "rank_score": 58.7,
     "signal_score": 6,
     "image": null
   },
@@ -78,7 +78,7 @@
     ],
     "published_at": "2026-12-16T00:00:00+00:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 58.37,
+    "rank_score": 58.29,
     "signal_score": 6,
     "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16-9.width-1300.png"
   },
@@ -120,7 +120,7 @@
     ],
     "published_at": "2026-12-18T00:00:00+00:00",
     "updated_at": "2026-12-19T06:54:19.088955+00:00",
-    "rank_score": 56.34,
+    "rank_score": 56.26,
     "signal_score": 6,
     "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-helium__blog-cover.width-1300.png"
   },
@@ -161,7 +161,7 @@
     ],
     "published_at": "2026-12-16T00:00:00+00:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 55.17,
+    "rank_score": 55.09,
     "signal_score": 6,
     "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini-live-1-bundle.width-1300_xoCI79j.png"
   },
@@ -202,9 +202,51 @@
     ],
     "published_at": "2026-12-18T04:46:23.765622+00:00",
     "updated_at": "2026-12-18T04:46:36.923229+00:00",
-    "rank_score": 53.17,
+    "rank_score": 53.08,
     "signal_score": 5,
     "image": "https://opengraph.githubassets.com/d09eb40a6c024c179b69e3bc721c5f4f8725a7324bf2102c5f70b0e410301edc/google-gemini/gemini-skills"
+  },
+  {
+    "id": "1a00e618dace",
+    "title": "GitHub - livekit/agents: A framework for building realtime voice AI agents 🤖🎙️📹",
+    "url": "https://github.com/livekit/agents",
+    "site": "github.com",
+    "author": null,
+    "word_count": 1400,
+    "summary": "LiveKit/agents is an open‑source framework for building real‑time, programmable voice agents that run on servers. It supports flexible integration of STT, LLM, TTS, and a real‑time API, includes built‑in job scheduling, WebRTC clients, telephony integration, and semantic turn detection. The framework also offers an RPC data API, MCP support, and a built‑in test suite.",
+    "nlp_summary": "The Agent Framework is designed for building realtime, programmable participants that run on servers. Use it to create conversational, multi-modal voice agents that can see, hear, and understand. - Flexible integrations: A comprehensive ecosystem to mix and match the right STT, LLM, TTS, and Realtime API to suit your use case. - Integrated job scheduling: Built-in task scheduling and distribution with dispatch APIs to connect end users to agents. - Extensive WebRTC clients: Build client applications using LiveKit's open-source SDK ecosystem, supporting all major platforms. - Telephony integration: Works seamlessly with LiveKit's telephony stack, allowing your agent to make calls to or receive calls from phones. - Exchange data with clients: Use RPCs and other Data APIs to seamlessly exchange data with clients. - Semantic turn detection: Uses a transformer model to detect when a user is done with their turn, helps to reduce interruptions. - MCP support: Native support for MCP. Integrate tools provided by MCP servers with one line of code. - Builtin test framework: Write tests and use judges to ensure your agent is performing as expected. - Open-source: Fully open-source, allowing you to run the entire stack on your own servers, including LiveKit server, one of the most widely used WebRTC media servers.",
+    "final_summary": "LiveKit/agents is an open‑source framework for building real‑time, programmable voice agents that run on servers. It supports flexible integration of STT, LLM, TTS, and a real‑time API, includes built‑in job scheduling, WebRTC clients, telephony integration, and semantic turn detection. The framework also offers an RPC data API, MCP support, and a built‑in test suite.",
+    "summary_source": "groq",
+    "image": "https://opengraph.githubassets.com/82ab235b2418fdb84ee4330376216bc289309bcd066a6973e300e5a6a6b3a820/livekit/agents",
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "agents",
+      "building",
+      "framework",
+      "servers",
+      "realtime",
+      "livekit",
+      "run",
+      "agent",
+      "voice",
+      "designed",
+      "participants",
+      "programmable"
+    ],
+    "relevance_score": 81.58,
+    "impact_score": 6.0,
+    "content_type": "github_repository",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "GitHub Trending",
+        "url": "https://github.com/livekit/agents"
+      }
+    ],
+    "published_at": "2026-12-20T15:45:13.289152+00:00",
+    "updated_at": "2026-12-20T15:46:25.595448+00:00",
+    "rank_score": 51.35,
+    "signal_score": 5
   },
   {
     "id": "e2820020cd6d",
@@ -244,7 +286,7 @@
     ],
     "published_at": "2026-12-19T06:25:11.519572+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 51.31,
+    "rank_score": 51.22,
     "signal_score": 5,
     "image": "https://opengraph.githubassets.com/7bbf20ff9c88b3ef133b589d6d4a62638c3400713f92167eec98c7ff77873ce4/BerriAI/litellm"
   },
@@ -286,9 +328,51 @@
     ],
     "published_at": "2026-12-18T00:00:00-05:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 49.99,
+    "rank_score": 49.9,
     "signal_score": 5,
     "image": null
+  },
+  {
+    "id": "983f23e99302",
+    "title": "GitHub - SnailSploit/Claude-Red: claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
+    "url": "https://github.com/SnailSploit/Claude-Red",
+    "site": "github.com",
+    "author": null,
+    "word_count": 1943,
+    "summary": "Claude‑Red is a library of offensive security skills for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert methodology for a specific attack surface, such as SQL injection, shellcode, EDR evasion, or ADCS abuse. Skills load on demand when conversational triggers are detected, enabling use in red‑team engagements, bug‑bounty triage, and training.",
+    "nlp_summary": "Offensive security skills for Claude — drop-in SKILL.md files that turn Claude into a context-aware red team operator. claude-red is a curated library of offensive security skills for the Claude Skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQL injection to shellcode, EDR evasion to ADCS abuse. Drop a skill into your Claude environment and it behaves like a domain specialist: it knows the techniques, the tooling, the edge cases, and the escalation paths. Skills load on demand based on conversational triggers — you don't pay context for skills you aren't using. Use cases: authorized red team engagements, bug bounty triage, security research, CTF preparation, operator training, and methodical attack surface exploration. Claude auto-loads matching skills based on conversational triggers (e.g., mentioning SQL injection loads offensive-sqli).",
+    "final_summary": "Claude‑Red is a library of offensive security skills for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert methodology for a specific attack surface, such as SQL injection, shellcode, EDR evasion, or ADCS abuse. Skills load on demand when conversational triggers are detected, enabling use in red‑team engagements, bug‑bounty triage, and training.",
+    "summary_source": "groq",
+    "image": "https://opengraph.githubassets.com/c0cf5b70737074fff068e47e58a6133f3cd56e2ce60c5eff1416fb55d4257a34/SnailSploit/Claude-Red",
+    "category": "Software Engineering",
+    "keywords": [
+      "skills",
+      "claude",
+      "skill",
+      "red",
+      "offensive",
+      "security",
+      "conversational",
+      "triggers",
+      "attack",
+      "surface",
+      "loads",
+      "context"
+    ],
+    "relevance_score": 82,
+    "impact_score": 0.0,
+    "content_type": "github_repository",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "GitHub Trending",
+        "url": "https://github.com/SnailSploit/Claude-Red"
+      }
+    ],
+    "published_at": "2026-12-20T15:45:13.288759+00:00",
+    "updated_at": "2026-12-20T15:46:25.595448+00:00",
+    "rank_score": 49.2,
+    "signal_score": 5
   },
   {
     "id": "a0bc532972d7",
@@ -327,9 +411,51 @@
     ],
     "published_at": "2026-12-18T04:19:18.437176+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 47.64,
+    "rank_score": 47.56,
     "signal_score": 5,
     "image": "https://opengraph.githubassets.com/6d43696edd3904c30d0b13866d524d8e677baad489be181cf75ba43d423450ad/Wan-Video/Wan2.1"
+  },
+  {
+    "id": "46def5ec6933",
+    "title": "GitHub - kalil0321/reverse-api-engineer: Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+    "url": "https://github.com/kalil0321/reverse-api-engineer",
+    "site": "github.com",
+    "author": null,
+    "word_count": 1965,
+    "summary": "Reverse API Engineer captures network traffic from a website, then uses a configured AI model to generate a typed API client in languages such as Python, JavaScript, TypeScript, Go, Java, C#, PHP, Ruby, C, or PowerShell. The tool can be driven manually or by an AI agent and outputs a clean client without manual DevTools use. It supports Linux, Apple Silicon macOS, and 64‑bit Windows.",
+    "nlp_summary": "Browse (or let an agent browse), and get a clean, typed client for the endpoints the site actually uses. - You give it a website and a goal (\"fetch all Apple jobs\"). - A browser visits the site, either driven by you or by an AI agent. - Network traffic is captured to a HAR file. - Your configured model reads the traffic and writes a working API client in Python, JavaScript, TypeScript, Go, Java, C#, PHP, Ruby, C, or PowerShell. No more manually opening DevTools, copying cURL commands, and gluing together a client. Watch RAE Desktop turn an Airbnb search into a Python client that returns 18 New York City stays with prices and ratings. The secured cryptography dependency no longer supports Intel macOS or 32-bit Windows. Use Linux (including on Intel hardware), Apple Silicon macOS, or 64-bit Windows. Installing on the retired platforms may attempt an unsupported source build requiring Rust and OpenSSL development tools; this is not a supported installation path. Do not downgrade cryptography to restore old wheels. Playwright browser, which ships in the optional [manual] extra: Install the skill so Claude Code, Codex, Cursor, OpenCode and other agents know how to drive the CLI: Then ask your agent for what you need, for example \"get me a typed client for the job search on this careers page\". The skill lives in skills/reverse-api-engineer. # Browser opens.",
+    "final_summary": "Reverse API Engineer captures network traffic from a website, then uses a configured AI model to generate a typed API client in languages such as Python, JavaScript, TypeScript, Go, Java, C#, PHP, Ruby, C, or PowerShell. The tool can be driven manually or by an AI agent and outputs a clean client without manual DevTools use. It supports Linux, Apple Silicon macOS, and 64‑bit Windows.",
+    "summary_source": "groq",
+    "image": "https://repository-images.githubusercontent.com/1121759870/52eb0174-31b0-4dd8-9ed2-bff1705fa959",
+    "category": "Software Engineering",
+    "keywords": [
+      "client",
+      "api",
+      "engineer",
+      "reverse",
+      "cryptography",
+      "browser",
+      "bit",
+      "intel",
+      "macos",
+      "windows",
+      "skill",
+      "typed"
+    ],
+    "relevance_score": 78.8,
+    "impact_score": 0.0,
+    "content_type": "github_repository",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "GitHub Trending",
+        "url": "https://github.com/kalil0321/reverse-api-engineer"
+      }
+    ],
+    "published_at": "2026-12-20T15:45:13.289057+00:00",
+    "updated_at": "2026-12-20T15:46:25.595448+00:00",
+    "rank_score": 47.28,
+    "signal_score": 5
   },
   {
     "id": "519ff9d3faff",
@@ -369,7 +495,7 @@
     ],
     "published_at": "2026-12-19T06:25:11.519572+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 46.51,
+    "rank_score": 46.42,
     "signal_score": 5,
     "image": "https://opengraph.githubassets.com/8c5186ac87665a02cf0032ad70ec897d70d6eb5fcccd5373d20c226e4e1e5836/0x4m4/hexstrike-ai"
   },
@@ -411,9 +537,51 @@
     ],
     "published_at": "2026-12-18T00:00:00-05:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 45.99,
+    "rank_score": 45.9,
     "signal_score": 5,
     "image": null
+  },
+  {
+    "id": "909786c7698d",
+    "title": "GitHub - sickn33/agentic-awesome-skills: 3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+    "url": "https://github.com/sickn33/agentic-awesome-skills",
+    "site": "github.com",
+    "author": null,
+    "word_count": 15469,
+    "summary": "Agentic Awesome Skills (AAS) is a library of 3,873+ installable skills for AI coding agents such as Claude Code, Codex, Cursor, and Gemini CLI. The AAS Core adds local catalog discovery, agent‑owned selection, stack validation, and plan preview, and can be run locally with Codex or Claude Code. The project is community‑run, MIT‑licensed for code and CC BY 4.0 for writing.",
+    "nlp_summary": "Agentic Awesome Skills is a library of 3,873+ installable skills for AI coding agents. Try \"Which skill should I use for an accessibility audit of my website?\" | - Browse the catalog by topic or explore the full index on GitHub. - Install individual skills with GitHub CLI and pin them to a release. - Run AAS Core locally with Codex or Claude Code. - Name · Agentic Awesome Skills (AAS), formerly Antigravity Awesome Skills. - Licenses · MIT for original code, CC BY 4.0 for original writing. Third-party terms apply to imported skills. - Research · Explore studies using AAS and cite the corpus. - Independence · AAS is community-run and unaffiliated with any company or organization. AAS Core supports local catalog inspection, agent-owned selection, stack validation, and plan preview. Read the AAS Core preview guide for local MCP setup and exact trust boundaries. GitHub Releases include AAS Core and its catalog. Prepare a release checkout to run Core locally. npm publication of aas_core is permanently disabled. Features listed under Unreleased require a later release.",
+    "final_summary": "Agentic Awesome Skills (AAS) is a library of 3,873+ installable skills for AI coding agents such as Claude Code, Codex, Cursor, and Gemini CLI. The AAS Core adds local catalog discovery, agent‑owned selection, stack validation, and plan preview, and can be run locally with Codex or Claude Code. The project is community‑run, MIT‑licensed for code and CC BY 4.0 for writing.",
+    "summary_source": "groq",
+    "image": "https://opengraph.githubassets.com/e73134aacf0569cd454ecfb8964e132b2b4cde9afa9c648bd0a04401782e9873/sickn33/agentic-awesome-skills",
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "aas",
+      "skills",
+      "core",
+      "catalog",
+      "github",
+      "release",
+      "local",
+      "preview",
+      "awesome",
+      "agent",
+      "run",
+      "agentic"
+    ],
+    "relevance_score": 72.44,
+    "impact_score": 6.0,
+    "content_type": "github_repository",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "GitHub Trending",
+        "url": "https://github.com/sickn33/agentic-awesome-skills"
+      }
+    ],
+    "published_at": "2026-12-20T15:45:13.288521+00:00",
+    "updated_at": "2026-12-20T15:46:25.595448+00:00",
+    "rank_score": 45.86,
+    "signal_score": 5
   },
   {
     "id": "caa4b0f5df49",
@@ -452,9 +620,51 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 45.79,
+    "rank_score": 45.7,
     "signal_score": 5,
     "image": null
+  },
+  {
+    "id": "3203b1a7de55",
+    "title": "GitHub - google/GNM: An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+    "url": "https://github.com/google/GNM",
+    "site": "github.com",
+    "author": null,
+    "word_count": 815,
+    "summary": "Google has released the GNM Ecosystem, an open-source collection of parametric human models and perception tools. The current release includes GNM Head, a high‑fidelity statistical 3D model of the human head with controllable anatomy, and GNM Prediction, a monocular inference and fitting suite. The project is licensed under Apache 2.0 and supports NumPy, JAX, PyTorch, and TensorFlow.",
+    "nlp_summary": "Welcome to the GNM Ecosystem repository. GNM - pronounced as genome (/ˈdʒiː.noʊm/) in reference to the human genome - strives to be the most accurate and complete 3D parametric human model. 3D Morphable Models (3DMMs) are widely used across computer vision, computer graphics, and generative AI for representing human geometry and appearance. GNM introduces a state-of-the-art family of parametric statistical human models and its associated perception stack. Our roadmap includes releasing a comprehensive suite of statistical models complemented by perception and analysis technology. Our open-source release currently includes GNM Head, our high-fidelity statistical 3D model of the human head, and GNM Prediction, our monocular inference and fitting suite. The ecosystem is released under the Apache 2.0 permissive license suitable for both non-commercial and commercial applications. - [2026-12-17]: ❄️🎄 The GNM Ecosystem keeps growing just in time for the holidays! Say hello to GNM Prediction, the very first release in our perception stack — explore it and more on our webpage! The model contains controllable internal anatomy including eyeballs, teeth and tongue. Includes multi-framework backend support for NumPy, JAX, PyTorch, and TensorFlow, along with semantic parameter sampling.",
+    "final_summary": "Google has released the GNM Ecosystem, an open-source collection of parametric human models and perception tools. The current release includes GNM Head, a high‑fidelity statistical 3D model of the human head with controllable anatomy, and GNM Prediction, a monocular inference and fitting suite. The project is licensed under Apache 2.0 and supports NumPy, JAX, PyTorch, and TensorFlow.",
+    "summary_source": "groq",
+    "image": "https://opengraph.githubassets.com/432ba33f8d1965999b4bb1ca68a5f064d1b3ef4db668835d40dc0ac3d9f26000/google/GNM",
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "gnm",
+      "human",
+      "ecosystem",
+      "perception",
+      "models",
+      "parametric",
+      "statistical",
+      "includes",
+      "model",
+      "head",
+      "repository",
+      "welcome"
+    ],
+    "relevance_score": 67.71,
+    "impact_score": 12.0,
+    "content_type": "github_repository",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "GitHub Trending",
+        "url": "https://github.com/google/GNM"
+      }
+    ],
+    "published_at": "2026-12-20T15:45:13.288368+00:00",
+    "updated_at": "2026-12-20T15:46:25.595448+00:00",
+    "rank_score": 45.42,
+    "signal_score": 5
   },
   {
     "id": "79155542d04e",
@@ -493,7 +703,7 @@
     ],
     "published_at": "2026-12-15T00:00:00+00:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 45.32,
+    "rank_score": 45.24,
     "signal_score": 5,
     "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-decision-2__key-artlockup__light.width-1300.png"
   },
@@ -535,7 +745,7 @@
     ],
     "published_at": "2026-12-18T00:00:00+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 44.4,
+    "rank_score": 44.31,
     "signal_score": 4,
     "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop"
   },
@@ -577,7 +787,7 @@
     ],
     "published_at": "2026-12-18T00:00:00-05:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 44.13,
+    "rank_score": 44.04,
     "signal_score": 4,
     "image": null
   },
@@ -620,7 +830,7 @@
     ],
     "published_at": "2026-12-15T00:00:00+00:00",
     "updated_at": "2026-12-20T14:45:31.446472+00:00",
-    "rank_score": 42.62,
+    "rank_score": 42.54,
     "signal_score": 4
   },
   {
@@ -660,7 +870,7 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 42.39,
+    "rank_score": 42.3,
     "signal_score": 4,
     "image": null
   },
@@ -702,7 +912,7 @@
     ],
     "published_at": "2026-12-17T10:49:02+00:00",
     "updated_at": "2026-12-19T06:54:19.088955+00:00",
-    "rank_score": 40.97,
+    "rank_score": 40.89,
     "signal_score": 4,
     "image": "https://tldr.takara.ai/api/og?id=2612.28378"
   },
@@ -743,7 +953,7 @@
     ],
     "published_at": "2026-12-18T04:19:18.436169+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 39.83,
+    "rank_score": 39.75,
     "signal_score": 4,
     "image": "https://opengraph.githubassets.com/07942941db9844028e46c0d41dcdcf786ff8250b08e9301fdc7f75f93bdb2321/anthropics/knowledge-work-plugins"
   },
@@ -785,9 +995,51 @@
     ],
     "published_at": "2026-12-19T06:25:11.519572+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 38.86,
+    "rank_score": 38.78,
     "signal_score": 4,
     "image": "https://opengraph.githubassets.com/a54cd2db1ad0379fedef56aaa82b16083309b7bcd2f77e2355c607605c911e38/anthropics/claude-plugins-official"
+  },
+  {
+    "id": "7bbd39d1de25",
+    "title": "Don’t Pay Claude API Rates",
+    "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+    "site": "lukasschwab.me",
+    "author": null,
+    "word_count": 1043,
+    "summary": "Anthropic’s Claude API is far more expensive than comparable models and delivers lower performance for the price. Benchmarking showed other providers offer better cost‑intelligence ratios, with OpenAI’s models providing more intelligence per dollar. The author removed Claude from analysis due to its high cost and weak performance.",
+    "nlp_summary": "Maybe you're building an application that uses Anthropic's models for intelligence. Maybe, like me, you're developing a little benchmark and you just want to see how Anthropic's models stack up. Anthropic's API proved so expensive, and yielded such non-competitive results for the price, that I dropped Claude from my analysis altogether. Maybe these APIs will be cheap tomorrow, or Dario will start letting you use your Claude subscription with other harnesses.1 My goal is to foreground the cost-intelligence frontier, shifty as it is. When you venture out to the cost-intelligence frontier, this choice isn't very complicated. At fixed capability, the difference in cost per task is so extreme it presents a category error: Anthropic's API isn't priced to be a platform. Artificial Analysis publishes an Intelligence Index aggregated from an enormous number of narrower task-focused benchmarks. If you want to quibble with my choice of meta-benchmark, quibble with this footnote.3 What does the Intelligence Index say about Anthropic's API pricing? Every other Claude model is being beaten on cost and intelligence by something else. This is a common practice in model benchmark data visualization, even though it visualizes cost-differences inconsistently to a decision-maker, because it keeps the inexpensive models visually separable on the same axis as the ultra-expensive high end. A linear scale clarifies the cost difference between Anthropic's models and their closest competitors in the index. It's also a better visual aid for decisions: if you want to budget anywhere between $0.25 and $25.00 for an Intelligence-Index-shaped task, OpenAI's models offer the most int for your buck. It might even place Anthropic models on its own Pareto frontier. While the Intelligence Index confirms my anecdotal observations — my entry-point into all of this was spending egregious sums benchmarking Claude models, only to find they underperformed competition an order of magnitude cheaper — I didn't cherry-pick Artificial Analysis to go after Anthropic.",
+    "final_summary": "Anthropic’s Claude API is far more expensive than comparable models and delivers lower performance for the price. Benchmarking showed other providers offer better cost‑intelligence ratios, with OpenAI’s models providing more intelligence per dollar. The author removed Claude from analysis due to its high cost and weak performance.",
+    "summary_source": "groq",
+    "image": null,
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "models",
+      "claude",
+      "anthropic",
+      "cost",
+      "intelligence",
+      "index",
+      "expensive",
+      "maybe",
+      "task",
+      "model",
+      "api",
+      "benchmarks"
+    ],
+    "relevance_score": 74.3,
+    "impact_score": 12.0,
+    "content_type": "engineering_blog",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "Hacker News (AI)",
+        "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html"
+      }
+    ],
+    "published_at": "2026-12-15T00:00:00+00:00",
+    "updated_at": "2026-12-20T15:46:25.595448+00:00",
+    "rank_score": 38.07,
+    "signal_score": 4
   },
   {
     "id": "3f9736d1002a",
@@ -826,9 +1078,51 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 36.99,
+    "rank_score": 36.9,
     "signal_score": 4,
     "image": null
+  },
+  {
+    "id": "a6f637d138a7",
+    "title": "GitHub - google-research/harness2",
+    "url": "https://github.com/google-research/harness2",
+    "site": "github.com",
+    "author": null,
+    "word_count": 812,
+    "summary": "Harness² is a plug‑and‑play framework for recursive agent harnessing that keeps model weights fixed while refining task‑level and harness‑level recursion. It uses a Propose–Probe–Compose step to edit and evaluate harnesses without ground‑truth feedback, and updates a persistent improvement harness with lessons from each task. In tests, a single Harness² step improved GLM‑5 and Gemini 3.5 Flash by up to 11.5 points on WorkBuddy‑Bench, 4.5 on JobBench, and 11.8 percentage points on LAB’s partial pass rate.",
+    "nlp_summary": "A harness is the system around a model that enables it to act as an agent: prompts, tools, memory, skills, orchestration, and more. Harnessing is the process of optimizing that system. Harness² is a plug-and-play framework for recursive agent harnessing in an open world, where agents encounter tasks unseen during harness design. It connects two levels of recursion while keeping model weights fixed: - Task-level recursion refines the execution harness for the current task through a contrastive Propose–Probe–Compose step: propose edits, probe their effects on the same task, and compose a refined harness from behavioral contrasts between executions, without ground-truth feedback. - Harnessing-level recursion updates a persistent improvement harness with adopted harnesses and evidence-supported lessons from each task to guide future refinement. Across three professional benchmarks and four model–harness configurations, a single Harness² step improves GLM-5 and Gemini 3.5 Flash over their base harnesses, with gains of up to 11.5 points on WorkBuddy-Bench, 4.5 points on JobBench, and 11.8 percentage points on LAB's partial pass rate. Increasing the task-level recursion budget brings further gains. The release supports parallel and sequential recursion, OpenCode and Codex executors, and JobBench, LAB, and WorkBuddy-Bench. Harness² exposes eight editable components around the model: system prompt, guardrails, memory, tool guidance, subagents, skills, scripts, and plugins. They control context construction, the tool interface, delegation, and behavior inside the tool loop. Use Linux, Python 3.12, and uv. From the repository root: The local demo runs both recursion modes with deterministic editors and real Python executions.",
+    "final_summary": "Harness² is a plug‑and‑play framework for recursive agent harnessing that keeps model weights fixed while refining task‑level and harness‑level recursion. It uses a Propose–Probe–Compose step to edit and evaluate harnesses without ground‑truth feedback, and updates a persistent improvement harness with lessons from each task. In tests, a single Harness² step improved GLM‑5 and Gemini 3.5 Flash by up to 11.5 points on WorkBuddy‑Bench, 4.5 on JobBench, and 11.8 percentage points on LAB’s partial pass rate.",
+    "summary_source": "groq",
+    "image": "https://opengraph.githubassets.com/b85c89e9b2b38f09131dcce18334c1f864e2ac43c876aa2f555c4aa75039c21e/google-research/harness2",
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "recursion",
+      "harnessing",
+      "harness",
+      "python",
+      "tool",
+      "optimizing",
+      "process",
+      "task",
+      "model",
+      "level",
+      "harness²",
+      "12 uv"
+    ],
+    "relevance_score": 50.15,
+    "impact_score": 17.0,
+    "content_type": "github_repository",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "GitHub Trending",
+        "url": "https://github.com/google-research/harness2"
+      }
+    ],
+    "published_at": "2026-12-20T15:45:13.288640+00:00",
+    "updated_at": "2026-12-20T15:46:25.595448+00:00",
+    "rank_score": 36.89,
+    "signal_score": 4
   },
   {
     "id": "2df8df67d9e5",
@@ -867,7 +1161,7 @@
     ],
     "published_at": "2026-12-18T04:19:18.437176+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 36.32,
+    "rank_score": 36.24,
     "signal_score": 4,
     "image": "https://opengraph.githubassets.com/5554353b3e73f95318f15ddd9f243a90988674719e7ac1ff467d7230d040f121/jamwithai/production-agentic-rag-course"
   },
@@ -908,7 +1202,7 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 35.38,
+    "rank_score": 35.3,
     "signal_score": 4,
     "image": null
   },
@@ -950,9 +1244,51 @@
     ],
     "published_at": "2026-12-17T00:00:00+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 35.15,
+    "rank_score": 35.07,
     "signal_score": 4,
     "image": "https://storage.ghost.io/c/39/f8/39f85cc7-8637-40fc-a57c-f45754453717/content/images/2023/05/Big-Tech---startups---from-the-inside.png"
+  },
+  {
+    "id": "d6b49c3d09fb",
+    "title": "More Agents, More Echo: Why LLM Multi-Agent Systems Overlook What Only One Agent Knows",
+    "url": "https://tldr.takara.ai/p/2612.24280",
+    "site": "tldr.takara.ai",
+    "author": "Nanjun Zhou; Yiming Li; Mengze Hong; Benying Tan; Zhan Qin; Kui Ren; Enhao Huang",
+    "word_count": 235,
+    "summary": "LLM multi‑agent systems often ignore facts known by only one agent, a phenomenon called the hidden‑profile trap. Adding agents amplifies shared facts, reducing accuracy. A back‑channel that shares 8‑byte fingerprints of each agent’s facts improves accuracy from 30.0 % to 93.8 % with Gemma and from 20.7 % to 96.6 % with Qwen3.6‑Plus.",
+    "nlp_summary": "When the facts that favor the right answer are spread across agents while the facts they all share point elsewhere, LLM multi-agent systems follow the shared facts, and adding agents makes them worse. Social psychology knows this failure of human groups as the hidden-profile trap. Viewing the decision as truth discovery over the agents' messages, we trace the failure to echo, a dependence among sources that the system creates itself: agents spend their messages on what recipients already hold, and each added agent repeats every shared fact once more, so shared facts gain weight as the system grows; scripted confederates confirm that repeating shared facts lowers accuracy while repeating a hidden fact raises it. Existing remedies decide what to say from the sender's side, without seeing who holds what. We introduce a back-channel that makes holdings visible, so that each fact reaches the decision once: agents broadcast 8-byte fingerprints of their facts and relay only what some recipient lacks. It needs no training and plugs into any protocol, textual or latent. Across four models, it raises accuracy from 30.0% to 93.8% with Gemma, above all ten baselines, and from 20.7% to 96.6% with Qwen3.6-Plus, using fewer tokens; with 17 Gemma agents, it stays above 91% while the default falls to 10.2%. The trap and the remedy carry over to orchestrator-worker systems, latent communication and real web documents. Code and data are available at",
+    "final_summary": "LLM multi‑agent systems often ignore facts known by only one agent, a phenomenon called the hidden‑profile trap. Adding agents amplifies shared facts, reducing accuracy. A back‑channel that shares 8‑byte fingerprints of each agent’s facts improves accuracy from 30.0 % to 93.8 % with Gemma and from 20.7 % to 96.6 % with Qwen3.6‑Plus.",
+    "summary_source": "groq",
+    "image": "https://tldr.takara.ai/api/og?id=2612.24280",
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "agents",
+      "code",
+      "data",
+      "agent",
+      "facts",
+      "systems",
+      "latent",
+      "knows",
+      "trap",
+      "llm",
+      "multi",
+      "shared"
+    ],
+    "relevance_score": 61.33,
+    "impact_score": 20.0,
+    "content_type": "news_article",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "Takara Daily Papers",
+        "url": "https://tldr.takara.ai/p/2612.24280"
+      }
+    ],
+    "published_at": "2026-12-15T11:35:58+00:00",
+    "updated_at": "2026-12-20T15:46:25.595448+00:00",
+    "rank_score": 34.45,
+    "signal_score": 3
   },
   {
     "id": "2e785fd10fb0",
@@ -992,7 +1328,7 @@
     ],
     "published_at": "2026-12-19T06:25:11.518609+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 34.08,
+    "rank_score": 33.99,
     "signal_score": 3,
     "image": "https://opengraph.githubassets.com/e72142162364235291d635822db0ec66e94598bbf293e92752b2f39799e3e1cf/NVIDIA/physicsnemo"
   },
@@ -1034,7 +1370,7 @@
     ],
     "published_at": "2026-12-17T06:34:28+00:00",
     "updated_at": "2026-12-19T06:54:19.088955+00:00",
-    "rank_score": 33.89,
+    "rank_score": 33.81,
     "signal_score": 3,
     "image": "https://tldr.takara.ai/api/og?id=2612.28017"
   },
@@ -1076,9 +1412,51 @@
     ],
     "published_at": "2026-12-18T00:00:00+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 33.85,
+    "rank_score": 33.77,
     "signal_score": 3,
     "image": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&h=900&fit=fill"
+  },
+  {
+    "id": "3fac066aaba6",
+    "title": "GitHub - pytest-dev/pytest: The pytest framework makes it easy to write small tests, yet scales to support complex functional testing",
+    "url": "https://github.com/pytest-dev/pytest",
+    "site": "github.com",
+    "author": null,
+    "word_count": 307,
+    "summary": "Pytest is a free, open‑source testing framework that supports simple unit tests and scales to complex functional testing for applications and libraries. It uses plain assert statements with detailed introspection and is distributed under the MIT license. Bugs and feature requests should be filed on GitHub, while security issues are reported via a security advisory.",
+    "nlp_summary": "scales to support complex functional testing for applications and libraries. An example of a simple test: def inc(x): def test_answer(): To execute it: def test_answer(): Thanks to pytest's detailed assertion introspection, you can simply use plain assert statements. For full documentation, including installation, tutorials and PDF documents, please see Please use the GitHub issue tracker to submit bugs or request features. Consult the Changelog page for fixes and enhancements of each version. Open Collective is an online funding platform for open and transparent communities. It provides tools to raise money and share your finances in full transparency. It is the platform of choice for individuals and companies that want to make one-time or monthly donations directly to the project. See more details in the pytest collective. If you have found an issue that you believe is a security vulnerability, please do not create an issue -- instead, report it via a new security advisory. Copyright Holger Krekel and others, 2004. Distributed under the terms of the MIT license, pytest is free and open source software.",
+    "final_summary": "Pytest is a free, open‑source testing framework that supports simple unit tests and scales to complex functional testing for applications and libraries. It uses plain assert statements with detailed introspection and is distributed under the MIT license. Bugs and feature requests should be filed on GitHub, while security issues are reported via a security advisory.",
+    "summary_source": "groq",
+    "image": "https://opengraph.githubassets.com/a9a8e90ad9506d903741df24b95ddcee6343bab0581d2c3948babd818a1d087e/pytest-dev/pytest",
+    "category": "Software Engineering",
+    "keywords": [
+      "pytest",
+      "collective",
+      "open",
+      "issue",
+      "details",
+      "complex",
+      "functional",
+      "scales",
+      "support",
+      "testing",
+      "platform",
+      "security"
+    ],
+    "relevance_score": 52.0,
+    "impact_score": 6.0,
+    "content_type": "github_repository",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "GitHub Trending",
+        "url": "https://github.com/pytest-dev/pytest"
+      }
+    ],
+    "published_at": "2026-12-20T15:45:13.289336+00:00",
+    "updated_at": "2026-12-20T15:46:25.595448+00:00",
+    "rank_score": 33.6,
+    "signal_score": 3
   },
   {
     "id": "5c32d3a91dda",
@@ -1117,7 +1495,7 @@
     ],
     "published_at": "2026-12-10T00:00:00+00:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 33.14,
+    "rank_score": 33.05,
     "signal_score": 3,
     "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_transcribe_bundle__blog-header.width-1300.jpg"
   },
@@ -1159,7 +1537,7 @@
     ],
     "published_at": "2026-12-17T06:23:00+00:00",
     "updated_at": "2026-12-19T06:54:19.088955+00:00",
-    "rank_score": 32.21,
+    "rank_score": 32.12,
     "signal_score": 3,
     "image": "https://tldr.takara.ai/api/og?id=2612.28008"
   },
@@ -1201,7 +1579,7 @@
     ],
     "published_at": "2026-12-18T00:00:00+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 30.84,
+    "rank_score": 30.76,
     "signal_score": 3,
     "image": null
   },
@@ -1242,9 +1620,51 @@
     ],
     "published_at": "2026-12-15T00:00:00+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 30.17,
+    "rank_score": 30.09,
     "signal_score": 3,
     "image": null
+  },
+  {
+    "id": "293a93e68933",
+    "title": "GitHub - LEXUGE/robotic: Block known Anthropic source networks",
+    "url": "https://github.com/LEXUGE/robotic",
+    "site": "github.com",
+    "author": null,
+    "word_count": 311,
+    "summary": "GitHub repository LEXUGE/robotic provides instructions to block Anthropic source networks using nftables or Cloudflare WAF. It lists registered ASNs and crawler addresses and explains how to create custom IP lists and rules. The guide also notes Anthropic’s December 18, 2026 policy to restrict public LLM pre‑training research while keeping internal models unrestricted.",
+    "nlp_summary": "Block known Anthropic source networks (registered ASNs and published crawler/service addresses) with nftables or Cloudflare. On December 18, 2026, Anthropic announced (Expanding our safeguards on AI research) that starting with its next Opus model it will block public users from conducting LLM pretraining research (pretraining data, tokenizers, model architectures, optimizers, and scaling, at all model sizes) and cap released models' AI R&D capabilities — while keeping its own internal research models uncapped. Public builders should not have to donate code, research, benchmarks, or prose to a lab that restricts public AI R&D while keeping its own internal research models unrestricted. Review anthropic.nft, then load it: but not forwarded traffic. Keep a rollback path. your existing nftables configuration after any reset commands: To uninstall, remove the include and run: Create a WAF custom rule, paste rule-inline.txt into the Expression Editor, choose Block, and deploy. It covers all proxied hostnames in the zone unless you add a hostname condition. Alternatively, use a reusable IP list: - Create an account-level custom IP list named anthropic_sources. - Import sources.csv, without a header. - Create a WAF custom rule using rule.txt, with action Block. CSV imports add/update entries; remove withdrawn addresses explicitly when refreshing. List quotas depend on your plan. If the inline rule exceeds Cloudflare's size limit, use the list-backed rule.",
+    "final_summary": "GitHub repository LEXUGE/robotic provides instructions to block Anthropic source networks using nftables or Cloudflare WAF. It lists registered ASNs and crawler addresses and explains how to create custom IP lists and rules. The guide also notes Anthropic’s December 18, 2026 policy to restrict public LLM pre‑training research while keeping internal models unrestricted.",
+    "summary_source": "groq",
+    "image": "https://opengraph.githubassets.com/6c565304aa586c1150be52cd94d6c6d45814c9b2943bf4908e3f21f508eb1ad9/LEXUGE/robotic",
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "rule",
+      "list",
+      "anthropic",
+      "block",
+      "research",
+      "known",
+      "networks",
+      "source",
+      "add",
+      "cloudflare",
+      "depend",
+      "plan"
+    ],
+    "relevance_score": 44.17,
+    "impact_score": 12.0,
+    "content_type": "github_repository",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "Hacker News (AI)",
+        "url": "https://github.com/LEXUGE/robotic"
+      }
+    ],
+    "published_at": "2026-12-20T00:00:00+00:00",
+    "updated_at": "2026-12-20T15:46:25.595448+00:00",
+    "rank_score": 29.99,
+    "signal_score": 3
   },
   {
     "id": "e617365201db",
@@ -1283,7 +1703,7 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 29.79,
+    "rank_score": 29.7,
     "signal_score": 3,
     "image": null
   },
@@ -1324,7 +1744,7 @@
     ],
     "published_at": "2026-12-18T04:46:23.768623+00:00",
     "updated_at": "2026-12-18T04:46:36.923229+00:00",
-    "rank_score": 29.57,
+    "rank_score": 29.48,
     "signal_score": 3,
     "image": "https://opengraph.githubassets.com/6e32493fff7009a1501805a717572c85b0b4f9fd43c10e2f07445fd2cd7c14ce/MemPalace/mempalace"
   },
@@ -1365,7 +1785,7 @@
     ],
     "published_at": "2026-12-14T00:00:00+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 29.41,
+    "rank_score": 29.32,
     "signal_score": 3,
     "image": "https://res.cloudinary.com/dzawgnnlr/image/upload/c_fill,g_auto,w_1200,h_630/analysis/ai-software-cycle/diagram-cycle-v2-35f8fd96bb51.png"
   },
@@ -1407,7 +1827,7 @@
     ],
     "published_at": "2026-12-17T00:00:00+00:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 29.2,
+    "rank_score": 29.12,
     "signal_score": 3,
     "image": "https://repository-images.githubusercontent.com/1500150563/21c6120e-1a23-463b-9e92-79cdfab78f07"
   },
@@ -1449,7 +1869,7 @@
     ],
     "published_at": "2026-12-17T02:11:29+00:00",
     "updated_at": "2026-12-19T06:54:19.088955+00:00",
-    "rank_score": 28.84,
+    "rank_score": 28.75,
     "signal_score": 3,
     "image": "https://tldr.takara.ai/api/og?id=2612.27759"
   },
@@ -1491,7 +1911,7 @@
     ],
     "published_at": "2026-12-18T00:00:00-05:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 28.62,
+    "rank_score": 28.54,
     "signal_score": 3,
     "image": null
   },
@@ -1532,7 +1952,7 @@
     ],
     "published_at": "2026-12-18T04:19:18.435175+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 27.34,
+    "rank_score": 27.26,
     "signal_score": 3,
     "image": "https://opengraph.githubassets.com/766a3c6b9f3cc02a5f03ec83b34cdc660e0019247090fcf393b7f218bd2a6d53/BitterSecurity/Decepticon"
   },
@@ -1573,7 +1993,7 @@
     ],
     "published_at": "2026-12-18T04:19:18.438141+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 26.77,
+    "rank_score": 26.68,
     "signal_score": 3,
     "image": "https://repository-images.githubusercontent.com/39464018/58649580-eca4-11ea-844d-c2ddca24b226"
   },
@@ -1614,7 +2034,7 @@
     ],
     "published_at": "2026-12-16T18:43:51+00:00",
     "updated_at": "2026-12-18T04:21:02.610703+00:00",
-    "rank_score": 26.06,
+    "rank_score": 25.97,
     "signal_score": 3,
     "image": "https://tldr.takara.ai/api/og?id=2612.27170"
   },
@@ -1656,7 +2076,7 @@
     ],
     "published_at": "2026-12-17T00:00:00+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 25.86,
+    "rank_score": 25.78,
     "signal_score": 3,
     "image": "https://opengraph.githubassets.com/5822f1e2741404f5f56aa4970a43865cd1e676860b09c703914f9e3baf8bab9e/anthropics/rattle"
   },
@@ -1697,7 +2117,7 @@
     ],
     "published_at": "2026-12-16T05:07:30+00:00",
     "updated_at": "2026-12-18T04:21:02.610703+00:00",
-    "rank_score": 25.17,
+    "rank_score": 25.08,
     "signal_score": 3,
     "image": "https://tldr.takara.ai/api/og?id=2612.25899"
   },
@@ -1739,7 +2159,7 @@
     ],
     "published_at": "2026-12-17T07:33:35+00:00",
     "updated_at": "2026-12-19T06:54:19.088955+00:00",
-    "rank_score": 24.92,
+    "rank_score": 24.83,
     "signal_score": 2,
     "image": "https://tldr.takara.ai/api/og?id=2612.28098"
   },
@@ -1780,9 +2200,51 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 24.83,
+    "rank_score": 24.75,
     "signal_score": 2,
     "image": null
+  },
+  {
+    "id": "450ff3a4c8b6",
+    "title": "InfraGen: Metric-Anchored and Morphology-Consistent Generative 3D Reconstruction of Roadside Infrastructure from Sparse Street-view Images",
+    "url": "https://tldr.takara.ai/p/2612.26194",
+    "site": "tldr.takara.ai",
+    "author": "Chong Liu; Mingyu Xie; Yang Jia; Zhen Dong; Liying Wang",
+    "word_count": 198,
+    "summary": "InfraGen is a test‑time optimization framework that combines generative shape completion with geometric constraints to reconstruct metric‑anchored roadside infrastructure from sparse street‑view images. It selects a reliable primary view, aligns the generated object via differentiable multi‑view rendering, and unifies skeletons across similar instances. On WHU‑Infra3D data, InfraGen reduces the micro‑averaged Chamfer Distance from 0.1113 m to 0.0767 m and raises the success rate (CD < 0.5 m) from 83.59 % to 96.49 %.",
+    "nlp_summary": "Reconstructing roadside infrastructure from street-view imagery supports urban mapping and infrastructure inventory, but sparse viewpoints and occlusion limit the geometric completeness of conventional multi-view reconstruction. Single-view 3D generative models can infer complete shapes from partial observations, yet their outputs remain unscaled and morphologically inconsistent across repeated instances. We propose InfraGen, a test-time optimization framework that combines generative shape completion with geometric constraints to recover metric-anchored and morphology-consistent roadside infrastructure without retraining the generative model or requiring LiDAR as reconstruction input. InfraGen selects a reliable primary view for SAM3D-Objects initialization, aligns the generated object through differentiable multi-view rendering with two complementary objectives, view-space projective alignment and metric-space spatial anchoring, and applies consensus-driven skeleton unification with per-instance multi-view consistency verification to transfer reliable exemplar structures across morphologically similar instances. Experiments on the Shanghai, Wuhan, and Nanjing subsets of WHU-Infra3D (2,846 valid objects across 10 infrastructure categories) show that InfraGen reduces the overall micro-averaged Chamfer Distance from 0.1113 m to 0.0767 m (macro-averaged from 0.1382 m to 0.0729 m) and increases the reconstruction success rate (CD < 0.5 m) from 83.59% to 96.49% ( m from 51.65% to 79.13%) under sparse street-view conditions, while running 20.2\\times faster than known-pose COLMAP.",
+    "final_summary": "InfraGen is a test‑time optimization framework that combines generative shape completion with geometric constraints to reconstruct metric‑anchored roadside infrastructure from sparse street‑view images. It selects a reliable primary view, aligns the generated object via differentiable multi‑view rendering, and unifies skeletons across similar instances. On WHU‑Infra3D data, InfraGen reduces the micro‑averaged Chamfer Distance from 0.1113 m to 0.0767 m and raises the success rate (CD < 0.5 m) from 83.59 % to 96.49 %.",
+    "summary_source": "groq",
+    "image": "https://tldr.takara.ai/api/og?id=2612.26194",
+    "category": "Systems / Infrastructure",
+    "keywords": [
+      "view",
+      "generative",
+      "infrastructure",
+      "reconstruction",
+      "roadside",
+      "infragen",
+      "sparse",
+      "street",
+      "metric",
+      "anchored",
+      "consistent",
+      "morphology"
+    ],
+    "relevance_score": 36.37,
+    "impact_score": 26.0,
+    "content_type": "news_article",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "Takara Daily Papers",
+        "url": "https://tldr.takara.ai/p/2612.26194"
+      }
+    ],
+    "published_at": "2026-12-16T09:12:18+00:00",
+    "updated_at": "2026-12-20T15:46:25.595448+00:00",
+    "rank_score": 23.67,
+    "signal_score": 2
   },
   {
     "id": "0ba190b97bef",
@@ -1821,7 +2283,7 @@
     ],
     "published_at": "2026-12-15T00:00:00+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 23.55,
+    "rank_score": 23.46,
     "signal_score": 2,
     "image": "https://i0.wp.com/stratechery.com/wp-content/uploads/2026/12/ai-computer-2-2.png?fit=1200%2C900&ssl=1"
   },
@@ -1862,7 +2324,7 @@
     ],
     "published_at": "2026-12-18T04:19:18.435175+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 22.9,
+    "rank_score": 22.81,
     "signal_score": 2,
     "image": "https://repository-images.githubusercontent.com/74627617/c844cfba-1158-4aa9-9b48-ee3700fb5177"
   },
@@ -1904,7 +2366,7 @@
     ],
     "published_at": "2026-12-17T01:25:01+00:00",
     "updated_at": "2026-12-19T06:54:19.088955+00:00",
-    "rank_score": 22.23,
+    "rank_score": 22.14,
     "signal_score": 2,
     "image": "https://tldr.takara.ai/api/og?id=2612.27728"
   },
@@ -1945,9 +2407,51 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 21.98,
+    "rank_score": 21.9,
     "signal_score": 2,
     "image": null
+  },
+  {
+    "id": "1c9d47a97945",
+    "title": "GitHub - debpalash/VoiceStudio: VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+    "url": "https://github.com/debpalash/VoiceStudio",
+    "site": "github.com",
+    "author": null,
+    "word_count": 1518,
+    "summary": "VoiceStudio is an open‑source, fully local alternative to ElevenLabs that supports voice cloning, design, video dubbing, dictation, transcription, and audiobook creation in 646 languages. It runs on local hardware with no account required, and the AGPL‑3.0 app is free for commercial use. Pro and Cloud options are available but optional.",
+    "nlp_summary": "🇬🇧 English · 🇨🇳 简体中文 · 🇯🇵 日本語 · 🇰🇷 한국어 · 🇷🇺 Русский · 🇸🇦 العربية · 🇩🇪 Deutsch · 🇪🇸 Español · 🇫🇷 Français · 🇮🇳 हिन्दी 🇮🇩 Bahasa Indonesia · 🇮🇹 Italiano · 🇳🇱 Nederlands · 🇵🇱 Polski · 🇵🇹 Português · 🇹🇭 ไทย · 🇹🇷 Türkçe · 🇹🇼 繁體中文 · 🇺🇦 Українська · 🇻🇳 Tiếng Việt Create local instrumental tracks or songs with ACE Music in Music → Make Music. See the features & engine catalog. Everything above is free, runs on your own hardware and needs no account. Pro and Cloud are optional. | VoiceStudio Pro For paid client work across more than one machine. Closed-source build, account required, 7-day full refund. The AGPL-3.0 app stays free, including commercial use under its terms. Neither licence covers model weights: the default OmniVoice weights are non-commercial (CC-BY-NC), so check each model's licence in the Model Manager before client work. See Pro plans → | VoiceStudio Cloud A hosted voice and dubbing API, coming soon.",
+    "final_summary": "VoiceStudio is an open‑source, fully local alternative to ElevenLabs that supports voice cloning, design, video dubbing, dictation, transcription, and audiobook creation in 646 languages. It runs on local hardware with no account required, and the AGPL‑3.0 app is free for commercial use. Pro and Cloud options are available but optional.",
+    "summary_source": "groq",
+    "image": "https://repository-images.githubusercontent.com/1206390571/fd6851a0-4e36-4541-a76c-2ad84935d0bc",
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "pro",
+      "voicestudio",
+      "account",
+      "free",
+      "catalog",
+      "engine",
+      "features",
+      "cloud",
+      "voice",
+      "commercial",
+      "source",
+      "client"
+    ],
+    "relevance_score": 34.86,
+    "impact_score": 0.0,
+    "content_type": "github_repository",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "GitHub Trending",
+        "url": "https://github.com/debpalash/VoiceStudio"
+      }
+    ],
+    "published_at": "2026-12-20T15:45:13.288875+00:00",
+    "updated_at": "2026-12-20T15:46:25.595448+00:00",
+    "rank_score": 20.91,
+    "signal_score": 2
   },
   {
     "id": "19ec5b89925c",
@@ -1986,7 +2490,7 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 20.97,
+    "rank_score": 20.88,
     "signal_score": 2,
     "image": null
   },
@@ -2027,9 +2531,51 @@
     ],
     "published_at": "2026-12-16T13:13:52+00:00",
     "updated_at": "2026-12-18T04:21:02.610703+00:00",
-    "rank_score": 18.16,
+    "rank_score": 18.08,
     "signal_score": 2,
     "image": "https://tldr.takara.ai/api/og?id=2612.26537"
+  },
+  {
+    "id": "aea3097c6527",
+    "title": "Evidence-Bottleneck Agent for Psychiatric Diagnosis: Measuring and Restricting What Moves the Decision",
+    "url": "https://tldr.takara.ai/p/2612.23655",
+    "site": "tldr.takara.ai",
+    "author": "Bowen Wang; Jian Sun; Min Hu; Zongjun Zang; Yu Wang; Junhao Chen; Zhiqian Yang; En Zhang",
+    "word_count": 250,
+    "summary": "Large language models used for psychiatric diagnosis were found to rely heavily on patients’ self‑reported diagnoses, often outweighing individual clinical criteria. A new Evidence‑Bottleneck Agent extracts and links each typed note to its source, limiting the model to an evidence record. On datasets such as MentalBench, this reduced self‑label influence, improved time‑course sensitivity, and maintained high accuracy.",
+    "nlp_summary": "Large language models are being studied for psychiatric diagnosis, but accuracy does not reveal what a diagnosis rests on. A patient's account mixes clinical evidence (symptoms and their time course) with self-reported diagnoses, emotional expression and unrelated details. We introduce a placebo-controlled audit that measures the influence of each information type on one scale, pairing every targeted edit with a control edit to remove the effect of editing. Across ten models, a diagnosis named by the patient was the strongest non-clinical influence and often outweighed an individual criterion, whereas emotional expression had little influence once editing was controlled; which symptoms were reported mattered more than how long they had lasted. Instructions, criteria lists and existing diagnostic agents did not remove the self-label influence, because their deciding models still read the whole account. We propose the Evidence-Bottleneck Agent, which extracts typed notes sentence by sentence, links each note to its source and gives the deciding model only the resulting evidence record. On MentalBench, LingxiDiag and E-DAIC, the agent reduced the influence of self-reported diagnoses and irrelevant sentences. Across four readers on MentalBench, the influence of a wrong self-label fell from 1.62--3.60 to 0.00--0.18 log-odds units, while time-course sensitivity and accuracy increased. Two psychiatrists judged more than 91% of the notes accurate and the criterion judgements consistent with their own. Restricting what the deciding model reads was more effective than instructing it what to ignore, and the record lets clinicians check what each diagnosis rests on.",
+    "final_summary": "Large language models used for psychiatric diagnosis were found to rely heavily on patients’ self‑reported diagnoses, often outweighing individual clinical criteria. A new Evidence‑Bottleneck Agent extracts and links each typed note to its source, limiting the model to an evidence record. On datasets such as MentalBench, this reduced self‑label influence, improved time‑course sensitivity, and maintained high accuracy.",
+    "summary_source": "groq",
+    "image": "https://tldr.takara.ai/api/og?id=2612.23655",
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "diagnosis",
+      "influence",
+      "evidence",
+      "self",
+      "agent",
+      "reported",
+      "models",
+      "deciding",
+      "psychiatric",
+      "restricting",
+      "rests",
+      "bottleneck"
+    ],
+    "relevance_score": 45.1,
+    "impact_score": 5.0,
+    "content_type": "news_article",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "Takara Daily Papers",
+        "url": "https://tldr.takara.ai/p/2612.23655"
+      }
+    ],
+    "published_at": "2026-12-15T03:31:37+00:00",
+    "updated_at": "2026-12-20T15:46:25.595448+00:00",
+    "rank_score": 18.04,
+    "signal_score": 2
   },
   {
     "id": "ac3f27054104",
@@ -2069,7 +2615,7 @@
     ],
     "published_at": "2026-12-18T00:00:00-05:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 18.1,
+    "rank_score": 18.02,
     "signal_score": 2,
     "image": null
   },
@@ -2110,7 +2656,7 @@
     ],
     "published_at": "2026-12-16T05:38:34+00:00",
     "updated_at": "2026-12-18T04:21:02.610703+00:00",
-    "rank_score": 17.75,
+    "rank_score": 17.67,
     "signal_score": 2,
     "image": "https://tldr.takara.ai/api/og?id=2612.25938"
   },
@@ -2152,7 +2698,7 @@
     ],
     "published_at": "2026-12-17T00:00:00+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 17.02,
+    "rank_score": 16.94,
     "signal_score": 2,
     "image": "https://images.ctfassets.net/vb2n37v5ldjn/13UgQaJTGOMpL31GvwC1KD/df7dcb9d63176869080c346ba1965cbd/liquid-software-opengraph.jpg?w=1200&h=630&fit=fill&f=center&fm=jpg&q=85"
   },
@@ -2194,7 +2740,7 @@
     ],
     "published_at": "2026-12-18T00:00:00-05:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 16.9,
+    "rank_score": 16.81,
     "signal_score": 2,
     "image": null
   },
@@ -2235,7 +2781,7 @@
     ],
     "published_at": "2026-12-17T00:00:00+00:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 16.34,
+    "rank_score": 16.26,
     "signal_score": 2,
     "image": "https://assets.claude.com/cf14c0d1a64956bd9e98ebce5e1789946ed4b72b.jpg"
   },
@@ -2276,7 +2822,7 @@
     ],
     "published_at": "2026-12-11T00:00:00+00:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 15.64,
+    "rank_score": 15.56,
     "signal_score": 2,
     "image": "https://lh3.googleusercontent.com/l4xAyNdFqTvf7Gq0-vFFb9rOxZsT83EKtwMwrEHPJZ6lWW6tN64FrGiY75EouIScIGGzc34TLs6oUc65zE5BBb4uKSbocqsRCK16hE8mypUIeQlK2w=w1200-h630-n-nu-rw"
   },
@@ -2317,7 +2863,7 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 15.39,
+    "rank_score": 15.3,
     "signal_score": 2,
     "image": null
   },
@@ -2358,7 +2904,7 @@
     ],
     "published_at": "2026-12-14T00:00:00+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 15.35,
+    "rank_score": 15.27,
     "signal_score": 2,
     "image": "https://substackcdn.com/image/fetch/$s_!LQz3!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff8f6e781-12ad-4f9f-8677-2a4bc0d27148_1456x816.png"
   },
@@ -2399,7 +2945,7 @@
     ],
     "published_at": "2026-12-16T07:20:28+00:00",
     "updated_at": "2026-12-18T04:21:02.610703+00:00",
-    "rank_score": 15.21,
+    "rank_score": 15.13,
     "signal_score": 2,
     "image": "https://tldr.takara.ai/api/og?id=2612.26037"
   },
@@ -2441,8 +2987,8 @@
     ],
     "published_at": "2026-12-17T13:59:19+00:00",
     "updated_at": "2026-12-19T06:54:19.088955+00:00",
-    "rank_score": 15.01,
-    "signal_score": 2,
+    "rank_score": 14.92,
+    "signal_score": 1,
     "image": "https://tldr.takara.ai/api/og?id=2612.28717"
   },
   {
@@ -2482,7 +3028,7 @@
     ],
     "published_at": "2026-12-16T16:20:31+00:00",
     "updated_at": "2026-12-18T04:21:02.610703+00:00",
-    "rank_score": 13.73,
+    "rank_score": 13.65,
     "signal_score": 1,
     "image": "https://tldr.takara.ai/api/og?id=2612.26885"
   },
@@ -2524,7 +3070,7 @@
     ],
     "published_at": "2026-12-19T06:25:11.519572+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 13.42,
+    "rank_score": 13.34,
     "signal_score": 1,
     "image": "https://opengraph.githubassets.com/905e3919e7f05fca5224ac65d694f015a71c73d73ce652c3ae83ef700a5b164e/HKUDS/Vibe-Trading"
   },
@@ -2566,9 +3112,51 @@
     ],
     "published_at": "2026-12-19T06:25:11.520609+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 12.75,
+    "rank_score": 12.67,
     "signal_score": 1,
     "image": "https://opengraph.githubassets.com/f26d19eb82ca46499ae23143d2ad52a306a283bf9e77cef0b4e2a9376b553795/mbillow/localthings"
+  },
+  {
+    "id": "2c37b716f752",
+    "title": "C-Bench: State-Conditional Rubric Compliance for Agent Trajectory Auditing",
+    "url": "https://tldr.takara.ai/p/2612.25888",
+    "site": "tldr.takara.ai",
+    "author": "Chunzheng Zhu; Lei Tian; Yijun Wang; Lei Zhao; Qianshan Wei; Jiawei Hu; Jianxin Lin",
+    "word_count": 248,
+    "summary": "C‑Bench introduces a state‑conditional rubric compliance framework for auditing agent trajectories, treating each rubric as a predicate with trigger, prerequisite, scope, and expiry. Judges must determine which rubric is active at each step and assign a ternary verdict. Across banking, clinical, web shopping, and code domains, top judges achieve only 18.6 % pair‑exact agreement, showing that dynamic rubric compliance remains a challenging evaluation axis.",
+    "nlp_summary": "Large language model judges are increasingly asked to audit whether an agent trajectory obeys a natural language rubric, yet current rubric based judging treats a rubric as static: once written, it is applied with the same truth conditions to every step. Real policies are dynamic, in that a rubric's applicability is itself a function of state. An authorization expires, an order ships, a refund completes, and a rubric that legitimately governed one step silently activates, expires, or falls out of scope at the next, so the correct verdict flips from satisfied to violated to inactive with no change in surface action. We introduce C-Bench, which reframes judge evaluation as state conditional rubric compliance: each rubric is an auditable predicate exposing its trigger, prerequisite, scope, and expiry, and a judge must resolve, step by step, which rubric is in force and what verdict it yields over a ternary label space. C-Bench contributes minimal contrast pairs whose two trajectories differ in a single decisive state, together with a pair exact metric that credits a judge only when it labels both sides of one causal intervention correctly. Across banking, clinical, web shopping, and code domains, the best judge averages only 18.6% pair exact agreement, even though top judges exceed 80% item level accuracy that alone suggests a nearly solved task. On the contrastive subset, item level accuracy thus overstates a judge's auditing ability, and dynamic, state conditional rubric compliance remains an open axis of agent evaluation.",
+    "final_summary": "C‑Bench introduces a state‑conditional rubric compliance framework for auditing agent trajectories, treating each rubric as a predicate with trigger, prerequisite, scope, and expiry. Judges must determine which rubric is active at each step and assign a ternary verdict. Across banking, clinical, web shopping, and code domains, top judges achieve only 18.6 % pair‑exact agreement, showing that dynamic rubric compliance remains a challenging evaluation axis.",
+    "summary_source": "groq",
+    "image": "https://tldr.takara.ai/api/og?id=2612.25888",
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "rubric",
+      "state",
+      "agent",
+      "judge",
+      "compliance",
+      "conditional",
+      "bench",
+      "auditing",
+      "dynamic",
+      "trajectory",
+      "step",
+      "applicability"
+    ],
+    "relevance_score": 29.2,
+    "impact_score": 10.0,
+    "content_type": "news_article",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "Takara Daily Papers",
+        "url": "https://tldr.takara.ai/p/2612.25888"
+      }
+    ],
+    "published_at": "2026-12-16T04:47:31+00:00",
+    "updated_at": "2026-12-20T15:46:25.595448+00:00",
+    "rank_score": 12.6,
+    "signal_score": 1
   },
   {
     "id": "48433b39df14",
@@ -2607,7 +3195,7 @@
     ],
     "published_at": "2026-12-15T00:00:00+00:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 12.58,
+    "rank_score": 12.5,
     "signal_score": 1,
     "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/lyria_blog_social-share_16-9.width-1300.png"
   },
@@ -2649,9 +3237,51 @@
     ],
     "published_at": "2026-12-19T06:25:11.520609+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 12.31,
+    "rank_score": 12.22,
     "signal_score": 1,
     "image": "https://opengraph.githubassets.com/5fad94308df15b6a1125d96add62e5db33394d899871abed3f8db2f536934952/timschneeb/awesome-shizuku"
+  },
+  {
+    "id": "457556d9e6d2",
+    "title": "PromptRoute: Routing Different Image Customization Tasks in a Unified Model via Simple Prompts",
+    "url": "https://tldr.takara.ai/p/2612.26844",
+    "site": "tldr.takara.ai",
+    "author": "Shiwen Zhang",
+    "word_count": 85,
+    "summary": "PromptRoute shows that a single model can handle both multi‑reference subject‑driven image generation and content‑preserving style transfer without conflict. By adding simple prompts—“Compose the pictures” for multi‑reference generation and “Style Transfer the style of Figure 2 to Figure 1, and keep the content and characteristics of Figure 1” for style transfer—the model distinguishes tasks and avoids confusion.",
+    "nlp_summary": "We question whether there exist any conflicts when learning multi-reference subject-driven image generation and content-preserving style transfer given content reference and style reference within a unified model. The conclusion is no, and our PromptRoute's solution is simple: we attach \"Compose the pictures\" for multi-ref subject generation, and \"Style Transfer the style of Figure 2 to Figure 1, and keep the content and characteristics of Figure 1.\" for content-preserving style transfer during training and inference. Such simple prompts distinguish the tasks and eliminate the confusion.",
+    "final_summary": "PromptRoute shows that a single model can handle both multi‑reference subject‑driven image generation and content‑preserving style transfer without conflict. By adding simple prompts—“Compose the pictures” for multi‑reference generation and “Style Transfer the style of Figure 2 to Figure 1, and keep the content and characteristics of Figure 1” for style transfer—the model distinguishes tasks and avoids confusion.",
+    "summary_source": "groq",
+    "image": "https://tldr.takara.ai/api/og?id=2612.26844",
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "simple",
+      "prompts",
+      "tasks",
+      "style",
+      "content",
+      "reference",
+      "image",
+      "model",
+      "unified",
+      "confusion",
+      "distinguish",
+      "eliminate"
+    ],
+    "relevance_score": 33.43,
+    "impact_score": 0.0,
+    "content_type": "news_article",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "Takara Daily Papers",
+        "url": "https://tldr.takara.ai/p/2612.26844"
+      }
+    ],
+    "published_at": "2026-12-16T15:52:09+00:00",
+    "updated_at": "2026-12-20T15:46:25.595448+00:00",
+    "rank_score": 12.07,
+    "signal_score": 1
   },
   {
     "id": "d819af4ebaa0",
@@ -2691,7 +3321,7 @@
     ],
     "published_at": "2026-12-18T00:00:00-05:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 12.05,
+    "rank_score": 11.96,
     "signal_score": 1,
     "image": null
   },
@@ -2732,9 +3362,51 @@
     ],
     "published_at": "2026-12-16T00:04:52+00:00",
     "updated_at": "2026-12-18T04:21:02.610703+00:00",
-    "rank_score": 11.78,
+    "rank_score": 11.69,
     "signal_score": 1,
     "image": "https://tldr.takara.ai/api/og?id=2612.25656"
+  },
+  {
+    "id": "03afca4ba2f6",
+    "title": "Flow-Lag: Sensitivity-Aware Primal-Dual Optimization for Safe Flow Policies",
+    "url": "https://tldr.takara.ai/p/2612.28806",
+    "site": "tldr.takara.ai",
+    "author": "Xuefeng Wang; Xinyi Tang; Lei Zhang",
+    "word_count": 185,
+    "summary": "Flow-based policies can represent expressive action distributions and have recently shown strong performance in reinforcement learning. However, enforcing safety constraints for flow-based policies remains challenging. Most flow-policy optimization methods optimize surrogate objectives defined over the internal flow process, such as flow-matching or path-space objectives, rather than the deployed endpoint policy directly. This creates a surrogate-endpoint mismatch in which the policy is optimized using surrogate objectives, while safety is ultimately determined by the endpoint actions executed in the environment. We show that this mismatch can substantially weaken safety correction in primal-dual reinforcement learning. Specifically, increasing the Lagrange multiplier can induce substantial changes in the flow policy while yielding only limited reductions in cost. To address this issue, we propose Flow-Lag, a sensitivity-aware primal-dual framework that propagates endpoint cost information through the flow dynamics to measure the safety response of the actual policy update. Flow-Lag uses this response to adapt the multiplier and calibrate the policy update, directly linking primal-dual correction to its endpoint effect. Across Safety-Gymnasium navigation and velocity-constrained Safe MuJoCo benchmarks, Flow-Lag achieves improved reward-safety performance over representative flow-based and conventional safe RL baselines.",
+    "nlp_summary": "Flow-based policies can represent expressive action distributions and have recently shown strong performance in reinforcement learning. However, enforcing safety constraints for flow-based policies remains challenging. Most flow-policy optimization methods optimize surrogate objectives defined over the internal flow process, such as flow-matching or path-space objectives, rather than the deployed endpoint policy directly. This creates a surrogate-endpoint mismatch in which the policy is optimized using surrogate objectives, while safety is ultimately determined by the endpoint actions executed in the environment. We show that this mismatch can substantially weaken safety correction in primal-dual reinforcement learning. Specifically, increasing the Lagrange multiplier can induce substantial changes in the flow policy while yielding only limited reductions in cost. To address this issue, we propose Flow-Lag, a sensitivity-aware primal-dual framework that propagates endpoint cost information through the flow dynamics to measure the safety response of the actual policy update. Flow-Lag uses this response to adapt the multiplier and calibrate the policy update, directly linking primal-dual correction to its endpoint effect. Across Safety-Gymnasium navigation and velocity-constrained Safe MuJoCo benchmarks, Flow-Lag achieves improved reward-safety performance over representative flow-based and conventional safe RL baselines.",
+    "final_summary": "Flow-based policies can represent expressive action distributions and have recently shown strong performance in reinforcement learning. However, enforcing safety constraints for flow-based policies remains challenging. Most flow-policy optimization methods optimize surrogate objectives defined over the internal flow process, such as flow-matching or path-space objectives, rather than the deployed endpoint policy directly. This creates a surrogate-endpoint mismatch in which the policy is optimized using surrogate objectives, while safety is ultimately determined by the endpoint actions executed in the environment. We show that this mismatch can substantially weaken safety correction in primal-dual reinforcement learning. Specifically, increasing the Lagrange multiplier can induce substantial changes in the flow policy while yielding only limited reductions in cost. To address this issue, we propose Flow-Lag, a sensitivity-aware primal-dual framework that propagates endpoint cost information through the flow dynamics to measure the safety response of the actual policy update. Flow-Lag uses this response to adapt the multiplier and calibrate the policy update, directly linking primal-dual correction to its endpoint effect. Across Safety-Gymnasium navigation and velocity-constrained Safe MuJoCo benchmarks, Flow-Lag achieves improved reward-safety performance over representative flow-based and conventional safe RL baselines.",
+    "summary_source": "local",
+    "image": "https://tldr.takara.ai/api/og?id=2612.28806",
+    "category": "Research / Computer Science",
+    "keywords": [
+      "flow",
+      "safety",
+      "policy",
+      "dual",
+      "primal",
+      "policies",
+      "endpoint",
+      "lag",
+      "safe",
+      "surrogate",
+      "learning",
+      "reinforcement"
+    ],
+    "relevance_score": 24.3,
+    "impact_score": 6.0,
+    "content_type": "news_article",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "Takara Daily Papers",
+        "url": "https://tldr.takara.ai/p/2612.28806"
+      }
+    ],
+    "published_at": "2026-12-17T14:37:38+00:00",
+    "updated_at": "2026-12-20T15:46:25.595448+00:00",
+    "rank_score": 10.88,
+    "signal_score": 1
   },
   {
     "id": "f82cca77255a",
@@ -2773,9 +3445,51 @@
     ],
     "published_at": "2026-12-18T00:00:00+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 9.18,
+    "rank_score": 9.09,
     "signal_score": 1,
     "image": null
+  },
+  {
+    "id": "f3e53c7229fc",
+    "title": "Random-Token Replacement Shifts Grammatical Errors Toward Frequent Words",
+    "url": "https://tldr.takara.ai/p/2612.22587",
+    "site": "tldr.takara.ai",
+    "author": "Wonsup Shin; Jingu Kim",
+    "word_count": 269,
+    "summary": "Random-token replacement and masking are input‑corruption augmentations that lower validation loss when training data is heavily repeated. Replacement shifts grammatical errors toward frequent words, reducing BLiMP accuracy by 1.9–2.9 points, while masking does not. Adding a trainable corruption marker at each corrupted position removes most of this shift.",
+    "nlp_summary": "Random-token replacement and masking are input-corruption augmentations for pretraining autoregressive language models. Each lowers validation loss when the training data is heavily repeated. We show that replacement, unlike masking, shifts the grammatical errors of the model toward frequent words. Most of this shift arises because the model cannot see which tokens were replaced. We train models of 97M, 287M and 935M parameters on BabyLM Strict-Small, a 10M-word corpus, for 22 epochs. We test them on BLiMP minimal pairs. With a constant learning rate, replacement and masking lower final validation loss by similar amounts, but only replacement decreases BLiMP accuracy, by 1.9 to 2.9 points. On pairs in which word frequency alone favors the ungrammatical sentence, replacement decreases accuracy by 6.8 to 9.1 points, while on the other pairs it increases accuracy by 1.4 to 3.3 points. The shift is not limited to heavily repeated data. It appears after about 2 epochs, also on a 10 times larger corpus on which no corruption lowers validation loss. We further show that a trainable corruption marker at each corrupted position removes most of the shift, while the same marker at random positions does not. A Bayes-optimal analysis predicts the direction of the shift. When corrupted positions are invisible to the model, the loss-minimizing predictor gives less weight to tokens that are unlikely in their context. As the corruption rate approaches one, this predictor comes to score a whole sentence by word frequency alone, and in trained models the shift of replacement grows with the corruption rate. When input corruption inserts random tokens, the corrupted positions should be visible to the model.",
+    "final_summary": "Random-token replacement and masking are input‑corruption augmentations that lower validation loss when training data is heavily repeated. Replacement shifts grammatical errors toward frequent words, reducing BLiMP accuracy by 1.9–2.9 points, while masking does not. Adding a trainable corruption marker at each corrupted position removes most of this shift.",
+    "summary_source": "groq",
+    "image": "https://tldr.takara.ai/api/og?id=2612.22587",
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "shift",
+      "replacement",
+      "corruption",
+      "model",
+      "random",
+      "loss",
+      "tokens",
+      "pairs",
+      "data",
+      "heavily",
+      "repeated",
+      "validation"
+    ],
+    "relevance_score": 29.15,
+    "impact_score": 0.0,
+    "content_type": "news_article",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "Takara Daily Papers",
+        "url": "https://tldr.takara.ai/p/2612.22587"
+      }
+    ],
+    "published_at": "2026-12-14T16:10:49+00:00",
+    "updated_at": "2026-12-20T15:46:25.595448+00:00",
+    "rank_score": 5.52,
+    "signal_score": 1
   },
   {
     "id": "a482e3502e61",
@@ -2814,7 +3528,7 @@
     ],
     "published_at": "2026-12-14T00:00:00+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 3.88,
+    "rank_score": 3.8,
     "signal_score": 1,
     "image": "https://opengraph.githubassets.com/ad6e7067b56360def42724cb140f6e6ec119e179894cc372c63669d08814ca22/longbridge/gpui-kit/releases/tag/v1.0.0"
   },
@@ -2858,5 +3572,47 @@
     "rank_score": 0,
     "signal_score": 1,
     "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header__light__16-9.width-1300.png"
+  },
+  {
+    "id": "a2b4f7a53346",
+    "title": "Can Archives Remain Open in the Age of AI? - Public Seminar",
+    "url": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai/",
+    "site": "publicseminar.org",
+    "author": "Katie Martinez",
+    "word_count": 1388,
+    "summary": "The New School Archives has been blocked by AI harvesting bots that mine its heritage data for large‑language‑model training. The institution now pays about $1,000 a month to keep its online collections stable, a cost unsustainable for smaller archives. A new cybersecurity service is in trial, but it also filters legitimate “good” bots.",
+    "nlp_summary": "But in recent months, entry to The New School's online archives has been consistently blocked by a threat coming from outside the school: AI harvesting agents, which mine the archives' heritage data to train the Large Language Models (LLMs) of larger tech companies. \"You shouldn't have to go into the archives.\" Websites that share this type of heritage data are goldmines for bots building AI training sets. Training new models requires an unprecedented amount of data, forcing AI bots to consume sources with a brute force that disregards established standards for trustworthy program behavior. One institution is paying approximately $1,000 per month so their online collections can remain stable, an unsustainable cost for the less securely funded repositories that rely on open-source tools for providing access, like community or artist archives. Lo, University Librarian at the University of Virginia, recently published the UVA Archival AI Protocol, a decision framework to assist libraries and archives with defining approved applications of AI training and tools. Looming over conversations about expensive, technically complex cybersecurity tools required to maintain an online presence, is the question of what it means to continue providing open online access to heritage data in a web being devoured and reshaped by AI crawlers. Scraping, through its disruption of established methods for providing ethical and secure online access to archival data, represents only one facet of AI that contributes to the destabilization of cultural institutions as trusted sources of human knowledge. At the time of writing this article, the New School Archives is a month into a live trial of a new cybersecurity service for their online digital archives. Since its installation, the site has remained online, but the success is tempered by the fact that \"good bots,\" like those that make sites more discoverable across the web, are being filtered along with unwelcome crawlers.",
+    "final_summary": "The New School Archives has been blocked by AI harvesting bots that mine its heritage data for large‑language‑model training. The institution now pays about $1,000 a month to keep its online collections stable, a cost unsustainable for smaller archives. A new cybersecurity service is in trial, but it also filters legitimate “good” bots.",
+    "summary_source": "groq",
+    "image": "https://publicseminar.org/wp-content/uploads/2026/11/MG_0237.jpg",
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "archives",
+      "digital",
+      "online",
+      "web",
+      "data",
+      "bots",
+      "collections",
+      "sources",
+      "site",
+      "access",
+      "tools",
+      "archival"
+    ],
+    "relevance_score": 32.23,
+    "impact_score": 0.0,
+    "content_type": "news_article",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "Hacker News (AI)",
+        "url": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai/"
+      }
+    ],
+    "published_at": "2026-12-03T00:00:00+00:00",
+    "updated_at": "2026-12-20T15:46:25.595448+00:00",
+    "rank_score": 0,
+    "signal_score": 1
   }
 ]
