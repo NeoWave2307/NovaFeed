@@ -66,6 +66,11 @@ a {
   border-bottom: 1px solid var(--border);
 }
 
+.app > .header {
+  position: relative;
+  z-index: 20;
+}
+
 .logo {
   display: block;
 }
