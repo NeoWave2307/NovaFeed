@@ -1,5 +1,6 @@
 # Virtual environment
 .venv/
+venv/
 
 # Python cache
 __pycache__/
@@ -10,8 +11,18 @@ __pycache__/
 .env.*
 !.env.example
 
-# Generated data
-data/
+# Node
+node_modules/
+frontend/dist/
+
+# Runtime files (these stay local)
+data/pipeline.log
+data/pipeline.lock
+*.tmp
+
+# Scratch files
+groq_out.txt
+frontend_manual/
 
 # Test cache
 .pytest_cache/

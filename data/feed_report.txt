@@ -1,0 +1,1088 @@
+==============================================================================
+#1  Advancing frontier cyber defense with Gemini Titanium
+URL:        https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/
+Site:       blog.google   |   Author: Raluca Ada Popa
+Published:  2026-12-16T00:00:00+00:00   |   Type: engineering_blog   |   Words: 2076   |   Text from: article
+Category:   AI / Machine Learning   |   Relevance: 74   |   Impact: 58.0   |   Rank: 63.24
+Keywords:   titanium, security, gemini, fairwind, cyber, red, testing, models, capabilities, defense, systems, frontier
+Sources:
+   - Google DeepMind: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/
+Summary:
+   Today, we're introducing Gemini Titanium, our frontier cybersecurity model with state-of-the-art
+   performance for cyber defense. The Chrome team's pipeline for identifying and patching
+   vulnerabilities landed over 2,000 security fixes in 2026, and integrating Titanium will
+   accelerate this pace and quality even further. - Using Gemini Titanium for real-world AI
+   pentesting with Wiz: Wiz evaluated Titanium inside Red Agent, its AI-powered penetration tester,
+   across complex, authorized environments. Starting with no prior access on a custom 9-computer,
+   multi-domain test network with 37 vulnerabilities, Titanium achieved all known privilege
+   escalation paths in under two hours, matching senior red-team performance benchmarks. -
+   Accelerating threat investigations with the team behind Google's Security Operations: To help
+   security operations teams cut through alert volume and trace complex incidents back to their root
+   cause, the Google Security Operations product team evaluated Titanium across seven SecOps
+   benchmarks grounded in real customer alerts and simulated incidents. Fairwind Beacon is a new
+   tier built for critical infrastructure defense and specialized security testing. We designed
+   Titanium to be an all-around cybersecurity engine excelling at seven foundational cyber defense
+   capabilities: 1) vulnerability discovery, 2) exploitation, 3) penetration testing, 4) patching,
+   5) reverse engineering sophisticated malware, 6) assisting with security operations, and 7) AI
+   red teaming. Titanium brings state-of-the-art penetration testing capabilities built for agents
+   like Red Agent. Titanium builds on the robust safety and security stack of our Gemini 4 models,
+   paired with tailored safeguards and a strict vetting process. - Vetted access: Access to Fairwind
+   Beacon is limited to vetted organizations that meet eligibility and security standards. - Built-
+   in safeguards: Core protections against severe harms, including chemical, biological,
+   radiological, and nuclear (CBRN) threats as well as anti-distillation remain active across the
+   stack, while cyber-misuse controls are configurable for authorized security testing in Fairwind
+   Beacon. - Prompt injection: To ensure untrusted content cannot mislead Titanium into taking
+   unintended actions, we built Titanium to be resistant to prompt injection. Titanium achieves
+   state of the art with a 0.0% attack success rate on Gray Swan's Indirect Prompt Injection
+   Benchmark 1.0. We are actively working on gradually and safely enabling trusted defenders to
+   secure their systems with Gemini Titanium. - Fairwind Beacon partners through the API and
+   CodeMender: Select cybersecurity partners and critical infrastructure customers have access to
+   Titanium now through Fairwind Beacon.
+
+==============================================================================
+#2  GitHub - google-gemini/gemini-skills: Skills for the Gemini API, SDK and model/agent interactions
+URL:        https://github.com/google-gemini/gemini-skills
+Site:       github.com   |   Author: None
+Published:  2026-12-18T04:19:18.434177+00:00   |   Type: github_repository   |   Words: 625   |   Text from: article
+Category:   AI / Machine Learning   |   Relevance: 94   |   Impact: 10.0   |   Rank: 60.4
+Keywords:   gemini, api, skills, knowledge, sdk, interactions, model, changes, agent, best, practices, models
+Sources:
+   - GitHub Trending: https://github.com/google-gemini/gemini-skills
+Summary:
+   A library of skills for the Gemini API, SDK and model interactions. LLMs have fixed knowledge,
+   being trained at a specific point in time. Software dev is fast paced and changes often, where
+   new libraries are launched every day and best practices evolve quickly. This leaves a knowledge
+   gap that language models can't solve on their own. For example, models don't know about
+   themselves when they're trained, and they aren't necessarily aware of subtle changes in best
+   practices (like thought circulation) or SDK changes. Skills are a lightweight technique for
+   adding relevant context to your agents. This repo contains skills related to building apps
+   powered by the Gemini API. Our evaluations found that adding this skill improved an agent's
+   ability to generate correct API code following best practices to 87% with Gemini 3 Flash and 96%
+   with Gemini 3.1 Pro. For more details, see our blog post: Closing the knowledge gap with agent
+   skills. | gemini-api-dev | Skill for building apps with the Gemini API (Interactions API and
+   Decisions API). Covers text generation, multi-turn chat, streaming, function calling, structured
+   output, calibrated decisions ( gemini-decision-2), image generation and editing (gemini-nano-
+   banana-3 / Nano Banana 3), music generation and editing (lyria-4), audio transcription (gemini-
+   transcribe-1), speech generation (TTS), Voice Design, Voice Replication, managed agents, Deep
+   Research, deprecated model guardrails, and both Python and TypeScript SDKs. | | gemini-api-cli |
+   Skill for calling the Gemini API from the shell with gemini-api.
+
+==============================================================================
+#3  Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1
+URL:        https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/
+Site:       blog.google   |   Author: Slav Petrov; Tara Sainath
+Published:  2026-12-16T00:00:00+00:00   |   Type: engineering_blog   |   Words: 1343   |   Text from: article
+Category:   AI / Machine Learning   |   Relevance: 70   |   Impact: 56.0   |   Rank: 60.04
+Keywords:   gemini, live, duplex, real, audio, video, time, visual, models, voice, model, bench
+Sources:
+   - Google DeepMind: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/
+Summary:
+   Today, we're introducing Gemini Live 1 and Gemini Live Duplex 1, pushing the frontier of natural,
+   real-time audio and video conversation. Each model is designed for a distinct role: - Gemini Live
+   1: The next generation of our production-grade real-time dialogue model to power voice agents at
+   global scale across 70+ languages and 2000+ voices, upgraded with stronger multilingual task
+   completion and smoother narration while thinking and executing multi-step tool calls. - Gemini
+   Live Duplex 1: Our first full-duplex model that can see, listen, and talk at the same time —
+   built as a real-time collaborator that actively listens, chimes in, and reacts live to what you
+   show it. Starting today, you can try Gemini Live 1 and Gemini Live Duplex 1 in Google AI Studio
+   and build with them via the Live Interactions API. Gemini Live 1 is available today across Gemini
+   Live on mobile in the Gemini app. While both Gemini Live models can see your camera and screen
+   when granted access, Gemini Live Duplex 1 keeps watching even while it speaks, so you can share
+   what's in front of you and react together in real time. To test Gemini Live Duplex 1's real-time
+   audio-visual capabilities, we're also introducing LiveAV-Bench, a new benchmark built to evaluate
+   real-time audio and video conversation together. For more details on evaluations, safeguards, and
+   safety testing, review the Gemini Live Duplex 1 and Gemini Live 1 model cards. - Try and build
+   with Gemini Live Duplex 1: Pressure-test a rough pitch, debate an idea out loud, or share your
+   screen for live feedback in Google AI Studio, or build over WebRTC and WebSocket via the Live
+   Interactions API (gemini-live-duplex-1) with async tool calling and Google Search grounding. -
+   Ship globally with Gemini Live 1: Upgrade production voice agents in Google AI Studio and the
+   Gemini API (gemini-live-1).
+
+==============================================================================
+#4  GitHub - Wan-Video/Wan2.1: Wan: Open and Advanced Large-Scale Video Generative Models
+URL:        https://github.com/Wan-Video/Wan2.1
+Site:       github.com   |   Author: None
+Published:  2026-12-18T04:19:18.437176+00:00   |   Type: github_repository   |   Words: 4466   |   Text from: article
+Category:   AI / Machine Learning   |   Relevance: 70.19   |   Impact: 26.0   |   Rank: 52.51
+Keywords:   video, wan2, wan, open, models, 4090 minutes, 480p, generate, minutes optimization, optimization techniques, quantization, rtx
+Sources:
+   - GitHub Trending: https://github.com/Wan-Video/Wan2.1
+Summary:
+   Wan2.1 offers these key features: - 👍 SOTA Performance: Wan2.1 consistently outperforms existing
+   open-source models and state-of-the-art commercial solutions across multiple benchmarks. - 👍
+   Supports Consumer-grade GPUs: The T2V-1.3B model requires only 8.19 GB VRAM, making it compatible
+   with almost all consumer-grade GPUs. It can generate a 5-second 480P video on an RTX 4090 in
+   about 4 minutes (without optimization techniques like quantization). Its performance is even
+   comparable to some closed-source models. - 👍 Multiple Tasks: Wan2.1 excels in Text-to-Video,
+   Image-to-Video, Video Editing, Text-to-Image, and Video-to-Audio, advancing the field of video
+   generation. - 👍 Visual Text Generation: Wan2.1 is the first video model capable of generating
+   both Chinese and English text, featuring robust text generation that enhances its practical
+   applications. - 👍 Powerful Video VAE: Wan-VAE delivers exceptional efficiency and performance,
+   encoding and decoding 1080P videos of any length while preserving temporal information, making it
+   an ideal foundation for video and image generation. - May 14, 2025: 👋 We introduce Wan2.1 VACE,
+   an all-in-one model for video creation and editing, along with its inference code, weights, and
+   technical report! - Apr 17, 2025: 👋 We introduce Wan2.1 FLF2V with its inference code and
+   weights!
+
+==============================================================================
+#5  AIDE: End-to-end agentic AI for inverse structural design of stretchable electronics
+URL:        https://arxiv.org/abs/2612.25217
+Site:       arxiv.org   |   Author: Lin, Xinyi; Wang, Zheliang; Gu, Lezhi; Zhang, Yuyang; Yang, Hang; Papazov, Alexander Vladimirov; Feng, Xianke; Xu, Yuhao; Qiu, Shicheng; Li, Na; Liu, Jia; Lu, Nanshu
+Published:  2026-12-17T00:00:00-05:00   |   Type: research_paper   |   Words: 173   |   Text from: article
+Category:   AI / Machine Learning   |   Relevance: 69   |   Impact: 28.0   |   Rank: 50.65
+Keywords:   design, end, aide, stretchable, structural, inverse, simulation, electrical, electronics, mechanical, stretchability, agentic
+Sources:
+   - arXiv cs.AI: https://arxiv.org/abs/2612.25217
+Summary:
+   Stretchable electronics enable intimate integration with soft, curvilinear and dynamic biological
+   tissues, but their structural design remains slow and expertise-intensive because features that
+   improve stretchability often compromise electrical performance. Here we present AIDE, an
+   autonomous multi-agent framework in which large language models and vision-language models drive
+   an end-to-end reasoning-simulation-optimization loop, coupling finite-element analysis with
+   active-learning optimization to guide each design decision. An AIDE-designed serpentine
+   interconnect for chest-mounted e-tattoos reaches a measured stretchability of 121.6%, eightfold
+   that of the initial user-provided design and within 1% of the simulation prediction. For
+   stretchable interconnects with motif design, AIDE identifies more than three times as many
+   mechanical-electrical Pareto-optimal geometries as random sampling within the same 50-simulation
+   budget. In a human benchmark on a buckling-dominated filamentary serpentine network, AIDE
+   completes inverse design 93-fold faster than novices and 35-fold faster than a domain expert,
+   with the highest score in blinded expert evaluation. These results demonstrate autonomous,
+   efficient and simulation-grounded inverse design of stretchable electronic structures and suggest
+   a scalable route to structural design under coupled mechanical and electrical constraints.
+
+==============================================================================
+#6  Gemini Decision 2: A frontier decision model
+URL:        https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/
+Site:       blog.google   |   Author: Felix Yu; Sarah McCarthy
+Published:  2026-12-15T00:00:00+00:00   |   Type: engineering_blog   |   Words: 869   |   Text from: article
+Category:   AI / Machine Learning   |   Relevance: 76.92   |   Impact: 26.0   |   Rank: 50.19
+Keywords:   decision, gemini, api, model, google, decisions, tokens, input, teams, frontier, long, quality
+Sources:
+   - Google DeepMind: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/
+Summary:
+   It is frontier on the Artificial Analysis Decision Index, improves native multimodal and long-
+   context accuracy, and runs faster than Gemini Decision 1. You can access it today through the
+   Gemini Decisions API in Google AI Studio and in public preview in Gemini for business, at the
+   same price of $0.10 per 1M input tokens with $0 output tokens. Here is how to evaluate a video
+   across yes/no (noul), multiple-choice (choice), and rubric-scoring (score) questions in one API
+   call: See Gemini Decision 2 in action: Teams across Google are adopting Gemini Decision 2 to
+   replace custom classifiers and slower generative checks across large-scale production systems: -
+   Content quality for YouTube recommendations: YouTube uses the Decisions API to evaluate content
+   quality signals at scale for its recommendation system. Across our Early Access Program on Google
+   AI Studio via Gemini API and Gemini for business, teams are already using Gemini Decision 2 on
+   production workflows: - Sorting through long, mixed documents: Teams run parallel policy and
+   triage checks at once across chat threads, emails, smartphone photos, and multi-page PDFs. Gemini
+   Decision 2 costs $0.10 per 1M input tokens and $0 for output tokens, with a no-cost tier in
+   Google AI Studio for prototyping. Your shared input is billed once per request regardless of how
+   many questions you evaluate, with no output-token charges or variable thinking-token bills. - New
+   to Gemini Decision: Grab an API key in Google AI Studio, test your prompts in the Decisions API
+   Playground, and read the Python, JavaScript, and REST guides in the Decisions API documentation.
+   - Existing Gemini Decision users: Update your model code to gemini-decision-2 and follow the
+   migration guide. - Enterprise teams: Try Gemini Decision 2 in public preview in Gemini for
+   business via the Gemini Decisions API on Google Cloud. - Developers using third-party frameworks:
+   Gemini Decision 2 works with OpenRouter, LangChain, Vercel, LiteLLM, Pydantic AI, Pipecat,
+   LiveKit, and OpenCode, alongside the google-genai SDKs.
+
+==============================================================================
+#7  How Gemini 4 is helping scientists accelerate their research
+URL:        https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/
+Site:       blog.google   |   Author: Google DeepMind Science team
+Published:  2026-12-15T00:00:00+00:00   |   Type: engineering_blog   |   Words: 1688   |   Text from: article
+Category:   AI / Machine Learning   |   Relevance: 43.09   |   Impact: 70.0   |   Rank: 47.49
+Keywords:   gemini, antigravity, researchers, models, scientific, tools, scientists, research, time, protein, enzymes, approaches
+Sources:
+   - Google DeepMind: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/
+Summary:
+   Scientific progress has long depended on tools researchers have at hand. Our goal is simple:
+   empower scientists through Gemini models in Google Antigravity, our AI agent platform, to tackle
+   the world's most important scientific challenges and benefit humanity. We're sharing new case
+   studies of scientists using Gemini models in Antigravity spanning quantum computing, open-source
+   simulation software, and protein structure prediction, engineering, and design, plus how
+   researchers around the world — including more than 10,000 in our free-of-charge access pilot —
+   are putting these tools to use. We worked with Gemini models in Antigravity to design and
+   experimentally test more than 800 enzymes across three increasingly complex reactions. We tried a
+   diverse range of approaches: asking Gemini to suggest localized edits for existing enzymes using
+   biochemical reasoning, having it use protein sequence-based tools for larger-scale changes, or
+   providing generative protein design models to make entirely new proteins. - Testing on a standard
+   esterase reaction: Starting with an existing enzyme, Gemini generated 30 designs with targeted
+   edits; all stayed active, and the best increased in speed by 1.6x. Working alongside maintainers,
+   we used Gemini models in Antigravity to speed up 9 of the 10 most-cited open-source simulation
+   engines. We've also provided scientific open-source maintainers with access to Gemini in
+   Antigravity so they can tackle larger engineering projects directly — from parallelizing global
+   watershed simulations in SWAT+ to doubling the speed of energy-grid calculations in RASPA3. In
+   October, alongside the launch of Gemini 4, we opened a pilot offering complimentary access to the
+   latest Gemini models at the highest usage tier in Antigravity. Researchers are already putting
+   Gemini in Antigravity to work: We're exploring ways to expand availability. We are energized by
+   what researchers are already doing with Gemini models and Antigravity. Bringing Gemini models in
+   Antigravity to more researchers goes hand in hand with strong safeguards, clear provenance, and
+   responsible data stewardship.
+
+==============================================================================
+#8  Calibrating Agentic LLMs for Clinical Prediction
+URL:        https://arxiv.org/abs/2612.25160
+Site:       arxiv.org   |   Author: Lv, Zheqi; Ding, Fuying; Wei, Meihan; Li, Haoyang; Faloutsos, Christos; Wang, Fei; Zang, Chengxi
+Published:  2026-12-17T00:00:00-05:00   |   Type: research_paper   |   Words: 225   |   Text from: article
+Category:   AI / Machine Learning   |   Relevance: 78   |   Impact: 6.0   |   Rank: 47.25
+Keywords:   clinical, prediction, agentic, llms, calibration, theoretical, discrimination, performance, calibrating, calibrated, align, llm
+Sources:
+   - arXiv cs.AI: https://arxiv.org/abs/2612.25160
+Summary:
+   Agentic Large Language Models (LLMs) show great promise in clinical prediction using real-world
+   clinical data. While recent studies have primarily examined their discrimination performance,
+   their calibration performance (that is, whether predicted probabilities accurately reflect
+   absolute clinical risk) remains largely unknown. This gap limits their use in high-stakes medical
+   settings, where well-calibrated risk estimates are essential for guiding treatment and prevention
+   decision-making. In this work, we provide conditional theoretical analyses of how agentic LLM
+   architectures, task knowledge, and tool use affect calibration performance in clinical
+   prediction. Motivated by these analyses, we propose $C^2$Align, a Calibrated and Clinically
+   Aligned framework, to optimize calibration while maintaining or even improving discrimination.
+   $C^2$Align aligns two complementary agent branches: an ensemble of task-homogeneous LLM agents
+   and a set of clinical task-inspired LLM agents. This alignment is achieved through a novel
+   discrimination- and calibration-aware loss that encourages clinically meaningful agreement while
+   controlling probabilistic miscalibration. We evaluate this framework on four clinical prediction
+   benchmarks (spanning prognostic prediction and disease diagnosis tasks) using diverse LLMs, agent
+   architectures, and calibration methods over both MIMIC-III and MIMIC-IV datasets, and on an
+   external in-hospital mortality cohort from an independent hospital (TJH). Extensive experiments,
+   supported by theoretical motivation under assumptions, demonstrate that $C^2$Align improves
+   calibration while maintaining or enhancing discrimination. Our work provides a theoretical,
+   methodological, and benchmark reference for developing well-calibrated agentic LLMs for
+   trustworthy clinical prediction.
+
+==============================================================================
+#9  GitHub - anthropics/knowledge-work-plugins: Open source repository of plugins primarily intended for knowledge workers to use in Claude Cowork
+URL:        https://github.com/anthropics/knowledge-work-plugins
+Site:       github.com   |   Author: None
+Published:  2026-12-18T04:19:18.436169+00:00   |   Type: github_repository   |   Words: 829   |   Text from: article
+Category:   AI / Machine Learning   |   Relevance: 70.5   |   Impact: 6.0   |   Rank: 44.7
+Keywords:   claude, plugins, cowork, team, role, company, built, pull, plugin, actively, maintained, requests
+Sources:
+   - GitHub Trending: https://github.com/anthropics/knowledge-work-plugins
+Summary:
+   This repository only hosts Anthropic's own plugins. .claude-plugin/marketplace.json is not the
+   list of all Claude plugins. Find plugins at claude.ai/plugins and submit yours at
+   claude.ai/directory/manage. Pull requests here are not actively maintained. Plugins that turn
+   Claude into a specialist for your role, team, and company. Built for Claude Cowork, also
+   compatible with Claude Code. Cowork lets you set the goal and Claude delivers finished,
+   professional work. Plugins let you go further: tell Claude how you like work done, which tools
+   and data to pull from, how to handle critical workflows, and what slash commands to expose — so
+   your team gets better and more consistent outcomes. Each plugin bundles the skills, connectors,
+   slash commands, and sub-agents for a specific job function. Out of the box, they give Claude a
+   strong starting point for helping anyone in that role. The real power comes when you customize
+   them for your company — your tools, your terminology, your processes — so Claude works like it
+   was built for your team.
+
+==============================================================================
+#10  Template-Guided General-Purpose Agent for Closed-Loop TCAD Device Optimization
+URL:        https://arxiv.org/abs/2612.25247
+Site:       arxiv.org   |   Author: Zhou, Junjie; Wang, Chenhua; Wang, Kang; Huang, Menglin; Chen, Shiyou
+Published:  2026-12-17T00:00:00-05:00   |   Type: research_paper   |   Words: 183   |   Text from: article
+Category:   AI / Machine Learning   |   Relevance: 73   |   Impact: 0.0   |   Rank: 41.85
+Keywords:   agent, optimization, tcad, template, closed, loop, device, general, purpose, coding, fine, models
+Sources:
+   - arXiv cs.AI: https://arxiv.org/abs/2612.25247
+Summary:
+   Conventional technology computer-aided design (TCAD) automation faces challenges arising from
+   complex scripting syntax and demanding debugging requirements. Although existing TCAD agents have
+   established an initial paradigm for natural-language-driven device optimization using large
+   language models, their heavy reliance on domain-specific fine-tuning and fixed prompting
+   workflows makes preliminary data preparation laborious. With the rapid development of harness-
+   style coding agents, it has become increasingly feasible to use brief initial instructions to
+   drive task decomposition, code editing, command execution, and iterative refinement. We present a
+   template-driven general-purpose coding-agent paradigm as an alternative to the conventional route
+   based on specialized fine-tuned models. Executable device templates provide structural priors,
+   while the coding agent autonomously performs code editing, simulation execution, error recovery,
+   and iterative parameter optimization based on physical feedback. Given only an initial prompt, a
+   template, and optimization objectives, the proposed agent workflow completes closed-loop
+   optimization without human intervention, successfully optimizing nanosheet and SiGe fin field-
+   effect transistor devices. These results point to a shift in TCAD automation from fine-tuning
+   specialized models and constructing fixed prompting workflows toward building closed-loop agent
+   workflows based on templates, tool calls, and physical feedback.
+
+==============================================================================
+#11  GitHub - jamwithai/production-agentic-rag-course
+URL:        https://github.com/jamwithai/production-agentic-rag-course
+Site:       github.com   |   Author: None
+Published:  2026-12-18T04:19:18.437176+00:00   |   Type: github_repository   |   Words: 2424   |   Text from: article
+Category:   AI / Machine Learning   |   Relevance: 64.65   |   Impact: 6.0   |   Rank: 41.19
+Keywords:   rag, box, defaults, production, build, course, innovations, key, week, arxiv, research, agentic
+Sources:
+   - GitHub Trending: https://github.com/jamwithai/production-agentic-rag-course
+Summary:
+   This is a learner-focused project where you'll build a complete research assistant system that
+   automatically fetches academic papers, understands their content, and answers your research
+   questions using advanced RAG techniques. The arXiv Paper Curator will teach you to build a
+   production-grade RAG system using industry best practices. Unlike tutorials that jump straight to
+   vector search, we follow the professional path: master keyword search foundations first, then
+   enhance with vectors for hybrid retrieval. 🎯 The Professional Difference: We build RAG systems
+   the way successful companies do - solid search foundations enhanced with AI, not AI-first
+   approaches that ignore search fundamentals. By the end of this course, you'll have your own AI
+   research assistant and the deep technical skills to build production RAG systems for any domain.
+   Key Innovations in Week 7: # 2. Configure environment (IMPORTANT!) # arXiv API, and service
+   connections. Defaults work out of the box.
+
+==============================================================================
+#12  A Self-Improving Rubric-Generation Agent for Machine Learning Paper Reproduction
+URL:        https://arxiv.org/abs/2612.25198
+Site:       arxiv.org   |   Author: Zhang, Zheng; Feng, Dewei; Wang, Kefei; Xi, Ruijie; Lin, Xiaoshan; Varadarajan, Balakrishnan
+Published:  2026-12-17T00:00:00-05:00   |   Type: research_paper   |   Words: 216   |   Text from: article
+Category:   AI / Machine Learning   |   Relevance: 62.33   |   Impact: 12.0   |   Rank: 40.25
+Keywords:   agent, optimization, generation, rubric, held, improve, papers, paper, policy, self, learning, machine
+Sources:
+   - arXiv cs.AI: https://arxiv.org/abs/2612.25198
+Summary:
+   Evaluating agents on long-horizon scientific workflows requires detailed, task-specific criteria
+   that credit meaningful intermediate progress. PaperBench provides such criteria for machine
+   learning paper reproduction through expert-written hierarchical rubrics, but creating them is
+   expensive and difficult to scale. A rubric-generation agent could automate this process, yet its
+   quality would ordinarily depend on a manually designed prompt and workflow. We ask whether such
+   an agent can instead improve itself from experience. Starting from a minimal single-pass
+   generator, an editor proposes revisions to its shared generation policy while keeping model
+   weights fixed. A validation gate accepts only candidates that improve an objective combining Code
+   Development projected score calibration, full rubric paper-derived requirement coverage, and Code
+   Development matched-leaf agreement. The selected agent is frozen before evaluation on papers held
+   out from optimization. On a fixed split of 20 PaperBench papers, optimization accepts four
+   updates within 30 rounds. We additionally compare against a substantially more detailed author-
+   designed policy, created with AI assistance but without access to development metrics,
+   optimization outcomes, or held-out results. Across 330 held-out submissions, the final agent
+   reduces MAE from $0.1276$ to $0.0943$, raises Spearman correlation from $0.8269$ to $0.8950$, and
+   raises hierarchical coverage from $0.6868$ to $0.7627$. These results show that validation-gated
+   self-improvement can improve a reusable rubric-generation policy that transfers to papers held
+   out from optimization.
+
+==============================================================================
+#13  Accurate, robust transcription for real-world audio
+URL:        https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/
+Site:       blog.google   |   Author: Parisa Haghani; Anton Beckerman
+Published:  2026-12-10T00:00:00+00:00   |   Type: engineering_blog   |   Words: 911   |   Text from: article
+Category:   AI / Machine Learning   |   Relevance: 53.28   |   Impact: 56.0   |   Rank: 38.01
+Keywords:   gemini, transcribe, live, audio, transcription, models, voice, speakers, word, background, accuracy, hours
+Sources:
+   - Google DeepMind: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/
+Summary:
+   Today we're announcing Gemini Transcribe Live 1 and Gemini Transcribe 1, building on our
+   previously released transcription models. Both models deliver higher accuracy and let you add up
+   to 1,000 custom terms to improve recognition, tailored for two core transcription workflows: -
+   Gemini Transcribe Live 1: Built for real-time streaming cascaded voice agents and live phone
+   calls (8kHz telephony), and stronger recognition for short, noisy spoken replies and
+   alphanumerics. - Gemini Transcribe 1: Built for batch transcription on audio up to 8 hours long,
+   offering word-level timestamps and recognition of up to 8 speakers on recordings under 15
+   minutes. Across external benchmarks, both Gemini Transcribe Live 1 and Gemini Transcribe 1
+   deliver clear accuracy gains over our previous transcription models, in both streaming and on
+   pre-recorded audio use-cases. On Voice Arena, Gemini Transcribe Live 1 ranks #1 for streaming on
+   both word error rate (WER) and entity accuracy, staying accurate even through background chatter,
+   and #3 for pre-recorded audio. Both models also deliver major accuracy gains on Artificial
+   Analysis over their predecessors, Gemini 3.5 Transcribe Live and Gemini 3.5 Transcribe. Real-time
+   voice platforms like Pipecat, Agora, LiveKit, and Stream are already integrating Gemini
+   Transcribe Live 1, so teams can drop streaming transcription directly into voice agents,
+   telephony pipelines, and web apps: Early access teams are already putting Gemini Transcribe 1 and
+   Gemini Transcribe Live 1 to work across multilingual speech therapy, audiobook quality control,
+   contact centers, and real-time voice-agent captions: Gemini Transcribe Live 1 and Gemini
+   Transcribe 1 are rolling out starting today: - For Developers: Available today via the Gemini API
+   and Google AI Studio. - For Enterprises: Generally available in Gemini for business via API and
+   the console. - For Consumers: Available today in the Gemini app and on YouTube for automatic
+   captions on all videos, including Shorts, and rolling out on Chrome and Google Antigravity.
+
+==============================================================================
+#14  Google Unveils Redesigned Personal Agent for Gemini
+URL:        https://www.wsj.com/tech/ai/google-unveils-redesigned-personal-agent-for-gemini-1c925241?st=YCdquV&reflink=desktopwebshare_permalink
+Site:       wsj.com   |   Author: None
+Published:  2026-12-15T00:00:00+00:00   |   Type: None   |   Words: 0   |   Text from: feed_summary
+Category:   AI / Machine Learning   |   Relevance: 69   |   Impact: 0.0   |   Rank: 35.04
+Keywords:   gemini, google, agent, redesigned, personal, unveils, bring, chatbot, closer, competitors, offerings, accessible
+Sources:
+   - TLDR AI: https://www.wsj.com/tech/ai/google-unveils-redesigned-personal-agent-for-gemini-1c925241?st=YCdquV&reflink=desktopwebshare_permalink
+Summary:
+   Google has redesigned its Gemini chatbot to bring it closer to offerings from competitors. The
+   agent is accessible in the existing Gemini app for free with usage limits. The agent can access
+   Google services, and users can communicate with it through emails and text messages. Personal
+   agents from Meta, Instinct, and OpenAI have taken off among technophiles and some consumers for
+   making purchases an
+
+==============================================================================
+#15  Does Performance on Educational Tasks Depend on LLMs' Math Ability?
+URL:        https://arxiv.org/abs/2612.25177
+Site:       arxiv.org   |   Author: Parikh, Nisarg; Lan, Andrew
+Published:  2026-12-17T00:00:00-05:00   |   Type: research_paper   |   Words: 142   |   Text from: article
+Category:   AI / Machine Learning   |   Relevance: 61   |   Impact: 0.0   |   Rank: 34.65
+Keywords:   math, ability, models, tasks, educational, grade, level, performance, llms, task, data, student
+Sources:
+   - arXiv cs.AI: https://arxiv.org/abs/2612.25177
+Summary:
+   Large language models (LLMs) increasingly serve as base models for math educational tasks, yet
+   the role of their math ability in downstream educational task performance remains unclear. We
+   introduce GradeDescent, which directly studies this relationship by progressively removing grade-
+   level math ability from a pre-trained model, producing a series of grade-level models that have
+   shared architecture and pretraining. Across three downstream student-facing tasks, knowledge
+   tracing, answer scoring and student simulation, math ability generally correlates with zero-shot
+   performance but matters primarily when task data is scarce: lower math ability models require
+   2.5\times more data to match higher math ability models. With sufficient finetuning, all grade-
+   level models converge without recovering the removed math ability. These results show that
+   student-facing tasks require a different set of skills than solving math problems, so an LLM's
+   math ability matters only when task data for these tasks is scarce.
+
+==============================================================================
+#16  GitHub - MemPalace/mempalace: The best-benchmarked open-source AI memory system. And it's free.
+URL:        https://github.com/MemPalace/mempalace
+Site:       github.com   |   Author: None
+Published:  2026-12-18T04:19:18.436169+00:00   |   Type: github_repository   |   Words: 2272   |   Text from: article
+Category:   Software Engineering   |   Relevance: 50.0   |   Impact: 11.0   |   Rank: 34.4
+Keywords:   mempalace, official, com, websites, mempalaceofficial, concepts, github, verbatim, setup, does, extract, leaves
+Sources:
+   - GitHub Trending: https://github.com/MemPalace/mempalace
+Summary:
+   Verbatim storage, pluggable backend, 96.6% R@5 raw on LongMemEval — zero API calls. MemPalace has
+   no other official websites. The only official sources are this GitHub repository, the PyPI
+   package, and the docs at mempalaceofficial.com. Any other domain (including .tech, .net, or other
+   .com variants) is an impostor and may distribute malware. Use the Claude Code retention setup
+   checklist. MemPalace stores your conversation history as verbatim text and retrieves it with
+   semantic search. It does not summarize, extract, or paraphrase. The index is structured — people
+   and projects become wings, topics become rooms, and original content lives in drawers — so
+   searches can be scoped rather than run against a flat corpus. the system. Nothing leaves your
+   machine unless you opt in. Architecture, concepts, and mining flows:
+   mempalaceofficial.com/concepts/the-palace. Install the MemPalace skills first, then ask your
+   coding agent to set up MemPalace. The setup skill detects your system, installs the Python
+   package, configures MCP, and asks whether you want a private local palace, a shared-brain hub, or
+   a client connected to an existing hub: agent through those system changes and verifies the live
+   connection. pip so the plan never proposes an upgrade command for the wrong installation. else in
+   your global site-packages. the mempalace CLI in an isolated environment on your PATH: pipx works
+   the same way if you prefer it: pipx install mempalace.
+
+==============================================================================
+#17  Why Is It So Hard to Build a Company in the Era of AI?
+URL:        https://tomtunguz.com/why-is-it-so-hard-to-build-a-company-in-the-era-of-ai
+Site:       tomtunguz.com   |   Author: Tomasz Tunguz
+Published:  2026-12-14T00:00:00+00:00   |   Type: news_article   |   Words: 571   |   Text from: article
+Category:   AI / Machine Learning   |   Relevance: 49.73   |   Impact: 32.0   |   Rank: 34.28
+Keywords:   software, trust, sales, selling, security, technology, buyer, sell, company, confidence, agents, era
+Sources:
+   - TLDR AI: https://tomtunguz.com/why-is-it-so-hard-to-build-a-company-in-the-era-of-ai
+Summary:
+   Today's software sales are more about selling trust than technology. The resultant race creates a
+   new dynamic in software sales : no longer are software companies selling capability ; they sell
+   trust. Security outages, data leakage, & aberrant agents are all new risks to be understood when
+   buying software today, something last generation's sales tool, the return-on-investment
+   calculator, simply doesn't answer. Rather than selling technology, sellers sell trust. "In this
+   ecosystem of upheaval every week, don't choose software, choose a partner you trust to help you
+   navigate turbulence." This is the essence of the forward-deployed engineering motion.5 Because
+   staffing FDEs compresses software gross margins unless contracts are large, AI buyer demands
+   typically require larger ACVs, pushing startups into strategic enterprise sales faster than ever.
+   In the world of security, selling trust isn't new. Security software is closer to insurance sales
+   than database sales. AI software sales parallel security now, both because security is newly
+   critical & because no one knows exactly how an AI system will perform at a company in production.
+   The other is to sell trust in the future, instilling confidence to partner. The best teams do
+   both : in an era where capabilities reset every 90 days, trust is the asset that closes
+   contracts. - OpenRouter, "State of AI 2026", which found 84% of tokens in November 2026 went to
+   models less than three months old. ↩︎ - METR, "Measuring AI Ability to Complete Long Tasks",
+   March 2025 : Claude 3.7 Sonnet completed tasks of about 59 minutes with 50% reliability. ↩︎ -
+   OpenAI, "Introducing GPT-6.3 Astra", December 11, 2026 : persistent mode "can work independently
+   for hours, sometimes for more than a day". ↩︎ - Sophos, "The Cybersecurity Trust Reality in
+   2026", March 31, 2026 : only 5% of organizations fully trust their cybersecurity vendors, & 79%
+   find it hard to judge a new vendor's trustworthiness. ↩︎
+
+==============================================================================
+#18  GitHub - BitterSecurity/Decepticon: Autonomous Hacking Agent for Red Team
+URL:        https://github.com/BitterSecurity/Decepticon
+Site:       github.com   |   Author: None
+Published:  2026-12-18T04:19:18.435175+00:00   |   Type: github_repository   |   Words: 1636   |   Text from: article
+Category:   Systems / Infrastructure   |   Relevance: 49.69   |   Impact: 6.0   |   Rank: 32.21
+Keywords:   docker, terminal, compose, oss, release, current, web, cli, app, browser, install, source
+Sources:
+   - GitHub Trending: https://github.com/BitterSecurity/Decepticon
+Summary:
+   What you can install: The latest final OSS release provides the terminal CLI and its Docker
+   Compose stack. The Rust runtime is an opt-in source preview. The new native desktop app and
+   upcoming self-hosted web workspace are not part of the current OSS installer. Let us guess — it
+   runs nmap and writes a report." The desktop app is taking longer than I thought. In the meantime,
+   I figured I'd release the web app we used to charge for as a free, self-hosted Docker image. The
+   web workspace brings the terminal, browser, Ghidra, and BloodHound together in one place. You can
+   watch the agents use them live, right from your browser. These commands install the current OSS
+   release. The launcher starts the services on your machine with Docker Compose and opens the
+   terminal CLI. Prerequisites: Docker and Docker Compose v2. Supported on macOS (Apple Silicon +
+   Intel), Linux (amd64 + arm64), and Windows (amd64 + arm64) — native via PowerShell or via WSL2
+   (Ubuntu / Kali). The default start brings up the local core services (LiteLLM, PostgreSQL, Neo4j,
+   Skillogy, LangGraph, and sandbox) and launches the terminal CLI. Specialist workloads (BloodHound
+   CE, Sliver C2, REA/Ghidra) start on demand. the selected command; aliases also appear in help and
+   autocomplete. of the current line. Use /queue to review waiting messages before /new. arguments.
+   and upgrade behavior. After starting Decepticon, register its MCP server in your coding agent:
+   tool workflow, and source installation path.
+
+==============================================================================
+#19  GitHub - apache/superset: Apache Superset is a Data Visualization and Data Exploration Platform
+URL:        https://github.com/apache/superset
+Site:       github.com   |   Author: None
+Published:  2026-12-18T04:19:18.438141+00:00   |   Type: github_repository   |   Words: 539   |   Text from: article
+Category:   Data / Databases   |   Relevance: 48.73   |   Impact: 6.0   |   Rank: 31.64
+Keywords:   superset, data, guide, intelligence, read, requirements, technical, apache, datastore, engine, supported, databases
+Sources:
+   - GitHub Trending: https://github.com/apache/superset
+Summary:
+   A modern, enterprise-ready business intelligence web application. - User Guide — For analysts and
+   business users. Explore data, build charts, create dashboards, and connect databases. -
+   Administrator Guide — Install, configure, and operate Superset. Covers security, scaling, and
+   database drivers. - Developer Guide — Contribute to Superset or build on its REST API and
+   extension framework. Superset can replace or augment proprietary business intelligence tools for
+   many teams. Superset integrates well with a variety of data sources. Superset provides: - A wide
+   array of beautiful visualizations to showcase your data, ranging from simple bar charts to
+   geospatial visualizations Superset can query data from any SQL-speaking datastore or data engine
+   (Presto, Trino, Athena, and more) that has a Python DB-API driver and a SQLAlchemy dialect. Here
+   are some of the major database solutions that are supported: A more comprehensive list of
+   supported databases along with the configuration instructions can be found here. Want to add
+   support for your datastore or data engine? Read more here about the technical requirements. Try
+   out Superset's quickstart guide or learn about the options for production deployments.
+
+==============================================================================
+#20  You Only Denoise Once: L_1 Fine-Tuning for One-Step Action Prediction in World Action Models
+URL:        https://tldr.takara.ai/p/2612.27170
+Site:       tldr.takara.ai   |   Author: Manmohan Chandraker; Haodong Li; Chongjian Ge; Shuai Yang; Chenzhi Liu; Xi Chen; Xiaojuan Qi; Yukang Chen; Shaoteng Liu; Wei Huang; Tianyu Wang; Zanyi Wang; Zhe Lin
+Published:  2026-12-16T18:43:51+00:00   |   Type: news_article   |   Words: 203   |   Text from: article
+Category:   AI / Machine Learning   |   Relevance: 44.88   |   Impact: 17.0   |   Rank: 30.93
+Keywords:   action, step, denoising, l1ft, models, prediction, success, inference, l_1, world, fine, tuning
+Sources:
+   - Takara Daily Papers: https://tldr.takara.ai/p/2612.27170
+Summary:
+   Recent advances in world action models (WAMs) have reduced the time spent on future imagination
+   at inference. Yet many of these methods still retain iterative action denoising, which is
+   becoming a major bottleneck of WAMs' inference efficiency. Simply reducing action denoising to
+   one step can substantially degrade task success. We introduce L1FT ($L_1$-based one-step fine-
+   tuning), a simple fine-tuning recipe that turns pretrained WAMs from iterative action denoising
+   to one-pass prediction. L1FT directly supervises one-step denoised actions with only an $L_1$
+   loss against demonstrated action chunks. It retains the architecture, task conditioning, and non-
+   action training objectives, without relying on teacher distillation or additional critic models.
+   We evaluate L1FT on FastWAM, ImageWAM, and FasterWAM, where multi-step action denoising dominates
+   the inference time. On LIBERO and RoboTwin 2.0, L1FT matches or exceeds all three models'
+   original multi-step success rates with one-pass action prediction. On RoboTwin 2.0, it improves
+   success over native one-step denoising by 22.2, 57.4, and 24.6 percentage points, respectively,
+   and achieves 3.3$\sim$4.3$\times$ speedups over the original multi-step policies. With hardware
+   acceleration, the speedup further becomes 15.6$\sim$24.4$\times$ (I/O excluded). Real-world
+   dynamic grasping results with FastWAM also support L1FT's ability to replace iterative action
+   denoising with one-pass prediction while preserving task success.
+
+==============================================================================
+#21  Two-Sided Excess-Risk Bounds and Scaling Properties for Pretraining with One-Block Causal Transformers
+URL:        https://tldr.takara.ai/p/2612.25899
+Site:       tldr.takara.ai   |   Author: Junqing Cao; Xiao-Shan Gao
+Published:  2026-12-16T05:07:30+00:00   |   Type: news_article   |   Words: 213   |   Text from: article
+Category:   AI / Machine Learning   |   Relevance: 56.62   |   Impact: 0.0   |   Rank: 30.04
+Keywords:   scaling, pretraining, bounds, transformers, parameter, risk, properties, excess, size, block, causal, language
+Sources:
+   - Takara Daily Papers: https://tldr.takara.ai/p/2612.25899
+Summary:
+   Scaling laws provide a fundamental framework for understanding and guiding the pretraining of
+   large language models (LLMs). However, existing theoretical studies often focus on simplified
+   models, regression regimes, specific data distributions, or generalization bounds that increase
+   with model size, leaving open how the excess risk of next-token prediction decreases jointly with
+   parameter count and sample size. We address this question by analyzing one-block causal
+   transformers equipped with pre-LayerNorm and rotary positional embeddings. The key idea is to
+   relate the approximation capabilities of transformers under a finite parameter budget to the
+   probability distribution of contexts. We first establish distribution-dependent upper and lower
+   bounds for general data distributions, showing that the expected excess risk tends to zero as
+   both parameter count $P$ and sample size $N$ increase. We then specialize our analysis to Markov
+   distributions of order at most $r$ whose average input-token frequencies follow a Zipf law with
+   exponent $s>1$, deriving explicit scaling exponents $α=(s-1)/(2r)$ and $β=(s-1)/(s+r-1)$ for the
+   parameter and sample-size upper bounds, respectively. Finally, we extend our analysis to
+   approximate empirical risk minimization over a suffix-dependent transformer class with parameter
+   norm bounds independent of $P$ and $N$, recovering the same scaling exponents up to smoothing and
+   optimization errors. Our results provide a theoretical foundation for scaling properties in
+   transformer-based language-model pretraining.
+
+==============================================================================
+#22  Toposes as Bridges for Verifying Semantic Interoperability Across Lifecycle Bill-of-Materials Views
+URL:        https://arxiv.org/abs/2612.25357
+Site:       arxiv.org   |   Author: Paviot, Thomas; Fortineau, Virginie; Lamouri, Samir
+Published:  2026-12-17T00:00:00-05:00   |   Type: research_paper   |   Words: 208   |   Text from: article
+Category:   Data / Databases   |   Relevance: 40.08   |   Impact: 19.0   |   Rank: 29.7
+Keywords:   lifecycle, semantic, interoperability, materials, views, data, bridges, toposes, correspondences, evidence, symbolic, manufacturing
+Sources:
+   - arXiv cs.AI: https://arxiv.org/abs/2612.25357
+Summary:
+   This paper introduces a symbolic AI workflow that combines knowledge representation (geometric
+   theories, bridge morphisms) with automated reasoning (SMT solving) to verify semantic
+   correspondences between heterogeneous data models and to diagnose why they fail. It targets
+   interoperability between engineering, manufacturing and service Bill-of-Materials views in
+   product lifecycle management, where data exchanged between platforms may be structurally correct
+   yet semantically wrong. Schema-matching, ontology-alignment and model-transformation approaches
+   help build correspondences, but rarely give formal evidence that a transferred fragment keeps its
+   meaning. The method encodes schemas as geometric theories and correspondences as bridge
+   morphisms, following Caramello's "Toposes as Bridges" program, and uses SMT solving to decide
+   whether a fragment preserves meaning under stated applicability conditions or, if not, to
+   localize the obstruction. Three layers are evaluated: a pedagogical Part-Material example; a
+   curated aerospace-style eBOM/mBOM/sBOM case with 16 entity sorts, 77 function symbols and 33
+   axioms; and a public NIST benchmark used as a reproducible coverage study. Over 31 solver-backed
+   checks, median runtimes range from 2.8 ms to 204.9 ms, all below 1 s. On the NIST data, the
+   method supports exact manufacturing-to-inspection correspondence for 56 of 60 runs (93.3%) and
+   traces the four unmatched runs to identifier-level obstructions. Symbolic AI can thus deliver
+   verifiable semantic-assurance evidence on bounded lifecycle-integration corridors.
+
+==============================================================================
+#23  AI Computers
+URL:        https://stratechery.com/2026/ai-computers/
+Site:       stratechery.com   |   Author: None
+Published:  2026-12-15T00:00:00+00:00   |   Type: None   |   Words: 0   |   Text from: feed_summary
+Category:   AI / Machine Learning   |   Relevance: 57.96   |   Impact: 0.0   |   Rank: 28.41
+Keywords:   ai computers, paradigm, hardware, ai tons, devices, ai doesn, depend, phone, ai revolutionary, existence, pulling, sign
+Sources:
+   - TLDR AI: https://stratechery.com/2026/ai-computers/
+Summary:
+   The surest sign that AI is a revolutionary new paradigm is that it is pulling new hardware into
+   existence. AI doesn't depend on the phone. The technology enables a real use case for glasses,
+   goggles, and a whole host of other hardware. The new paradigm is about one AI with tons of
+   devices.
+
+==============================================================================
+#24  GitHub - commaai/openpilot: openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.
+URL:        https://github.com/commaai/openpilot
+Site:       github.com   |   Author: None
+Published:  2026-12-18T04:19:18.435175+00:00   |   Type: github_repository   |   Words: 703   |   Text from: article
+Category:   AI / Machine Learning   |   Relevance: 46.28   |   Impact: 0.0   |   Rank: 27.77
+Keywords:   car, supported, openpilot, comma, cars, harness, assistance, currently, driver, upgrades, install, device
+Sources:
+   - GitHub Trending: https://github.com/commaai/openpilot
+Summary:
+   Currently, it upgrades the driver assistance system in 325+ supported cars. To use openpilot in a
+   car, you need four things: - Supported Device: a comma four, available at comma.ai/shop/comma-
+   four. - Software: The setup procedure for the comma four allows users to enter a URL for custom
+   software. Use the URL openpilot.comma.ai to install the release version. - Supported Car: Ensure
+   that you have one of the 325+ supported cars. - Car Harness: You will also need a car harness to
+   connect your comma four to your car. We have detailed instructions for how to install the harness
+   and device in a car. Note that it's possible to run openpilot on other hardware, although it's
+   not plug-and-play.
+
+==============================================================================
+#25  Frames: The Prompt Cache as a Third Category of Agent Context, Beside Memory and Skills
+URL:        https://arxiv.org/abs/2612.25352
+Site:       arxiv.org   |   Author: Dai, Bing; Liu, Junlin
+Published:  2026-12-17T00:00:00-05:00   |   Type: research_paper   |   Words: 286   |   Text from: article
+Category:   AI / Machine Learning   |   Relevance: 33.99   |   Impact: 21.0   |   Rank: 26.85
+Keywords:   prompt, agent, cache, context, category, frames, input, propose, memory, skills, cost, tokens
+Sources:
+   - arXiv cs.AI: https://arxiv.org/abs/2612.25352
+Summary:
+   Language agents manage two categories of context: Memory holds what the agent knows (Park et al.,
+   2023; Packer et al., 2023), and Skills hold how it works (Wang et al., 2023; Anthropic, 2025).
+   Both decide what enters the prompt, but neither governs what the prompt costs. For long-running
+   agents, input cost is dominated by the provider's prompt cache. Across 206,753 model calls and
+   14,022 sessions recorded in a single developer's production workspace on an agent harness for
+   coding and productivity work between July and November 2026, 89.9% of prompt tokens were served
+   from cache. Cache writes were only 9.3% of prompt tokens, yet they accounted for 54-68% of input
+   spend. A hit-rate dashboard reports such an agent as healthy while most of its input budget goes
+   to rewrites. We propose Frames as a third category of agent context. A Frame is a named,
+   versioned, byte-stable prompt prefix paired with a sharing and lifetime policy, a per-call cost
+   and reset ledger, and a replay evaluation that prices policy changes on recorded traffic before
+   deployment. Like a skill, a Frame is a declarative file (this http URL) owned and versioned by
+   the user.
+
+==============================================================================
+#26  RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning
+URL:        https://arxiv.org/abs/2612.25152
+Site:       arxiv.org   |   Author: Alamri, Amal; Cui, Jiaming
+Published:  2026-12-17T00:00:00-05:00   |   Type: research_paper   |   Words: 198   |   Text from: article
+Category:   AI / Machine Learning   |   Relevance: 34.3   |   Impact: 18.0   |   Rank: 25.83
+Keywords:   graph, reasoning, rsigraph, planner, agent, improving, recursively, self, tasks, partitioning, decomposition, strategy
+Sources:
+   - arXiv cs.AI: https://arxiv.org/abs/2612.25152
+Summary:
+   Large language models (LLMs) have demonstrated strong capabilities in mathematical reasoning, yet
+   graph algorithmic tasks remain challenging, particularly as graph size and topological complexity
+   increase. A natural approach is to partition a graph into subgraphs and distribute the resulting
+   reasoning subtasks across a multi-agent system. However, the effectiveness of this divide-and-
+   conquer strategy depends critically on graph partitioning and task decomposition. The structural
+   information needed for reasoning varies with both the graph topology and the query, making a
+   single fixed decomposition strategy poorly suited to diverse tasks. To address this challenge, we
+   propose RSIGraph, a recursively self-improving planner that refines explicit agent skills for
+   graph partitioning through execution feedback. Specifically, the planner produces task-aware
+   partitions, decomposes the original problem into subgraph-specific questions, and assigns these
+   questions to specialized agents for local reasoning. A master agent then combines their outputs
+   with inter-subgraph information to reconstruct the final solution. Through successive rounds of
+   skill evolution, RSIGraph improves how reasoning is organized, reducing the burden on individual
+   agents while preserving the structural relationships required for global inference. Extensive
+   experiments show that RSIGraph consistently outperforms existing methods across diverse tasks and
+   scales, especially on larger instances where direct end-to-end reasoning is less reliable.
+
+==============================================================================
+#27  Knowing How to Respond: Response-Strategy Alignment and LLM-as-a-Judge Reliability
+URL:        https://tldr.takara.ai/p/2612.26537
+Site:       tldr.takara.ai   |   Author: David van Kuijk; Albert Gatt; Pinar Yolum
+Published:  2026-12-16T13:13:52+00:00   |   Type: news_article   |   Words: 269   |   Text from: article
+Category:   AI / Machine Learning   |   Relevance: 37.15   |   Impact: 10.0   |   Rank: 23.03
+Keywords:   llm, judges, strategies, response, direct, non, assistants, limitations, responses, answer, label, requests
+Sources:
+   - Takara Daily Papers: https://tldr.takara.ai/p/2612.26537
+Summary:
+   Conversational assistants continually decide what to say as well as how to respond: whether to
+   answer directly, ask for clarification, gather missing information, offer a conditional answer,
+   or decline. Choosing appropriately among these strategies is important, particularly when
+   requests are ambiguous or incomplete. Yet we know little about whether assistants adapt their
+   response strategy to what a user needs. Auditing this behaviour at scale often depends on LLM
+   judges, so it is equally important to understand whether they can reliably recognise and evaluate
+   such strategies. Using 536 Chatbot Arena conversations annotated by multiple LLM judges, 112 of
+   them also rated by humans, we examine whether assistants choose response strategies appropriate
+   to the clarity and completeness of users' requests, and whether LLM judges provide a reliable
+   basis for auditing those choices. We find substantial limitations in LLM-based evaluation. Even
+   on conversations filtered for agreement among LLM judges, human respondents agree only unreliably
+   on response types ($α$ = 0.16-0.29). More importantly, LLM judges and humans apply non-directness
+   differently, even when given the same definition: humans label 46.8% of responses as non-direct,
+   whereas individual judges label only 5-8%. Most of this disagreement concerns conditional
+   responses, which LLM judges almost always label as direct. Assistants also frequently answer
+   directly when non-direct strategies are recommended. LLM annotations suggest that this mismatch
+   is concentrated among under-specified queries, but human annotations do not support that
+   conclusion. For such queries, non-direct responses are associated with higher reply quality, with
+   no comparable advantage for well-specified requests. These findings highlight both the importance
+   of choosing appropriate response strategies and the limitations of LLM judges for auditing those
+   choices.
+
+==============================================================================
+#28  Do Vision-Language Models Already Know When They Need More Pixels?
+URL:        https://tldr.takara.ai/p/2612.25938
+Site:       tldr.takara.ai   |   Author: Guanren Zhou; Xiaolei Chu; Ziqi Wang; Khalid M Mosalam
+Published:  2026-12-16T05:38:34+00:00   |   Type: news_article   |   Words: 238   |   Text from: article
+Category:   AI / Machine Learning   |   Relevance: 40.19   |   Impact: 6.0   |   Rank: 22.62
+Keywords:   resolution, pixels, low, answers, know, fixes, wrong, confidence, language, models, vision, cost
+Sources:
+   - Takara Daily Papers: https://tldr.takara.ai/p/2612.25938
+Summary:
+   Adaptive resolution methods aim to reduce the inference cost of vision-language models (VLMs) by
+   processing at high resolution only when more details are needed. This decision rests on signals
+   available at low resolution, such as the model's confidence or hidden states, an external
+   router's prediction, or a policy's request. However, we argue that such signals may only flag
+   low-resolution answers that are likely wrong, not predict which of them more pixels would fix.
+   Because only wrong answers can improve, a method that merely detects errors can appear to know
+   when more pixels help. To study this, we introduce an evaluation that separates error detection
+   from fixability prediction, comparing each method with random resolution mixing at equal average
+   cost. On four text-rich benchmarks, we also test whether fixes need finer native pixels by
+   upsampling the low-resolution image to the high-resolution token budget. Across four VLMs and ten
+   benchmarks, confidence identifies wrong free-form answers well, but predicts only weakly which
+   ones higher resolution fixes. Hidden-state probes and gates improve this ranking modestly, yet
+   along with external routers and policy requests, they offer little transferable gain over
+   confidence at equal cost. The upsampled image recovers most high-resolution fixes without adding
+   native pixel detail, yet low-resolution confidence ranks those upsampled fixes just as weakly.
+   The gains of escalating uncertain answers appear mostly where error rates are low enough, and can
+   come from detecting errors alone without knowing when more pixels help.
+
+==============================================================================
+#29  Introducing Claude Conjectures
+URL:        https://www.anthropic.com/conjectures
+Site:       anthropic.com   |   Author: None
+Published:  2026-12-17T00:00:00+00:00   |   Type: news_article   |   Words: 2163   |   Text from: article
+Category:   AI / Machine Learning   |   Relevance: 35.29   |   Impact: 6.0   |   Rank: 21.21
+Keywords:   conjectures, scientists, claude, agents, catalog, cells, dna, conjecture, apply, ideas, team, lead
+Sources:
+   - Hacker News (AI): https://www.anthropic.com/conjectures
+Summary:
+   Today, we're sharing the most promising ideas in an open catalog and providing up to $100 million
+   in grants so that scientists can pursue them. Over the past two months, our molecular biology
+   team has worked with teams of Claude agents to make tens of thousands of candidate discoveries.
+   The agents analyzed publicly available genomics data, using existing techniques and new ones
+   developed with our team. We're now sharing a curated list of several hundred of these candidates
+   as Claude Conjectures: an open catalog in which researchers can examine the evidence behind each
+   one and take up those they find compelling for further research. We're also starting a grant
+   program, providing up to $100 million in funding for scientists to pursue these conjectures. It
+   includes conjectures about: - Genetic codes that are read eight letters at a time rather than
+   three, challenging one of biology's most basic rules; - A previously overlooked gene that's
+   active in the human brain, a rare find in recent years; - A form of RNA splicing in human cells
+   that might contribute to some postviral autoimmune diseases; and even - A new family of olfactory
+   receptors that might resolve the long-standing question of why sharks have such a keen sense of
+   smell. Scientists can apply for these grants with a form found alongside each conjecture on the
+   catalog website (see below for more on how to apply). We ran teams of thousands of Claude agents
+   across publicly available data on genomes and protein structures. Many of these searches drew on
+   our team's database of protein and DNA data, called mgdb, which lets agents look up billions of
+   proteins and the DNA around them. Other conjectures concern how cells apply these rules.
+   Scientists can apply for these grants with a form found alongside each conjecture on the catalog
+   website.
+
+==============================================================================
+#30  Easing Power Grid Congestion with CANOS-PST & CANOS-Switch
+URL:        https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/
+Site:       deepmind.google   |   Author: The Energy Grids Team
+Published:  2026-12-11T00:00:00+00:00   |   Type: engineering_blog   |   Words: 895   |   Text from: article
+Category:   AI / Machine Learning   |   Relevance: 24.79   |   Impact: 50.0   |   Rank: 20.51
+Keywords:   power, canos, grid, pst, congestion, switch, models, operators, control, lines, slow, traditional
+Sources:
+   - Google DeepMind: https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/
+Summary:
+   Today, we introduce two new machine learning models, CANOS-PST and CANOS-Switch, that could help
+   grid operators relieve power congestion in a fraction of the time traditional tools take. As
+   demand for electricity grows, power grids face a problem: even when they have enough power to
+   meet demand, they often lack the transmission capacity to route that power where it needs to go.
+   With CANOS-PST and CANOS-Switch, we address this tradeoff: in simulations based on realistic
+   networks, our models find routing options in milliseconds—orders of magnitude faster than
+   conventional methods and without relying on costly generation changes. Grid operators can move
+   power onto those uncongested lines using two strategies: power flow control, which steers how
+   much power travels along each transmission line, and topology optimization, which changes how the
+   power grid is connected. CANOS-PST and CANOS-Switch are physics-constrained models that can solve
+   these optimization problems fast enough for real-world grid scales. They then predict physically
+   valid grid control settings — PST settings for CANOS-PST, and open or closed substation switches
+   for CANOS-Switch — by pairing a graph neural network and an embedded differentiable power flow
+   solver, which means they can accurately model and predict how power flows across a network. On a
+   synthetic network with over a thousand substations, thousands of lines, and 29 PSTs, CANOS-PST
+   cut total line overloads by 31%, matching a traditional optimizer but 2–3 orders of magnitude
+   faster. These results show that our models could help grid operators by studying thousands of
+   possible scenarios for optimizing PST settings and network topologies, which traditional
+   optimizers are too slow to analyze. CANOS-PST and CANOS-Switch are part of our growing family of
+   machine learning tools for power grids and build on our CANOS model, which optimizes generator
+   dispatch to lower costs. While traditional methods are too slow for this screening process,
+   CANOS-PST and CANOS-Switch can help uncover that untapped capacity.
+
+==============================================================================
+#31  Predicting Next-Year Wildfire Burn Probability Across Canada from Real-world Observations
+URL:        https://arxiv.org/abs/2612.25373
+Site:       arxiv.org   |   Author: Lopez, Francisco Emiliano; Olutayo, Toluwaleke; Caron, Gaétan Marceau; Abdelwahed, Hager Radi
+Published:  2026-12-17T00:00:00-05:00   |   Type: research_paper   |   Words: 225   |   Text from: article
+Category:   AI / Machine Learning   |   Relevance: 33.0   |   Impact: 6.0   |   Rank: 20.25
+Keywords:   burnp3, wildfire, burned, regions, process, simulators, area, observed, burn, probability, year, training
+Sources:
+   - arXiv cs.AI: https://arxiv.org/abs/2612.25373
+Summary:
+   Canadian wildfires pose a growing threat to ecosystems, communities, and infrastructure,
+   highlighting the need for reliable spatial predictions of wildfire risk. While process-based
+   simulators (such as BurnP3/BurnP3+) are widely used for long-term hazard assessment, they are not
+   designed to forecast interannual variations in observed fire activity. In this work, we develop a
+   national-scale, 100~m resolution data-driven AI model, trained on observed burned areas rather
+   than simulator outputs, that predicts next-year wildfire burn probability from forest structure,
+   fire history, human influence, and pre-season weather. We evaluate the model against process-
+   based simulators in two out-of-sample settings: spatial holdout testing on the 2023 and 2025 fire
+   seasons against the national BurnP3 map, and a retrospective forecast on the 2026 fire season
+   against the latest BurnP3+ map. In both, the data-driven model concentrates more of the observed
+   burned area in its highest-ranked pixels than the simulator, achieving a mean AUC-PR lift (over a
+   random baseline) of 2.07 versus 1.44 in geographically held-out regions for 2023 and 2025, and
+   5.2 versus 3.4 across $544$ million pixels nationally for 2026. However, predictive skill drops
+   in held-out regions relative to training regions and varies substantially across provinces.
+   Moreover, both approaches underestimate total burned area in 2026. These findings demonstrate the
+   potential of training data-driven models for annual wildfire risk prediction while highlighting
+   their complementary role alongside process-based simulators for long-term hazard assessment.
+
+==============================================================================
+#32  Tokens as Commodities
+URL:        https://kevinkelly.substack.com/p/tokens-as-commodities
+Site:       kevinkelly.substack.com   |   Author: Kevin Kelly
+Published:  2026-12-14T00:00:00+00:00   |   Type: news_article   |   Words: 874   |   Text from: article
+Category:   AI / Machine Learning   |   Relevance: 34.97   |   Impact: 19.0   |   Rank: 20.22
+Keywords:   tokens, token, model, electricity, commodity, hour, gpu, produced, long, commodities, knows, buy
+Sources:
+   - TLDR AI: https://kevinkelly.substack.com/p/tokens-as-commodities
+Summary:
+   Starting about 20 years ago, I began predicting that AI would become a commodity like
+   electricity, something you would get from a utility, buying as much intelligence as you needed.
+   It has become a utility, and its tokens are treated like a commodity. But tokens are not quite a
+   commodity yet. A finished token can be saved like any text, but the capacity to make tokens
+   cannot be stored. And while we tend to imagine that one token of AI is the same as all tokens,
+   increasingly there are important differences: Price: A token produced by an open-weights model
+   might be 100X cheaper than one produced by a closed frontier model. One model may stream 1,000
+   tokens a second and another 50; the first feels like a conversation, the second like waiting. A
+   token produced with a million words of context knows more than one produced with a few pages. A
+   token from a model trained last month knows about events a two-year-old model has never heard of.
+   For auditing, science or law, tokens you can reproduce are worth more than tokens that come out
+   different every run. Models are retired often, so tokens from a model with a guaranteed long life
+   are worth more to anyone building on them. As attention to these qualities begins to emerge,
+   we'll soon see them being premiered in advertisements, like: "Buy our tokens because they are 100
+   milliseconds, ISO secure, 5 nine uptime, and trained in the last 30 days." Because tokens vary in
+   so many ways, there is not yet a trading market for them as a commodity. In May 2026, the
+   Shanghai Futures Exchange was reported to be in the early stages of designing futures contracts
+   tied to AI tokens, but right now you can't trade token futures. Here you measure what you get not
+   by token count but by your time on the chip producing the tokens. For retail consumers, the token
+   is more likely to remain the unit we buy, unless AI starts running for us continuously, with
+   agents working nonstop, so that what we pay for is time rather than tokens.
+
+==============================================================================
+#33  SEED: State-of-the-Art CPU Hardware Prefetcher Evolution through Agentic Design
+URL:        https://tldr.takara.ai/p/2612.26037
+Site:       tldr.takara.ai   |   Author: Buqing Xu; Mengming Li; Zhicheng Guo; Zhiyao Xie
+Published:  2026-12-16T07:20:28+00:00   |   Type: news_article   |   Words: 177   |   Text from: article
+Category:   AI / Machine Learning   |   Relevance: 29.05   |   Impact: 16.0   |   Rank: 20.08
+Keywords:   seed, prefetchers, design, hardware, agentic, cpu, art, state, performance, evolution, prefetcher, evidence
+Sources:
+   - Takara Daily Papers: https://tldr.takara.ai/p/2612.26037
+Summary:
+   Hardware prefetchers improve CPU performance by fetching data before it is needed, reducing
+   memory stalls. Designing effective prefetchers requires careful choices in pattern learning,
+   metadata management, and request generation. Traditional manual design relies on extensive expert
+   effort, while existing agentic approaches provide limited guidance for prefetcher evolution or
+   rely on impractical additions of prefetching engines. We propose SEED, an agentic framework that
+   evolves the existing state-of-the-art hardware prefetchers using interpretable execution
+   evidence. SEED combines per-instruction execution metrics with memory access patterns and uses
+   clustering to select representative instructions and traces. Guided by this evidence and design
+   history, agents propose changes along four predefined directions: Pattern, Trigger, Metadata, and
+   Feedback. SEED evaluates four candidates through simulation in each iteration and retains the
+   best design if performance improves. We evaluate SEED on six systems built from five SOTA
+   prefetchers: Triangel, Berti, BertiGO, Alecto, and Pythia. SEED evolves prefetchers using only
+   SPEC CPU2006, and the resulting designs achieve 4.15%--16.75% geometric mean IPC speedups over
+   their initial designs across SPEC CPU2006, SPEC CPU2017, and GAP, demonstrating generalization to
+   unseen workloads.
+
+==============================================================================
+#34  Climbing the Ladder: Quantile-based Curricula for the Distributional Approximation of LLMs under Rare Constraints
+URL:        https://tldr.takara.ai/p/2612.26885
+Site:       tldr.takara.ai   |   Author: Pedro Ferreira; Thibaut Thonet; Jos Rozen; Marc Dymetman
+Published:  2026-12-16T16:20:31+00:00   |   Type: news_article   |   Words: 222   |   Text from: article
+Category:   AI / Machine Learning   |   Relevance: 36.0   |   Impact: 0.0   |   Rank: 18.6
+Keywords:   target, policy, dpg, constraints, model, distribution, constraint, address, curriculum, issue, propose, strategy
+Sources:
+   - Takara Daily Papers: https://tldr.takara.ai/p/2612.26885
+Summary:
+   Constraining a language model's outputs while preserving its original distribution can be cast as
+   approximating an energy-based target model, a problem for which Distributional Policy Gradient
+   (DPG) provides a principled solution: it fine-tunes the model on its own samples, reweighted via
+   importance ratios relative to the target. DPG, however, only learns from policy samples that
+   satisfy the constraint: when the constraint is rarely met, training receives almost no signal and
+   policy updates are scarce, preventing the learned policy from approaching the target
+   distribution. We propose to address this issue through a curriculum strategy. Instead of seeking
+   to approximate the target distribution directly, we use a sequence of intermediate, easier
+   targets interpolating between the base model and the final target, each approximated by DPG
+   initialized with the policy learned at the previous stage. Given a verifier that scores
+   constraint satisfaction on a continuous scale, we derive these intermediate targets adaptively
+   from the current policy's own samples through upper quantiles, in two variants: progressively
+   stricter thresholds on the score (DPG-Step-Threshold), and exponential tilts of the base model
+   with increasing score moments (DPG-Step-Moment). On lexical constraints with base satisfaction
+   rates down to $10^{-6}$, and on personalization constraints defined by a classifier, both
+   variants avoid the collapse and the seed variance of vanilla DPG, and stay closer to the target
+   distribution than a prompting-based approach.
+
+==============================================================================
+#35  Lyria 4: Evolving music generation into co-production
+URL:        https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/
+Site:       blog.google   |   Author: The Lyria Team
+Published:  2026-12-15T00:00:00+00:00   |   Type: engineering_blog   |   Words: 1186   |   Text from: article
+Category:   AI / Machine Learning   |   Relevance: 30.35   |   Impact: 14.0   |   Rank: 17.45
+Keywords:   lyria, music, song, model, audio, musicians, vocal, google, gemini, lyrics, start, rarely
+Sources:
+   - Google DeepMind: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/
+Summary:
+   Today, we're introducing Lyria 4, our newest music model, built to work like a collaborator in
+   the studio. Starting today, it's rolling out in Google Flow Music, the Gemini API, Google AI
+   Studio, and the Gemini app for eligible Google AI Ultra subscribers (broader access and feature
+   availability coming). Before creating a single note, Lyria 4 uses that understanding to help map
+   out a structured song outline: sections from intro and build-up to verse, chorus, bridge, and
+   outro, alongside BPM, instrumentation, styling, and lyrics for tracks from 45 seconds up to five
+   minutes. Before generating audio, Lyria 4 maps out a structured, timestamped song plan — defining
+   BPM, instrumentation, transitions, and lyrics for every section. Reference to audio: Start with
+   your own recording — like a vocal riff, drum pattern, or loop — and let Lyria 4 build a full
+   arrangement anchored to it. We built Lyria 4 to give experienced musicians deeper studio control
+   while keeping the workflow approachable for anyone playing with an idea: - Google Flow Music: A
+   collaborative studio environment (available today) where musicians and artists can bring in their
+   own recordings, guide song structure conversationally, edit stems and sections, and export into a
+   DAW workflow. - Gemini API, Google AI Studio, and Gemini for business: Access generation and
+   editing capabilities, including instrumental uploads (vocal uploads coming soon), via the Gemini
+   API and the Music Playground in Google AI Studio, alongside private preview in Gemini for
+   business via the API, with broader availability in the coming months. - Gemini app: Rolling out
+   today as an early preview for eligible Google AI Ultra subscribers, with Lyria 4's upgraded
+   musicality and audio uploads (editing capabilities and broader access will be available in the
+   coming months). - YouTube: Use Lyria 4 in Dream Track to create custom soundtracks across short-
+   form and long-form content, rolling out now in Shorts and soon in Studio. Explore the model on
+   deepmind.google, try it in Google Flow Music, start building in Google AI Studio, or explore
+   prompting tips in the Lyria 4 Prompt Guide.
+
+==============================================================================
+#36  Comet: Growing Full-Body Motion from Egocentric Observations
+URL:        https://tldr.takara.ai/p/2612.25656
+Site:       tldr.takara.ai   |   Author: Yufei Ye; Kevin Xie; Ehsan Adeli; Umar Iqbal; Jiefeng Li; Chaitanya Patel; Mathis Petrovich; Davis Rempe
+Published:  2026-12-16T00:04:52+00:00   |   Type: news_article   |   Words: 201   |   Text from: article
+Category:   AI / Machine Learning   |   Relevance: 23.0   |   Impact: 18.0   |   Rank: 16.64
+Keywords:   motion, body, comet, observations, egocentric, detections, camera, depth, growing, introduce, clean, noisy
+Sources:
+   - Takara Daily Papers: https://tldr.takara.ai/p/2612.25656
+Summary:
+   Recovering full-body motion from head-mounted sensors is severely underconstrained: the camera
+   trajectory is available, but the wearer's hands and body are observed only intermittently. Image-
+   based detections introduce additional uncertainty, as errors like jitter can propagate into the
+   reconstructed motion. We present Comet, a motion diffusion model that formulates egocentric full-
+   body reconstruction as generative motion inpainting. Our camera-rooted motion representation
+   includes joint ray-depth features, allowing heterogeneous observations to directly overwrite
+   subsets of the motion features during generation. The camera trajectory specifies root motion, 3D
+   wrist observations provide both ray and depth, and 2D body keypoints constrain joint rays while
+   leaving depth unknown. Comet learns to complete the remaining motion through masked conditioning,
+   accommodating varying combinations of sparse and intermittent observations. To handle unreliable
+   detections, we introduce noise-aware conditioning that pairs each observation with a diffusion
+   noise level reflecting its expected error. This allows Comet to follow clean observations closely
+   while refining noisy ones through the learned motion prior. Comet outperforms prior methods in
+   motion accuracy and quality, both on motion-capture benchmarks with simulated clean observations
+   and on real-world benchmarks with noisy detections. We demonstrate its use in augmenting
+   egocentric videos with full-body motion annotations for both human and humanoid robot skeletons.
+
+==============================================================================
+#37  RFD 801 Technical Review at Oxide | Oxide
+URL:        https://rfd.shared.oxide.computer/rfd/0801
+Site:       rfd.shared.oxide.computer   |   Author: None
+Published:  2026-12-18T00:00:00+00:00   |   Type: news_article   |   Words: 3097   |   Text from: article
+Category:   AI / Machine Learning   |   Relevance: 20.01   |   Impact: 6.0   |   Rank: 14.04
+Keywords:   review, important, artifact, self, reviewers, oxide, reviews, llms, engineer, reviewer, llm, especially
+Sources:
+   - TLDR AI: https://rfd.shared.oxide.computer/rfd/0801
+Summary:
+   Why do we seek and provide review of our work? Review is an essential expression of this
+   responsibility, and it starts with self-review: for any artifact, the responsible engineer owes
+   it to themselves and their reviewers to review it thoroughly on their own before soliciting
+   review from others.[1] Review is also an expression of our teamwork — that none of us truly
+   endeavors alone. Reviewers, in kind, are guided in part by empathy for the engineer doing the
+   work: is the review comment helpful, or is the work merely not done the way that we would do it?
+   We often review — or are called upon to review work — that is not exactly in our domain of
+   expertise. Note that complexity becomes an especially important factor in the presence of LLMs,
+   which are often not incentivized to reduce it to its essence.[cantrill] When and where LLMs are
+   involved, self-review to reduce complexity is especially important. The single most important
+   review at Oxide is self-review. On using LLMs in self-review, one cautionary note: when using
+   LLMs to assist in writing code, the responsible engineer will need to be especially mindful of
+   detailed self-review. However it's assisted, self-review remains our most important single review
+   — always necessary, but (depending on artifact) often not sufficient. Even in the presence of
+   such ambiguity, there is guidance that we can be concrete about: - Asynchronous review remains
+   dominant, but is not the only way to review: pair review and walkthrough review may both merit
+   consideration - Both responsible engineer and reviewer should have empathy for the other:
+   reviewers should not be relied on to displace or lighten self-review, and responsible engineers
+   should not be expected to sort through machine-generated feedback To sum, consider Oxide's
+   values, be mindful of the factors of review, and be open-minded with respect to mechanism.
+
+==============================================================================
+#38  Release v1.0.0 · longbridge/gpui-kit
+URL:        https://github.com/longbridge/gpui-kit/releases/tag/v1.0.0
+Site:       github.com   |   Author: None
+Published:  2026-12-14T00:00:00+00:00   |   Type: github_repository   |   Words: 8734   |   Text from: article
+Category:   Software Engineering   |   Relevance: 28.52   |   Impact: 0.0   |   Rank: 8.75
+Keywords:   gpui, kit, release, stable, api, longbridge, commit, point, surface, backend, moves, pre
+Sources:
+   - TLDR AI: https://github.com/longbridge/gpui-kit/releases/tag/v1.0.0
+Summary:
+   GPUI Kit 1.0.0 is the first stable release. From 1.0 on, the Kit's own public API follows
+   semantic versioning: 1.x releases add features and fix bugs without breaking it, and GPUI
+   upgrades, which can change the GPUI API the Kit re-exports, come only in minor releases with
+   their changes listed in the notes. This release moves the default backend from the gpui-pre
+   snapshots to the official standalone GPUI 0.3.0 crates (the gpui-pre feature keeps its name and
+   now selects them), and moves the optional GPUI Fast backend to 0.1.23. It adds gpui_kit::driver
+   to drive an application's real windows from a script or socket, a whole-word search option,
+   TextView::on_selection_change, an error state for form fields, custom pressed styles for buttons,
+   a bundled feature for icon data, and native loop(), frames(), spin(), drag-and-drop and size
+   reporting to GPUI Shell scripts. Many components gain accessibility names, roles, states and
+   keyboard support; the dock, input, Markdown renderer and right-to-left layouts get a long list of
+   fixes; Spanish, Arabic, Ukrainian, Danish and French translations are added. GPUI Kit started as
+   the component layer of Longbridge Pro and has grown into a full toolkit: gpui-base (unstyled
+   primitives such as virtual lists, text input, focus and accessibility), gpui-component (the
+   styled shadcn-style component set), gpui-kit-assets, gpui-webview, gpui-fps, the gpui-kit facade
+   and gpui-shell for scripted hosts. 1.0 is the point where we commit to that surface: - A stable
+   Kit API.
+
+==============================================================================
+#39  Nano Banana 3 brings precise creative control to your images
+URL:        https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/
+Site:       blog.google   |   Author: Bea Alessio; Nicole Segaran
+Published:  2026-12-08T00:00:00+00:00   |   Type: engineering_blog   |   Words: 1028   |   Text from: article
+Category:   AI / Machine Learning   |   Relevance: 31.13   |   Impact: 0.0   |   Rank: -1.68
+Keywords:   banana, nano, image, gemini, model, google, creative, step, capabilities, control, improved, app
+Sources:
+   - Google DeepMind: https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/
+Summary:
+   Today we're introducing Nano Banana 3 — our best image model yet, built to give people more
+   precision and control over their creations. Nano Banana 3 lets you tweak, build, and polish your
+   work step by step. Try Nano Banana 3 today in the Gemini app, Google AI Studio / the Gemini API,
+   Gemini for business, Google Flow, and more. What's new in Nano Banana 3? Nano Banana 3 has a
+   better understanding of what's in an image. What's improved in Nano Banana 3? We also worked on
+   the things you rely on most, wherever you use Nano Banana 3. - Multi-turn consistency: Refine
+   your scene step by step. The model follows evolving requests more closely while the rest of the
+   composition stays the same. - Subject consistency: Keep characters and products recognizable from
+   scene to scene. - Text rendering and localization: Render crisp, legible text, or translate copy
+   inside existing visuals. - Visual quality and upscaling: Experience richer lighting, finer
+   textures, and improved instruction following across native 1K and 2K outputs, with options to
+   upscale up to 4K and 8K. - Brand and style control: Keep a style consistent across images using
+   multiple reference images, so a set of visuals follows the same design system. - Real-world
+   knowledge: Grounded in the Gemini model's real-world knowledge and web search, Nano Banana 3 more
+   accurately renders specific subjects and real-world concepts. - Aspect ratios: Adapt images to
+   different aspect ratios. We're already seeing developers, creative platforms, and enterprise
+   teams integrate Nano Banana 3 into their products. You can check image origin directly in the
+   Gemini app, Google Search, and Gemini in Chrome, or upload media to SynthID Detector. Starting
+   today, Nano Banana 3 is rolling out globally: - For everyone 1 : Try it in the Gemini app, Google
+   Search, and Gemini Notebook. Nano Banana 3 turns image generation into a true editing workflow.

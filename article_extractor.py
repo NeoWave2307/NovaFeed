@@ -57,6 +57,7 @@ def normalize_url(url):
         "gclid",
         "mc_cid",
         "mc_eid",
+        "accesstoken",
     }
 
     query_parameters = [
@@ -205,7 +206,7 @@ def clean_content(text):
 
         seen_paragraphs.add(normalized)
         unique_paragraphs.append(paragraph)
-
+        
     return "\n\n".join(unique_paragraphs)
 
 
@@ -278,7 +279,7 @@ def extract_article(url):
 
         # Extract article using Trafilatura
         extracted = trafilatura.extract(
-            response.text,
+            response.content,
             url=final_url,
             output_format="json",
             with_metadata=True,
@@ -321,20 +322,32 @@ def extract_article(url):
         # Extract metadata
         title = article_data.get("title") or ""
         author = article_data.get("author")
+        if "arxiv.org" in final_url:
+            names = re.findall(r'name="citation_author"\s+content="([^"]+)"', response.text)
+            if names:
+                author = "; ".join(names)
         published = article_data.get("date")
         source = article_data.get("sitename")
 
         raw_text = article_data.get("text") or ""
 
         # Clean extracted text
-        text = clean_content(raw_text)
+        text = clean_content(raw_text)        
+        if "arxiv.org" in final_url:
+            abstract = extract_arxiv_abstract(text)
+            if abstract:
+                text = abstract
 
-        # Classify using original URL first
+        if "github.com" in final_url:
+                text = strip_github_noise(text)
+
+        # Classify using original URL firs  t
         content_type = detect_content_type(
             original_url,
             title,
             text
         )
+
 
         # Check redirected URL if necessary
         if content_type == "news_article":
@@ -405,3 +418,19 @@ def extract_article(url):
             "url": original_url,
             "error": f"Unexpected extraction error: {error}",
         }
+def extract_arxiv_abstract(text):
+    """arXiv abs pages: keep only the abstract paragraph."""
+    match = re.search(r"Abstract:\s*(.+?)(?:\n\s*\n|$)", text, re.DOTALL)
+    return match.group(1).strip() if match else None
+
+GITHUB_NOISE = re.compile(
+    r"You (?:signed in|signed out|switched accounts)[^.]*\.\s*Reload to refresh your session\."
+    r"|Dismiss alert|\{\{ message \}\}|Repository navigation",
+    re.IGNORECASE,
+)
+
+def strip_github_noise(text):
+    text = GITHUB_NOISE.sub(" ", text)
+    text = re.sub(r"[ \t]+", " ", text)
+    text = re.sub(r"\n\s*\n+", "\n\n", text)
+    return text.strip()
