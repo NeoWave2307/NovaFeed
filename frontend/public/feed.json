@@ -37,7 +37,7 @@
     ],
     "published_at": "2026-12-18T00:00:00-05:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 58.7,
+    "rank_score": 57.51,
     "signal_score": 6,
     "image": null
   },
@@ -78,7 +78,7 @@
     ],
     "published_at": "2026-12-16T00:00:00+00:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 58.29,
+    "rank_score": 57.09,
     "signal_score": 6,
     "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16-9.width-1300.png"
   },
@@ -120,7 +120,7 @@
     ],
     "published_at": "2026-12-18T00:00:00+00:00",
     "updated_at": "2026-12-19T06:54:19.088955+00:00",
-    "rank_score": 56.26,
+    "rank_score": 55.06,
     "signal_score": 6,
     "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-helium__blog-cover.width-1300.png"
   },
@@ -161,8 +161,8 @@
     ],
     "published_at": "2026-12-16T00:00:00+00:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 55.09,
-    "signal_score": 6,
+    "rank_score": 53.89,
+    "signal_score": 5,
     "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini-live-1-bundle.width-1300_xoCI79j.png"
   },
   {
@@ -202,7 +202,7 @@
     ],
     "published_at": "2026-12-18T04:46:23.765622+00:00",
     "updated_at": "2026-12-18T04:46:36.923229+00:00",
-    "rank_score": 53.08,
+    "rank_score": 51.89,
     "signal_score": 5,
     "image": "https://opengraph.githubassets.com/d09eb40a6c024c179b69e3bc721c5f4f8725a7324bf2102c5f70b0e410301edc/google-gemini/gemini-skills"
   },
@@ -245,7 +245,7 @@
     ],
     "published_at": "2026-12-20T15:45:13.289152+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 51.35,
+    "rank_score": 50.15,
     "signal_score": 5
   },
   {
@@ -286,9 +286,93 @@
     ],
     "published_at": "2026-12-19T06:25:11.519572+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 51.22,
+    "rank_score": 50.03,
     "signal_score": 5,
     "image": "https://opengraph.githubassets.com/7bbf20ff9c88b3ef133b589d6d4a62638c3400713f92167eec98c7ff77873ce4/BerriAI/litellm"
+  },
+  {
+    "id": "eeec5d9c8556",
+    "title": "Anthropic to block Claude from being used to pretrain new AI models",
+    "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+    "site": "cnbc.com",
+    "author": "Kif Leswing",
+    "word_count": 698,
+    "summary": "Anthropic announced that its Claude model will no longer be usable for pretraining new AI models. The company said it will block work on pretraining data, tokenizers, architectures, optimizers, and scaling for all model sizes. The move aims to prevent unsafe or uncontrollable AI advances.",
+    "nlp_summary": "Anthropic's Claude will not help AI researchers pretrain new AI models, a move the company said would help prevent unsafe or uncontrollable advances in AI. The company's next Opus model will block work on \"LLM pretraining data, tokenizers, model architectures, optimizers, and scaling, at all model sizes,\" Anthropic co-founder Sam McCandlish wrote in a blog post published late Friday. Anthropic's announcement suggests its flagship model will no longer help AI researchers with the math or algorithms needed to build new foundation models. \"I don't want Claude to help build dangerous models without safeguards, or to feed an intelligence explosion that humans can't control,\" McCandlish wrote in the blog post. \"These range from misuse of technology by individuals or by nation states to economic disruption to losing control of AI systems.\" Anthropic said it would not block all AI research. But Anthropic said it would try to prevent attempts to use Claude to improve AI models and would limit the capabilities of future model releases on \"pretraining methods, AI architectures, and kernels.\" Anthropic said Claude can find algorithmic improvements it calls \"compute multipliers\" that let more AI output be generated with fewer AI chips and computers. Anthropic argued it's relatively easy to control the spread of AI chips to prevent uncontrollable AI, but harder to control the proliferation of algorithmic improvements, or compute multipliers. Anthropic has previously curtailed \"distillation,\" in which AI labs, many in China, use answers from Claude to build new AI models. Anthropic argued that enough compute multipliers would allow dangerous models that could build bioweapons or commit cyberattacks to spread. It warned that compute multipliers could lead to AI models that could build themselves without human intervention. \"Discovering them has required extensive work by skilled researchers, but models are becoming better at finding them, which could let many more developers build powerful models with less compute,\" McCandlish wrote in Anthropic's blog post.",
+    "final_summary": "Anthropic announced that its Claude model will no longer be usable for pretraining new AI models. The company said it will block work on pretraining data, tokenizers, architectures, optimizers, and scaling for all model sizes. The move aims to prevent unsafe or uncontrollable AI advances.",
+    "summary_source": "groq",
+    "image": "https://image.cnbcfm.com/api/v1/image/108556064-1795129228949-gettyimages-2305334314-ANTHROPIC_IPO.jpeg?v=1796758272&w=1920&h=1080",
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "anthropic",
+      "models",
+      "said",
+      "build",
+      "claude",
+      "compute",
+      "multipliers",
+      "post",
+      "company",
+      "mccandlish",
+      "wrote",
+      "blog"
+    ],
+    "relevance_score": 79.98,
+    "impact_score": 11.0,
+    "content_type": "news_article",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "Hacker News (AI)",
+        "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html"
+      }
+    ],
+    "published_at": "2026-12-20T00:00:00+00:00",
+    "updated_at": "2026-12-21T06:06:10.954470+00:00",
+    "rank_score": 49.88,
+    "signal_score": 5
+  },
+  {
+    "id": "b8cbc89d036b",
+    "title": "NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use",
+    "url": "https://arxiv.org/abs/2612.29645",
+    "site": "arxiv.org",
+    "author": "Li, Xuelin; Pillai, Abhishek; Nayak, Samir Kumar; Chen, Yuan; Shrimali, Samyak; Somayajula, Sanjana; Fu, Michael; Murphy, Kris; Sessions, Nicola",
+    "word_count": 286,
+    "summary": "NVIDIA‑Labs Open Computer Agent (NOCA) is an open‑source framework that separates model proposals from external authority, allowing a computer‑use agent to act only when a host‑controlled runtime verifies each step. NOCA runs the agent in an OpenShell sandbox, keeps credentials on the host, and records actions tied to observations to prevent scope creep. In benchmark tests, NOCA achieved 90.8 % mean partial credit on OSWorld 1.0, 83.0 % on OSWorld 2.1, and 76.4 % on WebArena‑Verified tasks.",
+    "nlp_summary": "Computer-use agents operate a machine through its graphical interface, browser, and shell, which lets them complete workflows that no application API exposes. Such an agent acts with a user's authority while it reads content that anyone may have written, so the central security question is whether it can complete an authorized task while controls outside the model keep its effects within the task's scope. We present NVIDIA-Labs Open Computer Agent (NOCA), an open-source research framework for studying secure computer use. NOCA separates proposal from authority: models propose plans, actions, and completion assessments, while a task runtime outside the model decides which proposals take effect, maintains the task state, and determines when the task is complete. NOCA (1) divides authority across agent, host, and target, running the agent in an OpenShell sandbox with provider and tool credentials kept on the host and reaching the target only through authenticated controllers; (2) completes a task only when each requirement cites an eligible recorded observation and no action has an unresolved outcome; and (3) binds each graphical action to the observation it was chosen from, records in-flight actions before dispatch, and reconciles uncertain effects after an interruption instead of replaying them. We also describe how secure computer use can be measured with controls and evaluation outside the authority of the agent under test. NOCA reaches 90.8% mean partial credit on the updated 360-task OSWorld 1.0 suite. On OSWorld 2.1 it ranks first by mean partial score (83.0%) among the leaderboard entries we reviewed, with 44.4% full success on 108 tasks. On MyPCBench and WeaveBench it scores higher than each leaderboard entry that uses the same model with a different harness, and it passes 76.4% of the WebArena-Verified tasks it ran.",
+    "final_summary": "NVIDIA‑Labs Open Computer Agent (NOCA) is an open‑source framework that separates model proposals from external authority, allowing a computer‑use agent to act only when a host‑controlled runtime verifies each step. NOCA runs the agent in an OpenShell sandbox, keeps credentials on the host, and records actions tied to observations to prevent scope creep. In benchmark tests, NOCA achieved 90.8 % mean partial credit on OSWorld 1.0, 83.0 % on OSWorld 2.1, and 76.4 % on WebArena‑Verified tasks.",
+    "summary_source": "groq",
+    "image": null,
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "computer",
+      "agent",
+      "task",
+      "noca",
+      "secure",
+      "open",
+      "authority",
+      "outside",
+      "labs",
+      "nvidia",
+      "complete",
+      "model"
+    ],
+    "relevance_score": 64.47,
+    "impact_score": 26.0,
+    "content_type": "research_paper",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "arXiv cs.AI",
+        "url": "https://arxiv.org/abs/2612.29645"
+      }
+    ],
+    "published_at": "2026-12-21T00:00:00-05:00",
+    "updated_at": "2026-12-21T06:06:10.954470+00:00",
+    "rank_score": 48.99,
+    "signal_score": 5
   },
   {
     "id": "e9ab975cabb2",
@@ -328,7 +412,7 @@
     ],
     "published_at": "2026-12-18T00:00:00-05:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 49.9,
+    "rank_score": 48.71,
     "signal_score": 5,
     "image": null
   },
@@ -371,7 +455,7 @@
     ],
     "published_at": "2026-12-20T15:45:13.288759+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 49.2,
+    "rank_score": 48.0,
     "signal_score": 5
   },
   {
@@ -411,7 +495,7 @@
     ],
     "published_at": "2026-12-18T04:19:18.437176+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 47.56,
+    "rank_score": 46.37,
     "signal_score": 5,
     "image": "https://opengraph.githubassets.com/6d43696edd3904c30d0b13866d524d8e677baad489be181cf75ba43d423450ad/Wan-Video/Wan2.1"
   },
@@ -454,7 +538,7 @@
     ],
     "published_at": "2026-12-20T15:45:13.289057+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 47.28,
+    "rank_score": 46.08,
     "signal_score": 5
   },
   {
@@ -495,9 +579,51 @@
     ],
     "published_at": "2026-12-19T06:25:11.519572+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 46.42,
+    "rank_score": 45.23,
     "signal_score": 5,
     "image": "https://opengraph.githubassets.com/8c5186ac87665a02cf0032ad70ec897d70d6eb5fcccd5373d20c226e4e1e5836/0x4m4/hexstrike-ai"
+  },
+  {
+    "id": "eac6358bcb59",
+    "title": "Anthropic’s Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+    "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+    "site": "danclark.org",
+    "author": "Anthropic’s Endgame AI Guardrails Enforced by Law; Cryptography",
+    "word_count": 2843,
+    "summary": "Anthropic is developing a system that uses external auditors, legal oversight, and cryptographic proofs to verify AI safety. The approach would allow companies to prove they run the claimed model, that safety checks were performed, and that models stay within agreed limits, without revealing proprietary details. Anthropic plans to invest at least $1 billion over five years in independent AI evaluation.",
+    "nlp_summary": "Read Anthropic's last six months of announcements together and a picture shows up: laws, auditors and cryptography that decide who gets to build advanced AI. Anthropic appears to be building a system where safety gets checked from the outside , by auditors and by law. Picture what that system would let a company prove: - That it's actually running the model it says it's running. - That the required safety checks really happened. - That outside evaluators can see inside the building. - That its models haven't blown past agreed limits. - That the government can step in before a dangerous model ships. - All of that, without handing over its secrets. In We Must Pace the Frontier, Part 2, Amodei asks for five things: - Mandatory risk assessments for frontier labs. - Independent testing, so nobody grades their own homework. - Outside evaluators embedded inside the labs, full-time. - Speed limits on AI improving AI. Anthropic and Accenture each expect to put in at least $1 billion over five years to build up independent AI evaluation (Anthropic). Now swap \"financial statements\" for \"model risk reports\" and \"accountants\" for \"AI verification firms,\" and cryptographic proofs become the audit evidence. Anthropic said it'll restrict some of what the public version of Claude can do when it comes to building more powerful AI. Anthropic's report Evidence from scaling agents at Anthropic describes leaning on AI agents more and more, for products, science and AI research. Anthropic, Arm and HHMI Janelia are building a common standard for AI agents that control physical things, like lab instruments and robots, with safety limits built into each device (Anthropic). Frontier AI gets locked down, and the labs that wrote the rules decide who else gets in. On the 15th, Anthropic laid out who should check AI safety. Anthropic doesn't just want to compete under the rules for advanced AI.",
+    "final_summary": "Anthropic is developing a system that uses external auditors, legal oversight, and cryptographic proofs to verify AI safety. The approach would allow companies to prove they run the claimed model, that safety checks were performed, and that models stay within agreed limits, without revealing proprietary details. Anthropic plans to invest at least $1 billion over five years in independent AI evaluation.",
+    "summary_source": "groq",
+    "image": null,
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "anthropic",
+      "gets",
+      "model",
+      "safety",
+      "flashprove",
+      "cryptography",
+      "think",
+      "write",
+      "models",
+      "limits",
+      "building",
+      "prove"
+    ],
+    "relevance_score": 59.29,
+    "impact_score": 30.0,
+    "content_type": "engineering_blog",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "Hacker News (AI)",
+        "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails"
+      }
+    ],
+    "published_at": "2026-12-20T00:00:00+00:00",
+    "updated_at": "2026-12-21T06:06:10.954470+00:00",
+    "rank_score": 45.07,
+    "signal_score": 5
   },
   {
     "id": "5325968aaefd",
@@ -537,8 +663,8 @@
     ],
     "published_at": "2026-12-18T00:00:00-05:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 45.9,
-    "signal_score": 5,
+    "rank_score": 44.71,
+    "signal_score": 4,
     "image": null
   },
   {
@@ -580,8 +706,8 @@
     ],
     "published_at": "2026-12-20T15:45:13.288521+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 45.86,
-    "signal_score": 5
+    "rank_score": 44.67,
+    "signal_score": 4
   },
   {
     "id": "caa4b0f5df49",
@@ -620,8 +746,8 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 45.7,
-    "signal_score": 5,
+    "rank_score": 44.51,
+    "signal_score": 4,
     "image": null
   },
   {
@@ -663,8 +789,8 @@
     ],
     "published_at": "2026-12-20T15:45:13.288368+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 45.42,
-    "signal_score": 5
+    "rank_score": 44.23,
+    "signal_score": 4
   },
   {
     "id": "79155542d04e",
@@ -703,8 +829,8 @@
     ],
     "published_at": "2026-12-15T00:00:00+00:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 45.24,
-    "signal_score": 5,
+    "rank_score": 44.04,
+    "signal_score": 4,
     "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-decision-2__key-artlockup__light.width-1300.png"
   },
   {
@@ -745,7 +871,7 @@
     ],
     "published_at": "2026-12-18T00:00:00+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 44.31,
+    "rank_score": 43.12,
     "signal_score": 4,
     "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop"
   },
@@ -787,7 +913,7 @@
     ],
     "published_at": "2026-12-18T00:00:00-05:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 44.04,
+    "rank_score": 42.85,
     "signal_score": 4,
     "image": null
   },
@@ -830,7 +956,7 @@
     ],
     "published_at": "2026-12-15T00:00:00+00:00",
     "updated_at": "2026-12-20T14:45:31.446472+00:00",
-    "rank_score": 42.54,
+    "rank_score": 41.35,
     "signal_score": 4
   },
   {
@@ -870,7 +996,7 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 42.3,
+    "rank_score": 41.11,
     "signal_score": 4,
     "image": null
   },
@@ -912,7 +1038,7 @@
     ],
     "published_at": "2026-12-17T10:49:02+00:00",
     "updated_at": "2026-12-19T06:54:19.088955+00:00",
-    "rank_score": 40.89,
+    "rank_score": 39.69,
     "signal_score": 4,
     "image": "https://tldr.takara.ai/api/og?id=2612.28378"
   },
@@ -953,9 +1079,51 @@
     ],
     "published_at": "2026-12-18T04:19:18.436169+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 39.75,
+    "rank_score": 38.55,
     "signal_score": 4,
     "image": "https://opengraph.githubassets.com/07942941db9844028e46c0d41dcdcf786ff8250b08e9301fdc7f75f93bdb2321/anthropics/knowledge-work-plugins"
+  },
+  {
+    "id": "483d25d1ef9b",
+    "title": "SuperDose: Sample-Efficient Treatment Learning Inside a Neural World Model for Mechanistic Physiological Models",
+    "url": "https://tldr.takara.ai/p/2612.27897",
+    "site": "tldr.takara.ai",
+    "author": "Bing Hu; Helen Chen; Anita T Layton",
+    "word_count": 257,
+    "summary": "SuperDose trains a neural world model to predict one‑step physiological states and uses it to backpropagate treatment objectives through 32‑step rollouts. In a potassium homeostasis model and a type‑1 diabetes simulator, it matched direct mechanistic‑model training while using up to 8.9‑fold fewer simulations. The learned policies kept glucose in range 83.5 % of the time versus 77.5 % for a tuned PID controller.",
+    "nlp_summary": "Mechanistic models of physiology can serve as virtual patients for learning treatment policies, but model-free reinforcement learning may require tens of millions of simulated steps. We examined whether fitting a neural world model to simulator transitions could reduce this computational cost, including when the simulator provides no usable gradient. SuperDose fits a world model to predict physiological state one control step ahead and trains a dosing policy by backpropagating the treatment objective through 32-step rollouts of the learned model. We evaluated SuperDose using a published potassium homeostasis model and the UVA/Padova type 1 diabetes simulator with insulin-pump rules. World-model training matched the treatment score achieved by direct training through the mechanistic model while requiring up to 8.9-fold fewer simulations. With insulin-pump rules, for which the exact gradient is zero almost everywhere, it matched training through a manually relaxed simulator. Learned policies maintained normal-range potassium as long as a tuned dosing rule and kept glucose in range 83.5% of the time, compared with 77.5% for a tuned proportional-integral-derivative controller. A world model fitted once to one million designed simulations also reproduced published experiments within 0.04 mmol/L and supported additional applications without further mechanistic simulation, although rollouts diverged for some held-out virtual adults with diabetes. Neural world models can substantially reduce the mechanistic-model simulations required to learn treatment policies, including when the simulator provides no usable gradient. Their reliability, however, depends on adequate coverage of the relevant states and interventions in the training data. These findings apply to simulated physiological systems and do not establish clinical treatment performance.",
+    "final_summary": "SuperDose trains a neural world model to predict one‑step physiological states and uses it to backpropagate treatment objectives through 32‑step rollouts. In a potassium homeostasis model and a type‑1 diabetes simulator, it matched direct mechanistic‑model training while using up to 8.9‑fold fewer simulations. The learned policies kept glucose in range 83.5 % of the time versus 77.5 % for a tuned PID controller.",
+    "summary_source": "groq",
+    "image": "https://tldr.takara.ai/api/og?id=2612.27897",
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "model",
+      "treatment",
+      "simulator",
+      "world",
+      "training",
+      "mechanistic",
+      "physiological",
+      "neural",
+      "gradient",
+      "models",
+      "learning",
+      "superdose"
+    ],
+    "relevance_score": 70,
+    "impact_score": 10.0,
+    "content_type": "news_article",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "Takara Daily Papers",
+        "url": "https://tldr.takara.ai/p/2612.27897"
+      }
+    ],
+    "published_at": "2026-12-17T04:44:37+00:00",
+    "updated_at": "2026-12-21T06:06:10.954470+00:00",
+    "rank_score": 37.89,
+    "signal_score": 4
   },
   {
     "id": "3de13b42e404",
@@ -995,7 +1163,7 @@
     ],
     "published_at": "2026-12-19T06:25:11.519572+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 38.78,
+    "rank_score": 37.58,
     "signal_score": 4,
     "image": "https://opengraph.githubassets.com/a54cd2db1ad0379fedef56aaa82b16083309b7bcd2f77e2355c607605c911e38/anthropics/claude-plugins-official"
   },
@@ -1038,7 +1206,49 @@
     ],
     "published_at": "2026-12-15T00:00:00+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 38.07,
+    "rank_score": 36.87,
+    "signal_score": 4
+  },
+  {
+    "id": "a9469c245d76",
+    "title": "Scaling Relationships and Family Resemblance Effects in LLMs Across Self-Knowledge and Self-Regarding Disposition Metrics",
+    "url": "https://arxiv.org/abs/2612.29685",
+    "site": "arxiv.org",
+    "author": "Boardman, Elijah N.",
+    "word_count": 252,
+    "summary": "The study evaluates 60 LLMs from 20 families, ranging 0.26 B to 402 B parameters, on self‑knowledge and self‑regarding disposition metrics. Many metrics, such as goal‑guarding and persona consistency, increase with model size, but family‑specific traits explain more variance for some behaviors, especially resistance to goal changes. Post‑training adjustments can shift family‑dominated metrics by amounts comparable to several‑fold size increases.",
+    "nlp_summary": "Some LLM self-modeling constructs vary strongly with scale, while others depend primarily on model family. A variety of previously published self-recognition and self-regarding disposition metrics are tested under a unified protocol over 60 models spanning 20 model families from 0.26B to 402B non-embedding parameters. Many self-related metrics increase with model scale, including stated goal-guarding, verbal eval-awareness, persona consistency, self-prediction, and paired text self-recognition (but the relationship disappears after text quality control). Across these metrics, self-related size scaling is largely inseparable from capability on multiple-choice tests (MMLU-Pro). Model family effects (spec, architecture, training, etc.) explain more variability than scale in some cases, including two-role self-preservation tendencies and stated goal-guarding for changes that are neutral or more-HHH (helpful, honest, and harmless). For example, although a model's stated resistance to changing its goals generally increases with scale (for neutral changes: about 10 percentage points more likely to decline for every 10x of parameters), some families consistently decline goal changes more frequently than others. Model family is especially important (92% of explained variance) for predicting resistance to changes that would make a model more aligned with the assistant persona (more-HHH). Larger, more capable models appear better at adopting the assistant persona, including declining less-HHH changes, while family traits may be more important for driving generic goal-guarding and self-preservation. The family-dominated metrics tend to describe hypothesized instrumental convergent behaviors. Post-training at fixed size can shift family-dominated metrics by amounts equivalent to a several-fold size increase, suggesting the potential to research aspects of self-modeling at relatively small scales.",
+    "final_summary": "The study evaluates 60 LLMs from 20 families, ranging 0.26 B to 402 B parameters, on self‑knowledge and self‑regarding disposition metrics. Many metrics, such as goal‑guarding and persona consistency, increase with model size, but family‑specific traits explain more variance for some behaviors, especially resistance to goal changes. Post‑training adjustments can shift family‑dominated metrics by amounts comparable to several‑fold size increases.",
+    "summary_source": "groq",
+    "image": null,
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "self",
+      "family",
+      "model",
+      "metrics",
+      "changes",
+      "scale",
+      "goal",
+      "size",
+      "hhh",
+      "persona",
+      "scaling",
+      "dominated"
+    ],
+    "relevance_score": 47.95,
+    "impact_score": 18.0,
+    "content_type": "research_paper",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "arXiv cs.AI",
+        "url": "https://arxiv.org/abs/2612.29685"
+      }
+    ],
+    "published_at": "2026-12-21T00:00:00-05:00",
+    "updated_at": "2026-12-21T06:06:10.954470+00:00",
+    "rank_score": 35.88,
     "signal_score": 4
   },
   {
@@ -1078,7 +1288,7 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 36.9,
+    "rank_score": 35.71,
     "signal_score": 4,
     "image": null
   },
@@ -1121,7 +1331,7 @@
     ],
     "published_at": "2026-12-20T15:45:13.288640+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 36.89,
+    "rank_score": 35.69,
     "signal_score": 4
   },
   {
@@ -1161,7 +1371,7 @@
     ],
     "published_at": "2026-12-18T04:19:18.437176+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 36.24,
+    "rank_score": 35.04,
     "signal_score": 4,
     "image": "https://opengraph.githubassets.com/5554353b3e73f95318f15ddd9f243a90988674719e7ac1ff467d7230d040f121/jamwithai/production-agentic-rag-course"
   },
@@ -1202,8 +1412,8 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 35.3,
-    "signal_score": 4,
+    "rank_score": 34.11,
+    "signal_score": 3,
     "image": null
   },
   {
@@ -1244,9 +1454,93 @@
     ],
     "published_at": "2026-12-17T00:00:00+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 35.07,
-    "signal_score": 4,
+    "rank_score": 33.87,
+    "signal_score": 3,
     "image": "https://storage.ghost.io/c/39/f8/39f85cc7-8637-40fc-a57c-f45754453717/content/images/2023/05/Big-Tech---startups---from-the-inside.png"
+  },
+  {
+    "id": "51b475906c4e",
+    "title": "Delta Steering: Can RLVR Math Reasoning Transfer Across Models?",
+    "url": "https://arxiv.org/abs/2612.29747",
+    "site": "arxiv.org",
+    "author": "Arunachalam, Subrahmanyam; Kumar, Karthik Ragunath Ananda",
+    "word_count": 212,
+    "summary": "Reinforcement Learning with Verifiable Rewards (RLVR) can boost large language models’ math reasoning, but the gains mainly come from low‑rank weight updates. In experiments on Qwen2.5‑1.5B, transferring these updates to a different model did not improve performance, and a new Delta Steering method using SVD directions raised accuracy by only 2.25 percentage points, not statistically significant.",
+    "nlp_summary": "Reinforcement Learning with Verifiable Rewards (RLVR) can substantially improve the mathematical reasoning performance of large language models. Recent work shows that some of these improvements are concentrated in low-rank weight updates, which raises a natural question: can we extract these updates and transfer them to another model without retraining it? We study this question using Qwen2.5-1.5B models. First, we show that a rank-1 weight update has two parts: an output direction $u$ and an input-dependent scale $v^\\top x$ (Proposition 1). Next, we compare this scale in the source and target models. Its magnitude in the target is, on average, 45.6% of its magnitude in the source, and its sign differs in 12.0% of the projection-problem comparisons. However, replacing the target scales with source-derived scales performs no better than shuffling the source scales across problems. Thus, this simple scale mismatch does not explain the transfer behavior. Finally, we use the output directions obtained from Singular Value Decomposition (SVD) as residual-stream steering vectors, an approach we call Delta Steering. On a disjoint 400-problem MATH500 evaluation partition, Delta Steering improves accuracy by 2.25 percentage points, but the difference is not statistically significant (exact McNemar $p=0.298$). Our results provide a framework for studying low-rank RLVR transfer, while showing that reliable cross-model improvement remains an open problem.",
+    "final_summary": "Reinforcement Learning with Verifiable Rewards (RLVR) can boost large language models’ math reasoning, but the gains mainly come from low‑rank weight updates. In experiments on Qwen2.5‑1.5B, transferring these updates to a different model did not improve performance, and a new Delta Steering method using SVD directions raised accuracy by only 2.25 percentage points, not statistically significant.",
+    "summary_source": "groq",
+    "image": null,
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "models",
+      "source",
+      "scale",
+      "transfer",
+      "steering",
+      "target",
+      "rlvr",
+      "delta",
+      "rank",
+      "question",
+      "scales",
+      "reasoning"
+    ],
+    "relevance_score": 42.47,
+    "impact_score": 21.0,
+    "content_type": "research_paper",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "arXiv cs.AI",
+        "url": "https://arxiv.org/abs/2612.29747"
+      }
+    ],
+    "published_at": "2026-12-21T00:00:00-05:00",
+    "updated_at": "2026-12-21T06:06:10.954470+00:00",
+    "rank_score": 33.79,
+    "signal_score": 3
+  },
+  {
+    "id": "8e8b2e0352ec",
+    "title": "History-Conditioned Apple Firmness Prediction from Smart-Apple Sensor Records: A Comparison of Recurrent and Tabular Models",
+    "url": "https://arxiv.org/abs/2612.29743",
+    "site": "arxiv.org",
+    "author": "Kanuayi, Pascal Nsunba; Nturambirwe, Jean Frederic Isingizwe; Nyirenda, Clement Nthambazale",
+    "word_count": 229,
+    "summary": "The study evaluates history‑conditioned apple firmness prediction using smart‑apple sensor data and future temperature and humidity forecasts. Twelve training and five test conditions, each with 180 readings, were used to compare LSTM, GRU, and eight tabular models. Ordinary least squares achieved a test MAE of 0.1373 kg, while ridge regression performed best with 0.1166 kg.",
+    "nlp_summary": "Linking environmental sensing to apple-quality prediction requires a reproducible connection between recorded sensor histories, specified future environmental conditions and independently measured quality responses. We present and evaluate a history-conditioned firmness-prediction workflow that combines an observed prefix of smart-apple sensor readings, a requested forecast horizon and declared future temperature and relative humidity. Seventeen laboratory assessment conditions, each comprising 180 firmness readings, are divided into twelve training and five test conditions. Four forward validation folds restrict scaling, candidate selection and forecast-error calibration to the training data. LSTM and GRU networks and eight tabular comparators predict condition-mean firmness in the unit reported by the laboratory (kg). Validation on training data alone selects ordinary least squares (OLS), which yields a test mean absolute error (MAE) of 0.1373 kg. Ridge regression gives the lowest observed test MAE (0.1166 kg); GRU and LSTM give 0.1430 and 0.1636 kg, respectively. For each of the ten models, the nominal 95% model-based prediction intervals cover all five test-condition means, with mean interval widths of 0.570 to 0.861 kg. Paired group comparisons and seeded simulations of future humidity extend the evaluation beyond aggregate error. The experiment uses two observed prefixes as shared room context, and the model comparison is retrospective and confined to this study. The contribution is an executable integration and condition-level evaluation of firmness prediction that explicitly separates measurements, simulated future conditions, interval confidence and acceptability probability.",
+    "final_summary": "The study evaluates history‑conditioned apple firmness prediction using smart‑apple sensor data and future temperature and humidity forecasts. Twelve training and five test conditions, each with 180 readings, were used to compare LSTM, GRU, and eight tabular models. Ordinary least squares achieved a test MAE of 0.1373 kg, while ridge regression performed best with 0.1166 kg.",
+    "summary_source": "groq",
+    "image": null,
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "firmness",
+      "prediction",
+      "test",
+      "conditions",
+      "apple",
+      "future",
+      "error",
+      "training",
+      "mean",
+      "condition",
+      "observed",
+      "sensor"
+    ],
+    "relevance_score": 52.58,
+    "impact_score": 5.0,
+    "content_type": "research_paper",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "arXiv cs.AI",
+        "url": "https://arxiv.org/abs/2612.29743"
+      }
+    ],
+    "published_at": "2026-12-21T00:00:00-05:00",
+    "updated_at": "2026-12-21T06:06:10.954470+00:00",
+    "rank_score": 33.46,
+    "signal_score": 3
   },
   {
     "id": "d6b49c3d09fb",
@@ -1287,7 +1581,7 @@
     ],
     "published_at": "2026-12-15T11:35:58+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 34.45,
+    "rank_score": 33.26,
     "signal_score": 3
   },
   {
@@ -1328,7 +1622,7 @@
     ],
     "published_at": "2026-12-19T06:25:11.518609+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 33.99,
+    "rank_score": 32.8,
     "signal_score": 3,
     "image": "https://opengraph.githubassets.com/e72142162364235291d635822db0ec66e94598bbf293e92752b2f39799e3e1cf/NVIDIA/physicsnemo"
   },
@@ -1370,7 +1664,7 @@
     ],
     "published_at": "2026-12-17T06:34:28+00:00",
     "updated_at": "2026-12-19T06:54:19.088955+00:00",
-    "rank_score": 33.81,
+    "rank_score": 32.61,
     "signal_score": 3,
     "image": "https://tldr.takara.ai/api/og?id=2612.28017"
   },
@@ -1412,9 +1706,51 @@
     ],
     "published_at": "2026-12-18T00:00:00+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 33.77,
+    "rank_score": 32.57,
     "signal_score": 3,
     "image": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&h=900&fit=fill"
+  },
+  {
+    "id": "4aaa4a118c30",
+    "title": "From Passive Observation to Natural Conversation with a Multimodal fMRI Foundation Model",
+    "url": "https://arxiv.org/abs/2612.29697",
+    "site": "arxiv.org",
+    "author": "Santana, Ricardo; Torubarova, Ekaterina; Udden, Julia; Pereira, Andre",
+    "word_count": 213,
+    "summary": "Researchers adapted the TRIBE v2 fMRI foundation model to unscripted conversations and found it predicts brain activity 17 % better than a participant‑specific ridge encoder (r = 0.187 vs. 0.160). The pretrained model also transfers zero‑shot to an independent conversational dataset (r = 0.100 vs. 0.018). Results show that pretraining on passive perception transfers to live dialogue and that turn‑structure baselines should be used for benchmarking.",
+    "nlp_summary": "In live conversation, people alternate between listening and speaking, and what they say influences what they hear next. Whole-brain fMRI foundation models, however, are pretrained and evaluated almost exclusively on passive perception. We test whether such a model transfers to live dialogue by adapting TRIBE v2 to a dataset of unscripted participant-confederate conversations, with separate audio streams for the two speakers. Given the same text, audio, and video features, the adapted model predicts held-out BOLD 17% better than a participant-specific ridge encoder (r=0.187 vs. 0.160), a gain that depends on both pretrained initialization and fine-tuning the shared trunk. The adapted model transfers zero-shot to an independent conversational corpus (r=0.100 vs. 0.018 for raw TRIBE v2) and is a better initialization for fine-tuning there, on measured and motion-denoised targets alike. To separate stimulus content from temporal turn structure, we compare against the same architecture given only the sequence of speaking, listening, overlap, and silence states. Turn structure alone already outperforms every linear encoder, including ridge given the same 100s context. Beyond turn structure, stimulus features still improve our model on both corpora, and on NeuroEngage the margin grows after motion denoising. These results show that pretraining on passive perception transfers to live dialogue, and that conversational brain encoders should be benchmarked against turn-structure baselines.",
+    "final_summary": "Researchers adapted the TRIBE v2 fMRI foundation model to unscripted conversations and found it predicts brain activity 17 % better than a participant‑specific ridge encoder (r = 0.187 vs. 0.160). The pretrained model also transfers zero‑shot to an independent conversational dataset (r = 0.100 vs. 0.018). Results show that pretraining on passive perception transfers to live dialogue and that turn‑structure baselines should be used for benchmarking.",
+    "summary_source": "groq",
+    "image": null,
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "model",
+      "structure",
+      "passive",
+      "live",
+      "transfers",
+      "given",
+      "fmri",
+      "foundation",
+      "conversation",
+      "pretrained",
+      "brain",
+      "perception"
+    ],
+    "relevance_score": 39.08,
+    "impact_score": 23.0,
+    "content_type": "research_paper",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "arXiv cs.AI",
+        "url": "https://arxiv.org/abs/2612.29697"
+      }
+    ],
+    "published_at": "2026-12-21T00:00:00-05:00",
+    "updated_at": "2026-12-21T06:06:10.954470+00:00",
+    "rank_score": 32.56,
+    "signal_score": 3
   },
   {
     "id": "3fac066aaba6",
@@ -1455,7 +1791,7 @@
     ],
     "published_at": "2026-12-20T15:45:13.289336+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 33.6,
+    "rank_score": 32.4,
     "signal_score": 3
   },
   {
@@ -1495,7 +1831,7 @@
     ],
     "published_at": "2026-12-10T00:00:00+00:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 33.05,
+    "rank_score": 31.86,
     "signal_score": 3,
     "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_transcribe_bundle__blog-header.width-1300.jpg"
   },
@@ -1537,7 +1873,7 @@
     ],
     "published_at": "2026-12-17T06:23:00+00:00",
     "updated_at": "2026-12-19T06:54:19.088955+00:00",
-    "rank_score": 32.12,
+    "rank_score": 30.93,
     "signal_score": 3,
     "image": "https://tldr.takara.ai/api/og?id=2612.28008"
   },
@@ -1579,7 +1915,7 @@
     ],
     "published_at": "2026-12-18T00:00:00+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 30.76,
+    "rank_score": 29.56,
     "signal_score": 3,
     "image": null
   },
@@ -1620,7 +1956,7 @@
     ],
     "published_at": "2026-12-15T00:00:00+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 30.09,
+    "rank_score": 28.89,
     "signal_score": 3,
     "image": null
   },
@@ -1663,7 +1999,7 @@
     ],
     "published_at": "2026-12-20T00:00:00+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 29.99,
+    "rank_score": 28.79,
     "signal_score": 3
   },
   {
@@ -1703,7 +2039,7 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 29.7,
+    "rank_score": 28.51,
     "signal_score": 3,
     "image": null
   },
@@ -1744,7 +2080,7 @@
     ],
     "published_at": "2026-12-18T04:46:23.768623+00:00",
     "updated_at": "2026-12-18T04:46:36.923229+00:00",
-    "rank_score": 29.48,
+    "rank_score": 28.29,
     "signal_score": 3,
     "image": "https://opengraph.githubassets.com/6e32493fff7009a1501805a717572c85b0b4f9fd43c10e2f07445fd2cd7c14ce/MemPalace/mempalace"
   },
@@ -1785,7 +2121,7 @@
     ],
     "published_at": "2026-12-14T00:00:00+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 29.32,
+    "rank_score": 28.13,
     "signal_score": 3,
     "image": "https://res.cloudinary.com/dzawgnnlr/image/upload/c_fill,g_auto,w_1200,h_630/analysis/ai-software-cycle/diagram-cycle-v2-35f8fd96bb51.png"
   },
@@ -1827,9 +2163,93 @@
     ],
     "published_at": "2026-12-17T00:00:00+00:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 29.12,
+    "rank_score": 27.92,
     "signal_score": 3,
     "image": "https://repository-images.githubusercontent.com/1500150563/21c6120e-1a23-463b-9e92-79cdfab78f07"
+  },
+  {
+    "id": "893eb9a437b3",
+    "title": "Consilient persona induction from observed behaviour for user simulation by language models",
+    "url": "https://arxiv.org/abs/2612.29581",
+    "site": "arxiv.org",
+    "author": "Chidambaram, Keertana; Jang, Myungha; Swaminathan, Adith; Kallus, Nathan",
+    "word_count": 197,
+    "summary": "Language models generate “silicon samples” by simulating users from personas derived from behavioural history. The paper shows that a persona can fit past data yet perform poorly in new contexts when multiple explanations fit the history. Their consilient persona induction method asks the model for claims that hold across contrasting contexts, improving held‑out accuracy by 13.8 % and 11.1 % on synthetic and authorship tasks.",
+    "nlp_summary": "Language models are nowadays used to generate so-called silicon samples by simulating users from personas which are short textual descriptions of users induced from their behavioural history. A persona can, however, match the history yet predict poorly in new contexts if competing explanations fit the history. For example, a user who reads political articles by one journalist may like politics or that journalist; only articles separating topic from journalist tell the two apart. Under an invariance assumption, we derive a finite-sample bound on the prediction error of every explanation that fits the history, depending on the number of distinguishing observations rather than the history's length. This motivates our new method, consilient persona induction, which asks a language model for claims that hold across contrasting contexts. On restaurant choice by synthetic users and newspaper authorship attribution, it improves held-out accuracy over the best baseline by $13.8$ and $11.1$ percentage points. On proprietary streaming-company data, it raises the log probability of the chosen title, relative to the titles shown, by $0.165$ over no persona. Reasoning about when observed behaviour identifies response distributions in new contexts can thus improve the personas from which language models simulate users for synthetic experiments.",
+    "final_summary": "Language models generate “silicon samples” by simulating users from personas derived from behavioural history. The paper shows that a persona can fit past data yet perform poorly in new contexts when multiple explanations fit the history. Their consilient persona induction method asks the model for claims that hold across contrasting contexts, improving held‑out accuracy by 13.8 % and 11.1 % on synthetic and authorship tasks.",
+    "summary_source": "groq",
+    "image": null,
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "history",
+      "persona",
+      "language",
+      "users",
+      "models",
+      "contexts",
+      "consilient",
+      "induction",
+      "behaviour",
+      "observed",
+      "user",
+      "journalist"
+    ],
+    "relevance_score": 46.27,
+    "impact_score": 0.0,
+    "content_type": "research_paper",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "arXiv cs.AI",
+        "url": "https://arxiv.org/abs/2612.29581"
+      }
+    ],
+    "published_at": "2026-12-21T00:00:00-05:00",
+    "updated_at": "2026-12-21T06:06:10.954470+00:00",
+    "rank_score": 27.67,
+    "signal_score": 3
+  },
+  {
+    "id": "f789244ec6b3",
+    "title": "Generative Recommendation Is Not Language Processing: Decoupling Item Sequences from Discrete Tokens in Generative Retrieval",
+    "url": "https://arxiv.org/abs/2612.29693",
+    "site": "arxiv.org",
+    "author": "Gao, Wenhan; Feng, Jiarui; Chen, Alvin; Luo, Jian; Xu, Ruichen; Wang, Wenyu; Wang, Limei; Yang, Junjie; Fu, Dongqi; Wei, Chenglin; Jia, Tao; Pan, Ke; Yu, Li; Reddy, Sri; Fu, Jerry; Mathur, Nipun; Li, Hong; Backstrom, Lars",
+    "word_count": 204,
+    "summary": "Generative retrieval models quantize items into discrete Semantic IDs and autoregressively decode targets, but this tokenization adds quantization loss and high computational cost. The paper shows that sequential embedding‑based retrieval can be trained generatively without discretization and proposes CRISP, which decouples item sequence modeling from SID generation. CRISP achieves state‑of‑the‑art recall on RecIF‑Bench and Amazon while speeding inference by over four times.",
+    "nlp_summary": "Generative retrieval (GR) quantizes items into discrete Semantic IDs (SIDs) and autoregressively decodes targets without nearest neighbor search. Echoing LLMs, prevailing GR frameworks flatten an $N$-item sequence into $N \\times L$ tokens for $L$ SID layers, imposing quantization loss and additional computational costs ($O(N^2L^2)$ for attention and $O(NL)$ for linear layers). Although seminal GR literature implicitly assumes that user history must be tokenized into SIDs to predict SID targets, this input discretization is not necessary. Sequential embedding-based retrieval (Seq-EBR, e.g., SASRec, HSTU) can be trained generatively, but it neither discretizes items nor suffers from these issues. We present a core equivalence between GR and Sequential EBR, and based on this insight, we propose Continuous Representations with Isolated Semantic-ID Prediction (CRISP). CRISP aims to decouple item sequence modeling from discrete SID generation to leverage the strengths of both GR and Seq-EBR. To do this, CRISP introduces span-isolated attention, a hierarchical history pointer (HHP), and an SID output head such that inference only sees a compact item embedding sequence, retains ANN-free generative retrieval ability, and benefits from in-context learning like LLMs. Experiments demonstrate that CRISP achieves SOTA performance, on average +33.8% Recall@32 on RecIF-Bench alongside a $>4\\times$ inference speedup and +9.6% HR@10 on Amazon over OneRec.",
+    "final_summary": "Generative retrieval models quantize items into discrete Semantic IDs and autoregressively decode targets, but this tokenization adds quantization loss and high computational cost. The paper shows that sequential embedding‑based retrieval can be trained generatively without discretization and proposes CRISP, which decouples item sequence modeling from SID generation. CRISP achieves state‑of‑the‑art recall on RecIF‑Bench and Amazon while speeding inference by over four times.",
+    "summary_source": "groq",
+    "image": null,
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "generative",
+      "retrieval",
+      "item",
+      "discrete",
+      "crisp",
+      "sid",
+      "ebr",
+      "sequence",
+      "seq",
+      "items",
+      "sequential",
+      "semantic"
+    ],
+    "relevance_score": 35.47,
+    "impact_score": 16.0,
+    "content_type": "research_paper",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "arXiv cs.AI",
+        "url": "https://arxiv.org/abs/2612.29693"
+      }
+    ],
+    "published_at": "2026-12-21T00:00:00-05:00",
+    "updated_at": "2026-12-21T06:06:10.954470+00:00",
+    "rank_score": 27.59,
+    "signal_score": 3
   },
   {
     "id": "928a31c6dadf",
@@ -1869,7 +2289,7 @@
     ],
     "published_at": "2026-12-17T02:11:29+00:00",
     "updated_at": "2026-12-19T06:54:19.088955+00:00",
-    "rank_score": 28.75,
+    "rank_score": 27.56,
     "signal_score": 3,
     "image": "https://tldr.takara.ai/api/og?id=2612.27759"
   },
@@ -1911,7 +2331,7 @@
     ],
     "published_at": "2026-12-18T00:00:00-05:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 28.54,
+    "rank_score": 27.34,
     "signal_score": 3,
     "image": null
   },
@@ -1952,7 +2372,7 @@
     ],
     "published_at": "2026-12-18T04:19:18.435175+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 27.26,
+    "rank_score": 26.07,
     "signal_score": 3,
     "image": "https://opengraph.githubassets.com/766a3c6b9f3cc02a5f03ec83b34cdc660e0019247090fcf393b7f218bd2a6d53/BitterSecurity/Decepticon"
   },
@@ -1993,7 +2413,7 @@
     ],
     "published_at": "2026-12-18T04:19:18.438141+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 26.68,
+    "rank_score": 25.49,
     "signal_score": 3,
     "image": "https://repository-images.githubusercontent.com/39464018/58649580-eca4-11ea-844d-c2ddca24b226"
   },
@@ -2034,8 +2454,8 @@
     ],
     "published_at": "2026-12-16T18:43:51+00:00",
     "updated_at": "2026-12-18T04:21:02.610703+00:00",
-    "rank_score": 25.97,
-    "signal_score": 3,
+    "rank_score": 24.78,
+    "signal_score": 2,
     "image": "https://tldr.takara.ai/api/og?id=2612.27170"
   },
   {
@@ -2076,8 +2496,8 @@
     ],
     "published_at": "2026-12-17T00:00:00+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 25.78,
-    "signal_score": 3,
+    "rank_score": 24.58,
+    "signal_score": 2,
     "image": "https://opengraph.githubassets.com/5822f1e2741404f5f56aa4970a43865cd1e676860b09c703914f9e3baf8bab9e/anthropics/rattle"
   },
   {
@@ -2117,8 +2537,8 @@
     ],
     "published_at": "2026-12-16T05:07:30+00:00",
     "updated_at": "2026-12-18T04:21:02.610703+00:00",
-    "rank_score": 25.08,
-    "signal_score": 3,
+    "rank_score": 23.89,
+    "signal_score": 2,
     "image": "https://tldr.takara.ai/api/og?id=2612.25899"
   },
   {
@@ -2159,7 +2579,7 @@
     ],
     "published_at": "2026-12-17T07:33:35+00:00",
     "updated_at": "2026-12-19T06:54:19.088955+00:00",
-    "rank_score": 24.83,
+    "rank_score": 23.64,
     "signal_score": 2,
     "image": "https://tldr.takara.ai/api/og?id=2612.28098"
   },
@@ -2200,7 +2620,7 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 24.75,
+    "rank_score": 23.56,
     "signal_score": 2,
     "image": null
   },
@@ -2243,7 +2663,7 @@
     ],
     "published_at": "2026-12-16T09:12:18+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 23.67,
+    "rank_score": 22.48,
     "signal_score": 2
   },
   {
@@ -2283,7 +2703,7 @@
     ],
     "published_at": "2026-12-15T00:00:00+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 23.46,
+    "rank_score": 22.27,
     "signal_score": 2,
     "image": "https://i0.wp.com/stratechery.com/wp-content/uploads/2026/12/ai-computer-2-2.png?fit=1200%2C900&ssl=1"
   },
@@ -2324,7 +2744,7 @@
     ],
     "published_at": "2026-12-18T04:19:18.435175+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 22.81,
+    "rank_score": 21.62,
     "signal_score": 2,
     "image": "https://repository-images.githubusercontent.com/74627617/c844cfba-1158-4aa9-9b48-ee3700fb5177"
   },
@@ -2366,7 +2786,7 @@
     ],
     "published_at": "2026-12-17T01:25:01+00:00",
     "updated_at": "2026-12-19T06:54:19.088955+00:00",
-    "rank_score": 22.14,
+    "rank_score": 20.95,
     "signal_score": 2,
     "image": "https://tldr.takara.ai/api/og?id=2612.27728"
   },
@@ -2407,7 +2827,7 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 21.9,
+    "rank_score": 20.7,
     "signal_score": 2,
     "image": null
   },
@@ -2450,7 +2870,7 @@
     ],
     "published_at": "2026-12-20T15:45:13.288875+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 20.91,
+    "rank_score": 19.72,
     "signal_score": 2
   },
   {
@@ -2490,7 +2910,7 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 20.88,
+    "rank_score": 19.69,
     "signal_score": 2,
     "image": null
   },
@@ -2531,7 +2951,7 @@
     ],
     "published_at": "2026-12-16T13:13:52+00:00",
     "updated_at": "2026-12-18T04:21:02.610703+00:00",
-    "rank_score": 18.08,
+    "rank_score": 16.88,
     "signal_score": 2,
     "image": "https://tldr.takara.ai/api/og?id=2612.26537"
   },
@@ -2574,7 +2994,7 @@
     ],
     "published_at": "2026-12-15T03:31:37+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 18.04,
+    "rank_score": 16.85,
     "signal_score": 2
   },
   {
@@ -2615,7 +3035,7 @@
     ],
     "published_at": "2026-12-18T00:00:00-05:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 18.02,
+    "rank_score": 16.82,
     "signal_score": 2,
     "image": null
   },
@@ -2656,7 +3076,7 @@
     ],
     "published_at": "2026-12-16T05:38:34+00:00",
     "updated_at": "2026-12-18T04:21:02.610703+00:00",
-    "rank_score": 17.67,
+    "rank_score": 16.48,
     "signal_score": 2,
     "image": "https://tldr.takara.ai/api/og?id=2612.25938"
   },
@@ -2698,7 +3118,7 @@
     ],
     "published_at": "2026-12-17T00:00:00+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 16.94,
+    "rank_score": 15.74,
     "signal_score": 2,
     "image": "https://images.ctfassets.net/vb2n37v5ldjn/13UgQaJTGOMpL31GvwC1KD/df7dcb9d63176869080c346ba1965cbd/liquid-software-opengraph.jpg?w=1200&h=630&fit=fill&f=center&fm=jpg&q=85"
   },
@@ -2740,7 +3160,7 @@
     ],
     "published_at": "2026-12-18T00:00:00-05:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 16.81,
+    "rank_score": 15.62,
     "signal_score": 2,
     "image": null
   },
@@ -2781,7 +3201,7 @@
     ],
     "published_at": "2026-12-17T00:00:00+00:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 16.26,
+    "rank_score": 15.07,
     "signal_score": 2,
     "image": "https://assets.claude.com/cf14c0d1a64956bd9e98ebce5e1789946ed4b72b.jpg"
   },
@@ -2822,8 +3242,8 @@
     ],
     "published_at": "2026-12-11T00:00:00+00:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 15.56,
-    "signal_score": 2,
+    "rank_score": 14.37,
+    "signal_score": 1,
     "image": "https://lh3.googleusercontent.com/l4xAyNdFqTvf7Gq0-vFFb9rOxZsT83EKtwMwrEHPJZ6lWW6tN64FrGiY75EouIScIGGzc34TLs6oUc65zE5BBb4uKSbocqsRCK16hE8mypUIeQlK2w=w1200-h630-n-nu-rw"
   },
   {
@@ -2863,8 +3283,8 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 15.3,
-    "signal_score": 2,
+    "rank_score": 14.11,
+    "signal_score": 1,
     "image": null
   },
   {
@@ -2904,8 +3324,8 @@
     ],
     "published_at": "2026-12-14T00:00:00+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 15.27,
-    "signal_score": 2,
+    "rank_score": 14.07,
+    "signal_score": 1,
     "image": "https://substackcdn.com/image/fetch/$s_!LQz3!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff8f6e781-12ad-4f9f-8677-2a4bc0d27148_1456x816.png"
   },
   {
@@ -2945,8 +3365,8 @@
     ],
     "published_at": "2026-12-16T07:20:28+00:00",
     "updated_at": "2026-12-18T04:21:02.610703+00:00",
-    "rank_score": 15.13,
-    "signal_score": 2,
+    "rank_score": 13.93,
+    "signal_score": 1,
     "image": "https://tldr.takara.ai/api/og?id=2612.26037"
   },
   {
@@ -2987,7 +3407,7 @@
     ],
     "published_at": "2026-12-17T13:59:19+00:00",
     "updated_at": "2026-12-19T06:54:19.088955+00:00",
-    "rank_score": 14.92,
+    "rank_score": 13.73,
     "signal_score": 1,
     "image": "https://tldr.takara.ai/api/og?id=2612.28717"
   },
@@ -3028,7 +3448,7 @@
     ],
     "published_at": "2026-12-16T16:20:31+00:00",
     "updated_at": "2026-12-18T04:21:02.610703+00:00",
-    "rank_score": 13.65,
+    "rank_score": 12.45,
     "signal_score": 1,
     "image": "https://tldr.takara.ai/api/og?id=2612.26885"
   },
@@ -3070,7 +3490,7 @@
     ],
     "published_at": "2026-12-19T06:25:11.519572+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 13.34,
+    "rank_score": 12.14,
     "signal_score": 1,
     "image": "https://opengraph.githubassets.com/905e3919e7f05fca5224ac65d694f015a71c73d73ce652c3ae83ef700a5b164e/HKUDS/Vibe-Trading"
   },
@@ -3112,7 +3532,7 @@
     ],
     "published_at": "2026-12-19T06:25:11.520609+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 12.67,
+    "rank_score": 11.47,
     "signal_score": 1,
     "image": "https://opengraph.githubassets.com/f26d19eb82ca46499ae23143d2ad52a306a283bf9e77cef0b4e2a9376b553795/mbillow/localthings"
   },
@@ -3155,7 +3575,7 @@
     ],
     "published_at": "2026-12-16T04:47:31+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 12.6,
+    "rank_score": 11.41,
     "signal_score": 1
   },
   {
@@ -3195,7 +3615,7 @@
     ],
     "published_at": "2026-12-15T00:00:00+00:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 12.5,
+    "rank_score": 11.3,
     "signal_score": 1,
     "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/lyria_blog_social-share_16-9.width-1300.png"
   },
@@ -3237,7 +3657,7 @@
     ],
     "published_at": "2026-12-19T06:25:11.520609+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 12.22,
+    "rank_score": 11.03,
     "signal_score": 1,
     "image": "https://opengraph.githubassets.com/5fad94308df15b6a1125d96add62e5db33394d899871abed3f8db2f536934952/timschneeb/awesome-shizuku"
   },
@@ -3280,7 +3700,7 @@
     ],
     "published_at": "2026-12-16T15:52:09+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 12.07,
+    "rank_score": 10.87,
     "signal_score": 1
   },
   {
@@ -3321,7 +3741,7 @@
     ],
     "published_at": "2026-12-18T00:00:00-05:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 11.96,
+    "rank_score": 10.77,
     "signal_score": 1,
     "image": null
   },
@@ -3362,7 +3782,7 @@
     ],
     "published_at": "2026-12-16T00:04:52+00:00",
     "updated_at": "2026-12-18T04:21:02.610703+00:00",
-    "rank_score": 11.69,
+    "rank_score": 10.5,
     "signal_score": 1,
     "image": "https://tldr.takara.ai/api/og?id=2612.25656"
   },
@@ -3405,7 +3825,49 @@
     ],
     "published_at": "2026-12-17T14:37:38+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 10.88,
+    "rank_score": 9.69,
+    "signal_score": 1
+  },
+  {
+    "id": "afd572105817",
+    "title": "EY study finds AI is everywhere, but value is lost where work hasn’t been redesigned",
+    "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+    "site": "ey.com",
+    "author": "Authorsalutation; Authorfirstnamelaura; Authorlastnamefurness; Authorjobtitleey Global Media Relations; Social Media Leader; Consulting; EY-Parthenon; Authorurlhttps; Www Ey Com; En Gl; People; Laura-Furness; Hiddenfalse; Laura Furness",
+    "word_count": 1390,
+    "summary": "EY’s 2026 Work Reimagined study surveyed 21,500 employees in 70+ countries and found a gap between AI adoption and value creation. Employees who feel supported by their organization are eight times more likely to report high performance, while only 45% of AI‑cautious workers see AI improving job effectiveness. The study calls for redesigning work to unlock AI’s benefits.",
+    "nlp_summary": "The EY 2026 Work Reimagined study, a survey of 21,500 employees across over 70 countries and 19 sectors, finds a gap between employee AI adoption and value creation, as employees embrace AI faster than organizations are redesigning work to use it well. AI-confident employees – those best supported by their organizations to use AI effectively – are eight times more likely to report high organizational performance than AI-cautious employees – those working in environments with lower levels of organizational support. Nine in 10 (90%) AI-confident employees say AI can improve their overall effectiveness and believe it can help free up time for higher-value activities and support innovation. Among AI-cautious employees only 45% say AI improves their job effectiveness, while less than one-third believe it can help free up time for high-value work (32%), support innovation (29%), or collaboration with coworkers (19%). Employees are moving quickly and organizations now need to move with them by redesigning work and giving people the clear guardrails, team support and access to the right tools and training they need to use AI effectively.\" As AI becomes embedded in everyday work, the survey highlights growing pressures for organizations. Among AI-confident employees, 94% of respondents trust their organization to act in employees' best interests and 75% would strongly recommend their employer as a great place to work, compared with 45% and 19% of AI-cautious employees, respectively. For leaders, closing the value gap means rethinking how work and organizational culture are designed around people and AI, while protecting human judgment and accountability – even as AI takes on more of the work, building the skills employees need and directing time toward higher-value work. For reporting purposes, findings focus on two segments: AI-confident employees (the top 18% of respondents, based on the organizational support they receive) and AI-cautious employees (the bottom 19%).",
+    "final_summary": "EY’s 2026 Work Reimagined study surveyed 21,500 employees in 70+ countries and found a gap between AI adoption and value creation. Employees who feel supported by their organization are eight times more likely to report high performance, while only 45% of AI‑cautious workers see AI improving job effectiveness. The study calls for redesigning work to unlock AI’s benefits.",
+    "summary_source": "groq",
+    "image": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/insights/ey-a-man-tends-a-bonsai-tree-with-pink-leaves-background.jpg",
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "employees",
+      "organizations",
+      "value",
+      "organization",
+      "confidence",
+      "skills",
+      "global",
+      "time",
+      "people",
+      "support",
+      "clear",
+      "say"
+    ],
+    "relevance_score": 36.93,
+    "impact_score": 26.0,
+    "content_type": "news_article",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "Hacker News (AI)",
+        "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned"
+      }
+    ],
+    "published_at": "2026-12-09T00:00:00+00:00",
+    "updated_at": "2026-12-21T06:06:10.954470+00:00",
+    "rank_score": 8.05,
     "signal_score": 1
   },
   {
@@ -3445,7 +3907,7 @@
     ],
     "published_at": "2026-12-18T00:00:00+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 9.09,
+    "rank_score": 7.9,
     "signal_score": 1,
     "image": null
   },
@@ -3488,7 +3950,7 @@
     ],
     "published_at": "2026-12-14T16:10:49+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 5.52,
+    "rank_score": 4.33,
     "signal_score": 1
   },
   {
@@ -3528,7 +3990,7 @@
     ],
     "published_at": "2026-12-14T00:00:00+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 3.8,
+    "rank_score": 2.6,
     "signal_score": 1,
     "image": "https://opengraph.githubassets.com/ad6e7067b56360def42724cb140f6e6ec119e179894cc372c63669d08814ca22/longbridge/gpui-kit/releases/tag/v1.0.0"
   },
@@ -3572,47 +4034,5 @@
     "rank_score": 0,
     "signal_score": 1,
     "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header__light__16-9.width-1300.png"
-  },
-  {
-    "id": "a2b4f7a53346",
-    "title": "Can Archives Remain Open in the Age of AI? - Public Seminar",
-    "url": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai/",
-    "site": "publicseminar.org",
-    "author": "Katie Martinez",
-    "word_count": 1388,
-    "summary": "The New School Archives has been blocked by AI harvesting bots that mine its heritage data for large‑language‑model training. The institution now pays about $1,000 a month to keep its online collections stable, a cost unsustainable for smaller archives. A new cybersecurity service is in trial, but it also filters legitimate “good” bots.",
-    "nlp_summary": "But in recent months, entry to The New School's online archives has been consistently blocked by a threat coming from outside the school: AI harvesting agents, which mine the archives' heritage data to train the Large Language Models (LLMs) of larger tech companies. \"You shouldn't have to go into the archives.\" Websites that share this type of heritage data are goldmines for bots building AI training sets. Training new models requires an unprecedented amount of data, forcing AI bots to consume sources with a brute force that disregards established standards for trustworthy program behavior. One institution is paying approximately $1,000 per month so their online collections can remain stable, an unsustainable cost for the less securely funded repositories that rely on open-source tools for providing access, like community or artist archives. Lo, University Librarian at the University of Virginia, recently published the UVA Archival AI Protocol, a decision framework to assist libraries and archives with defining approved applications of AI training and tools. Looming over conversations about expensive, technically complex cybersecurity tools required to maintain an online presence, is the question of what it means to continue providing open online access to heritage data in a web being devoured and reshaped by AI crawlers. Scraping, through its disruption of established methods for providing ethical and secure online access to archival data, represents only one facet of AI that contributes to the destabilization of cultural institutions as trusted sources of human knowledge. At the time of writing this article, the New School Archives is a month into a live trial of a new cybersecurity service for their online digital archives. Since its installation, the site has remained online, but the success is tempered by the fact that \"good bots,\" like those that make sites more discoverable across the web, are being filtered along with unwelcome crawlers.",
-    "final_summary": "The New School Archives has been blocked by AI harvesting bots that mine its heritage data for large‑language‑model training. The institution now pays about $1,000 a month to keep its online collections stable, a cost unsustainable for smaller archives. A new cybersecurity service is in trial, but it also filters legitimate “good” bots.",
-    "summary_source": "groq",
-    "image": "https://publicseminar.org/wp-content/uploads/2026/11/MG_0237.jpg",
-    "category": "AI / Machine Learning",
-    "keywords": [
-      "archives",
-      "digital",
-      "online",
-      "web",
-      "data",
-      "bots",
-      "collections",
-      "sources",
-      "site",
-      "access",
-      "tools",
-      "archival"
-    ],
-    "relevance_score": 32.23,
-    "impact_score": 0.0,
-    "content_type": "news_article",
-    "text_source": "article",
-    "sources": [
-      {
-        "name": "Hacker News (AI)",
-        "url": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai/"
-      }
-    ],
-    "published_at": "2026-12-03T00:00:00+00:00",
-    "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 0,
-    "signal_score": 1
   }
 ]

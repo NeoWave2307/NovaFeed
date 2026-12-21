@@ -1,16 +1,9 @@
 [
   {
-    "raw_title": "Legendre Flow Matching: Compact Generative Modeling of Irregular Time Series",
-    "link": "https://tldr.takara.ai/p/2612.26460",
-    "raw_summary": "Diffusion- and flow-based generative models for time series operate on the raw sequence, requiring expensive sequence architectures and a fully observed, regular grid. We propose Legendre Flow Matching (LFM), which models the distribution of time-series windows in the coefficient space of a truncated Legendre expansion. The projection is a fixed least-squares map -- no autoencoder -- so the only trained component is a small MLP velocity field on the coefficients; the coordinates are interpretable, and the continuous-time basis lets partially observed contexts enter through the projection alone, with a light training augmentation making forecasts robust to 30-50% missing context. One recipe serves both forecasting and generation, scoped by the truncation error to relatively smooth series. Across a standard forecasting benchmark spanning the smooth regime to the scoping boundary, LFM delivers competitive-to-best probabilistic accuracy and generates samples whose downstream predictive value matches that of real data; under substantial missing context it overtakes the strongest baselines even where it trails them when fully observed.",
-    "source": "Takara Daily Papers",
-    "published": "Wed, 16 Dec 2026 12:19:06 +0000"
-  },
-  {
-    "raw_title": "SuperDose: Sample-Efficient Treatment Learning Inside a Neural World Model for Mechanistic Physiological Models",
-    "link": "https://tldr.takara.ai/p/2612.27897",
-    "raw_summary": "Mechanistic models of physiology can serve as virtual patients for learning treatment policies, but model-free reinforcement learning may require tens of millions of simulated steps. We examined whether fitting a neural world model to simulator transitions could reduce this computational cost, including when the simulator provides no usable gradient. SuperDose fits a world model to predict physiological state one control step ahead and trains a dosing policy by backpropagating the treatment objective through 32-step rollouts of the learned model. We evaluated SuperDose using a published potassium homeostasis model and the UVA/Padova type 1 diabetes simulator with insulin-pump rules. World-model training matched the treatment score achieved by direct training through the mechanistic model while requiring up to 8.9-fold fewer simulations. With insulin-pump rules, for which the exact gradient is zero almost everywhere, it matched training through a manually relaxed simulator. Learned policies maintained normal-range potassium as long as a tuned dosing rule and kept glucose in range 83.5% of the time, compared with 77.5% for a tuned proportional-integral-derivative controller. A world model fitted once to one million designed simulations also reproduced published experiments within 0.04 mmol/L and supported additional applications without further mechanistic simulation, although rollouts diverged for some held-out virtual adults with diabetes. Neural world models can substantiall",
-    "source": "Takara Daily Papers",
-    "published": "Thu, 17 Dec 2026 04:44:37 +0000"
+    "raw_title": "Yubikey-Agent, Now with Post-Quantum SSH Keys",
+    "link": "https://words.filippo.io/yubikey-agent-pqc/",
+    "raw_summary": "Comments",
+    "source": "Hacker News (AI)",
+    "published": "Mon, 21 Dec 2026 01:59:29 +0000"
   }
 ]
