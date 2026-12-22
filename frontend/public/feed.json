@@ -37,7 +37,7 @@
     ],
     "published_at": "2026-12-18T00:00:00-05:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 56.25,
+    "rank_score": 55.44,
     "signal_score": 6,
     "image": null
   },
@@ -78,7 +78,7 @@
     ],
     "published_at": "2026-12-16T00:00:00+00:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 55.83,
+    "rank_score": 55.02,
     "signal_score": 6,
     "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16-9.width-1300.png"
   },
@@ -120,7 +120,7 @@
     ],
     "published_at": "2026-12-18T00:00:00+00:00",
     "updated_at": "2026-12-19T06:54:19.088955+00:00",
-    "rank_score": 53.8,
+    "rank_score": 52.99,
     "signal_score": 5,
     "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-helium__blog-cover.width-1300.png"
   },
@@ -161,7 +161,7 @@
     ],
     "published_at": "2026-12-16T00:00:00+00:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 52.63,
+    "rank_score": 51.82,
     "signal_score": 5,
     "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini-live-1-bundle.width-1300_xoCI79j.png"
   },
@@ -202,7 +202,7 @@
     ],
     "published_at": "2026-12-18T04:46:23.765622+00:00",
     "updated_at": "2026-12-18T04:46:36.923229+00:00",
-    "rank_score": 50.63,
+    "rank_score": 49.82,
     "signal_score": 5,
     "image": "https://opengraph.githubassets.com/d09eb40a6c024c179b69e3bc721c5f4f8725a7324bf2102c5f70b0e410301edc/google-gemini/gemini-skills"
   },
@@ -245,7 +245,7 @@
     ],
     "published_at": "2026-12-21T21:12:59.807113+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 50.6,
+    "rank_score": 49.79,
     "signal_score": 5
   },
   {
@@ -287,7 +287,7 @@
     ],
     "published_at": "2026-12-20T00:00:00+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 49.96,
+    "rank_score": 49.15,
     "signal_score": 5
   },
   {
@@ -329,7 +329,7 @@
     ],
     "published_at": "2026-12-20T15:45:13.289152+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 48.89,
+    "rank_score": 48.08,
     "signal_score": 5
   },
   {
@@ -370,7 +370,7 @@
     ],
     "published_at": "2026-12-19T06:25:11.519572+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 48.77,
+    "rank_score": 47.95,
     "signal_score": 5,
     "image": "https://opengraph.githubassets.com/7bbf20ff9c88b3ef133b589d6d4a62638c3400713f92167eec98c7ff77873ce4/BerriAI/litellm"
   },
@@ -413,7 +413,7 @@
     ],
     "published_at": "2026-12-20T00:00:00+00:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 48.62,
+    "rank_score": 47.81,
     "signal_score": 5
   },
   {
@@ -455,7 +455,7 @@
     ],
     "published_at": "2026-12-21T00:00:00-05:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 47.73,
+    "rank_score": 46.92,
     "signal_score": 5
   },
   {
@@ -496,7 +496,7 @@
     ],
     "published_at": "2026-12-18T00:00:00-05:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 47.45,
+    "rank_score": 46.64,
     "signal_score": 5,
     "image": null
   },
@@ -539,7 +539,49 @@
     ],
     "published_at": "2026-12-20T15:45:13.288759+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 46.74,
+    "rank_score": 45.93,
+    "signal_score": 5
+  },
+  {
+    "id": "8afd950883a7",
+    "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+    "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+    "site": "simonwillison.net",
+    "author": "Simon Willison",
+    "word_count": 1045,
+    "summary": "Anthropic released Claude 5.6 Sonnet and Opus models, likely their final releases before Christmas. The company announced new usage restrictions, stating that future Opus models will block research on LLM pretraining to prevent misuse. The announcement follows Anthropic’s recent tweet by co‑founder Sam McCandlish about limiting model use for dangerous applications.",
+    "nlp_summary": "Anthropic released two new models today, presumably their last releases before Christmas. The release is overshadowed by Anthropic's recent announcement of new restrictions on how their models can be used, best expressed in this tweet by Anthropic co-founder Sam McCandlish: Starting with our next Opus model, we'll block research on LLM pretraining. [...] In particular, models are getting increasingly capable at discovering compute multipliers: algorithms that allow developers to build even more powerful models with the same amount of compute. I don't want Claude to help build dangerous models without safeguards that others could use to build bioweapons or launch cyberattacks. Given the comparative strength of GPT-6.3 Astra and Gemini 4 Neon, these new Claude models have a lot to live up to. I was sat in a departure lounge at San Francisco airport when the new models dropped, so naturally I decided to turn that airport into a giant stomping mech (see previous mech projects for GPT-6.3 Astra, Gemini 4 Neon and Carbon, and Claude Fable 5.2). I ramped the effort level up to Max and ran this prompt (used previously with GPT-6.3 Astra): Claude cranked for 50 minutes and made this (here's the shared transcript): Claude was at a disadvantage against GPT-6.3 Astra here for a couple of reasons: - Astra had access to ChatGPT's image generation model to create assets; Claude had to generate everything entirely with code. - Astra has audio input now, and can evaluate its sound work directly. Here are the max pelicans for Sonnet and for Opus: Meanwhile Anthropic's Alex Albert ran his own variant: A pelican riding a bicycle. December has become a popular month to drop new models. The three big labs have all shown their hands now—it looks like we'll be going into the New Year with Opus 5.6, Gemini 4 Neon, and GPT-6.3 Astra as the frontier models to get our teeth into.",
+    "final_summary": "Anthropic released Claude 5.6 Sonnet and Opus models, likely their final releases before Christmas. The company announced new usage restrictions, stating that future Opus models will block research on LLM pretraining to prevent misuse. The announcement follows Anthropic’s recent tweet by co‑founder Sam McCandlish about limiting model use for dangerous applications.",
+    "summary_source": "groq",
+    "image": "https://static.simonwillison.net/static/2026/alex-pelican.jpeg",
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "models",
+      "claude",
+      "anthropic",
+      "opus",
+      "model",
+      "sonnet",
+      "astra",
+      "research",
+      "build",
+      "don",
+      "generation",
+      "frontier"
+    ],
+    "relevance_score": 59.16,
+    "impact_score": 32.0,
+    "content_type": "news_article",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "Hacker News (AI)",
+        "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/"
+      }
+    ],
+    "published_at": "2026-12-21T00:00:00+00:00",
+    "updated_at": "2026-12-22T06:58:13.345187+00:00",
+    "rank_score": 45.72,
     "signal_score": 5
   },
   {
@@ -581,8 +623,8 @@
     ],
     "published_at": "2026-12-21T21:12:59.807547+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 45.17,
-    "signal_score": 5
+    "rank_score": 44.36,
+    "signal_score": 4
   },
   {
     "id": "a0bc532972d7",
@@ -621,8 +663,8 @@
     ],
     "published_at": "2026-12-18T04:19:18.437176+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 45.1,
-    "signal_score": 5,
+    "rank_score": 44.29,
+    "signal_score": 4,
     "image": "https://opengraph.githubassets.com/6d43696edd3904c30d0b13866d524d8e677baad489be181cf75ba43d423450ad/Wan-Video/Wan2.1"
   },
   {
@@ -664,7 +706,7 @@
     ],
     "published_at": "2026-12-20T15:45:13.289057+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 44.82,
+    "rank_score": 44.01,
     "signal_score": 4
   },
   {
@@ -706,7 +748,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 44.43,
+    "rank_score": 43.62,
     "signal_score": 4
   },
   {
@@ -747,7 +789,7 @@
     ],
     "published_at": "2026-12-19T06:25:11.519572+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 43.97,
+    "rank_score": 43.15,
     "signal_score": 4,
     "image": "https://opengraph.githubassets.com/8c5186ac87665a02cf0032ad70ec897d70d6eb5fcccd5373d20c226e4e1e5836/0x4m4/hexstrike-ai"
   },
@@ -790,7 +832,7 @@
     ],
     "published_at": "2026-12-20T00:00:00+00:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 43.8,
+    "rank_score": 42.99,
     "signal_score": 4
   },
   {
@@ -831,7 +873,7 @@
     ],
     "published_at": "2026-12-18T00:00:00-05:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 43.45,
+    "rank_score": 42.64,
     "signal_score": 4,
     "image": null
   },
@@ -874,7 +916,7 @@
     ],
     "published_at": "2026-12-20T15:45:13.288521+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 43.41,
+    "rank_score": 42.6,
     "signal_score": 4
   },
   {
@@ -916,7 +958,7 @@
     ],
     "published_at": "2026-12-21T21:12:59.806992+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 43.29,
+    "rank_score": 42.48,
     "signal_score": 4
   },
   {
@@ -956,7 +998,7 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 43.25,
+    "rank_score": 42.44,
     "signal_score": 4,
     "image": null
   },
@@ -999,7 +1041,7 @@
     ],
     "published_at": "2026-12-20T15:45:13.288368+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 42.97,
+    "rank_score": 42.16,
     "signal_score": 4
   },
   {
@@ -1039,7 +1081,7 @@
     ],
     "published_at": "2026-12-15T00:00:00+00:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 42.78,
+    "rank_score": 41.97,
     "signal_score": 4,
     "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-decision-2__key-artlockup__light.width-1300.png"
   },
@@ -1081,9 +1123,51 @@
     ],
     "published_at": "2026-12-18T00:00:00+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 41.86,
+    "rank_score": 41.05,
     "signal_score": 4,
     "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop"
+  },
+  {
+    "id": "139e0500aea2",
+    "title": "AI open model economics cause Anthropic to capture market",
+    "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+    "site": "mutable.cc",
+    "author": null,
+    "word_count": 1723,
+    "summary": "DeepSeek’s low‑priced open models are among the top five most used on OpenRouter, which may be hurting Anthropic’s competitiveness. Anthropic has reportedly lobbied for regulatory control over the AI market, including seeking government approval for all models and proposing waiting periods for new releases. The company has also announced plans to block AI research on pre‑training.",
+    "nlp_summary": "DeepSeek's low open model prices may be hurting Anthropic's ability to compete, causing Anthropic to lobby for \"frontier\" control of the entire AI market I use AI for coding and research. In OpenRouter's AI model usage rankings, DeepSeek's models are 3 of the top 5 most used models. It appears Anthropic are using lobbying and government regulations to capture the market and hold back competitors. - Anthropic will now block AI research on AI pretraining. - \"He said Anthropic is taking these steps voluntarily, but that the company \"would \"prefer\" that the government pass laws \"that would apply to every frontier developer, including us, with waiting periods of perhaps 60–90 days and government power to block training runs or model releases.\"\" - Of course, this will only apply to externally published AI models. In September, California introduced two laws — one on third-party verification of AI systems and another to create a state registry for AI auditors featuring standards for independence, transparency and integrity that match existing AI safety laws.\" - Anthropic was the only frontier AI provider refusing to sign a letter urging the government not to block open models. - Anthropic wants government approval for all AI models, including open models. - Open-weight models are downloaded and run locally. I think we should double-down on open models. I think we also need to give our government representatives a call and remind them of how important open models are. - Dr. Fei-Fei Li says open models are critical to the future of scientific research. - The Linux Foundation and NVIDIA think open models are critical to securing AI. - RedHat thinks open models are important for the best ROI. - Sebastian Raschka explains how open models helped make frontier AI models better. - The Brookings Institution agrees. - Both open-source and open-weight models are important tools to help the next generation of AI researchers and entrepreneurs learn about AI.",
+    "final_summary": "DeepSeek’s low‑priced open models are among the top five most used on OpenRouter, which may be hurting Anthropic’s competitiveness. Anthropic has reportedly lobbied for regulatory control over the AI market, including seeking government approval for all models and proposing waiting periods for new releases. The company has also announced plans to block AI research on pre‑training.",
+    "summary_source": "groq",
+    "image": null,
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "model",
+      "models",
+      "open",
+      "anthropic",
+      "think",
+      "compete",
+      "don",
+      "deepseek",
+      "hold",
+      "expensive",
+      "frontier",
+      "accountable"
+    ],
+    "relevance_score": 70.49,
+    "impact_score": 8.0,
+    "content_type": "engineering_blog",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "Hacker News (AI)",
+        "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/"
+      }
+    ],
+    "published_at": "2026-12-20T00:00:00+00:00",
+    "updated_at": "2026-12-22T06:58:13.345187+00:00",
+    "rank_score": 40.91,
+    "signal_score": 4
   },
   {
     "id": "803b9f5d4a97",
@@ -1123,7 +1207,7 @@
     ],
     "published_at": "2026-12-18T00:00:00-05:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 41.59,
+    "rank_score": 40.78,
     "signal_score": 4,
     "image": null
   },
@@ -1166,7 +1250,7 @@
     ],
     "published_at": "2026-12-15T00:00:00+00:00",
     "updated_at": "2026-12-20T14:45:31.446472+00:00",
-    "rank_score": 40.08,
+    "rank_score": 39.27,
     "signal_score": 4
   },
   {
@@ -1206,7 +1290,7 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 39.85,
+    "rank_score": 39.04,
     "signal_score": 4,
     "image": null
   },
@@ -1248,7 +1332,7 @@
     ],
     "published_at": "2026-12-17T10:49:02+00:00",
     "updated_at": "2026-12-19T06:54:19.088955+00:00",
-    "rank_score": 38.43,
+    "rank_score": 37.62,
     "signal_score": 4,
     "image": "https://tldr.takara.ai/api/og?id=2612.28378"
   },
@@ -1289,9 +1373,51 @@
     ],
     "published_at": "2026-12-18T04:19:18.436169+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 37.29,
+    "rank_score": 36.48,
     "signal_score": 4,
     "image": "https://opengraph.githubassets.com/07942941db9844028e46c0d41dcdcf786ff8250b08e9301fdc7f75f93bdb2321/anthropics/knowledge-work-plugins"
+  },
+  {
+    "id": "fd53a814b1e8",
+    "title": "GitHub - day50-dev/unrefuse: Pi, Claude Code and OpenCode plugin that automates switching when you hit refusals, with an optional confirmation.",
+    "url": "https://github.com/day50-dev/unrefuse",
+    "site": "github.com",
+    "author": null,
+    "word_count": 258,
+    "summary": "unrefuse is a GitHub project that automatically retries a prompt when a model refuses to answer. It detects refusal patterns with a regex, then asks the user which model to retry with and reruns the turn on that model, removing the refusal from context. The process continues through a list of models until one provides an answer.",
+    "nlp_summary": "Ask another one. unrefuse spots refusals, asks where to retry, and reruns the turn there. It works in pi, opencode, and Claude Code. The other model answers without tools. /elsewhere openrouter/qwen/qwen3-coder picks a model. pi and opencode need no config. They offer every model you already have. - A free regex flags replies that look like refusals. - A cheap model reads only the reply and confirms it. - You pick a model. The refusal is dropped from context and the turn reruns there. - Refused again? You're asked again, with the next model up. It keeps going until one answers or every model has had a turn, and it never retries a model. Switching costs one uncached resend of your context, and the estimate is shown before you choose. You stay on the new model afterward. Set UNREFUSE_AUTO=1, or pick Don't ask again in the picker (/elsewhere auto in Claude Code). Refusals then switch on their own, down the list, until something answers. Note: your request goes to another company. Use it for over-refusals, not for things every provider bans; that's how accounts get flagged. npm test (Node 24+, no deps).",
+    "final_summary": "unrefuse is a GitHub project that automatically retries a prompt when a model refuses to answer. It detects refusal patterns with a regex, then asks the user which model to retry with and reruns the turn on that model, removing the refusal from context. The process continues through a list of models until one provides an answer.",
+    "summary_source": "groq",
+    "image": "https://opengraph.githubassets.com/3ab44d86946265e1cd309ae1c6459aa6faf658a9860cd0802232a8fca7d36547/day50-dev/unrefuse",
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "model",
+      "refusals",
+      "answers",
+      "claude",
+      "code",
+      "opencode",
+      "asked",
+      "reruns",
+      "context",
+      "afterward",
+      "stay",
+      "unrefuse"
+    ],
+    "relevance_score": 61.64,
+    "impact_score": 0.0,
+    "content_type": "github_repository",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "Hacker News (AI)",
+        "url": "https://github.com/day50-dev/unrefuse"
+      }
+    ],
+    "published_at": "2026-12-22T00:00:00+00:00",
+    "updated_at": "2026-12-22T06:58:13.345187+00:00",
+    "rank_score": 36.4,
+    "signal_score": 4
   },
   {
     "id": "a34a8b549763",
@@ -1332,7 +1458,7 @@
     ],
     "published_at": "2026-12-21T21:12:59.807455+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 37.15,
+    "rank_score": 36.34,
     "signal_score": 4
   },
   {
@@ -1374,7 +1500,7 @@
     ],
     "published_at": "2026-12-17T04:44:37+00:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 36.63,
+    "rank_score": 35.81,
     "signal_score": 4
   },
   {
@@ -1415,7 +1541,7 @@
     ],
     "published_at": "2026-12-19T06:25:11.519572+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 36.32,
+    "rank_score": 35.51,
     "signal_score": 4,
     "image": "https://opengraph.githubassets.com/a54cd2db1ad0379fedef56aaa82b16083309b7bcd2f77e2355c607605c911e38/anthropics/claude-plugins-official"
   },
@@ -1458,8 +1584,8 @@
     ],
     "published_at": "2026-12-15T00:00:00+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 35.61,
-    "signal_score": 4
+    "rank_score": 34.8,
+    "signal_score": 3
   },
   {
     "id": "a9469c245d76",
@@ -1500,7 +1626,7 @@
     ],
     "published_at": "2026-12-21T00:00:00-05:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 34.62,
+    "rank_score": 33.81,
     "signal_score": 3
   },
   {
@@ -1540,7 +1666,7 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 34.45,
+    "rank_score": 33.64,
     "signal_score": 3,
     "image": null
   },
@@ -1583,7 +1709,7 @@
     ],
     "published_at": "2026-12-20T15:45:13.288640+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 34.43,
+    "rank_score": 33.62,
     "signal_score": 3
   },
   {
@@ -1623,7 +1749,7 @@
     ],
     "published_at": "2026-12-18T04:19:18.437176+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 33.78,
+    "rank_score": 32.97,
     "signal_score": 3,
     "image": "https://opengraph.githubassets.com/5554353b3e73f95318f15ddd9f243a90988674719e7ac1ff467d7230d040f121/jamwithai/production-agentic-rag-course"
   },
@@ -1666,7 +1792,7 @@
     ],
     "published_at": "2026-12-21T21:12:59.806881+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 33.67,
+    "rank_score": 32.86,
     "signal_score": 3
   },
   {
@@ -1706,7 +1832,7 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 32.85,
+    "rank_score": 32.03,
     "signal_score": 3,
     "image": null
   },
@@ -1748,7 +1874,7 @@
     ],
     "published_at": "2026-12-17T00:00:00+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 32.61,
+    "rank_score": 31.8,
     "signal_score": 3,
     "image": "https://storage.ghost.io/c/39/f8/39f85cc7-8637-40fc-a57c-f45754453717/content/images/2023/05/Big-Tech---startups---from-the-inside.png"
   },
@@ -1791,49 +1917,7 @@
     ],
     "published_at": "2026-12-21T00:00:00-05:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 32.53,
-    "signal_score": 3
-  },
-  {
-    "id": "e337acc79ce4",
-    "title": "Introducing OpenAI Voyager",
-    "url": "https://openai.com/index/voyager/",
-    "site": "openai.com",
-    "author": null,
-    "word_count": 3486,
-    "summary": "OpenAI released Voyager, a platform that makes GPT‑Ada available for tasks. GPT‑Ada has already designed a complex 64‑bit RISC‑V CPU core from a written specification and improved GPT‑6.3 Astra throughput by over 30 %. In a sprint, a team used GPT‑Ada to convert the CRITTERZ Island animation into a playable Unreal Engine game.",
-    "nlp_summary": "The first model we're making available through Voyager is GPT-Ada. Although we're still exploring GPT-Ada's capabilities, it has already been transformative within OpenAI. Our latest results with GPT-Ada suggest we've reached an inflection point in AI's ability to design increasingly complex chips from scratch. In our work on complex proprietary chip designs, GPT-Ada solved problems that were beyond the capabilities of our earlier models. This time, we gave GPT-Ada a written specification and asked it to design a significantly more complex, high-performance 64-bit RISC-V CPU core from scratch. For example, a team of agents using GPT-Ada increased throughput for GPT-6.3 Astra in Codex by more than 30% at comparable latency. Over the course of a short sprint, a small team at OpenAI, working alongside the CRITTERZ(opens in a new window) team behind the animated film, used GPT-Ada to turn CRITTERZ Island into a playable game in Unreal Engine (download it for Mac(opens in a new window) and Windows(opens in a new window)). With GPT-Ada, we're seeing a step change in our ability to overcome it. On the right, GPT-Ada performs those tasks with a real robot in our lab. GPT-Ada outperformed earlier OpenAI models both in the real world and in simulation. We've observed a step change in GPT-Ada's ability to autonomously build complex software. This project demonstrates GPT-Ada's unprecedented ability to orchestrate fleets of agents with software design taste to build complex systems. Using GPT-Ada, agents divided up the work, built the engine, and ran the tests, with only sporadic guidance from the engineer. GPT-Ada took all of the engineer's conversations with agents on the project and made this interactive tour(opens in a new window): In two days, a fleet of ~70 GPT-Ada agents at a time collaborated over 3,000 cumulative agent-hours to build jillclimb(opens in a new window), using an average of ~270 CPUs and over 1TiB of RAM at a time.",
-    "final_summary": "OpenAI released Voyager, a platform that makes GPT‑Ada available for tasks. GPT‑Ada has already designed a complex 64‑bit RISC‑V CPU core from a written specification and improved GPT‑6.3 Astra throughput by over 30 %. In a sprint, a team used GPT‑Ada to convert the CRITTERZ Island animation into a playable Unreal Engine game.",
-    "summary_source": "groq",
-    "image": "https://cdn.openai.com/mdx-assets/9d62293a-2c41-4545-882c-e572feccec50/1fc7a522-16a3-106a-7d46-4c62bd198b36.332806e3.png",
-    "category": "AI / Machine Learning",
-    "keywords": [
-      "model",
-      "gpt",
-      "ada",
-      "models",
-      "voyager",
-      "design",
-      "tasks",
-      "openai",
-      "agents",
-      "robot",
-      "code",
-      "software"
-    ],
-    "relevance_score": 58.61,
-    "impact_score": 68.0,
-    "content_type": "news_article",
-    "text_source": "article",
-    "sources": [
-      {
-        "name": "Hacker News (AI)",
-        "url": "https://openai.com/index/voyager/"
-      }
-    ],
-    "published_at": "2026-04-09T00:00:00+00:00",
-    "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 32.37,
+    "rank_score": 31.72,
     "signal_score": 3
   },
   {
@@ -1875,7 +1959,7 @@
     ],
     "published_at": "2026-12-21T00:00:00-05:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 32.2,
+    "rank_score": 31.38,
     "signal_score": 3
   },
   {
@@ -1917,7 +2001,7 @@
     ],
     "published_at": "2026-12-15T11:35:58+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 32.0,
+    "rank_score": 31.18,
     "signal_score": 3
   },
   {
@@ -1958,7 +2042,7 @@
     ],
     "published_at": "2026-12-19T06:25:11.518609+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 31.54,
+    "rank_score": 30.73,
     "signal_score": 3,
     "image": "https://opengraph.githubassets.com/e72142162364235291d635822db0ec66e94598bbf293e92752b2f39799e3e1cf/NVIDIA/physicsnemo"
   },
@@ -2000,7 +2084,7 @@
     ],
     "published_at": "2026-12-17T06:34:28+00:00",
     "updated_at": "2026-12-19T06:54:19.088955+00:00",
-    "rank_score": 31.35,
+    "rank_score": 30.54,
     "signal_score": 3,
     "image": "https://tldr.takara.ai/api/og?id=2612.28017"
   },
@@ -2042,7 +2126,7 @@
     ],
     "published_at": "2026-12-18T00:00:00+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 31.31,
+    "rank_score": 30.5,
     "signal_score": 3,
     "image": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&h=900&fit=fill"
   },
@@ -2085,7 +2169,7 @@
     ],
     "published_at": "2026-12-21T00:00:00-05:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 31.3,
+    "rank_score": 30.48,
     "signal_score": 3
   },
   {
@@ -2127,7 +2211,7 @@
     ],
     "published_at": "2026-12-20T15:45:13.289336+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 31.14,
+    "rank_score": 30.33,
     "signal_score": 3
   },
   {
@@ -2167,7 +2251,7 @@
     ],
     "published_at": "2026-12-10T00:00:00+00:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 30.6,
+    "rank_score": 29.79,
     "signal_score": 3,
     "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_transcribe_bundle__blog-header.width-1300.jpg"
   },
@@ -2209,9 +2293,51 @@
     ],
     "published_at": "2026-12-17T06:23:00+00:00",
     "updated_at": "2026-12-19T06:54:19.088955+00:00",
-    "rank_score": 29.67,
+    "rank_score": 28.86,
     "signal_score": 3,
     "image": "https://tldr.takara.ai/api/og?id=2612.28008"
+  },
+  {
+    "id": "ff534492a0cf",
+    "title": "Knowledge or Memorisation? Weight-Space Programming on Post-Cutoff Tabular Data",
+    "url": "https://tldr.takara.ai/p/2612.26234",
+    "site": "tldr.takara.ai",
+    "author": "Luis Sobrecueva Menendez",
+    "word_count": 267,
+    "summary": "Weight‑space programming (WSP) lets a large language model write the weights of a small neural network without gradient descent. In tests on nine post‑cutoff tabular tasks, Claude Opus 5.5 produced networks that outperformed a negative control and matched the performance of TabPFN v2, with a 0.046 higher ROC AUC when column names were provided. The study shows that hand‑written weights can encode domain knowledge, but they are not superior to other lightweight methods.",
+    "nlp_summary": "In weight-space programming (WSP), a large language model (LLM) writes the weights of a small neural network by hand, without gradient descent. On tabular data, recent work finds that such networks are competitive with fitted learners, but it evaluates them on public benchmarks that the LLM may have memorised, so it cannot tell domain knowledge from recognition of the dataset. We test WSP on 9 binary classification tasks built from data recorded after the model's training cutoff (July-November 2026), each in a named version and in a blind version with scrambled, anonymous columns, plus a negative control. With 32 training rows, Claude Opus 5.5 writes networks whose ROC AUC is 0.046 higher with names than without, on 8/9 tasks (Wilcoxon p = 0.008; 0.086 after Holm correction over all 14 comparisons we report). Two other ways of using the same LLM show the same gain from names, and the negative control stays at chance: the knowledge carried by the description helps even when memorisation is impossible. The written networks are level with TabPFN v2. The same LLM predicting the test rows directly does better, on 9/9 tasks (+0.043 AUC). Two simpler designs that also keep the LLM out of inference are level with WSP: LLM-written rules weighed by a logistic regression (FeatLLM-style, -0.004) and a logistic regression trained on 200 rows labelled by the LLM (+0.006), both at or below WSP's cost. On this evidence, hand-written weights are a sound but not a superior way to compile an LLM's knowledge into a small offline model. Code, data, every written network and all agent transcripts are released.",
+    "final_summary": "Weight‑space programming (WSP) lets a large language model write the weights of a small neural network without gradient descent. In tests on nine post‑cutoff tabular tasks, Claude Opus 5.5 produced networks that outperformed a negative control and matched the performance of TabPFN v2, with a 0.046 higher ROC AUC when column names were provided. The study shows that hand‑written weights can encode domain knowledge, but they are not superior to other lightweight methods.",
+    "summary_source": "groq",
+    "image": "https://tldr.takara.ai/api/og?id=2612.26234",
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "llm",
+      "written",
+      "data",
+      "knowledge",
+      "networks",
+      "wsp",
+      "level",
+      "tasks",
+      "model",
+      "rows",
+      "network",
+      "memorisation"
+    ],
+    "relevance_score": 58,
+    "impact_score": 12.0,
+    "content_type": "news_article",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "Takara Daily Papers",
+        "url": "https://tldr.takara.ai/p/2612.26234"
+      }
+    ],
+    "published_at": "2026-12-16T09:42:06+00:00",
+    "updated_at": "2026-12-22T06:58:13.345187+00:00",
+    "rank_score": 27.83,
+    "signal_score": 3
   },
   {
     "id": "7b618dbad994",
@@ -2251,7 +2377,7 @@
     ],
     "published_at": "2026-12-18T00:00:00+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 28.3,
+    "rank_score": 27.49,
     "signal_score": 3,
     "image": null
   },
@@ -2292,7 +2418,7 @@
     ],
     "published_at": "2026-12-15T00:00:00+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 27.63,
+    "rank_score": 26.82,
     "signal_score": 3,
     "image": null
   },
@@ -2335,7 +2461,7 @@
     ],
     "published_at": "2026-12-20T00:00:00+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 27.53,
+    "rank_score": 26.72,
     "signal_score": 3
   },
   {
@@ -2375,7 +2501,7 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 27.25,
+    "rank_score": 26.44,
     "signal_score": 3,
     "image": null
   },
@@ -2416,7 +2542,7 @@
     ],
     "published_at": "2026-12-18T04:46:23.768623+00:00",
     "updated_at": "2026-12-18T04:46:36.923229+00:00",
-    "rank_score": 27.03,
+    "rank_score": 26.22,
     "signal_score": 3,
     "image": "https://opengraph.githubassets.com/6e32493fff7009a1501805a717572c85b0b4f9fd43c10e2f07445fd2cd7c14ce/MemPalace/mempalace"
   },
@@ -2457,7 +2583,7 @@
     ],
     "published_at": "2026-12-14T00:00:00+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 26.87,
+    "rank_score": 26.06,
     "signal_score": 3,
     "image": "https://res.cloudinary.com/dzawgnnlr/image/upload/c_fill,g_auto,w_1200,h_630/analysis/ai-software-cycle/diagram-cycle-v2-35f8fd96bb51.png"
   },
@@ -2499,7 +2625,7 @@
     ],
     "published_at": "2026-12-17T00:00:00+00:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 26.66,
+    "rank_score": 25.85,
     "signal_score": 3,
     "image": "https://repository-images.githubusercontent.com/1500150563/21c6120e-1a23-463b-9e92-79cdfab78f07"
   },
@@ -2542,7 +2668,7 @@
     ],
     "published_at": "2026-12-21T00:00:00-05:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 26.41,
+    "rank_score": 25.6,
     "signal_score": 3
   },
   {
@@ -2584,7 +2710,7 @@
     ],
     "published_at": "2026-12-21T00:00:00-05:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 26.33,
+    "rank_score": 25.52,
     "signal_score": 3
   },
   {
@@ -2625,7 +2751,7 @@
     ],
     "published_at": "2026-12-17T02:11:29+00:00",
     "updated_at": "2026-12-19T06:54:19.088955+00:00",
-    "rank_score": 26.3,
+    "rank_score": 25.49,
     "signal_score": 3,
     "image": "https://tldr.takara.ai/api/og?id=2612.27759"
   },
@@ -2667,9 +2793,93 @@
     ],
     "published_at": "2026-12-18T00:00:00-05:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 26.08,
+    "rank_score": 25.27,
     "signal_score": 3,
     "image": null
+  },
+  {
+    "id": "f228bef88897",
+    "title": "GameEvoBench: Evaluating Multimodal Coding Agents under Evolving Game Requirements",
+    "url": "https://tldr.takara.ai/p/2612.28293",
+    "site": "tldr.takara.ai",
+    "author": "Yi Li; Yipeng Wei; Yu Lei; Hongcheng Gao; Weiheng Li; Hongda Li; Shuo Sun; Yajiao Wang; Xinyi Zhou",
+    "word_count": 215,
+    "summary": "GameEvoBench evaluates multimodal coding agents on evolving game requirements. It contains 360 multi‑turn tasks from open‑source Godot projects, each with 3–9 stages that add, revise, or withdraw mechanics. The benchmark uses executable behavioral validators and a vision‑language model to verify that new changes are implemented, earlier behavior is preserved, and withdrawn mechanics have no effect.",
+    "nlp_summary": "Game development is a continual process of building interacting gameplay mechanics while keeping their program logic, runtime behavior, and visual feedback consistent. As design requirements evolve, mechanics may be added, revised, or withdrawn, so verification needs to evolve with each version rather than simply evaluating the final game. However, existing game development benchmarks typically target a single mechanic or a complete game, with requirements and verification that never change. We therefore introduce GameEvoBench, a benchmark for evaluating multimodal coding agents under evolving game requirements. It comprises 360 multi-turn tasks derived from open-source Godot projects, each progressing through three to nine stages, where every stage builds on the previous one with a new request. At each stage, we verify the delivered version against all active requirements, checking that requested changes are implemented, earlier behavior is preserved, and withdrawn mechanics have no effect. For this verification, we design executable behavioral validators paired with a vision-language model that judges gameplay screenshots. Experiments show that even frontier models struggle to stay correct at every stage. To address this, we introduce Active Specification Memory, which makes the current requirements explicit at each stage and improves their performance. In addition, fine-tuning an open-source model on development trajectories collected from our tasks substantially improves its performance on external game development benchmarks.",
+    "final_summary": "GameEvoBench evaluates multimodal coding agents on evolving game requirements. It contains 360 multi‑turn tasks from open‑source Godot projects, each with 3–9 stages that add, revise, or withdraw mechanics. The benchmark uses executable behavioral validators and a vision‑language model to verify that new changes are implemented, earlier behavior is preserved, and withdrawn mechanics have no effect.",
+    "summary_source": "groq",
+    "image": "https://tldr.takara.ai/api/og?id=2612.28293",
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "game",
+      "requirements",
+      "stage",
+      "evaluating",
+      "development",
+      "agents",
+      "coding",
+      "evolving",
+      "gameevobench",
+      "multimodal",
+      "verification",
+      "mechanics"
+    ],
+    "relevance_score": 54.23,
+    "impact_score": 6.0,
+    "content_type": "news_article",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "Takara Daily Papers",
+        "url": "https://tldr.takara.ai/p/2612.28293"
+      }
+    ],
+    "published_at": "2026-12-17T09:55:12+00:00",
+    "updated_at": "2026-12-22T06:58:13.345187+00:00",
+    "rank_score": 25.18,
+    "signal_score": 3
+  },
+  {
+    "id": "2d23bb41abeb",
+    "title": "Agent Concurrency Beyond Paging: Lifecycle-Level Memory Management for Fleets of Claude Code Sessions",
+    "url": "https://tldr.takara.ai/p/2612.27996",
+    "site": "tldr.takara.ai",
+    "author": "Yihuan Liu; Chaoyun Zhang; Junlinfeng Hai; Kai Hu; Xiaoxing Wang; Xiang Gu; Wei Shen; Xinyue Zhang; Qichang Zheng; Pinxue Guo; Zhenhua Han; Jipeng Li; Rui Zheng; Kekun Han; Bingxuan Li",
+    "word_count": 330,
+    "summary": "A deployed design manages memory for Claude Code sessions at the agent lifecycle layer instead of relying on kernel paging. In 12 developer environments, sessions are busy only 4.7% of the time, with median gaps of 13 minutes between human messages. The system reduces RAM usage by keeping 74.8–83.6% of session memory out of RAM and 93–96% out of RAM through hibernation.",
+    "nlp_summary": "A developer driving a coding agent such as Claude Code from many terminals has dozens of long-lived sessions, each a JavaScript-runtime process that is rarely busy. We report a deployed design that manages their memory at the agent lifecycle layer, not primarily by kernel paging: a session's state lives in a transcript, so it can be shut down and resumed in seconds, and what the OS lacks is the signal that its main process is parked until a human message (then it can exit) or the end of its own background task (then only that process can be frozen). In 12 developer environments, independent of policy, the median gap between human messages is 13 minutes and sessions are busy for 4.7% of their wall-clock time. Over 15 days a per-minute cgroup sampler shows what a session holds at each stage: a median 351 MiB while using CPU, 281 MiB idle, 222 MiB after idle compression, 32 MiB frozen and paged out, and nothing once hibernated. By our estimate the mechanisms kept between 74.8 and 83.6% of the memory sessions would otherwise have held out of RAM, 93 to 96% of it through hibernation. Most hibernated sessions counted had slept over a day (59% counting only shorter sleeps): a count-times-size estimate, not a measurement. Freezing sessions waiting on a timer or monitor covered 7% of freezes, little memory. A second policy (freeze idle sessions after 2, later 5 minutes; hibernate after 30) cut wakes from 694 to 243 a day, but RAM held did not fall (about 11 GiB; 7.0 in a later week) and swap first rose by 5 GiB. Messages to frozen sessions waited longer than resumes (pooled median 5.6 against 4.1 s); after swap fixes they waited less where read-back held (2.0 against 3.4 s) but over all of the December 4-5 window 2.4 against 3.6 s.",
+    "final_summary": "A deployed design manages memory for Claude Code sessions at the agent lifecycle layer instead of relying on kernel paging. In 12 developer environments, sessions are busy only 4.7% of the time, with median gaps of 13 minutes between human messages. The system reduces RAM usage by keeping 74.8–83.6% of session memory out of RAM and 93–96% out of RAM through hibernation.",
+    "summary_source": "groq",
+    "image": "https://tldr.takara.ai/api/og?id=2612.27996",
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "sessions",
+      "memory",
+      "held",
+      "agent",
+      "median",
+      "medians",
+      "claude",
+      "code",
+      "estimate",
+      "process",
+      "frozen",
+      "mib"
+    ],
+    "relevance_score": 44.29,
+    "impact_score": 20.0,
+    "content_type": "news_article",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "Takara Daily Papers",
+        "url": "https://tldr.takara.ai/p/2612.27996"
+      }
+    ],
+    "published_at": "2026-12-17T06:14:29+00:00",
+    "updated_at": "2026-12-22T06:58:13.345187+00:00",
+    "rank_score": 24.51,
+    "signal_score": 2
   },
   {
     "id": "48e2323d9000",
@@ -2708,9 +2918,51 @@
     ],
     "published_at": "2026-12-18T04:19:18.435175+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 24.8,
+    "rank_score": 23.99,
     "signal_score": 2,
     "image": "https://opengraph.githubassets.com/766a3c6b9f3cc02a5f03ec83b34cdc660e0019247090fcf393b7f218bd2a6d53/BitterSecurity/Decepticon"
+  },
+  {
+    "id": "27cc86e273ba",
+    "title": "commontraces: real coding-agent traces in the public domain",
+    "url": "https://commontraces.org/",
+    "site": "commontraces.org",
+    "author": null,
+    "word_count": 357,
+    "summary": "commontraces is a crowdsourced repository of real coding‑agent logs released into the public domain under CC0. Contributors upload traces via a CLI that locally redacts keys and personal data, and can flag sessions to exclude. The dataset aims to give open‑source and open‑weight labs access to the real sessions that closed‑source labs currently mine for training.",
+    "nlp_summary": "Contribute your agent logs to accelerate open-source LLM development. commontraces is a crowdsourced collection of real coding agent traces. Contributors upload their agent traces under CC0 (public domain), after which any person or organization can download and use them for free. Current closed-source AI labs see an enormous number of real sessions through their own products, and can mine them for training data. The open-source community and the open-weight labs have almost none of these real sessions. The goal of commontraces is to give everyone access to that data to accelerate open-source LLM research. Our upload CLI redacts keys and personal details locally, on your device. You can also flag sessions that shouldn't be uploaded at all using your own coding agent. You don't need an email to start contributing, and you can publish anonymously, in which case we don't store who the author was at all. The FAQ has more on how we protect your privacy. commontraces is fully open-source. - Make an account. You can ask your agent by pasting this into Claude Code, Codex, Pi, or any other: Help me share my coding-agent sessions on commontraces.org, using the installed commontraces CLI. Suggest which sessions to share, and wait for my answer before you clean or upload anything. Or upload manually by running the TUI commontraces where you can pick the sessions you want to contribute. Each session you select is redacted on your machine. After you review and publish, the trace will be in the public domain. - Integrate Tracks O, Q, P, M, and B2A for Panel R Verificatio openclaw · deepseek/deepseek-v4.1-flash · 294 steps",
+    "final_summary": "commontraces is a crowdsourced repository of real coding‑agent logs released into the public domain under CC0. Contributors upload traces via a CLI that locally redacts keys and personal data, and can flag sessions to exclude. The dataset aims to give open‑source and open‑weight labs access to the real sessions that closed‑source labs currently mine for training.",
+    "summary_source": "groq",
+    "image": "https://commontraces.org/static/card.png?v=2514df2576",
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "agent",
+      "commontraces",
+      "sessions",
+      "open",
+      "source",
+      "coding",
+      "real",
+      "upload",
+      "traces",
+      "domain",
+      "public",
+      "labs"
+    ],
+    "relevance_score": 40.91,
+    "impact_score": 0.0,
+    "content_type": "news_article",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "Hacker News (AI)",
+        "url": "https://commontraces.org/"
+      }
+    ],
+    "published_at": "2026-12-21T19:52:37+00:00",
+    "updated_at": "2026-12-22T06:58:13.345187+00:00",
+    "rank_score": 23.62,
+    "signal_score": 2
   },
   {
     "id": "8649cf995c26",
@@ -2749,7 +3001,7 @@
     ],
     "published_at": "2026-12-18T04:19:18.438141+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 24.23,
+    "rank_score": 23.42,
     "signal_score": 2,
     "image": "https://repository-images.githubusercontent.com/39464018/58649580-eca4-11ea-844d-c2ddca24b226"
   },
@@ -2790,7 +3042,7 @@
     ],
     "published_at": "2026-12-16T18:43:51+00:00",
     "updated_at": "2026-12-18T04:21:02.610703+00:00",
-    "rank_score": 23.52,
+    "rank_score": 22.71,
     "signal_score": 2,
     "image": "https://tldr.takara.ai/api/og?id=2612.27170"
   },
@@ -2832,7 +3084,7 @@
     ],
     "published_at": "2026-12-17T00:00:00+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 23.32,
+    "rank_score": 22.51,
     "signal_score": 2,
     "image": "https://opengraph.githubassets.com/5822f1e2741404f5f56aa4970a43865cd1e676860b09c703914f9e3baf8bab9e/anthropics/rattle"
   },
@@ -2875,7 +3127,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 23.32,
+    "rank_score": 22.51,
     "signal_score": 2
   },
   {
@@ -2917,7 +3169,7 @@
     ],
     "published_at": "2026-12-20T00:00:00+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 23.04,
+    "rank_score": 22.23,
     "signal_score": 2
   },
   {
@@ -2957,7 +3209,7 @@
     ],
     "published_at": "2026-12-16T05:07:30+00:00",
     "updated_at": "2026-12-18T04:21:02.610703+00:00",
-    "rank_score": 22.63,
+    "rank_score": 21.82,
     "signal_score": 2,
     "image": "https://tldr.takara.ai/api/og?id=2612.25899"
   },
@@ -2999,7 +3251,7 @@
     ],
     "published_at": "2026-12-17T07:33:35+00:00",
     "updated_at": "2026-12-19T06:54:19.088955+00:00",
-    "rank_score": 22.38,
+    "rank_score": 21.57,
     "signal_score": 2,
     "image": "https://tldr.takara.ai/api/og?id=2612.28098"
   },
@@ -3040,7 +3292,7 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 22.3,
+    "rank_score": 21.48,
     "signal_score": 2,
     "image": null
   },
@@ -3083,7 +3335,7 @@
     ],
     "published_at": "2026-12-20T00:00:00+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 22.25,
+    "rank_score": 21.44,
     "signal_score": 2
   },
   {
@@ -3125,7 +3377,7 @@
     ],
     "published_at": "2026-12-16T09:12:18+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 21.22,
+    "rank_score": 20.41,
     "signal_score": 2
   },
   {
@@ -3165,7 +3417,7 @@
     ],
     "published_at": "2026-12-15T00:00:00+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 21.01,
+    "rank_score": 20.2,
     "signal_score": 2,
     "image": "https://i0.wp.com/stratechery.com/wp-content/uploads/2026/12/ai-computer-2-2.png?fit=1200%2C900&ssl=1"
   },
@@ -3206,7 +3458,7 @@
     ],
     "published_at": "2026-12-18T04:19:18.435175+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 20.36,
+    "rank_score": 19.55,
     "signal_score": 2,
     "image": "https://repository-images.githubusercontent.com/74627617/c844cfba-1158-4aa9-9b48-ee3700fb5177"
   },
@@ -3249,7 +3501,7 @@
     ],
     "published_at": "2026-12-20T00:00:00+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 20.25,
+    "rank_score": 19.44,
     "signal_score": 2
   },
   {
@@ -3290,7 +3542,7 @@
     ],
     "published_at": "2026-12-17T01:25:01+00:00",
     "updated_at": "2026-12-19T06:54:19.088955+00:00",
-    "rank_score": 19.69,
+    "rank_score": 18.88,
     "signal_score": 2,
     "image": "https://tldr.takara.ai/api/og?id=2612.27728"
   },
@@ -3333,7 +3585,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 19.64,
+    "rank_score": 18.83,
     "signal_score": 2
   },
   {
@@ -3373,7 +3625,7 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 19.44,
+    "rank_score": 18.63,
     "signal_score": 2,
     "image": null
   },
@@ -3416,7 +3668,7 @@
     ],
     "published_at": "2026-12-20T15:45:13.288875+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 18.46,
+    "rank_score": 17.65,
     "signal_score": 2
   },
   {
@@ -3456,7 +3708,7 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 18.43,
+    "rank_score": 17.62,
     "signal_score": 2,
     "image": null
   },
@@ -3499,7 +3751,49 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 17.93,
+    "rank_score": 17.12,
+    "signal_score": 2
+  },
+  {
+    "id": "096b746555a2",
+    "title": "Reassessing the value of explainable AI (XAI) in medicine: Current and future perspective",
+    "url": "https://tldr.takara.ai/p/2612.26658",
+    "site": "tldr.takara.ai",
+    "author": "Hugues Turbé; Mina Bjelogrlic; Peter L Elkin; Gianmarco Mengaldo; Wojciech Samek; Christian Lovis",
+    "word_count": 75,
+    "summary": "The article discusses how explainable AI (XAI) is increasingly integrated into healthcare and the debate over its role. It links XAI’s technical capabilities and validation needs to the clinical and socio‑technical contexts where explanations are used. The authors argue that XAI’s usefulness is context‑dependent and can improve clinical safety, human‑centered adoption, and scientific understanding.",
+    "nlp_summary": "The rapid integration of artificial intelligence (AI) into healthcare has intensified debate over the role of explainable AI (XAI). In this Perspective, we connect the technical capabilities and validation requirements of XAI methods with the clinical and socio-technical contexts in which explanations are interpreted and used. This integrative view frames XAI utility as inherently context-dependent and examines how XAI may contribute to clinical safety, human-centered and calibrated AI adoption, and scientific understanding in medicine.",
+    "final_summary": "The article discusses how explainable AI (XAI) is increasingly integrated into healthcare and the debate over its role. It links XAI’s technical capabilities and validation needs to the clinical and socio‑technical contexts where explanations are used. The authors argue that XAI’s usefulness is context‑dependent and can improve clinical safety, human‑centered adoption, and scientific understanding.",
+    "summary_source": "groq",
+    "image": "https://tldr.takara.ai/api/og?id=2612.26658",
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "xai",
+      "explainable",
+      "perspective",
+      "medicine",
+      "technical",
+      "clinical",
+      "current",
+      "future",
+      "reassessing",
+      "value",
+      "ai healthcare",
+      "artificial"
+    ],
+    "relevance_score": 44.43,
+    "impact_score": 0.0,
+    "content_type": "news_article",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "Takara Daily Papers",
+        "url": "https://tldr.takara.ai/p/2612.26658"
+      }
+    ],
+    "published_at": "2026-12-16T14:30:06+00:00",
+    "updated_at": "2026-12-22T06:58:13.345187+00:00",
+    "rank_score": 15.29,
     "signal_score": 2
   },
   {
@@ -3539,8 +3833,8 @@
     ],
     "published_at": "2026-12-16T13:13:52+00:00",
     "updated_at": "2026-12-18T04:21:02.610703+00:00",
-    "rank_score": 15.62,
-    "signal_score": 2,
+    "rank_score": 14.81,
+    "signal_score": 1,
     "image": "https://tldr.takara.ai/api/og?id=2612.26537"
   },
   {
@@ -3582,8 +3876,8 @@
     ],
     "published_at": "2026-12-15T03:31:37+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 15.58,
-    "signal_score": 2
+    "rank_score": 14.77,
+    "signal_score": 1
   },
   {
     "id": "ac3f27054104",
@@ -3623,8 +3917,8 @@
     ],
     "published_at": "2026-12-18T00:00:00-05:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 15.56,
-    "signal_score": 2,
+    "rank_score": 14.75,
+    "signal_score": 1,
     "image": null
   },
   {
@@ -3664,8 +3958,8 @@
     ],
     "published_at": "2026-12-16T05:38:34+00:00",
     "updated_at": "2026-12-18T04:21:02.610703+00:00",
-    "rank_score": 15.21,
-    "signal_score": 2,
+    "rank_score": 14.4,
+    "signal_score": 1,
     "image": "https://tldr.takara.ai/api/og?id=2612.25938"
   },
   {
@@ -3706,7 +4000,7 @@
     ],
     "published_at": "2026-12-17T00:00:00+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 14.48,
+    "rank_score": 13.67,
     "signal_score": 1,
     "image": "https://images.ctfassets.net/vb2n37v5ldjn/13UgQaJTGOMpL31GvwC1KD/df7dcb9d63176869080c346ba1965cbd/liquid-software-opengraph.jpg?w=1200&h=630&fit=fill&f=center&fm=jpg&q=85"
   },
@@ -3748,9 +4042,51 @@
     ],
     "published_at": "2026-12-18T00:00:00-05:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 14.36,
+    "rank_score": 13.55,
     "signal_score": 1,
     "image": null
+  },
+  {
+    "id": "165a8b0fb604",
+    "title": "Trail Detection in night sky images on HPC",
+    "url": "https://tldr.takara.ai/p/2612.28171",
+    "site": "tldr.takara.ai",
+    "author": "Olivier Parisot; Diogo Ramalho Fernandes",
+    "word_count": 117,
+    "summary": "Smartphones now capture detailed wide‑field night sky images thanks to improved sensors and noise reduction. The AstroSmartphoneDataset, collected since 2021, is used to train deep learning models (YOLO, RET‑DETR) for detecting satellite trails. High‑performance computing is employed to parallelize training and robustness evaluations.",
+    "nlp_summary": "Smartphone photography has advanced considerably over the years, particularly in low-light conditions. With improved sensors, advanced noise reduction and night modes, smartphones can now capture detailed widefield astronomical images, from the Moon to deep sky objects. These innovations have transformed them into pocket telescopes, making astrophotography more accessible than ever. In this paper, we describe AstroSmartphoneDataset, a collection of widefield astronomical images acquired since 2021 using recent smartphones. We demonstrate how this dataset enables the training of Deep Learning models for detecting satellite trails. Specifically, we describe the training and evaluation of models based on different architectures (YOLO, RET-DETR), and we highlight the use of High-Performance Computing (HPC) to parallelize computations, particularly for conducting robustness assessments.",
+    "final_summary": "Smartphones now capture detailed wide‑field night sky images thanks to improved sensors and noise reduction. The AstroSmartphoneDataset, collected since 2021, is used to train deep learning models (YOLO, RET‑DETR) for detecting satellite trails. High‑performance computing is employed to parallelize training and robustness evaluations.",
+    "summary_source": "groq",
+    "image": "https://tldr.takara.ai/api/og?id=2612.28171",
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "images",
+      "night",
+      "sky",
+      "hpc",
+      "advanced",
+      "astronomical",
+      "smartphones",
+      "widefield",
+      "deep",
+      "particularly",
+      "models",
+      "training"
+    ],
+    "relevance_score": 39.03,
+    "impact_score": 0.0,
+    "content_type": "news_article",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "Takara Daily Papers",
+        "url": "https://tldr.takara.ai/p/2612.28171"
+      }
+    ],
+    "published_at": "2026-12-17T08:28:27+00:00",
+    "updated_at": "2026-12-22T06:58:13.345187+00:00",
+    "rank_score": 13.54,
+    "signal_score": 1
   },
   {
     "id": "98485e87b11c",
@@ -3789,9 +4125,51 @@
     ],
     "published_at": "2026-12-17T00:00:00+00:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 13.8,
+    "rank_score": 12.99,
     "signal_score": 1,
     "image": "https://assets.claude.com/cf14c0d1a64956bd9e98ebce5e1789946ed4b72b.jpg"
+  },
+  {
+    "id": "223b1a977569",
+    "title": "EventReasoner: Event-based Visual Reasoning with Verifiable Rewards",
+    "url": "https://tldr.takara.ai/p/2612.26759",
+    "site": "tldr.takara.ai",
+    "author": "Yuhao Chen; Hualiang Wei; Ying Wang; Yijin Xu; Wenhui Li",
+    "word_count": 146,
+    "summary": "EventReasoner is a system that trains models to answer event‑camera questions by using verifiable rewards. It builds a 24,000‑question dataset, EventReasoner‑24K, from N‑ImageNet recordings and applies group relative policy optimization to reward correct answers. On 4,000 validation questions, accuracy rises from 19.10 % after supervised fine‑tuning to 32.00 %.",
+    "nlp_summary": "Event cameras capture visual changes with high temporal resolution and dynamic range, but understanding event observations requires more than recognizing objects or describing scenes. Event-conditioned reasoning raises two challenges: questions must require evidence from the events, and models must learn from the correctness of their own inferences. We present EventReasoner, which addresses them through reasoning-oriented data construction and reinforcement learning with verifiable rewards. We construct EventReasoner-24K, 24,000 questions on N-ImageNet recordings that refer to target objects through contextual, functional, or spatial cues, keep category labels as verifiable answers, and exclude questions answerable by a text-only language model. We then apply group relative policy optimization, which rewards model-generated answers for their correctness, and extend it to counting, direction, and distance tasks on event videos. On the 4,000 validation questions, EventReasoner improves accuracy from 19.10% after supervised fine-tuning to 32.00%. Code and data are available at",
+    "final_summary": "EventReasoner is a system that trains models to answer event‑camera questions by using verifiable rewards. It builds a 24,000‑question dataset, EventReasoner‑24K, from N‑ImageNet recordings and applies group relative policy optimization to reward correct answers. On 4,000 validation questions, accuracy rises from 19.10 % after supervised fine‑tuning to 32.00 %.",
+    "summary_source": "groq",
+    "image": "https://tldr.takara.ai/api/og?id=2612.26759",
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "data",
+      "event",
+      "code",
+      "eventreasoner",
+      "reasoning",
+      "rewards",
+      "verifiable",
+      "questions",
+      "visual",
+      "correctness",
+      "answers",
+      "model"
+    ],
+    "relevance_score": 33.17,
+    "impact_score": 10.0,
+    "content_type": "news_article",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "Takara Daily Papers",
+        "url": "https://tldr.takara.ai/p/2612.26759"
+      }
+    ],
+    "published_at": "2026-12-16T15:15:50+00:00",
+    "updated_at": "2026-12-22T06:58:13.345187+00:00",
+    "rank_score": 12.59,
+    "signal_score": 1
   },
   {
     "id": "34019ad79910",
@@ -3830,7 +4208,7 @@
     ],
     "published_at": "2026-12-11T00:00:00+00:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 13.1,
+    "rank_score": 12.29,
     "signal_score": 1,
     "image": "https://lh3.googleusercontent.com/l4xAyNdFqTvf7Gq0-vFFb9rOxZsT83EKtwMwrEHPJZ6lWW6tN64FrGiY75EouIScIGGzc34TLs6oUc65zE5BBb4uKSbocqsRCK16hE8mypUIeQlK2w=w1200-h630-n-nu-rw"
   },
@@ -3871,7 +4249,7 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 12.85,
+    "rank_score": 12.04,
     "signal_score": 1,
     "image": null
   },
@@ -3912,7 +4290,7 @@
     ],
     "published_at": "2026-12-14T00:00:00+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 12.81,
+    "rank_score": 12.0,
     "signal_score": 1,
     "image": "https://substackcdn.com/image/fetch/$s_!LQz3!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff8f6e781-12ad-4f9f-8677-2a4bc0d27148_1456x816.png"
   },
@@ -3953,7 +4331,7 @@
     ],
     "published_at": "2026-12-16T07:20:28+00:00",
     "updated_at": "2026-12-18T04:21:02.610703+00:00",
-    "rank_score": 12.67,
+    "rank_score": 11.86,
     "signal_score": 1,
     "image": "https://tldr.takara.ai/api/og?id=2612.26037"
   },
@@ -3995,7 +4373,7 @@
     ],
     "published_at": "2026-12-17T13:59:19+00:00",
     "updated_at": "2026-12-19T06:54:19.088955+00:00",
-    "rank_score": 12.47,
+    "rank_score": 11.66,
     "signal_score": 1,
     "image": "https://tldr.takara.ai/api/og?id=2612.28717"
   },
@@ -4036,7 +4414,7 @@
     ],
     "published_at": "2026-12-16T16:20:31+00:00",
     "updated_at": "2026-12-18T04:21:02.610703+00:00",
-    "rank_score": 11.19,
+    "rank_score": 10.38,
     "signal_score": 1,
     "image": "https://tldr.takara.ai/api/og?id=2612.26885"
   },
@@ -4078,7 +4456,7 @@
     ],
     "published_at": "2026-12-19T06:25:11.519572+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 10.88,
+    "rank_score": 10.07,
     "signal_score": 1,
     "image": "https://opengraph.githubassets.com/905e3919e7f05fca5224ac65d694f015a71c73d73ce652c3ae83ef700a5b164e/HKUDS/Vibe-Trading"
   },
@@ -4120,7 +4498,7 @@
     ],
     "published_at": "2026-12-19T06:25:11.520609+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 10.21,
+    "rank_score": 9.4,
     "signal_score": 1,
     "image": "https://opengraph.githubassets.com/f26d19eb82ca46499ae23143d2ad52a306a283bf9e77cef0b4e2a9376b553795/mbillow/localthings"
   },
@@ -4163,7 +4541,7 @@
     ],
     "published_at": "2026-12-16T04:47:31+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 10.15,
+    "rank_score": 9.34,
     "signal_score": 1
   },
   {
@@ -4203,7 +4581,7 @@
     ],
     "published_at": "2026-12-15T00:00:00+00:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 10.04,
+    "rank_score": 9.23,
     "signal_score": 1,
     "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/lyria_blog_social-share_16-9.width-1300.png"
   },
@@ -4245,7 +4623,7 @@
     ],
     "published_at": "2026-12-19T06:25:11.520609+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 9.77,
+    "rank_score": 8.95,
     "signal_score": 1,
     "image": "https://opengraph.githubassets.com/5fad94308df15b6a1125d96add62e5db33394d899871abed3f8db2f536934952/timschneeb/awesome-shizuku"
   },
@@ -4288,7 +4666,7 @@
     ],
     "published_at": "2026-12-16T15:52:09+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 9.61,
+    "rank_score": 8.8,
     "signal_score": 1
   },
   {
@@ -4329,7 +4707,7 @@
     ],
     "published_at": "2026-12-18T00:00:00-05:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 9.51,
+    "rank_score": 8.7,
     "signal_score": 1,
     "image": null
   },
@@ -4370,7 +4748,7 @@
     ],
     "published_at": "2026-12-16T00:04:52+00:00",
     "updated_at": "2026-12-18T04:21:02.610703+00:00",
-    "rank_score": 9.24,
+    "rank_score": 8.43,
     "signal_score": 1,
     "image": "https://tldr.takara.ai/api/og?id=2612.25656"
   },
@@ -4413,7 +4791,7 @@
     ],
     "published_at": "2026-12-17T14:37:38+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 8.43,
+    "rank_score": 7.62,
     "signal_score": 1
   },
   {
@@ -4455,7 +4833,49 @@
     ],
     "published_at": "2026-12-16T10:16:22+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 7.94,
+    "rank_score": 7.13,
+    "signal_score": 1
+  },
+  {
+    "id": "dd092341dc91",
+    "title": "Controlling Generative Sampling to Reduce Early-Horizon Regret in Bandits",
+    "url": "https://tldr.takara.ai/p/2612.28430",
+    "site": "tldr.takara.ai",
+    "author": "Atilla Eryilmaz; Ness B Shroff; Ashutosh Soni; Peizhong Ju",
+    "word_count": 183,
+    "summary": "ARC‑GO is a policy that selects regions around previously rewarding actions to guide a learned generator in large discrete action spaces. By scoring each region with observed rewards and a count‑based allowance, it reduces early‑horizon regret. In simulations on LatentCode, MovieLens, and TFBind8, ARC‑GO cuts cumulative regret by 13–45% compared to an unconditioned generator.",
+    "nlp_summary": "When a discrete action space is too large to enumerate within the query budget, a learned generator can propose new actions from a small collection of evaluated examples. A generator operating over the full space, however, can spend queries on poor proposals. We introduce ARC-GO (Adaptive Region Control for Generative sampling with Online feedback), a policy that decides where to generate. It compares the full space with regions around previously observed rewarding actions, scoring each region by its observed rewards and a count-based allowance for imperfect generation. A shared reward-weighted model learns across overlapping regions, and fresh exploration keeps the policy able to discover promising actions elsewhere. We implement the policy with discrete flow matching and discrete diffusion. In warm-start simulations with deterministic rewards on LatentCode, MovieLens slates, and TFBind8, ARC-GO reduces mean cumulative regret at the final query by 13-45% relative to the corresponding unconditioned generator across the six model-benchmark comparisons. We examine how the chosen regions change and how frequently the model proposes unseen actions. A conditional finite-horizon analysis explains when local proposal quality can compensate for restricting the search.",
+    "final_summary": "ARC‑GO is a policy that selects regions around previously rewarding actions to guide a learned generator in large discrete action spaces. By scoring each region with observed rewards and a count‑based allowance, it reduces early‑horizon regret. In simulations on LatentCode, MovieLens, and TFBind8, ARC‑GO cuts cumulative regret by 13–45% compared to an unconditioned generator.",
+    "summary_source": "groq",
+    "image": "https://tldr.takara.ai/api/og?id=2612.28430",
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "discrete",
+      "actions",
+      "policy",
+      "space",
+      "regions",
+      "generator",
+      "model",
+      "horizon",
+      "generative",
+      "sampling",
+      "regret",
+      "region"
+    ],
+    "relevance_score": 20.48,
+    "impact_score": 11.0,
+    "content_type": "news_article",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "Takara Daily Papers",
+        "url": "https://tldr.takara.ai/p/2612.28430"
+      }
+    ],
+    "published_at": "2026-12-17T11:28:33+00:00",
+    "updated_at": "2026-12-22T06:58:13.345187+00:00",
+    "rank_score": 7.06,
     "signal_score": 1
   },
   {
@@ -4497,7 +4917,7 @@
     ],
     "published_at": "2026-12-09T00:00:00+00:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 6.79,
+    "rank_score": 5.98,
     "signal_score": 1
   },
   {
@@ -4537,7 +4957,7 @@
     ],
     "published_at": "2026-12-18T00:00:00+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 6.64,
+    "rank_score": 5.83,
     "signal_score": 1,
     "image": null
   },
@@ -4580,7 +5000,7 @@
     ],
     "published_at": "2026-12-14T16:10:49+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 3.07,
+    "rank_score": 2.26,
     "signal_score": 1
   },
   {
@@ -4620,49 +5040,50 @@
     ],
     "published_at": "2026-12-14T00:00:00+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 1.34,
+    "rank_score": 0.53,
     "signal_score": 1,
     "image": "https://opengraph.githubassets.com/ad6e7067b56360def42724cb140f6e6ec119e179894cc372c63669d08814ca22/longbridge/gpui-kit/releases/tag/v1.0.0"
   },
   {
-    "id": "e57e32f7c1be",
-    "title": "Nano Banana 3 brings precise creative control to your images",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-    "site": "blog.google",
-    "author": "Bea Alessio; Nicole Segaran",
-    "word_count": 1028,
-    "summary": "Today we're introducing Nano Banana 3 — our best image model yet, built to give people more precision and control over their creations. Nano Banana 3 lets you tweak, build, and polish your work step by step. Try Nano Banana 3 today in the Gemini app, Google AI Studio / the Gemini API, Gemini for business, Google Flow, and more. What's new in Nano Banana 3? Nano Banana 3 has a better understanding of what's in an image. What's improved in Nano Banana 3? We also worked on the things you rely on most, wherever you use Nano Banana 3. - Multi-turn consistency: Refine your scene step by step. The model follows evolving requests more closely while the rest of the composition stays the same. - Subject consistency: Keep characters and products recognizable from scene to scene. - Text rendering and localization: Render crisp, legible text, or translate copy inside existing visuals. - Visual quality and upscaling: Experience richer lighting, finer textures, and improved instruction following across native 1K and 2K outputs, with options to upscale up to 4K and 8K. - Brand and style control: Keep a style consistent across images using multiple reference images, so a set of visuals follows the same design system. - Real-world knowledge: Grounded in the Gemini model's real-world knowledge and web search, Nano Banana 3 more accurately renders specific subjects and real-world concepts. - Aspect ratios: Adapt images to different aspect ratios. We're already seeing developers, creative platforms, and enterprise teams integrate Nano Banana 3 into their products. You can check image origin directly in the Gemini app, Google Search, and Gemini in Chrome, or upload media to SynthID Detector. Starting today, Nano Banana 3 is rolling out globally: - For everyone 1 : Try it in the Gemini app, Google Search, and Gemini Notebook. Nano Banana 3 turns image generation into a true editing workflow.",
-    "nlp_summary": "Today we're introducing Nano Banana 3 — our best image model yet, built to give people more precision and control over their creations. Nano Banana 3 lets you tweak, build, and polish your work step by step. Try Nano Banana 3 today in the Gemini app, Google AI Studio / the Gemini API, Gemini for business, Google Flow, and more. What's new in Nano Banana 3? Nano Banana 3 has a better understanding of what's in an image. What's improved in Nano Banana 3? We also worked on the things you rely on most, wherever you use Nano Banana 3. - Multi-turn consistency: Refine your scene step by step. The model follows evolving requests more closely while the rest of the composition stays the same. - Subject consistency: Keep characters and products recognizable from scene to scene. - Text rendering and localization: Render crisp, legible text, or translate copy inside existing visuals. - Visual quality and upscaling: Experience richer lighting, finer textures, and improved instruction following across native 1K and 2K outputs, with options to upscale up to 4K and 8K. - Brand and style control: Keep a style consistent across images using multiple reference images, so a set of visuals follows the same design system. - Real-world knowledge: Grounded in the Gemini model's real-world knowledge and web search, Nano Banana 3 more accurately renders specific subjects and real-world concepts. - Aspect ratios: Adapt images to different aspect ratios. We're already seeing developers, creative platforms, and enterprise teams integrate Nano Banana 3 into their products. You can check image origin directly in the Gemini app, Google Search, and Gemini in Chrome, or upload media to SynthID Detector. Starting today, Nano Banana 3 is rolling out globally: - For everyone 1 : Try it in the Gemini app, Google Search, and Gemini Notebook. Nano Banana 3 turns image generation into a true editing workflow.",
-    "final_summary": null,
-    "category": "AI / Machine Learning",
+    "id": "df811de4e4c4",
+    "title": "What a lovely hat",
+    "url": "https://iacr.org/policy/ai_statement.html",
+    "site": "iacr.org",
+    "author": null,
+    "word_count": 1266,
+    "summary": "The International Association for Cryptologic Research (IACR) has issued a statement opposing government security‑clearance requirements, mandatory pre‑publication review, and privileged access to cryptographic research findings. It calls for open, transparent AI safeguards and independent research tools, urging public funding agencies, universities, and research consortia to support reproducible, unrestricted cryptologic research.",
+    "nlp_summary": "Statement of the International Association for Cryptologic Research Board of Directors on AI and the Future of Open Cryptographic Research The International Association for Cryptologic Research (IACR) is an international non-profit scientific organization dedicated to advancing research in cryptology and related fields. Announcements in early December 2026 by frontier AI laboratories and government agencies highlighted the potential of AI-assisted research to identify weaknesses in deployed cryptographic systems and underscored the urgency of transitioning to post-quantum cryptography. At the same time, public reporting has described government requests to pause certain AI-assisted cryptographic research and proposals for broader restrictions, potentially including security-clearance requirements, limitations on commercial users investigating cryptographic weaknesses, and privileged government access to discoveries before publication. Commercial AI providers have introduced usage policies and automated safeguards restricting certain forms of cryptographic research, including work conducted through vetted security programs. These responsibilities do not justify placing independent cryptographic research under continuing government supervision or imposing blanket restrictions on the tools and methods of scientific inquiry. Independent cryptologic research must remain free from government supervision and clearance regimes. The IACR opposes government security-clearance requirements, mandatory pre-publication review, privileged access to research findings, and restrictions based on nationality or institutional affiliation for unclassified academic and independent research. The security of the digital society depends on open standards selected through transparent processes and subjected to rigorous independent public evaluation. AI safeguards affecting cryptologic research must be transparent and developed with the scientific community. Government interventions and corporate restrictions affecting scientific research must be open to public scrutiny. Where safeguards restrict certain capabilities, AI providers should establish transparent research programs enabling all researchers to conduct independent cryptographic research. The IACR urges public funding agencies, universities, and international research consortia to invest in open, reproducible research tools and shared academic computing infrastructure, ensuring that cryptologic research can advance independently of commercial or political control. The security of our digital future depends on keeping cryptographic research open.",
+    "final_summary": "The International Association for Cryptologic Research (IACR) has issued a statement opposing government security‑clearance requirements, mandatory pre‑publication review, and privileged access to cryptographic research findings. It calls for open, transparent AI safeguards and independent research tools, urging public funding agencies, universities, and research consortia to support reproducible, unrestricted cryptologic research.",
+    "summary_source": "groq",
+    "image": null,
+    "category": "Cybersecurity",
     "keywords": [
-      "banana",
-      "nano",
-      "image",
-      "gemini",
-      "model",
-      "google",
-      "creative",
-      "step",
-      "capabilities",
-      "control",
-      "improved",
-      "app"
+      "research",
+      "scientific",
+      "independent",
+      "cryptographic",
+      "security",
+      "access",
+      "systems",
+      "open",
+      "government",
+      "public",
+      "safeguards",
+      "restrictions"
     ],
-    "relevance_score": 31.13,
+    "relevance_score": 33.14,
     "impact_score": 0.0,
-    "content_type": "engineering_blog",
+    "content_type": "news_article",
     "text_source": "article",
     "sources": [
       {
-        "name": "Google DeepMind",
-        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+        "name": "Hacker News (AI)",
+        "url": "https://iacr.org/policy/ai_statement.html"
       }
     ],
-    "published_at": "2026-12-08T00:00:00+00:00",
-    "updated_at": "2026-12-18T04:20:43.108045+00:00",
+    "published_at": "2026-12-06T00:00:00+00:00",
+    "updated_at": "2026-12-22T06:58:13.345187+00:00",
     "rank_score": 0,
-    "signal_score": 1,
-    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header__light__16-9.width-1300.png"
+    "signal_score": 1
   }
 ]
