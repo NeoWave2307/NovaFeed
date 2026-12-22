@@ -1,1 +1,163 @@
-[]
+[
+  {
+    "raw_title": "Privacy-First Multi-Agent AI Powered Virtual Counselor for SBIRT: Integrating Large Avatar Models with Zero-Retention Architectures",
+    "link": "https://arxiv.org/abs/2612.31537",
+    "raw_summary": "arXiv:2612.31537v1 Announce Type: new \nAbstract: The Screening, Brief Intervention, and Referral to Treatment (SBIRT) framework is critical for early detection of substance use problems, yet its clinical adoption is impeded by resource constraints and patient reluctance to disclose sen- sitive behaviors. While Large Language Models (LLMs) offer conversational capabilities, their clinical deployment is limited by unreliable protocol adherence and privacy concerns. We introduce a Privacy-First Multi-Agent Virtual Counselor that operationalizes SBIRT by treating LLMs as protocol-driven generators governed by an explicit state machine, rather than autonomous decision-makers. Our blackboard-based architecture orchestrates specialized agents for screening such as AUDIT (Alcohol Use Disorders Identification Tests) and DAST (Drug Abuse Screening Test), motivational interviewing, and crisis response, achieving 97.2% protocol accuracy and 98.8% crisis detection recall on 500 simulated profiles. We address data se- curity through a Hybrid Privacy Architecture combining server- side zero-retention design (RAM-only processing, no persistent storage on our infrastructure) with optional client-side encrypted state, supported by an explicit threat model and auditable en- gineering controls. To support therapeutic alliance, we integrate a Large Avatar Model providing synchronized non-verbal cues as a presentation layer. This work demonstrates an auditable architectural approach to protocol-co",
+    "source": "arXiv cs.AI",
+    "published": "Tue, 22 Dec 2026 00:00:00 -0500"
+  },
+  {
+    "raw_title": "Interpretable Multimodal Depression Screening on Cam-CAN via fMRI Connectivity Graph Neural Networks and Clinical Measures",
+    "link": "https://arxiv.org/abs/2612.31555",
+    "raw_summary": "arXiv:2612.31555v1 Announce Type: new \nAbstract: Population-based screening for Major Depressive Disorder requires balancing sensitivity against specificity to avoid overwhelming clinical resources. Existing screening pipelines often rely on self-report questionnaires and do not integrate neuroimaging with clinical phenotypes. We evaluate multimodal decision-level fusion that combines resting-state fMRI connectivity graphs with clinical measures (sleep quality, anxiety, age) for depression screening. Using the Cam-CAN cohort (N=652; $\\sim$15\\% reporting depression requiring treatment), we compare graph neural network (GNN) architectures and fusion policies under 5-fold cross-validation with nested validation. A Graph Isomorphism Network with Risk-Union Fusion (RUF) achieves AUC of 0.85 with 62\\% sensitivity at 90\\% specificity, supporting sensitivity-oriented first-stage screening by flagging risk detected by either modality. Integrated Gradients identifies connectivity biomarkers localizing predominantly to temporal and cingulate regions. These results support interpretable multimodal integration for population-based depression screening.",
+    "source": "arXiv cs.AI",
+    "published": "Tue, 22 Dec 2026 00:00:00 -0500"
+  },
+  {
+    "raw_title": "Pirates of America: A Simulated Environment for Evaluating Agentic Systems in Conflict Scenarios",
+    "link": "https://arxiv.org/abs/2612.31562",
+    "raw_summary": "arXiv:2612.31562v1 Announce Type: new \nAbstract: Evaluating LLM-based agents in conflict settings requires environments that can simulate adversarial dynamics and imperfect information, as well as frameworks that stress test not just the backbone models but also the harnesses that modulate their interaction with the environment. Existing benchmarks often isolate these properties, rather than combine them into one platform. Pirates of America (PoA) fills this gap by providing an open-source framework for evaluating backbone models and their harnesses in a complex and customizable naval environment. PoA encompasses a simulator that supports two rival teams competing to complete various tasks, and the infrastructure for testing models and harnesses in both single-player and adversarial scenarios, using both single- and multi-agent harnesses. This work presents the simulator's specifications, a suite of baseline harnesses, and results across multiple predefined game scenarios. We additionally utilize a rule extraction method that distills interpretable strategies from past traces of agent decision-making, which are then leveraged to improve performance in subsequent runs. Experimental evaluations surface failure modes that illustrate the importance of evaluating backbone LLMs in tandem with, and not separate from, the various harness components steering their agentic behavior. Overall, PoA offers a general-purpose platform for benchmarking agentic systems as new models, harnesses",
+    "source": "arXiv cs.AI",
+    "published": "Tue, 22 Dec 2026 00:00:00 -0500"
+  },
+  {
+    "raw_title": "Knowing When to Ask: Multi-LLM Disagreement for Biomedical Mapping Review",
+    "link": "https://arxiv.org/abs/2612.31608",
+    "raw_summary": "arXiv:2612.31608v1 Announce Type: new \nAbstract: Assessing the quality of concept mappings to the Observational Medical Outcomes Partnership (OMOP) Common Data Model using the five mapping-relation categories of the Simple Standard for Sharing Ontological Mappings (SSSOM) requires expert judgment, making large-scale assessment difficult. We investigate large language models (LLMs) for this task through a selective-prediction framework, using a benchmark of 220 expert-graded mappings. We find that the strongest individual model (Claude, 80.9% accuracy) performs at least as well as a four-model jury (77.3%), with near-identical semantic cost-weighted Cohen's $\\kappa$ (0.840 vs. 0.835). This pattern holds across five cost matrices. For this mixed-capability panel under the tested token budget, majority voting did not improve accuracy over its strongest member. We also find that disagreement among models, measured by vote margin, provides a stronger signal for selective abstention than verbalized confidence, retaining higher selective accuracy at matched coverage (e.g., 0.87 vs. 0.80 at 80% coverage). However, this in-sample advantage did not survive held-out threshold selection, limiting conclusions about its practical effectiveness. These findings suggest that model disagreement may help prioritize mappings for expert review, although larger datasets are needed to establish its reliability. We contextualize the results using inter-curator agreement ($\\kappa$ = 0.617 on 34 overl",
+    "source": "arXiv cs.AI",
+    "published": "Tue, 22 Dec 2026 00:00:00 -0500"
+  },
+  {
+    "raw_title": "Hierarchical Embedding of DNA Barcode Taxonomy with Hyperbolic Entailment Cones",
+    "link": "https://arxiv.org/abs/2612.31618",
+    "raw_summary": "arXiv:2612.31618v1 Announce Type: new \nAbstract: DNA barcodes are widely used to assign specimens to taxa, but existing barcode encoders learn embeddings that do not reflect the taxonomic hierarchy. We embed taxonomic labels and DNA barcodes in a shared hyperbolic space in which each taxon's entailment cone lies inside its parent's cone and does not overlap its siblings' cones. Unlike methods that classify barcodes by matching them against a labelled reference library of exemplar samples, our method can be deployed on barcodes of species not seen during training. Samples are detected as unseen if they lie outside all learnt species cones (84.62% recall), whilst also classifying them at genus level (73.09% accuracy) and higher ranks via nearest-label retrieval. Compared with stacked entailment loss (SEL), our method keeps almost all species cones fully inside their genus cones (99.98% vs. 22.29% for SEL) and SEL detects no unseen species. Relative to an entailment and contrastive baseline adapted from MERU, which does not maintain hierarchical structure between label embeddings from different ranks, our method preserves the hierarchy while flagging far fewer seen-species samples as unseen (8.80% vs. 27.34%) at a similar recall.",
+    "source": "arXiv cs.AI",
+    "published": "Tue, 22 Dec 2026 00:00:00 -0500"
+  },
+  {
+    "raw_title": "Mistral Discovery: Frontier AI in the hands of scientists",
+    "link": "https://mistral.ai/news/mistral-discovery/",
+    "raw_summary": "Comments",
+    "source": "Hacker News (AI)",
+    "published": "Tue, 22 Dec 2026 15:58:09 +0000"
+  },
+  {
+    "raw_title": "Ask HN: Are you going to stop using Claude at work?",
+    "link": "https://news.ycombinator.com/item?id=51010756",
+    "raw_summary": "Comments",
+    "source": "Hacker News (AI)",
+    "published": "Tue, 22 Dec 2026 18:13:58 +0000"
+  },
+  {
+    "raw_title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
+    "link": "https://www.garygitton.com/notes/rattle-lineage-audit",
+    "raw_summary": "Comments",
+    "source": "Hacker News (AI)",
+    "published": "Tue, 22 Dec 2026 17:56:45 +0000"
+  },
+  {
+    "raw_title": "Claude Opus 5.6 requires data retention by default",
+    "link": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+    "raw_summary": "Comments",
+    "source": "Hacker News (AI)",
+    "published": "Tue, 22 Dec 2026 17:21:32 +0000"
+  },
+  {
+    "raw_title": "Ask HN: Where did you move to from Claude Code",
+    "link": "https://news.ycombinator.com/item?id=51002896",
+    "raw_summary": "Comments",
+    "source": "Hacker News (AI)",
+    "published": "Tue, 22 Dec 2026 07:21:28 +0000"
+  },
+  {
+    "raw_title": "Anthropic is speedrunning the \"trust\" problem",
+    "link": "https://news.ycombinator.com/item?id=51010557",
+    "raw_summary": "Comments",
+    "source": "Hacker News (AI)",
+    "published": "Tue, 22 Dec 2026 18:00:00 +0000"
+  },
+  {
+    "raw_title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+    "link": "https://news.ycombinator.com/item?id=51004044",
+    "raw_summary": "Comments",
+    "source": "Hacker News (AI)",
+    "published": "Tue, 22 Dec 2026 09:36:14 +0000"
+  },
+  {
+    "raw_title": "Bringing real-time security oversight to AI agents",
+    "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+    "raw_summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+    "source": "Google DeepMind",
+    "published": "Tue, 22 Dec 2026 14:02:46 +0000"
+  },
+  {
+    "raw_title": "The Depth Tax: How Looped Language Models Spend Recurrence Across Languages",
+    "link": "https://tldr.takara.ai/p/2612.35043",
+    "raw_summary": "Looped language models reuse one block of layers a variable number of times, so the depth each token receives can be raised at test time or cut short by an exit rule. However, these exit rules were designed and evaluated in English, and whether the depth they grant is shared fairly across languages has not been examined. To address this, we measure how Ouro-1.4B, Ouro-2.6B, Huginn-0125 and a recurrence-retrofitted Llama spend their loops in 29 languages across six resource classes, reading every loop through each model's own output head on parallel FLORES+, Belebele and MultiBLiMP data. On Ouro and Huginn, the loops remove 20-33% of English sentence loss but 31-71% for the other resource classes, shrinking Ouro-2.6B's loss gap to English from 3.9-7.8x to 1.8-3.7x, and low-resource Latin-script languages converge later on Huginn (loop 10-12 against 6 for English). Loops raise grammaticality in every MultiBLiMP language on Ouro, yet Belebele comprehension in resource classes 0-2 stays near chance (at most 29%) at every depth. The cost appears at exit: at Huginn's default argmax rule, English forgoes 2.5% of its depth gain and class-2 languages 6.0%. Per-language thresholds calibrated on 200 unlabelled sentences reduce the worst class gap from 2.1% to 0.45% for 7% more compute. A native-head lens further shows that Ouro passes through English inside every loop rather than across loops.",
+    "source": "Takara Daily Papers",
+    "published": "Mon, 21 Dec 2026 15:38:50 +0000"
+  },
+  {
+    "raw_title": "Judging the Thinking Pattern Enables Self-Distillation on Hard Reasoning Tasks",
+    "link": "https://tldr.takara.ai/p/2612.35406",
+    "raw_summary": "Self-distillation has emerged as a strong alternative to reinforcement learning with verifiable rewards (RLVR). A self-teacher with privileged information (e.g., a reference solution) provides dense token-level supervision on hard problems where RLVR rarely receives positive reward. In practice, however, on-policy self-distillation (on-policy SD) often fails on long chain-of-thought tasks such as mathematical reasoning. Privileged information induces a distribution gap -- the teacher reasons very differently than the student, causing the student's reasoning to collapse. Prior methods constrain the teacher with token-level similarity rewards, which are easily reward-hacked and fail to semantically preserve thinking patterns of the student. To address this challenge, we introduce Jupiter, where we use the frozen base model as a judge to reward traces that reason faithfully and match the student's own thinking pattern. Jupiter teachers produce traces that reliably improve the student's reasoning performance without reasoning collapse. On hard reasoning problems where RLVR receives little reward signal (e.g., problems the model cannot get correct in 64 attempts), students trained from Jupiter surpass GRPO, whereas on-policy SD and existing pedagogical-teacher methods cause reasoning collapse. Notably, we find that once the self-teacher is trained in the right way, on-policy SD is not required to learn from this teacher -- supervised fine-tuning (SFT) on teacher traces becomes a s",
+    "source": "Takara Daily Papers",
+    "published": "Mon, 21 Dec 2026 18:22:07 +0000"
+  },
+  {
+    "raw_title": "Testing the Test Oracles of Enterprise Agents: An Execution-Grounded Audit of EnterpriseOps-Gym",
+    "link": "https://tldr.takara.ai/p/2612.35219",
+    "raw_summary": "Do the SQL checks in EnterpriseOps-Gym capture what enterprise users ask agents to do, and how do errors in those checks affect reported scores? We investigate all 649 public tasks through mechanical screening, human execution and review of recorded traces. We find contradictory assertions, checks that accept duplicate records and expected values that the available tools cannot produce. For each of 475 retained tasks, a worker reached a passing state on the unmodified task. Each worker could inspect assertion names and pass/fail feedback and make up to four submissions per task. A pass establishes that the checks are satisfiable under this protocol. How often these checks accept incomplete or incorrect solutions remains unknown. Using 6,490 saved attempts from ten model configurations, we recompute scores on the retained tasks and separately examine how changing the checks affects individual verdicts. Restricting the task set raises every configuration's pass rate by 1.4-12.0 percentage points. The full and retained rankings agree in the observed data and in 58% of paired task-bootstrap samples. On 19 tasks where the evaluator compares numeric strings with integers, numeric comparison reclassifies 36 of 190 failures as SQL passes. Changes to task instructions or tools require fresh executions.",
+    "source": "Takara Daily Papers",
+    "published": "Mon, 21 Dec 2026 16:59:39 +0000"
+  },
+  {
+    "raw_title": "Minimax Limits of Adaptive Averaging and Batching in SGD",
+    "link": "https://tldr.takara.ai/p/2612.34814",
+    "raw_summary": "Averaging SGD checkpoints can improve on the last iterate, while larger batches reduce gradient noise but consume more samples. We ask how much these choices can improve the worst-case guarantee under prescribed learning rates and the fixed SGD update rule. To characterize these limits, we study convex quadratics with curvature at most $L$ and additive IID noise, using convex averages with the same averaging weights in every coordinate. We prove that, for fixed batch sizes, choosing averaging weights from the observed trajectory has the same minimax value as fixing them optimally before training. For joint averaging and batching, integer batch sizes may also adapt to training feedback, with a total sample budget and a maximum batch size per update enforced on every run. The minimax value then equals that of the best randomized plan specifying all batch sizes and averaging weights before training, independently of the instance and samples. These randomized plans can strictly improve on deterministic plans. Both equalities hold for any positive learning-rate sequence, with the worst case taken over all finite dimensions. For inverse-root rates $γ_t=c/\\sqrt{t+1}$, $01$ is a fixed integer, and initialization and noise budgets are fixed, positive, and finite. We conclude that these exact values provide benchmarks for comparing learning-rate sequences and bounding the improvement available beyond feasible averaging and batching plans.",
+    "source": "Takara Daily Papers",
+    "published": "Mon, 21 Dec 2026 13:52:55 +0000"
+  },
+  {
+    "raw_title": "Are Well-Trained Surrogates Optimal? Rethinking the Surrogate Role with Instability for Unlearnable Examples",
+    "link": "https://tldr.takara.ai/p/2612.33967",
+    "raw_summary": "Unlearnable Examples (UEs) aim to protect data from unauthorized model training by injecting imperceptible perturbations that degrade model generalization. Existing methods typically rely on well-trained surrogate models to generate such perturbations, implicitly assuming that stronger surrogates yield better degradation. In this work, we challenge this widely adopted assumption and show that it is fundamentally suboptimal. We provide theoretical insights by establishing an upper bound on the target model's generalization error, showing that perturbation effectiveness is closely related to the surrogate's sensitivity to input perturbations. Specifically, a less robust surrogate model leads to stronger poisoning performance. Motivated by this analysis, we propose a simple yet effective stability metric to select optimal surrogate models for single-level methods. We further extend this principle to bi-level optimization frameworks. Beyond revealing the bi-level method's implicit reliance on non-robust surrogates, we substantially boost its poisoning performance by the stability-based surrogate selection as well. Experiments on five datasets and four representative UE methods show that our stability-based surrogate model selection strategy reduces the target model's test accuracy by an average of 18% compared with well-trained surrogates. Notably, this is the first work to reduce CIFAR-10 test accuracy to 10% under a perturbation budget of 1/255, whereas prior UE methods typical",
+    "source": "Takara Daily Papers",
+    "published": "Mon, 21 Dec 2026 04:07:13 +0000"
+  },
+  {
+    "raw_title": "NutriMind: Personalized Dietary Analysis via Multimodal LLMs Grounded by Quantitative Nutrition Estimates",
+    "link": "https://tldr.takara.ai/p/2612.35468",
+    "raw_summary": "Personalized dietary analysis requires accurate nutrition estimation together with consideration of individual needs and goals. Recent advances in multimodal language models have shown promise in supporting this task, but they still struggle to estimate food portions accurately when high precision is required. This limitation can lead to inaccurate nutrient estimates and leave the resulting reports without a reliable quantitative basis. To address these limitations, we propose NutriMind as a structured and evidence-driven framework that generates personalized dietary analysis grounded by quantitative nutrition estimates and user profile information. First, we propose a Visual Nutrition Estimator (VNE) based on food appearance and estimated depth. It incorporates a Channel-Decoupled Hybrid Fusion (CDHF) module to progressively fuse appearance and geometric cues for more accurate nutrition estimation. Second, the food image and predicted food mass jointly guide a Food-Domain-Adapted (FDA) multimodal language model to perform fine-grained ingredient identification and portion estimation. Finally, user profile information, estimated nutrient values, and ingredient portions are combined to generate personalized dietary analysis covering nutritional assessment, suitability for the user, and recommendations. Experiments on Nutrition5k demonstrate that NutriMind achieves competitive performance in nutrient and portion estimation, while evaluations by nutrition experts support the rel",
+    "source": "Takara Daily Papers",
+    "published": "Mon, 21 Dec 2026 18:48:11 +0000"
+  },
+  {
+    "raw_title": "From Design Automation to Research Automation: A Thermal Modeling Case Study in Advanced Packaging",
+    "link": "https://tldr.takara.ai/p/2612.34105",
+    "raw_summary": "Thermal surrogates accelerate chiplet design, but developing them requires researchers to decide which models to build, which experiments to run, and which ideas to abandon. We introduce ThermArena, a framework that delegates these research decisions to AI agents. Given a prediction objective, training data, and a four- to eight-hour active-work budget, agents independently formulate hypotheses, design controlled experiments, and refine their models based on experimental evidence. Across 21 autonomous research runs under seven settings, every submitted model outperforms nine human-designed baselines and a four-model ensemble of the strongest baseline on 3,000 held-out temperature fields. Median RMSE and peak-temperature error decrease by 27.0% and 53.0%, respectively, relative to the strongest single-model baseline. Beyond accuracy improvements, the agents converge on effective modeling strategies, such as separating global temperature from spatial variations, and reject seemingly promising designs through controlled comparisons. After retraining, 14 of the 21 model recipes outperform the strongest baselines on both layout and material variation tasks. Although zero-shot generalization to unseen packages remains challenging, changing the validation objective leads agents to favor physics-informed designs. These results suggest that AI agents can assume substantial responsibility for developing EDA models, while researchers retain control over research objectives and evaluatio",
+    "source": "Takara Daily Papers",
+    "published": "Mon, 21 Dec 2026 06:19:29 +0000"
+  },
+  {
+    "raw_title": "Sparse Hotspot Readouts for Early Seed Triage in Text-to-Video Diffusion",
+    "link": "https://tldr.takara.ai/p/2612.34419",
+    "raw_summary": "Text-to-video (T2V) diffusion models exhibit large seed-dependent quality variation, and the standard best-of-\n  workflow draws many seeds per prompt only to discard most of them after full generation. We ask whether the model's own early cross-attention already reveals which candidate seeds are worth continuing. Our key finding is that early cross-attention contains a sparse, localized signal: a small number of \\emph{(analysis level, branch, step, layer)} hotspots in the first denoising steps expose attention entropy and dispersion patterns that correlate with final seed quality. We turn this observation into a lightweight seed-selection method. Given a pool of seeds for the same prompt, we run only an early two-step probe, extract scalar statistics from the four discovered hotspots, and use a ridge readout to decide which seeds should continue to full generation. On Wan2.1-T2V-1.3B, evaluated on 91 unseen prompts of the VBench overall-consistency suite with 20 seeds per prompt, the readout consistently separates selected from rejected seeds, yielding positive gaps in our per-clip embedding-distance target on both held-out prompts and the full VBench-scale evaluation ( , 95% CI at top-1 keep). Under an identical two-step probe budget, seed-selection rules transferred from four published mechanisms all land below a permutation-based random reference. Coupled with Wan2.1's native \\texttt{stop_after_step} hook, the method saves 79.7% wall-clock time in a two-GPU deployment whil",
+    "source": "Takara Daily Papers",
+    "published": "Mon, 21 Dec 2026 09:52:36 +0000"
+  },
+  {
+    "raw_title": "T-MEM: Version-Aware Evidence Retrieval for Long-Term LLM Agent Memory",
+    "link": "https://tldr.takara.ai/p/2612.34037",
+    "raw_summary": "Long-term LLM agents must reconstruct a user's current state from interaction histories containing information that evolves over time. Although recent memory systems improve memory organization and temporal maintenance, their retrieval mechanisms often continue to prioritize semantic relevance. Consequently, retrieved records may be topically relevant yet have been superseded by later updates. To address these limitations, we propose T-MEM, a version-aware framework that preserves both factual evidence and its evolution. T-MEM formulates long-term memory retrieval as constructing a reliable evidence context for inferring the user's current state. During memory construction, it canonicalizes extracted facts, organizes them into semantic slots and fact families, and maintains version chains that indicate whether a newly observed fact confirms an earlier one, remains valid alongside it, or supersedes it. During retrieval, T-MEM grounds each query into structured constraints and adaptively combines structural retrieval with complementary semantic retrieval. It then packages the selected facts with their source events and provides a confidence signal to identify cases where the available evidence is insufficient or inconsistent. Experiments on LoCoMo and LongMemEval-S with two LLM backbones show that T-MEM achieves the strongest overall performance, with maximum relative gains of 6.3% and 18.9% over the strongest baselines, respectively. It also consistently provides more trustwor",
+    "source": "Takara Daily Papers",
+    "published": "Mon, 21 Dec 2026 05:08:48 +0000"
+  },
+  {
+    "raw_title": "HiLo-CBCT-LTR Dataset: A Comprehensive High- and Low Dose Cone Beam CT Phantom Dataset for Learned Tomographic Reconstruction",
+    "link": "https://tldr.takara.ai/p/2612.34808",
+    "raw_summary": "Medical image reconstruction is the process of transforming raw measurement data into clinically interpretable volumetric images and directly affects the quality of the resulting image. Artificial intelligence-based tomographic reconstruction extends this process by utilizing data driven models that better handle noise, sparse view acquisition, and low dose settings. However, these methods are data hungry and require large datasets to be trained effectively. This dataset provides a rich collection of 1,045 pairs of low- and high-dose cone-beam computed tomography (CBCT) projections acquired using a novel phantom with a wide range of variation capabilities, along with their corresponding reconstructed images. Its primary research application is to train learnable tomographic reconstruction methods so that a model can take low dose projection data as input and reconstruct an image with the quality of a high dose acquisition. Hence, the model leverages the benefits of low dose exposure while still achieving the high image quality of with high dose scans. This is the first CBCT dataset providing paired low- and high-dose raw projections and corresponding reconstructions making it a valuable benchmark resource for advancing AI-driven low-dose CBCT reconstruction research and clinically deployable reconstruction algorithms.",
+    "source": "Takara Daily Papers",
+    "published": "Mon, 21 Dec 2026 13:49:04 +0000"
+  }
+]

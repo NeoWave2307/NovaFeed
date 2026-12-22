@@ -37,8 +37,8 @@
     ],
     "published_at": "2026-12-18T00:00:00-05:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 55.44,
-    "signal_score": 6,
+    "rank_score": 54.39,
+    "signal_score": 5,
     "image": null
   },
   {
@@ -78,9 +78,51 @@
     ],
     "published_at": "2026-12-16T00:00:00+00:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 55.02,
-    "signal_score": 6,
+    "rank_score": 53.97,
+    "signal_score": 5,
     "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16-9.width-1300.png"
+  },
+  {
+    "id": "896cda74803d",
+    "title": "Specialist Models in the Age of Generalists",
+    "url": "https://www.tanayj.com/p/specialist-models-in-the-age-of-generalists",
+    "site": "tanayj.com",
+    "author": "Tanay Jaipuria",
+    "word_count": 1229,
+    "summary": "Specialist models such as TypeSafe’s Jev are emerging as a distinct category, offering zero‑shot classification for workloads that LLMs can handle but may find overkill. These models provide better performance‑to‑cost trade‑offs, improving speed and latency in perception, predictions on non‑LLM‑trained data, and physical control tasks. In the future, many specialist models will be prompted directly by LLMs.",
+    "nlp_summary": "While those point to a world where LLMs may rule everything, we're also seeing the rise of decision models which began with the launch of TypeSafe's Jev and has now become a model category of its own. In many ways, Jev was a zero-shot classification model, taking a workload (classification) which LLMs could do, but maybe were a bit of an overkill for, and building a specialized model for that workload that can still work out of the box across many domains and verticals for that use case (and so still ~zero shot). While it is amazing that the most frontier LLM can create the same output as say a video model or a much smaller robotics model, the cost of the model in production will play an important role. Specialized models such as Jev that can offer a better much performance to cost trade-off can earn their place on that basis. In an ideal world, many of these specialized models are used as tools by a core LLM. LLMs are generally well suited for these but specialized models can offer significant cost/latency improvements. - Perception where models extract information from various modalities. Here, specialized models can outperform on realism/fidelity as well as speed/latency, thoug increasingly may be controlled by LLMs. - Predictions: In areas where data distribution/formats are quite different from what LLMs are primarily trained on such as time series/tabular data, specialized models can offer better performance. - Physical Control: LLMs will play an increasing role in robotics planning and reasoning but smaller specialized models may have a role in dexterous manipulation, faster and more economic control, etc. The other thing I see as already happening and will be even more true over time is that in the future many of these specialist models will be prompted directly by LLMs.",
+    "final_summary": "Specialist models such as TypeSafe’s Jev are emerging as a distinct category, offering zero‑shot classification for workloads that LLMs can handle but may find overkill. These models provide better performance‑to‑cost trade‑offs, improving speed and latency in perception, predictions on non‑LLM‑trained data, and physical control tasks. In the future, many specialist models will be prompted directly by LLMs.",
+    "summary_source": "groq",
+    "image": "https://substackcdn.com/image/fetch/$s_!UjoF!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4d40184b-3f63-4b06-8454-6340ca5749df_3040x1600.png",
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "models",
+      "llms",
+      "specialist",
+      "model",
+      "specialized",
+      "llm",
+      "cost",
+      "world",
+      "jev",
+      "decision",
+      "various",
+      "needs"
+    ],
+    "relevance_score": 70.29,
+    "impact_score": 38.0,
+    "content_type": "news_article",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "TLDR AI",
+        "url": "https://www.tanayj.com/p/specialist-models-in-the-age-of-generalists"
+      }
+    ],
+    "published_at": "2026-12-21T00:00:00+00:00",
+    "updated_at": "2026-12-22T19:33:10.816095+00:00",
+    "rank_score": 53.74,
+    "signal_score": 5
   },
   {
     "id": "30be574f6391",
@@ -120,7 +162,7 @@
     ],
     "published_at": "2026-12-18T00:00:00+00:00",
     "updated_at": "2026-12-19T06:54:19.088955+00:00",
-    "rank_score": 52.99,
+    "rank_score": 51.94,
     "signal_score": 5,
     "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-helium__blog-cover.width-1300.png"
   },
@@ -161,9 +203,51 @@
     ],
     "published_at": "2026-12-16T00:00:00+00:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 51.82,
+    "rank_score": 50.77,
     "signal_score": 5,
     "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini-live-1-bundle.width-1300_xoCI79j.png"
+  },
+  {
+    "id": "a08a108e9fe9",
+    "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 at flat API prices, debuts Claude 3D Builds and new multi-agent Constitution",
+    "url": "https://venturebeat.com/technology/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-at-flat-api-prices-debuts-claude-3d-builds-and-new-multi-agent-constitution",
+    "site": "venturebeat.com",
+    "author": null,
+    "word_count": 0,
+    "summary": "Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, keeping API prices flat while improving performance in agentic coding, legal analysis, healthcare, and robotics. The company also launched Claude 3D Builds, a beta tool that turns prompts and sketches into physics‑tested, 3‑D‑printable designs, and updated Claude’s constitution to tighten safeguards for autonomous multi‑agent swarms. Usage limits will double during the holidays.",
+    "nlp_summary": "Anthropic has launched Claude Opus 5.6 and Claude Sonnet 5.6, keeping prices flat while improving benchmark performance across agentic coding, legal analysis, healthcare, and robotics. The AI lab has also debuted Claude 3D Builds, a tool that turns prompts and sketches into physics-tested, real-world 3D-printable designs, in beta. Usage limits will be doubled across paid tiers during the holidays. The company has rolled out stricter safeguards and updated version 2 of Claude's constitution, explicitly rewriting alignment rules for autonomous multi-agent swarms.",
+    "final_summary": "Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, keeping API prices flat while improving performance in agentic coding, legal analysis, healthcare, and robotics. The company also launched Claude 3D Builds, a beta tool that turns prompts and sketches into physics‑tested, 3‑D‑printable designs, and updated Claude’s constitution to tighten safeguards for autonomous multi‑agent swarms. Usage limits will double during the holidays.",
+    "summary_source": "groq",
+    "image": null,
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "claude",
+      "agent",
+      "constitution",
+      "multi",
+      "anthropic",
+      "flat",
+      "opus",
+      "prices",
+      "sonnet",
+      "3d builds",
+      "doubled",
+      "holidays"
+    ],
+    "relevance_score": 77,
+    "impact_score": 12.0,
+    "content_type": null,
+    "text_source": "feed_summary",
+    "sources": [
+      {
+        "name": "TLDR AI",
+        "url": "https://venturebeat.com/technology/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-at-flat-api-prices-debuts-claude-3d-builds-and-new-multi-agent-constitution"
+      }
+    ],
+    "published_at": "2026-12-22T00:00:00+00:00",
+    "updated_at": "2026-12-22T19:33:10.816095+00:00",
+    "rank_score": 49.37,
+    "signal_score": 5
   },
   {
     "id": "9846d6d6f7aa",
@@ -202,7 +286,7 @@
     ],
     "published_at": "2026-12-18T04:46:23.765622+00:00",
     "updated_at": "2026-12-18T04:46:36.923229+00:00",
-    "rank_score": 49.82,
+    "rank_score": 48.77,
     "signal_score": 5,
     "image": "https://opengraph.githubassets.com/d09eb40a6c024c179b69e3bc721c5f4f8725a7324bf2102c5f70b0e410301edc/google-gemini/gemini-skills"
   },
@@ -245,7 +329,7 @@
     ],
     "published_at": "2026-12-21T21:12:59.807113+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 49.79,
+    "rank_score": 48.74,
     "signal_score": 5
   },
   {
@@ -287,7 +371,7 @@
     ],
     "published_at": "2026-12-20T00:00:00+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 49.15,
+    "rank_score": 48.1,
     "signal_score": 5
   },
   {
@@ -329,7 +413,7 @@
     ],
     "published_at": "2026-12-20T15:45:13.289152+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 48.08,
+    "rank_score": 47.03,
     "signal_score": 5
   },
   {
@@ -370,7 +454,7 @@
     ],
     "published_at": "2026-12-19T06:25:11.519572+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 47.95,
+    "rank_score": 46.91,
     "signal_score": 5,
     "image": "https://opengraph.githubassets.com/7bbf20ff9c88b3ef133b589d6d4a62638c3400713f92167eec98c7ff77873ce4/BerriAI/litellm"
   },
@@ -413,7 +497,7 @@
     ],
     "published_at": "2026-12-20T00:00:00+00:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 47.81,
+    "rank_score": 46.76,
     "signal_score": 5
   },
   {
@@ -455,7 +539,7 @@
     ],
     "published_at": "2026-12-21T00:00:00-05:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 46.92,
+    "rank_score": 45.87,
     "signal_score": 5
   },
   {
@@ -496,7 +580,7 @@
     ],
     "published_at": "2026-12-18T00:00:00-05:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 46.64,
+    "rank_score": 45.59,
     "signal_score": 5,
     "image": null
   },
@@ -539,8 +623,8 @@
     ],
     "published_at": "2026-12-20T15:45:13.288759+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 45.93,
-    "signal_score": 5
+    "rank_score": 44.88,
+    "signal_score": 4
   },
   {
     "id": "8afd950883a7",
@@ -581,8 +665,8 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 45.72,
-    "signal_score": 5
+    "rank_score": 44.67,
+    "signal_score": 4
   },
   {
     "id": "154fbef78131",
@@ -623,7 +707,7 @@
     ],
     "published_at": "2026-12-21T21:12:59.807547+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 44.36,
+    "rank_score": 43.31,
     "signal_score": 4
   },
   {
@@ -663,9 +747,51 @@
     ],
     "published_at": "2026-12-18T04:19:18.437176+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 44.29,
+    "rank_score": 43.24,
     "signal_score": 4,
     "image": "https://opengraph.githubassets.com/6d43696edd3904c30d0b13866d524d8e677baad489be181cf75ba43d423450ad/Wan-Video/Wan2.1"
+  },
+  {
+    "id": "90bfa2ebe2c5",
+    "title": "Security Saves SaaS?",
+    "url": "https://tomtunguz.com/security-saves-saas",
+    "site": "tomtunguz.com",
+    "author": "Tomasz Tunguz",
+    "word_count": 857,
+    "summary": "Goldman Sachs reports that one large financial institution increased its AI security budget 10‑fold year over year, now spending 50 % of its total AI budget on security, mainly model token fees. Across 80 public software and AI companies in 2026, security vendors added $467 billion in enterprise value, while application software lost $392 billion. The Financial Times notes a sharp rise in U.S. cyber‑insurance claims, with Marsh receiving 141 claims in a single week versus a 2025 average of 13.",
+    "nlp_summary": "In a November 2026 research report, Goldman Sachs interviewed two large financial institutions : one grew its AI security budget 10x year over year, & security now takes 50% of its total AI spend, mostly on model token fees. Across 80 active public software & AI companies in 2026, all eight security vendors rose, adding $467b in enterprise value (+115.8%) with zero value destroyed, while application software fell $392b (-35.7%).3 The Financial Times reports Marsh received 141 U.S. cyber insurance claims in a single week this month, more than 10x its 2025 weekly average of 13 ; Aon logged 630 U.S. claims in Q3, up 50% from 421 a year earlier, pushing premiums higher ahead of January renewals.4 One key question for 2027 : can businesses afford rising AI security costs without squeezing margins or hurting customer experience? It builds higher-margin security products on top of cheaper models from other labs. They will prefer packaged AI SaaS, whose security costs are amortized over 10,000 customers. Quotes are verbatim from the essay (house style replaces \"and\" with \"&\"). ↩︎ - Goldman Sachs Americas Software research report, November 23, 2026 (reported via BigGo Finance) : interviews with two large financial institutions showing one with a 10x YoY jump in AI security spend (now 50% of total AI spend, mostly model token fees) & another planning a ~25% security budget increase in 2027. ↩︎ - A Violent Rotation Beneath the Surface, December 18, 2026 : Koyfin cohort analysis showing Security up +$467b (+115.8%) with every vendor positive while Application fell -$392b (-35.7%). ↩︎ - Lee Harris, Financial Times, \"US cyber insurance claims hit record after surge in AI-powered attacks\", December 18, 2026 : Marsh received 141 U.S. cyber claims in one week vs. its 2025 weekly average of 13 (>10x) ; Aon logged 630 Q3 claims vs.",
+    "final_summary": "Goldman Sachs reports that one large financial institution increased its AI security budget 10‑fold year over year, now spending 50 % of its total AI budget on security, mainly model token fees. Across 80 public software and AI companies in 2026, security vendors added $467 billion in enterprise value, while application software lost $392 billion. The Financial Times notes a sharp rise in U.S. cyber‑insurance claims, with Marsh receiving 141 claims in a single week versus a 2025 average of 13.",
+    "summary_source": "groq",
+    "image": "https://res.cloudinary.com/dzawgnnlr/image/upload/c_fill,g_auto,w_1200,h_630/analysis/security-saves-saas/security-two-paths-480eb5a58026.png",
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "security",
+      "cost",
+      "labs",
+      "microsoft",
+      "saas",
+      "products",
+      "startups",
+      "defense",
+      "second",
+      "models",
+      "software",
+      "margin"
+    ],
+    "relevance_score": 55.31,
+    "impact_score": 34.0,
+    "content_type": "news_article",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "TLDR AI",
+        "url": "https://tomtunguz.com/security-saves-saas"
+      }
+    ],
+    "published_at": "2026-12-21T00:00:00+00:00",
+    "updated_at": "2026-12-22T19:33:10.816095+00:00",
+    "rank_score": 43.16,
+    "signal_score": 4
   },
   {
     "id": "46def5ec6933",
@@ -706,7 +832,7 @@
     ],
     "published_at": "2026-12-20T15:45:13.289057+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 44.01,
+    "rank_score": 42.96,
     "signal_score": 4
   },
   {
@@ -748,7 +874,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 43.62,
+    "rank_score": 42.57,
     "signal_score": 4
   },
   {
@@ -789,7 +915,7 @@
     ],
     "published_at": "2026-12-19T06:25:11.519572+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 43.15,
+    "rank_score": 42.11,
     "signal_score": 4,
     "image": "https://opengraph.githubassets.com/8c5186ac87665a02cf0032ad70ec897d70d6eb5fcccd5373d20c226e4e1e5836/0x4m4/hexstrike-ai"
   },
@@ -832,7 +958,7 @@
     ],
     "published_at": "2026-12-20T00:00:00+00:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 42.99,
+    "rank_score": 41.94,
     "signal_score": 4
   },
   {
@@ -873,7 +999,7 @@
     ],
     "published_at": "2026-12-18T00:00:00-05:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 42.64,
+    "rank_score": 41.59,
     "signal_score": 4,
     "image": null
   },
@@ -916,7 +1042,7 @@
     ],
     "published_at": "2026-12-20T15:45:13.288521+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 42.6,
+    "rank_score": 41.55,
     "signal_score": 4
   },
   {
@@ -958,7 +1084,7 @@
     ],
     "published_at": "2026-12-21T21:12:59.806992+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 42.48,
+    "rank_score": 41.43,
     "signal_score": 4
   },
   {
@@ -998,7 +1124,7 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 42.44,
+    "rank_score": 41.39,
     "signal_score": 4,
     "image": null
   },
@@ -1041,7 +1167,7 @@
     ],
     "published_at": "2026-12-20T15:45:13.288368+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 42.16,
+    "rank_score": 41.11,
     "signal_score": 4
   },
   {
@@ -1081,7 +1207,7 @@
     ],
     "published_at": "2026-12-15T00:00:00+00:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 41.97,
+    "rank_score": 40.92,
     "signal_score": 4,
     "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-decision-2__key-artlockup__light.width-1300.png"
   },
@@ -1123,7 +1249,7 @@
     ],
     "published_at": "2026-12-18T00:00:00+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 41.05,
+    "rank_score": 40.0,
     "signal_score": 4,
     "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop"
   },
@@ -1166,7 +1292,7 @@
     ],
     "published_at": "2026-12-20T00:00:00+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 40.91,
+    "rank_score": 39.86,
     "signal_score": 4
   },
   {
@@ -1207,7 +1333,7 @@
     ],
     "published_at": "2026-12-18T00:00:00-05:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 40.78,
+    "rank_score": 39.73,
     "signal_score": 4,
     "image": null
   },
@@ -1250,7 +1376,49 @@
     ],
     "published_at": "2026-12-15T00:00:00+00:00",
     "updated_at": "2026-12-20T14:45:31.446472+00:00",
-    "rank_score": 39.27,
+    "rank_score": 38.22,
+    "signal_score": 4
+  },
+  {
+    "id": "05758caf8dcb",
+    "title": "GitHub - NVIDIA/NOCA: NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+    "url": "https://github.com/NVIDIA/NOCA",
+    "site": "github.com",
+    "author": null,
+    "word_count": 1786,
+    "summary": "NVIDIA Open Computer Agent (NOCA) is an experimental toolkit that lets researchers run AI agents on isolated target machines via a sandboxed agent. It supports desktop, browser, and terminal workflows, allowing users to vary planning and execution models, inspect tool approvals, and review recorded actions and outcomes. The repository includes setup guides, example runs, and security controls for sandbox policies and credential separation.",
+    "nlp_summary": "NOCA is an experimental toolkit for researchers studying secure computer use by AI agents across desktop applications, browsers and terminals. Use it to run a task on an isolated target machine, vary the models used for planning and execution, and inspect tool approvals, recorded actions and outcomes. NOCA provides the agent and tools to configure, run, and inspect experiments. NVIDIA OpenShell provides the sandbox the agent runs in, with runtime controls for filesystem and network access. The target machine is separate from the agent sandbox; its controllers act through the target user's session. An example experiment with eight VMs, eight sandboxes and eight tasks running in parallel, scripted from one terminal. Start with the quickstart to set up NOCA, run your first task, and inspect its answer and recorded actions. Then choose a task from the repeatable examples. - Security controls: study how sandbox policies, credential separation and tool approvals constrain agent access and actions. - Planning and execution: investigate how agents turn natural-language goals into actions across graphical applications, browsers and shells. - Model configurations: compare models used for planning, execution and assessment. - Task analysis: inspect recorded actions, intermediate state and outcomes to study agent behavior and failure cases. The code, setup guides and example runs support experimentation and evaluation. These results come from NOCA runs with the models listed below. For OSWorld, the first percentage shows the share of tasks completed in full. The percentage in parentheses includes partial credit.",
+    "final_summary": "NVIDIA Open Computer Agent (NOCA) is an experimental toolkit that lets researchers run AI agents on isolated target machines via a sandboxed agent. It supports desktop, browser, and terminal workflows, allowing users to vary planning and execution models, inspect tool approvals, and review recorded actions and outcomes. The repository includes setup guides, example runs, and security controls for sandbox policies and credential separation.",
+    "summary_source": "groq",
+    "image": "https://opengraph.githubassets.com/5e85bea5da5e8e91e0508f23abd666b5c56ca0858465ecfbf8cab6a746b13b5d/NVIDIA/NOCA",
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "noca",
+      "agent",
+      "runs",
+      "target",
+      "inspect",
+      "run",
+      "percentage",
+      "actions",
+      "task",
+      "models",
+      "tasks",
+      "nvidia"
+    ],
+    "relevance_score": 63.57,
+    "impact_score": 0.0,
+    "content_type": "github_repository",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "GitHub Trending",
+        "url": "https://github.com/NVIDIA/NOCA"
+      }
+    ],
+    "published_at": "2026-12-22T19:32:14.893676+00:00",
+    "updated_at": "2026-12-22T19:33:10.816095+00:00",
+    "rank_score": 38.14,
     "signal_score": 4
   },
   {
@@ -1290,9 +1458,51 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 39.04,
+    "rank_score": 37.99,
     "signal_score": 4,
     "image": null
+  },
+  {
+    "id": "93c4d2c5cd69",
+    "title": "DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation",
+    "url": "https://arxiv.org/abs/2612.31455",
+    "site": "arxiv.org",
+    "author": "Hong, Jiaxin; Hu, Jian; Wang, Kehan; Guo, Yanpei; Zhong, Xinhao; Li, Qianyu; Wu, Mengxuan; Liao, Chonghua; Tan, Hao; Liu, Yinsong; Wu, Yunfei; Qin, Ziheng; Jiang, Yuhang; Zhao, Xuanlei; Guo, Haiyang; Zhang, Wanbo; Tan, Zichang; Shi, Mingjia; Li, Jason; Zhu, Zheng; Zhou, Shangchen; Chen, Kaijing; Jiang, Mingcai; Xiao, Xiao; Chen, Weijie; Xu, Zihan; Li, Ke; Hua, Yongxiang; Wei, Zhixiang; Li, Xin; Sun, Xing; Hong, Junyuan; Chen, Yixiao; Lin, Qiang; Xu, Huazhe; Wang, Atlas; Cao, Haoyu; Feng, Ruicheng; Wang, Kai",
+    "word_count": 213,
+    "summary": "DeskEval‑Slides is a production‑aligned benchmark with 192 full‑deck generation tasks across eight domains, designed to reflect real‑world request distributions. It evaluates presentations through a four‑level hierarchy—validity, structural quality, content reliability, and visual quality—providing fine‑grained diagnostics and severity‑aware penalties. Experiments on twelve agent configurations show distinct strengths at each level, with cumulative quality issue coverage rising from 50.4 % at L1 to 98.4 % overall.",
+    "nlp_summary": "Large language model (LLM) agents are increasingly used in office workflows, where generating reliable and usable artifacts is essential. Presentation generation exemplifies this challenge, yet its evaluation remains difficult. Existing benchmarks assess multiple quality dimensions, but aggregate scores can obscure capability-specific failures, while basic validity checks offer limited differentiation among stronger systems. We introduce DeskEval-Slides, a production-aligned benchmark comprising 192 full-deck generation tasks across eight application domains, balancing alignment with real-world request distributions and diverse capability coverage. To enable fine-grained diagnosis, we develop an evidence-grounded evaluation hierarchy. Following an initial validity gate (L0), it assesses structural quality (L1), content reliability (L2), and visual quality (L3). The levels represent progressively demanding criteria rather than strict sequential filters. The evaluation draws on editable structures, rendered layouts, source materials, and visual judgments. Traceable diagnostics, severity-aware penalties, and deduplication support interpretable capability scores. Experiments across twelve agent configurations reveal distinct strengths across evaluation levels, including visual differences among systems with complete file validity. Across all valid presentations, cumulative coverage of evaluator-reported quality issues increases from 50.4% at L1 to 98.4% across all levels. Expert annotations and controlled content perturbations further support the evaluator's utility. DeskEval-Slides thus establishes a production-aligned benchmark for fine-grained capability profiling and actionable failure analysis beyond basic file validity.",
+    "final_summary": "DeskEval‑Slides is a production‑aligned benchmark with 192 full‑deck generation tasks across eight domains, designed to reflect real‑world request distributions. It evaluates presentations through a four‑level hierarchy—validity, structural quality, content reliability, and visual quality—providing fine‑grained diagnostics and severity‑aware penalties. Experiments on twelve agent configurations show distinct strengths at each level, with cumulative quality issue coverage rising from 50.4 % at L1 to 98.4 % overall.",
+    "summary_source": "groq",
+    "image": null,
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "evaluation",
+      "fine",
+      "grained",
+      "generation",
+      "quality",
+      "capability",
+      "validity",
+      "levels",
+      "presentation",
+      "aligned",
+      "benchmark",
+      "deskeval"
+    ],
+    "relevance_score": 50.35,
+    "impact_score": 22.0,
+    "content_type": "research_paper",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "arXiv cs.AI",
+        "url": "https://arxiv.org/abs/2612.31455"
+      }
+    ],
+    "published_at": "2026-12-22T00:00:00-05:00",
+    "updated_at": "2026-12-22T19:33:10.816095+00:00",
+    "rank_score": 37.8,
+    "signal_score": 4
   },
   {
     "id": "051855144f82",
@@ -1332,7 +1542,7 @@
     ],
     "published_at": "2026-12-17T10:49:02+00:00",
     "updated_at": "2026-12-19T06:54:19.088955+00:00",
-    "rank_score": 37.62,
+    "rank_score": 36.57,
     "signal_score": 4,
     "image": "https://tldr.takara.ai/api/og?id=2612.28378"
   },
@@ -1373,9 +1583,51 @@
     ],
     "published_at": "2026-12-18T04:19:18.436169+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 36.48,
+    "rank_score": 35.43,
     "signal_score": 4,
     "image": "https://opengraph.githubassets.com/07942941db9844028e46c0d41dcdcf786ff8250b08e9301fdc7f75f93bdb2321/anthropics/knowledge-work-plugins"
+  },
+  {
+    "id": "ab94c1a216f0",
+    "title": "AI-resistance of materials science: the château fort in the AI era",
+    "url": "https://arxiv.org/abs/2612.31364",
+    "site": "arxiv.org",
+    "author": "Luan, Hengwei; Li, Ying; Bu, Hengtong",
+    "word_count": 187,
+    "summary": "Artificial intelligence has accelerated screening and candidate proposal in materials science, but it cannot solve all fundamental problems efficiently. The authors define “AI‑resistance” for problems that no algorithm can solve every instance in polynomial time, listing seven examples such as multi‑electron interactions, crystal structure prediction, and polymer conformation. They argue that experiments remain essential because they are not limited by computational complexity.",
+    "nlp_summary": "Artificial intelligence (AI) has achieved remarkable success across multiple academic fields, particularly in mathematics and other abstract disciplines. In experimental sciences such as materials science, however, AI has primarily accelerated screening and candidate proposal rather than resolving general fundamental problems, and its future role remains uncertain. In this work, we introduce the AI-resistance to describe problems in materials science that no known algorithm is guaranteed to solve every instance in polynomial steps, including AI. Although AI could exploit massive computing power, it may nonetheless be insufficient or not cost-effective to solve a broad class of fundamental problems in materials science, whereas experiments are not limited by computational complexity. Then, seven such AI-resistant problems are summarized, including multi-electron interactions, Ising model, atomic cluster optimization, crystal structure prediction, structure reconstruction, polymer conformation, and composition and processing parameters optimization. These problems are across electronic, atomic and macroscopic scales, indicating the wide span of AI-resistance in materials science. Further, the implications of AI-resistance for experiments and AI for materials science are discussed. AI-resistance may function like a château fort and give the experimental sciences lasting significance against the impact of AI.",
+    "final_summary": "Artificial intelligence has accelerated screening and candidate proposal in materials science, but it cannot solve all fundamental problems efficiently. The authors define “AI‑resistance” for problems that no algorithm can solve every instance in polynomial time, listing seven examples such as multi‑electron interactions, crystal structure prediction, and polymer conformation. They argue that experiments remain essential because they are not limited by computational complexity.",
+    "summary_source": "groq",
+    "image": null,
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "ai resistance",
+      "materials",
+      "science",
+      "problems",
+      "château",
+      "fort",
+      "experiments",
+      "experimental",
+      "sciences",
+      "ai era",
+      "solve",
+      "atomic"
+    ],
+    "relevance_score": 61,
+    "impact_score": 0.0,
+    "content_type": "research_paper",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "arXiv cs.AI",
+        "url": "https://arxiv.org/abs/2612.31364"
+      }
+    ],
+    "published_at": "2026-12-22T00:00:00-05:00",
+    "updated_at": "2026-12-22T19:33:10.816095+00:00",
+    "rank_score": 35.39,
+    "signal_score": 4
   },
   {
     "id": "fd53a814b1e8",
@@ -1416,7 +1668,7 @@
     ],
     "published_at": "2026-12-22T00:00:00+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 36.4,
+    "rank_score": 35.35,
     "signal_score": 4
   },
   {
@@ -1458,7 +1710,7 @@
     ],
     "published_at": "2026-12-21T21:12:59.807455+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 36.34,
+    "rank_score": 35.29,
     "signal_score": 4
   },
   {
@@ -1500,8 +1752,8 @@
     ],
     "published_at": "2026-12-17T04:44:37+00:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 35.81,
-    "signal_score": 4
+    "rank_score": 34.77,
+    "signal_score": 3
   },
   {
     "id": "3de13b42e404",
@@ -1541,8 +1793,8 @@
     ],
     "published_at": "2026-12-19T06:25:11.519572+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 35.51,
-    "signal_score": 4,
+    "rank_score": 34.46,
+    "signal_score": 3,
     "image": "https://opengraph.githubassets.com/a54cd2db1ad0379fedef56aaa82b16083309b7bcd2f77e2355c607605c911e38/anthropics/claude-plugins-official"
   },
   {
@@ -1584,7 +1836,49 @@
     ],
     "published_at": "2026-12-15T00:00:00+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 34.8,
+    "rank_score": 33.75,
+    "signal_score": 3
+  },
+  {
+    "id": "37fd21d374dd",
+    "title": "AI Harms: Taxonomy, Dataset and Real-World Map",
+    "url": "https://arxiv.org/abs/2612.31466",
+    "site": "arxiv.org",
+    "author": "Aissiou, Ikram; Selim, Tasneem; Hossen, Murad; Paccotacya-Yanque, Rosa Y. G.; Butt, Faran Taimoor; Onipede, Mubaraq; Łykowska, Dominika; Derja, Asma; Rekik, Islem",
+    "word_count": 226,
+    "summary": "Researchers released an automated AI Harm Map that geolocates 2,470 reported AI harms from 2021‑2026 news, using a taxonomy based on 56 verified cases and 1,162 annotated reports. The map, powered by the PHTKG knowledge graph, shows 2,325 cases in 80 countries, with weapons‑related harms least centered in the U.S. and concentrated in conflict regions like Iran, Palestine, Russia, and Ukraine.",
+    "nlp_summary": "Artificial intelligence (AI) harms are increasingly reported worldwide, yet evidence remains scattered across news reports. Existing resources largely rely on manual curation, focus on incidents rather than harms, and do not systematically map their locations. We present the first automated AI Harm Map, a public global map that geolocates reported AI harms by country of reporting, not necessarily where they occur. It is built on a harm-centered taxonomy anchored to 56 cases collected and verified by the Ethical AI Alliance and 1,162 human-annotated harm reports. Automated retrieval, keyword-based filtering, and LLM classification over a 2021-2026 news corpus yield 2,470 AI harm cases. We also introduce PHTKG, a provenance-aware Hypergraph Temporal Knowledge Graph that models multi-role relationships, temporal dynamics, and evidence reliability. On a chronological held-out benchmark of 174 events, PHTKG outperforms the strongest of seven graph and hypergraph baselines by 7.4 AUC points. Its enriched output powers the interactive map, which geolocates 2,325 cases across 80 countries; 145 cases cannot be assigned to a single country. The map reveals substantial geographic variation: weapons-related harms are the least US-centered category (30% US, compared with 51-65% for other categories) and cluster in conflict-affected regions, including Iran, Palestine, Russia, and Ukraine. These patterns persist when considering only locations explicitly named in reports. The research project is available at this https URL, and the interactive map at this https URL.",
+    "final_summary": "Researchers released an automated AI Harm Map that geolocates 2,470 reported AI harms from 2021‑2026 news, using a taxonomy based on 56 verified cases and 1,162 annotated reports. The map, powered by the PHTKG knowledge graph, shows 2,325 cases in 80 countries, with weapons‑related harms least centered in the U.S. and concentrated in conflict regions like Iran, Palestine, Russia, and Ukraine.",
+    "summary_source": "groq",
+    "image": null,
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "map",
+      "harms",
+      "cases",
+      "harm",
+      "reports",
+      "locations",
+      "taxonomy",
+      "https",
+      "url",
+      "interactive",
+      "reported",
+      "news"
+    ],
+    "relevance_score": 39.55,
+    "impact_score": 28.0,
+    "content_type": "research_paper",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "arXiv cs.AI",
+        "url": "https://arxiv.org/abs/2612.31466"
+      }
+    ],
+    "published_at": "2026-12-22T00:00:00-05:00",
+    "updated_at": "2026-12-22T19:33:10.816095+00:00",
+    "rank_score": 33.72,
     "signal_score": 3
   },
   {
@@ -1626,7 +1920,7 @@
     ],
     "published_at": "2026-12-21T00:00:00-05:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 33.81,
+    "rank_score": 32.76,
     "signal_score": 3
   },
   {
@@ -1666,7 +1960,7 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 33.64,
+    "rank_score": 32.59,
     "signal_score": 3,
     "image": null
   },
@@ -1709,7 +2003,7 @@
     ],
     "published_at": "2026-12-20T15:45:13.288640+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 33.62,
+    "rank_score": 32.57,
     "signal_score": 3
   },
   {
@@ -1749,7 +2043,7 @@
     ],
     "published_at": "2026-12-18T04:19:18.437176+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 32.97,
+    "rank_score": 31.92,
     "signal_score": 3,
     "image": "https://opengraph.githubassets.com/5554353b3e73f95318f15ddd9f243a90988674719e7ac1ff467d7230d040f121/jamwithai/production-agentic-rag-course"
   },
@@ -1792,7 +2086,7 @@
     ],
     "published_at": "2026-12-21T21:12:59.806881+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 32.86,
+    "rank_score": 31.81,
     "signal_score": 3
   },
   {
@@ -1832,7 +2126,7 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 32.03,
+    "rank_score": 30.99,
     "signal_score": 3,
     "image": null
   },
@@ -1874,7 +2168,7 @@
     ],
     "published_at": "2026-12-17T00:00:00+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 31.8,
+    "rank_score": 30.75,
     "signal_score": 3,
     "image": "https://storage.ghost.io/c/39/f8/39f85cc7-8637-40fc-a57c-f45754453717/content/images/2023/05/Big-Tech---startups---from-the-inside.png"
   },
@@ -1917,7 +2211,7 @@
     ],
     "published_at": "2026-12-21T00:00:00-05:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 31.72,
+    "rank_score": 30.67,
     "signal_score": 3
   },
   {
@@ -1959,7 +2253,7 @@
     ],
     "published_at": "2026-12-21T00:00:00-05:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 31.38,
+    "rank_score": 30.34,
     "signal_score": 3
   },
   {
@@ -2001,7 +2295,49 @@
     ],
     "published_at": "2026-12-15T11:35:58+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 31.18,
+    "rank_score": 30.14,
+    "signal_score": 3
+  },
+  {
+    "id": "e44907c327de",
+    "title": "Meta launches Muse Network, letting users' personal AI agents work together - Engadget",
+    "url": "https://www.engadget.com/2353546/meta-launches-muse-network-letting-users-personal-ai-agents-work-together/",
+    "site": "engadget.com",
+    "author": "Anna Washenko",
+    "word_count": 236,
+    "summary": "Meta has launched the Muse Network, letting users’ personal AI agents collaborate with those of trusted contacts. The agents can coordinate plans, compare schedules, and adjust travel arrangements on behalf of a family, friend group, or team. The feature is currently available in the Muse app and will later roll out to WhatsApp.",
+    "nlp_summary": "For making plans via AI assistants, rather than actually talking to people you know. News about Meta's Muse agents is coming at a real quick clip as the year draws to an end. Today brings an additional announcement for the social media company's AI tools, granting them the ability to collaborate. Muse Network allows your agent to interact with one owned by a person you trust in order to accomplish tasks on your shared behalf. For instance, the Muses can coordinate plans for the different members of a family, a friend group or a work team. According to Meta, the agents can take over the administrative tasks like comparing schedules or adjusting travel plans. If granted permission, they can also access spaces owned by your connections for additional sharing of information. Security is an ongoing question regarding AI agents. In October, Meta had to disable a feature for sharing Muse chats after researchers found a vulnerability that exposed users' private information. Having two of the agents communicating and collaborating creates a fresh layer of privacy concerns. Meta addressed those in a more technical update explaining the steps they've taken under the hood to maintain user control and protection. For now, Muse Network is available in the Muse app. It will also be rolling out to WhatsApp, but Meta hasn't given a timeline for that yet.",
+    "final_summary": "Meta has launched the Muse Network, letting users’ personal AI agents collaborate with those of trusted contacts. The agents can coordinate plans, compare schedules, and adjust travel arrangements on behalf of a family, friend group, or team. The feature is currently available in the Muse app and will later roll out to WhatsApp.",
+    "summary_source": "groq",
+    "image": "https://www.engadget.com/img/gallery/meta-launches-muse-network-letting-users-personal-ai-agents-work-together/l-intro-1797896913.jpg",
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "muse",
+      "meta",
+      "agents",
+      "network",
+      "plans",
+      "app",
+      "additional",
+      "owned",
+      "users",
+      "tasks",
+      "information",
+      "sharing"
+    ],
+    "relevance_score": 51.67,
+    "impact_score": 6.0,
+    "content_type": "news_article",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "TLDR AI",
+        "url": "https://www.engadget.com/2353546/meta-launches-muse-network-letting-users-personal-ai-agents-work-together/"
+      }
+    ],
+    "published_at": "2026-12-21T00:00:00+00:00",
+    "updated_at": "2026-12-22T19:33:10.816095+00:00",
+    "rank_score": 29.77,
     "signal_score": 3
   },
   {
@@ -2042,7 +2378,7 @@
     ],
     "published_at": "2026-12-19T06:25:11.518609+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 30.73,
+    "rank_score": 29.68,
     "signal_score": 3,
     "image": "https://opengraph.githubassets.com/e72142162364235291d635822db0ec66e94598bbf293e92752b2f39799e3e1cf/NVIDIA/physicsnemo"
   },
@@ -2084,7 +2420,7 @@
     ],
     "published_at": "2026-12-17T06:34:28+00:00",
     "updated_at": "2026-12-19T06:54:19.088955+00:00",
-    "rank_score": 30.54,
+    "rank_score": 29.49,
     "signal_score": 3,
     "image": "https://tldr.takara.ai/api/og?id=2612.28017"
   },
@@ -2126,7 +2462,7 @@
     ],
     "published_at": "2026-12-18T00:00:00+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 30.5,
+    "rank_score": 29.45,
     "signal_score": 3,
     "image": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&h=900&fit=fill"
   },
@@ -2169,7 +2505,7 @@
     ],
     "published_at": "2026-12-21T00:00:00-05:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 30.48,
+    "rank_score": 29.44,
     "signal_score": 3
   },
   {
@@ -2211,7 +2547,7 @@
     ],
     "published_at": "2026-12-20T15:45:13.289336+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 30.33,
+    "rank_score": 29.28,
     "signal_score": 3
   },
   {
@@ -2251,7 +2587,7 @@
     ],
     "published_at": "2026-12-10T00:00:00+00:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 29.79,
+    "rank_score": 28.74,
     "signal_score": 3,
     "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_transcribe_bundle__blog-header.width-1300.jpg"
   },
@@ -2293,7 +2629,7 @@
     ],
     "published_at": "2026-12-17T06:23:00+00:00",
     "updated_at": "2026-12-19T06:54:19.088955+00:00",
-    "rank_score": 28.86,
+    "rank_score": 27.81,
     "signal_score": 3,
     "image": "https://tldr.takara.ai/api/og?id=2612.28008"
   },
@@ -2336,7 +2672,49 @@
     ],
     "published_at": "2026-12-16T09:42:06+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 27.83,
+    "rank_score": 26.78,
+    "signal_score": 3
+  },
+  {
+    "id": "5f850bcb52e1",
+    "title": "GitHub - nextlevelbuilder/ui-ux-pro-max-skill: An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+    "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+    "site": "github.com",
+    "author": null,
+    "word_count": 4578,
+    "summary": "The GitHub repository “ui-ux-pro-max-skill” offers an AI skill that generates design intelligence for professional UI/UX across multiple platforms. Its flagship feature, the Design System Generator, analyzes project requirements and produces a complete, tailored design system in seconds. The project includes a Vietnamese UI and a 3D scene created before the skill existed.",
+    "nlp_summary": "If you find this useful, consider supporting the project: Turn an idea into a 3D scene worth exploring. An author-supplied project recorded before this skill existed; its UI contains Vietnamese. Historical footage, not an English demo or a runtime test of the skill — see media provenance. The flagship feature of v2.0 is the Design System Generator - an AI-powered reasoning engine that analyzes your project requirements and generates a complete, tailored design system in seconds.",
+    "final_summary": "The GitHub repository “ui-ux-pro-max-skill” offers an AI skill that generates design intelligence for professional UI/UX across multiple platforms. Its flagship feature, the Design System Generator, analyzes project requirements and produces a complete, tailored design system in seconds. The project includes a Vietnamese UI and a 3D scene created before the skill existed.",
+    "summary_source": "groq",
+    "image": "https://repository-images.githubusercontent.com/1106996539/d7c84c2d-e797-405f-a868-87fb194e8432",
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "skill",
+      "project",
+      "design",
+      "ui ux",
+      "author",
+      "contains",
+      "existed",
+      "recorded",
+      "supplied",
+      "vietnamese",
+      "3d scene",
+      "consider"
+    ],
+    "relevance_score": 40.2,
+    "impact_score": 6.0,
+    "content_type": "github_repository",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "GitHub Trending",
+        "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+      }
+    ],
+    "published_at": "2026-12-22T19:32:14.894699+00:00",
+    "updated_at": "2026-12-22T19:33:10.816095+00:00",
+    "rank_score": 26.52,
     "signal_score": 3
   },
   {
@@ -2377,7 +2755,7 @@
     ],
     "published_at": "2026-12-18T00:00:00+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 27.49,
+    "rank_score": 26.44,
     "signal_score": 3,
     "image": null
   },
@@ -2418,7 +2796,7 @@
     ],
     "published_at": "2026-12-15T00:00:00+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 26.82,
+    "rank_score": 25.77,
     "signal_score": 3,
     "image": null
   },
@@ -2461,7 +2839,7 @@
     ],
     "published_at": "2026-12-20T00:00:00+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 26.72,
+    "rank_score": 25.67,
     "signal_score": 3
   },
   {
@@ -2501,7 +2879,7 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 26.44,
+    "rank_score": 25.39,
     "signal_score": 3,
     "image": null
   },
@@ -2542,7 +2920,7 @@
     ],
     "published_at": "2026-12-18T04:46:23.768623+00:00",
     "updated_at": "2026-12-18T04:46:36.923229+00:00",
-    "rank_score": 26.22,
+    "rank_score": 25.17,
     "signal_score": 3,
     "image": "https://opengraph.githubassets.com/6e32493fff7009a1501805a717572c85b0b4f9fd43c10e2f07445fd2cd7c14ce/MemPalace/mempalace"
   },
@@ -2583,7 +2961,7 @@
     ],
     "published_at": "2026-12-14T00:00:00+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 26.06,
+    "rank_score": 25.01,
     "signal_score": 3,
     "image": "https://res.cloudinary.com/dzawgnnlr/image/upload/c_fill,g_auto,w_1200,h_630/analysis/ai-software-cycle/diagram-cycle-v2-35f8fd96bb51.png"
   },
@@ -2625,8 +3003,8 @@
     ],
     "published_at": "2026-12-17T00:00:00+00:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 25.85,
-    "signal_score": 3,
+    "rank_score": 24.8,
+    "signal_score": 2,
     "image": "https://repository-images.githubusercontent.com/1500150563/21c6120e-1a23-463b-9e92-79cdfab78f07"
   },
   {
@@ -2668,8 +3046,8 @@
     ],
     "published_at": "2026-12-21T00:00:00-05:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 25.6,
-    "signal_score": 3
+    "rank_score": 24.55,
+    "signal_score": 2
   },
   {
     "id": "f789244ec6b3",
@@ -2710,8 +3088,8 @@
     ],
     "published_at": "2026-12-21T00:00:00-05:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 25.52,
-    "signal_score": 3
+    "rank_score": 24.47,
+    "signal_score": 2
   },
   {
     "id": "928a31c6dadf",
@@ -2751,8 +3129,8 @@
     ],
     "published_at": "2026-12-17T02:11:29+00:00",
     "updated_at": "2026-12-19T06:54:19.088955+00:00",
-    "rank_score": 25.49,
-    "signal_score": 3,
+    "rank_score": 24.44,
+    "signal_score": 2,
     "image": "https://tldr.takara.ai/api/og?id=2612.27759"
   },
   {
@@ -2793,8 +3171,8 @@
     ],
     "published_at": "2026-12-18T00:00:00-05:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 25.27,
-    "signal_score": 3,
+    "rank_score": 24.22,
+    "signal_score": 2,
     "image": null
   },
   {
@@ -2836,8 +3214,92 @@
     ],
     "published_at": "2026-12-17T09:55:12+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 25.18,
-    "signal_score": 3
+    "rank_score": 24.14,
+    "signal_score": 2
+  },
+  {
+    "id": "876f4401e17e",
+    "title": "GitHub - google/skills: Agent Skills for Google products and technologies",
+    "url": "https://github.com/google/skills",
+    "site": "github.com",
+    "author": null,
+    "word_count": 228,
+    "summary": "The GitHub repository google/skills hosts Agent Skills for Google products, including Google Cloud. It allows users to select specific or all skills, target agents, and set installation scope (project or global) using Node.js, npm, and npx. The repo also provides Google product plugins, offers commands to update or remove obsolete skills, and encourages contributions through issue tracking.",
+    "nlp_summary": "This repository contains Agent Skills for Google products and technologies, including Google Cloud. When prompted, select specific skills or all skills, the target agents to configure, and the installation scope (project or global). Node.js, which includes npm and npx. To update previously installed skills to the latest versions, run the following command. This command gives you an option to also remove obsolete skills. This repo also bundles Google product plugins (Skills + MCP servers) for agent harnesses. If you need help or encounter issues with these skills, search for existing issues or open a new one in the GitHub Issue Tracker. We welcome contributions to improve our skills. You can help by: - Reporting bugs or inaccuracies in the skill Markdown files. - Suggesting new skills to add to this repository (for example, Google technologies or recipes) by filing a feature request. See the LICENSE file for details.",
+    "final_summary": "The GitHub repository google/skills hosts Agent Skills for Google products, including Google Cloud. It allows users to select specific or all skills, target agents, and set installation scope (project or global) using Node.js, npm, and npx. The repo also provides Google product plugins, offers commands to update or remove obsolete skills, and encourages contributions through issue tracking.",
+    "summary_source": "groq",
+    "image": "https://opengraph.githubassets.com/8315901a85554396b2b12b6ca057da96abd1910daf1d40d5947cbf9402a814fb/google/skills",
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "skills",
+      "google",
+      "agent",
+      "technologies",
+      "products",
+      "command",
+      "github",
+      "details",
+      "file",
+      "license",
+      "contributions",
+      "improve"
+    ],
+    "relevance_score": 39.89,
+    "impact_score": 0.0,
+    "content_type": "github_repository",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "GitHub Trending",
+        "url": "https://github.com/google/skills"
+      }
+    ],
+    "published_at": "2026-12-22T19:32:14.894156+00:00",
+    "updated_at": "2026-12-22T19:33:10.816095+00:00",
+    "rank_score": 23.93,
+    "signal_score": 2
+  },
+  {
+    "id": "4a4efe889eb4",
+    "title": "GitHub - sirkirby/unifi-mcp: MCP servers & Graph API for the UniFi suite of applications, Network, Protect, and Access",
+    "url": "https://github.com/sirkirby/unifi-mcp",
+    "site": "github.com",
+    "author": null,
+    "word_count": 5779,
+    "summary": "The unifi‑mcp project provides MCP servers and a Graph API for managing UniFi Network, Protect, Access, InnerSpace, and Drive. Each application connects to a named console and can serve multiple consoles, while Site Manager uses a single account‑wide key and offers nine read‑only tools. InnerSpace reads and edits floor plans via console login, and Drive manages UniFi Drive on a NAS using a local account.",
+    "nlp_summary": "Leverage agents and agentic AI workflows to manage your UniFi deployment. Network, Protect, Access, InnerSpace and Drive each connect to a console you name on your network, and each can serve more than one console (see One server, several consoles). Site Manager is different: it reads Ubiquiti's cloud Site Manager API at with one account-wide key, and has nine read-only tools. It counts its domain tools only, without the meta-tools every server registers. InnerSpace reads the floor plans, walls and device placements of the UniFi InnerSpace application on a console, with a console login rather than an API key, and edits walls, attenuation objects and plan settings with confirmation. It has 24 domain tools (nine reads, 15 writes), counted the same way. Install it with /plugin install unifi-innerspace@unifi-plugins, or add it to your MCP client with uvx or Docker, as InnerSpace shows. Drive reads and manages UniFi Drive, the storage application on a UniFi NAS (UNAS). The NAS is its own console, so Drive logs in to the NAS itself with a local account and never uses the gateway's UNIFI_HOST or login.",
+    "final_summary": "The unifi‑mcp project provides MCP servers and a Graph API for managing UniFi Network, Protect, Access, InnerSpace, and Drive. Each application connects to a named console and can serve multiple consoles, while Site Manager uses a single account‑wide key and offers nine read‑only tools. InnerSpace reads and edits floor plans via console login, and Drive manages UniFi Drive on a NAS using a local account.",
+    "summary_source": "groq",
+    "image": "https://repository-images.githubusercontent.com/970267776/0b161a3e-0d6b-4bcb-90b1-08531cbaff34",
+    "category": "Software Engineering",
+    "keywords": [
+      "unifi",
+      "tools",
+      "console",
+      "drive",
+      "innerspace",
+      "reads",
+      "nas",
+      "domain",
+      "network",
+      "mcp",
+      "server",
+      "api"
+    ],
+    "relevance_score": 39.78,
+    "impact_score": 0.0,
+    "content_type": "github_repository",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "GitHub Trending",
+        "url": "https://github.com/sirkirby/unifi-mcp"
+      }
+    ],
+    "published_at": "2026-12-22T19:32:14.894989+00:00",
+    "updated_at": "2026-12-22T19:33:10.816095+00:00",
+    "rank_score": 23.87,
+    "signal_score": 2
   },
   {
     "id": "2d23bb41abeb",
@@ -2878,7 +3340,7 @@
     ],
     "published_at": "2026-12-17T06:14:29+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 24.51,
+    "rank_score": 23.46,
     "signal_score": 2
   },
   {
@@ -2918,7 +3380,7 @@
     ],
     "published_at": "2026-12-18T04:19:18.435175+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 23.99,
+    "rank_score": 22.94,
     "signal_score": 2,
     "image": "https://opengraph.githubassets.com/766a3c6b9f3cc02a5f03ec83b34cdc660e0019247090fcf393b7f218bd2a6d53/BitterSecurity/Decepticon"
   },
@@ -2961,7 +3423,7 @@
     ],
     "published_at": "2026-12-21T19:52:37+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 23.62,
+    "rank_score": 22.57,
     "signal_score": 2
   },
   {
@@ -3001,7 +3463,7 @@
     ],
     "published_at": "2026-12-18T04:19:18.438141+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 23.42,
+    "rank_score": 22.37,
     "signal_score": 2,
     "image": "https://repository-images.githubusercontent.com/39464018/58649580-eca4-11ea-844d-c2ddca24b226"
   },
@@ -3042,7 +3504,7 @@
     ],
     "published_at": "2026-12-16T18:43:51+00:00",
     "updated_at": "2026-12-18T04:21:02.610703+00:00",
-    "rank_score": 22.71,
+    "rank_score": 21.66,
     "signal_score": 2,
     "image": "https://tldr.takara.ai/api/og?id=2612.27170"
   },
@@ -3084,7 +3546,7 @@
     ],
     "published_at": "2026-12-17T00:00:00+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 22.51,
+    "rank_score": 21.46,
     "signal_score": 2,
     "image": "https://opengraph.githubassets.com/5822f1e2741404f5f56aa4970a43865cd1e676860b09c703914f9e3baf8bab9e/anthropics/rattle"
   },
@@ -3127,7 +3589,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 22.51,
+    "rank_score": 21.46,
     "signal_score": 2
   },
   {
@@ -3169,7 +3631,7 @@
     ],
     "published_at": "2026-12-20T00:00:00+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 22.23,
+    "rank_score": 21.18,
     "signal_score": 2
   },
   {
@@ -3209,7 +3671,7 @@
     ],
     "published_at": "2026-12-16T05:07:30+00:00",
     "updated_at": "2026-12-18T04:21:02.610703+00:00",
-    "rank_score": 21.82,
+    "rank_score": 20.77,
     "signal_score": 2,
     "image": "https://tldr.takara.ai/api/og?id=2612.25899"
   },
@@ -3251,7 +3713,7 @@
     ],
     "published_at": "2026-12-17T07:33:35+00:00",
     "updated_at": "2026-12-19T06:54:19.088955+00:00",
-    "rank_score": 21.57,
+    "rank_score": 20.52,
     "signal_score": 2,
     "image": "https://tldr.takara.ai/api/og?id=2612.28098"
   },
@@ -3292,7 +3754,7 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 21.48,
+    "rank_score": 20.44,
     "signal_score": 2,
     "image": null
   },
@@ -3335,7 +3797,49 @@
     ],
     "published_at": "2026-12-20T00:00:00+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 21.44,
+    "rank_score": 20.39,
+    "signal_score": 2
+  },
+  {
+    "id": "e5f811cdf98a",
+    "title": "We are entering the software singularity",
+    "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+    "site": "borischerny.com",
+    "author": null,
+    "word_count": 1740,
+    "summary": "Large language models now write a growing share of production code, reducing the friction of software creation. As models improve, less prompting is needed each year, and the time to deliver software collapses from years to months. The remaining effort shifts from coding to defining product goals and system design.",
+    "nlp_summary": "We then built the first high level languages. A few years ago, friction began to drop again, by another order of magnitude, as LLMs became powerful enough to enable us to create programs through prompting rather than writing source code by hand. The friction continues to drop: it takes less prompting to write a program today than it did a year ago. Models are becoming better at writing code, and as a result, they are writing an increasing percentage of the code across the industry. When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. As the friction to write code declines, so the pace of software development accelerates. Over the last year, many of us have stopped manually writing, debugging, and optimizing code; we have also increasingly automated the process of shepherding code to production. Claude Code is written using Claude, as is our tooling for releasing code to production. Because our infrastructure is expressed in code, the model is double-leveraged: it both writes the code, and makes it even faster and cheaper to deliver that code to users via better infrastructure. As building software hits less friction, the time it takes to complete work is collapsing. What took hundreds of engineers several years now takes a handful of engineers a few months. I am increasingly finding that most of the work it takes to build software is no longer the coding; rather, it is articulating what should be built: the product problem, the high level system design, the process for verifying assumptions. It is becoming harder and harder to see what is ahead because by the time we can imagine it, we can simply build it. We are entering the software singularity: the point at which software becomes faster to build than to plan.",
+    "final_summary": "Large language models now write a growing share of production code, reducing the friction of software creation. As models improve, less prompting is needed each year, and the time to deliver software collapses from years to months. The remaining effort shifts from coding to defining product goals and system design.",
+    "summary_source": "groq",
+    "image": null,
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "code",
+      "software",
+      "level",
+      "time",
+      "harder",
+      "singularity",
+      "claude",
+      "months",
+      "build",
+      "languages",
+      "engineers",
+      "year"
+    ],
+    "relevance_score": 20.19,
+    "impact_score": 28.0,
+    "content_type": "news_article",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "TLDR AI",
+        "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html"
+      }
+    ],
+    "published_at": "2026-12-21T00:00:00+00:00",
+    "updated_at": "2026-12-22T19:33:10.816095+00:00",
+    "rank_score": 19.68,
     "signal_score": 2
   },
   {
@@ -3377,7 +3881,7 @@
     ],
     "published_at": "2026-12-16T09:12:18+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 20.41,
+    "rank_score": 19.36,
     "signal_score": 2
   },
   {
@@ -3417,7 +3921,7 @@
     ],
     "published_at": "2026-12-15T00:00:00+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 20.2,
+    "rank_score": 19.15,
     "signal_score": 2,
     "image": "https://i0.wp.com/stratechery.com/wp-content/uploads/2026/12/ai-computer-2-2.png?fit=1200%2C900&ssl=1"
   },
@@ -3458,7 +3962,7 @@
     ],
     "published_at": "2026-12-18T04:19:18.435175+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 19.55,
+    "rank_score": 18.5,
     "signal_score": 2,
     "image": "https://repository-images.githubusercontent.com/74627617/c844cfba-1158-4aa9-9b48-ee3700fb5177"
   },
@@ -3501,7 +4005,7 @@
     ],
     "published_at": "2026-12-20T00:00:00+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 19.44,
+    "rank_score": 18.39,
     "signal_score": 2
   },
   {
@@ -3542,7 +4046,7 @@
     ],
     "published_at": "2026-12-17T01:25:01+00:00",
     "updated_at": "2026-12-19T06:54:19.088955+00:00",
-    "rank_score": 18.88,
+    "rank_score": 17.83,
     "signal_score": 2,
     "image": "https://tldr.takara.ai/api/og?id=2612.27728"
   },
@@ -3585,7 +4089,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 18.83,
+    "rank_score": 17.78,
     "signal_score": 2
   },
   {
@@ -3625,9 +4129,51 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 18.63,
+    "rank_score": 17.58,
     "signal_score": 2,
     "image": null
+  },
+  {
+    "id": "42c4d6c67bb7",
+    "title": "Better Reviews, Busier Area Chairs: Why a Little Human Judgment Matters in AI-Assisted Review",
+    "url": "https://arxiv.org/abs/2612.31382",
+    "site": "arxiv.org",
+    "author": "Yin, Qichuan; Xin, Linwei",
+    "word_count": 161,
+    "summary": "AI‑assisted peer review can improve report accuracy and overall panel assessment, but it also raises the downstream workload for Area Chairs (ACs) who must integrate reports and decide on further evaluation. A Bayesian model shows that adding a small amount of independent reviewer judgment can eliminate this workload increase and reduce AC effort. Experiments on PeerReview Bench data confirm these theoretical results.",
+    "nlp_summary": "Growing submission volumes have intensified interest in AI-assisted peer review, but its benefits depend on the expert effort required to turn reviews into reliable decisions. We study the downstream workload of Area Chairs (ACs), whose capacity to integrate reports and determine what requires further assessment can become a bottleneck. We develop a Bayesian framework linking AI-assisted reports to the AC's downstream workload, defined as the minimum additional assessment cost required to estimate paper quality at a fixed reliability target. We establish a paradox: AI assistance can improve both individual report accuracy and the panel's aggregate assessment while increasing AC workload, even when the AC chooses assessments adaptively and optimally. We further show that a small amount of independent reviewer judgment may be sufficient to eliminate this increase and substantially reduce AC workload. Experiments using expert-annotated real reviews from PeerReview Bench are consistent with these theoretical findings. Our results highlight the value of preserving independent human judgment when designing AI-assisted review processes.",
+    "final_summary": "AI‑assisted peer review can improve report accuracy and overall panel assessment, but it also raises the downstream workload for Area Chairs (ACs) who must integrate reports and decide on further evaluation. A Bayesian model shows that adding a small amount of independent reviewer judgment can eliminate this workload increase and reduce AC effort. Experiments on PeerReview Bench data confirm these theoretical results.",
+    "summary_source": "groq",
+    "image": null,
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "ai assisted",
+      "judgment",
+      "workload",
+      "reviews",
+      "review",
+      "human",
+      "assessment",
+      "area",
+      "chairs",
+      "independent",
+      "expert",
+      "downstream"
+    ],
+    "relevance_score": 30.63,
+    "impact_score": 0.0,
+    "content_type": "research_paper",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "arXiv cs.AI",
+        "url": "https://arxiv.org/abs/2612.31382"
+      }
+    ],
+    "published_at": "2026-12-22T00:00:00-05:00",
+    "updated_at": "2026-12-22T19:33:10.816095+00:00",
+    "rank_score": 17.17,
+    "signal_score": 2
   },
   {
     "id": "1c9d47a97945",
@@ -3668,7 +4214,7 @@
     ],
     "published_at": "2026-12-20T15:45:13.288875+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 17.65,
+    "rank_score": 16.6,
     "signal_score": 2
   },
   {
@@ -3708,9 +4254,51 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 17.62,
+    "rank_score": 16.57,
     "signal_score": 2,
     "image": null
+  },
+  {
+    "id": "4cebdb29f758",
+    "title": "Drug Discovery Startups Aim to Show How AI Can Save Lives. Expectations & Valuations Are Sky-High.",
+    "url": "https://www.newcomer.co/p/drug-discovery-startups-aim-to-show",
+    "site": "newcomer.co",
+    "author": "Cain Hillier; Madeline Renbarger",
+    "word_count": 1106,
+    "summary": "Isomorphic Labs, a Google spin‑out founded by Demis Hassabis, is developing AI models to accelerate drug discovery and has partnered with Johnson & Johnson. Chai Discovery raised $400 million at a $3.8 billion valuation, offering a disease‑agnostic software platform that has reportedly achieved double‑digit hit rates in antibody design. Neither company has announced clinical trials, and the effectiveness of their models remains unproven.",
+    "nlp_summary": "Led by Google spin-out Isomorphic Labs, a clutch of well-funded startups are promising a new, AI-driven playbook for drug discovery, one that will dramatically cut the time and costs associated with bringing new therapies to market. Isomorphic Labs, launched by Nobel prize winner and DeepMind co-founder Demis Hassabis (pictured), is developing a pipeline of AI models used to develop drugs both internally and in partnership with pharma heavyweights like Johnson & Johnson. The company has yet to announce any clinical trials and the efficacy of its models in finding new drugs remains unproven; unlike many other AI verticals, the challenge isn't in improving the results and limiting errors, but rather showing that it really is a game-changer when it comes to drug discovery. Chai Discovery, which positions itself as a pure software platform that will partner with pharma firms, raised $400 million this summer at a valuation of $3.8 billion, backed by Index, Kleiner Perkins, Sequoia and others. \"Unlike a lot of new technologies in the space of biopharma, this [general drug engine] is really disease agnostic,\" said Isomorphic Labs President Max Jaderberg. Isomorphic Labs is both using its tools in collaboration with pharma partners and developing its own drugs — an approach that could get complicated if Isomorphic succeeds with its own therapeutics pipeline. Elena Viboch, who co-led the firm's Series B for General Catalyst, told Newcomer that \"Two things convinced us: Chai-2 designed antibodies from scratch with double-digit hit rates in the lab, and pharma was willing to pay for a platform with no drug attached.\" An unspoken part of Chai's pitch is that, unlike Isomorphic, it isn't competing with pharmaceutical companies. Moreover, while the company has provided scant details about the guts of its new drug discovery engine, scientists have been highly impressed with the model's reported results on benchmarks compared to competitors like Boltz.",
+    "final_summary": "Isomorphic Labs, a Google spin‑out founded by Demis Hassabis, is developing AI models to accelerate drug discovery and has partnered with Johnson & Johnson. Chai Discovery raised $400 million at a $3.8 billion valuation, offering a disease‑agnostic software platform that has reportedly achieved double‑digit hit rates in antibody design. Neither company has announced clinical trials, and the effectiveness of their models remains unproven.",
+    "summary_source": "groq",
+    "image": "https://substackcdn.com/image/fetch/$s_!TDYG!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0d2cc946-2afd-497b-b94b-b83bb40d127f_6000x3475.jpeg",
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "isomorphic",
+      "drug",
+      "discovery",
+      "agents",
+      "drugs",
+      "pharma",
+      "company",
+      "billion",
+      "labs",
+      "startups",
+      "said",
+      "tools"
+    ],
+    "relevance_score": 29.6,
+    "impact_score": 6.0,
+    "content_type": "news_article",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "TLDR AI",
+        "url": "https://www.newcomer.co/p/drug-discovery-startups-aim-to-show"
+      }
+    ],
+    "published_at": "2026-12-21T00:00:00+00:00",
+    "updated_at": "2026-12-22T19:33:10.816095+00:00",
+    "rank_score": 16.53,
+    "signal_score": 2
   },
   {
     "id": "400472b0080e",
@@ -3751,7 +4339,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 17.12,
+    "rank_score": 16.07,
     "signal_score": 2
   },
   {
@@ -3793,8 +4381,8 @@
     ],
     "published_at": "2026-12-16T14:30:06+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 15.29,
-    "signal_score": 2
+    "rank_score": 14.24,
+    "signal_score": 1
   },
   {
     "id": "672e7d2bde8c",
@@ -3833,7 +4421,7 @@
     ],
     "published_at": "2026-12-16T13:13:52+00:00",
     "updated_at": "2026-12-18T04:21:02.610703+00:00",
-    "rank_score": 14.81,
+    "rank_score": 13.76,
     "signal_score": 1,
     "image": "https://tldr.takara.ai/api/og?id=2612.26537"
   },
@@ -3876,7 +4464,7 @@
     ],
     "published_at": "2026-12-15T03:31:37+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 14.77,
+    "rank_score": 13.72,
     "signal_score": 1
   },
   {
@@ -3917,7 +4505,7 @@
     ],
     "published_at": "2026-12-18T00:00:00-05:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 14.75,
+    "rank_score": 13.7,
     "signal_score": 1,
     "image": null
   },
@@ -3958,7 +4546,7 @@
     ],
     "published_at": "2026-12-16T05:38:34+00:00",
     "updated_at": "2026-12-18T04:21:02.610703+00:00",
-    "rank_score": 14.4,
+    "rank_score": 13.35,
     "signal_score": 1,
     "image": "https://tldr.takara.ai/api/og?id=2612.25938"
   },
@@ -4000,7 +4588,7 @@
     ],
     "published_at": "2026-12-17T00:00:00+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 13.67,
+    "rank_score": 12.62,
     "signal_score": 1,
     "image": "https://images.ctfassets.net/vb2n37v5ldjn/13UgQaJTGOMpL31GvwC1KD/df7dcb9d63176869080c346ba1965cbd/liquid-software-opengraph.jpg?w=1200&h=630&fit=fill&f=center&fm=jpg&q=85"
   },
@@ -4042,7 +4630,7 @@
     ],
     "published_at": "2026-12-18T00:00:00-05:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 13.55,
+    "rank_score": 12.5,
     "signal_score": 1,
     "image": null
   },
@@ -4085,7 +4673,7 @@
     ],
     "published_at": "2026-12-17T08:28:27+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 13.54,
+    "rank_score": 12.49,
     "signal_score": 1
   },
   {
@@ -4125,7 +4713,7 @@
     ],
     "published_at": "2026-12-17T00:00:00+00:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 12.99,
+    "rank_score": 11.94,
     "signal_score": 1,
     "image": "https://assets.claude.com/cf14c0d1a64956bd9e98ebce5e1789946ed4b72b.jpg"
   },
@@ -4168,7 +4756,7 @@
     ],
     "published_at": "2026-12-16T15:15:50+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 12.59,
+    "rank_score": 11.54,
     "signal_score": 1
   },
   {
@@ -4208,7 +4796,7 @@
     ],
     "published_at": "2026-12-11T00:00:00+00:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 12.29,
+    "rank_score": 11.24,
     "signal_score": 1,
     "image": "https://lh3.googleusercontent.com/l4xAyNdFqTvf7Gq0-vFFb9rOxZsT83EKtwMwrEHPJZ6lWW6tN64FrGiY75EouIScIGGzc34TLs6oUc65zE5BBb4uKSbocqsRCK16hE8mypUIeQlK2w=w1200-h630-n-nu-rw"
   },
@@ -4249,7 +4837,7 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 12.04,
+    "rank_score": 10.99,
     "signal_score": 1,
     "image": null
   },
@@ -4290,7 +4878,7 @@
     ],
     "published_at": "2026-12-14T00:00:00+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 12.0,
+    "rank_score": 10.95,
     "signal_score": 1,
     "image": "https://substackcdn.com/image/fetch/$s_!LQz3!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff8f6e781-12ad-4f9f-8677-2a4bc0d27148_1456x816.png"
   },
@@ -4331,7 +4919,7 @@
     ],
     "published_at": "2026-12-16T07:20:28+00:00",
     "updated_at": "2026-12-18T04:21:02.610703+00:00",
-    "rank_score": 11.86,
+    "rank_score": 10.81,
     "signal_score": 1,
     "image": "https://tldr.takara.ai/api/og?id=2612.26037"
   },
@@ -4373,7 +4961,7 @@
     ],
     "published_at": "2026-12-17T13:59:19+00:00",
     "updated_at": "2026-12-19T06:54:19.088955+00:00",
-    "rank_score": 11.66,
+    "rank_score": 10.61,
     "signal_score": 1,
     "image": "https://tldr.takara.ai/api/og?id=2612.28717"
   },
@@ -4414,7 +5002,7 @@
     ],
     "published_at": "2026-12-16T16:20:31+00:00",
     "updated_at": "2026-12-18T04:21:02.610703+00:00",
-    "rank_score": 10.38,
+    "rank_score": 9.33,
     "signal_score": 1,
     "image": "https://tldr.takara.ai/api/og?id=2612.26885"
   },
@@ -4456,7 +5044,7 @@
     ],
     "published_at": "2026-12-19T06:25:11.519572+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 10.07,
+    "rank_score": 9.02,
     "signal_score": 1,
     "image": "https://opengraph.githubassets.com/905e3919e7f05fca5224ac65d694f015a71c73d73ce652c3ae83ef700a5b164e/HKUDS/Vibe-Trading"
   },
@@ -4498,7 +5086,7 @@
     ],
     "published_at": "2026-12-19T06:25:11.520609+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 9.4,
+    "rank_score": 8.35,
     "signal_score": 1,
     "image": "https://opengraph.githubassets.com/f26d19eb82ca46499ae23143d2ad52a306a283bf9e77cef0b4e2a9376b553795/mbillow/localthings"
   },
@@ -4541,7 +5129,7 @@
     ],
     "published_at": "2026-12-16T04:47:31+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 9.34,
+    "rank_score": 8.29,
     "signal_score": 1
   },
   {
@@ -4581,7 +5169,7 @@
     ],
     "published_at": "2026-12-15T00:00:00+00:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 9.23,
+    "rank_score": 8.18,
     "signal_score": 1,
     "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/lyria_blog_social-share_16-9.width-1300.png"
   },
@@ -4623,7 +5211,7 @@
     ],
     "published_at": "2026-12-19T06:25:11.520609+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 8.95,
+    "rank_score": 7.91,
     "signal_score": 1,
     "image": "https://opengraph.githubassets.com/5fad94308df15b6a1125d96add62e5db33394d899871abed3f8db2f536934952/timschneeb/awesome-shizuku"
   },
@@ -4666,7 +5254,7 @@
     ],
     "published_at": "2026-12-16T15:52:09+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 8.8,
+    "rank_score": 7.75,
     "signal_score": 1
   },
   {
@@ -4707,7 +5295,7 @@
     ],
     "published_at": "2026-12-18T00:00:00-05:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 8.7,
+    "rank_score": 7.65,
     "signal_score": 1,
     "image": null
   },
@@ -4748,7 +5336,7 @@
     ],
     "published_at": "2026-12-16T00:04:52+00:00",
     "updated_at": "2026-12-18T04:21:02.610703+00:00",
-    "rank_score": 8.43,
+    "rank_score": 7.38,
     "signal_score": 1,
     "image": "https://tldr.takara.ai/api/og?id=2612.25656"
   },
@@ -4791,7 +5379,7 @@
     ],
     "published_at": "2026-12-17T14:37:38+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 7.62,
+    "rank_score": 6.57,
     "signal_score": 1
   },
   {
@@ -4833,7 +5421,7 @@
     ],
     "published_at": "2026-12-16T10:16:22+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 7.13,
+    "rank_score": 6.08,
     "signal_score": 1
   },
   {
@@ -4875,7 +5463,7 @@
     ],
     "published_at": "2026-12-17T11:28:33+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 7.06,
+    "rank_score": 6.01,
     "signal_score": 1
   },
   {
@@ -4917,7 +5505,7 @@
     ],
     "published_at": "2026-12-09T00:00:00+00:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 5.98,
+    "rank_score": 4.93,
     "signal_score": 1
   },
   {
@@ -4957,7 +5545,7 @@
     ],
     "published_at": "2026-12-18T00:00:00+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 5.83,
+    "rank_score": 4.78,
     "signal_score": 1,
     "image": null
   },
@@ -5000,7 +5588,7 @@
     ],
     "published_at": "2026-12-14T16:10:49+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 2.26,
+    "rank_score": 1.21,
     "signal_score": 1
   },
   {
@@ -5040,49 +5628,49 @@
     ],
     "published_at": "2026-12-14T00:00:00+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 0.53,
+    "rank_score": 0,
     "signal_score": 1,
     "image": "https://opengraph.githubassets.com/ad6e7067b56360def42724cb140f6e6ec119e179894cc372c63669d08814ca22/longbridge/gpui-kit/releases/tag/v1.0.0"
   },
   {
-    "id": "df811de4e4c4",
-    "title": "What a lovely hat",
-    "url": "https://iacr.org/policy/ai_statement.html",
-    "site": "iacr.org",
+    "id": "ed1124da3174",
+    "title": "GitHub - githubnext/pdd-kit: PDD Kit makes formal verification practical for software engineers by giving coding agents the skills and tools to specify, prove, and ship verified software.",
+    "url": "https://github.com/githubnext/pdd-kit",
+    "site": "github.com",
     "author": null,
-    "word_count": 1266,
-    "summary": "The International Association for Cryptologic Research (IACR) has issued a statement opposing government security‑clearance requirements, mandatory pre‑publication review, and privileged access to cryptographic research findings. It calls for open, transparent AI safeguards and independent research tools, urging public funding agencies, universities, and research consortia to support reproducible, unrestricted cryptologic research.",
-    "nlp_summary": "Statement of the International Association for Cryptologic Research Board of Directors on AI and the Future of Open Cryptographic Research The International Association for Cryptologic Research (IACR) is an international non-profit scientific organization dedicated to advancing research in cryptology and related fields. Announcements in early December 2026 by frontier AI laboratories and government agencies highlighted the potential of AI-assisted research to identify weaknesses in deployed cryptographic systems and underscored the urgency of transitioning to post-quantum cryptography. At the same time, public reporting has described government requests to pause certain AI-assisted cryptographic research and proposals for broader restrictions, potentially including security-clearance requirements, limitations on commercial users investigating cryptographic weaknesses, and privileged government access to discoveries before publication. Commercial AI providers have introduced usage policies and automated safeguards restricting certain forms of cryptographic research, including work conducted through vetted security programs. These responsibilities do not justify placing independent cryptographic research under continuing government supervision or imposing blanket restrictions on the tools and methods of scientific inquiry. Independent cryptologic research must remain free from government supervision and clearance regimes. The IACR opposes government security-clearance requirements, mandatory pre-publication review, privileged access to research findings, and restrictions based on nationality or institutional affiliation for unclassified academic and independent research. The security of the digital society depends on open standards selected through transparent processes and subjected to rigorous independent public evaluation. AI safeguards affecting cryptologic research must be transparent and developed with the scientific community. Government interventions and corporate restrictions affecting scientific research must be open to public scrutiny. Where safeguards restrict certain capabilities, AI providers should establish transparent research programs enabling all researchers to conduct independent cryptographic research. The IACR urges public funding agencies, universities, and international research consortia to invest in open, reproducible research tools and shared academic computing infrastructure, ensuring that cryptologic research can advance independently of commercial or political control. The security of our digital future depends on keeping cryptographic research open.",
-    "final_summary": "The International Association for Cryptologic Research (IACR) has issued a statement opposing government security‑clearance requirements, mandatory pre‑publication review, and privileged access to cryptographic research findings. It calls for open, transparent AI safeguards and independent research tools, urging public funding agencies, universities, and research consortia to support reproducible, unrestricted cryptologic research.",
+    "word_count": 2433,
+    "summary": "PDD Kit is a tool that lets coding agents specify, prove, and ship verified software. It converts a developer’s description into logical rules, writes proofs that the code satisfies those rules, and runs a verifier to check them. The verifier’s results are added to CI, ensuring the code continues to meet the specification as it changes.",
+    "nlp_summary": "PDD Kit is built with PDD Kit. Proof-Driven Development Kit (PDD Kit) gives your coding agent skills and tools for formal verification. Your agent helps you describe what your code should do and turns that description into logical rules. It then writes proofs that the code satisfies these rules and runs a verifier to check them. It also adds these checks to your CI, so the code keeps following the rules as it changes. Suppose your store offers free shipping on orders of $50 or more. Tests at $49.99 and $50.01 both pass, but your code still charges shipping at exactly $50. With formal verification, you can prove mathematically that the fee is correct for every valid order total, including the ones you didn't test. A verifier checks that your code meets a set of logical rules called a specification (or spec). Your job is to make sure the spec captures what you want your code to do. In fact, this is your only job with PDD Kit, and PDD Kit gives you lots of help with it. Getting the spec right is critical. You can prove that your shipping function meets its spec for any total it receives. But if the spec is incomplete or wrong, your code can still calculate the wrong fee for some or all of those totals. PDD Kit helps you get the spec right in several ways.",
+    "final_summary": "PDD Kit is a tool that lets coding agents specify, prove, and ship verified software. It converts a developer’s description into logical rules, writes proofs that the code satisfies those rules, and runs a verifier to check them. The verifier’s results are added to CI, ensuring the code continues to meet the specification as it changes.",
     "summary_source": "groq",
-    "image": null,
-    "category": "Cybersecurity",
+    "image": "https://opengraph.githubassets.com/8d8134d1ca7805380b6ded512681a159d0a35af553f90b1e4cb37337ddbb9cc5/githubnext/pdd-kit",
+    "category": "AI / Machine Learning",
     "keywords": [
-      "research",
-      "scientific",
-      "independent",
-      "cryptographic",
-      "security",
-      "access",
-      "systems",
-      "open",
-      "government",
-      "public",
-      "safeguards",
-      "restrictions"
+      "kit",
+      "pdd",
+      "spec",
+      "code",
+      "rules",
+      "right",
+      "shipping",
+      "job",
+      "prove",
+      "logical",
+      "agent",
+      "meets"
     ],
-    "relevance_score": 33.14,
+    "relevance_score": 30.08,
     "impact_score": 0.0,
-    "content_type": "news_article",
+    "content_type": "github_repository",
     "text_source": "article",
     "sources": [
       {
-        "name": "Hacker News (AI)",
-        "url": "https://iacr.org/policy/ai_statement.html"
+        "name": "TLDR AI",
+        "url": "https://github.com/githubnext/pdd-kit"
       }
     ],
-    "published_at": "2026-12-06T00:00:00+00:00",
-    "updated_at": "2026-12-22T06:58:13.345187+00:00",
+    "published_at": "2026-12-09T00:00:00+00:00",
+    "updated_at": "2026-12-22T19:33:10.816095+00:00",
     "rank_score": 0,
     "signal_score": 1
   }
