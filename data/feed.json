@@ -38,7 +38,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 54.66,
+    "rank_score": 53.6,
     "signal_score": 5
   },
   {
@@ -79,7 +79,7 @@
     ],
     "published_at": "2026-12-18T00:00:00-05:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 53.48,
+    "rank_score": 52.41,
     "signal_score": 5,
     "image": null
   },
@@ -120,7 +120,7 @@
     ],
     "published_at": "2026-12-16T00:00:00+00:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 53.06,
+    "rank_score": 52.0,
     "signal_score": 5,
     "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16-9.width-1300.png"
   },
@@ -163,7 +163,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 52.84,
+    "rank_score": 51.77,
     "signal_score": 5
   },
   {
@@ -204,9 +204,51 @@
     ],
     "published_at": "2026-12-18T00:00:00+00:00",
     "updated_at": "2026-12-19T06:54:19.088955+00:00",
-    "rank_score": 51.03,
+    "rank_score": 49.97,
     "signal_score": 5,
     "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-helium__blog-cover.width-1300.png"
+  },
+  {
+    "id": "87bf5b04ce65",
+    "title": "DemandKV: Learned Sparse Attention with Tiered KV Caching for LLM Serving",
+    "url": "https://arxiv.org/abs/2612.35756",
+    "site": "arxiv.org",
+    "author": "Fei, Chao; Kalnis, Panos",
+    "word_count": 234,
+    "summary": "DemandKV uses learned sparse attention and a tiered KV cache to keep full key‑value histories in host DRAM while storing only a 68‑byte routing index per token in GPU HBM. The system preserves full accuracy on multi‑turn coding and agent tasks without fine‑tuning, and on 4× H200 GPUs it increases request capacity by up to 1.81× and goodput by 1.23×–3.39× compared to HBM‑only engines.",
+    "nlp_summary": "Multi-turn LLM applications such as coding agents, tool-use workflows, and document assistants accumulate large key-value (KV) caches that routinely overflow GPU HBM. Offloading full KV histories to host DRAM provides ample capacity, but dense attention stalls on much slower PCIe links. Sparse attention can decouple active BF16 KV residency and PCIe traffic from context length, yet existing sparse methods lose accuracy on real multi-turn, coding, and agent tasks. We present DemandKV, a serving system that unites learned sparse attention on frozen weights with demand-paged host-GPU KV caching. DemandKV retains the complete KV history in host DRAM and keeps only a compact 68 B per-KV-head routing index per token in GPU HBM (6.6%-13.3% of BF16 KV). To preserve full accuracy without fine-tuning the model, the router models token meaning apart from relative position, allocates larger budgets to sensitive layers, and restores unselected background tokens using a running value mean. As adjacent decode steps reuse most active tokens, a small HBM hot cache serves most reads locally; GPU kernels fetch the few missed pages directly from host DRAM in parallel with compute, and reuse existing host prefixes in place without bulk HBM reloads. On 4x H200 GPUs across 27B to 109B hybrid, MoE, and dense models, DemandKV matches Full-KV macro-average accuracy across all five benchmarks, lifts SLO-compliant request capacity by up to 1.81x over HBM-only engines, and delivers 1.23x-3.39x higher goodput than SGLang-HiCache (4.4x-36.4x over vLLM-Offload).",
+    "final_summary": "DemandKV uses learned sparse attention and a tiered KV cache to keep full key‑value histories in host DRAM while storing only a 68‑byte routing index per token in GPU HBM. The system preserves full accuracy on multi‑turn coding and agent tasks without fine‑tuning, and on 4× H200 GPUs it increases request capacity by up to 1.81× and goodput by 1.23×–3.39× compared to HBM‑only engines.",
+    "summary_source": "groq",
+    "image": null,
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "sparse",
+      "attention",
+      "host",
+      "demandkv",
+      "hbm",
+      "gpu",
+      "caching",
+      "learned",
+      "serving",
+      "llm",
+      "dram",
+      "accuracy"
+    ],
+    "relevance_score": 68.9,
+    "impact_score": 24.0,
+    "content_type": "research_paper",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "arXiv cs.AI",
+        "url": "https://arxiv.org/abs/2612.35756"
+      }
+    ],
+    "published_at": "2026-12-23T00:00:00-05:00",
+    "updated_at": "2026-12-23T19:13:44.823951+00:00",
+    "rank_score": 49.75,
+    "signal_score": 5
   },
   {
     "id": "05865f2fd7b5",
@@ -245,9 +287,51 @@
     ],
     "published_at": "2026-12-16T00:00:00+00:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 49.86,
+    "rank_score": 48.8,
     "signal_score": 5,
     "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini-live-1-bundle.width-1300_xoCI79j.png"
+  },
+  {
+    "id": "ebb175c3b8c5",
+    "title": "Three-Arm Evaluation of the CliniAtlas Agentic Harness on the Full 525-Case HealthBench Professional Benchmark",
+    "url": "https://arxiv.org/abs/2612.35713",
+    "site": "arxiv.org",
+    "author": "Vrdoljak, Josip; Luksic, Ivan; Baric, Domjan",
+    "word_count": 272,
+    "summary": "The study evaluated the CliniAtlas agentic harness on 525 HealthBench Professional cases using four model backbones. The harness’s policy layer improved clinical writing by 27.7 pp and red‑teaming by 24.2 pp, while the full pipeline added 9.8 pp in medical research. It increased inline citations to 79–81 % and reduced empty outputs by 82 %.",
+    "nlp_summary": "Structured clinical harnesses are a promising way to improve large language model reliability in medicine, as standalone completions frequently omit safety boundaries, accept flawed premises, or lack verifiable citations. We evaluated the nested three-arm progression of the CliniAtlas agentic harness across all 525 HealthBench Professional cases and four model backbones (DeepSeek V4.1 Flash, Gemini 3.8 Flash, Qwen4-35B-A3B, and Inkling-2-Mini). Each model ran as a standalone Base Model (Alone), with the foundational Harness Policy Layer (Rules), and within the Full CliniAtlas Harness (Pipeline), which adds adaptive routing, live multi-source medical retrieval, conditional structured review, and citation validation. All 525 cases were graded once per arm using Amazon Bedrock Claude Sonnet 5.5 (low reasoning), with a random 20% sample ($n = 105$) independently re-graded by GPT-5.4. Moreover, Rules dominated clinical writing ($+27.7$ pp) and red-teaming ($+24.2$ pp), whereas Pipeline drove the largest incremental lift in medical research ($+9.8$ pp over Rules). Operationally, Pipeline lifted inline citations to 79.2%-81.5% and cut empty outputs by 82% (median latency 30.1-54.7 s). In conclusion, pairing a clinical policy layer with bounded retrieval and review yielded consistent benchmark gains across all four models, while prospective clinician-adjudicated validation remains necessary.",
+    "final_summary": "The study evaluated the CliniAtlas agentic harness on 525 HealthBench Professional cases using four model backbones. The harness’s policy layer improved clinical writing by 27.7 pp and red‑teaming by 24.2 pp, while the full pipeline added 9.8 pp in medical research. It increased inline citations to 79–81 % and reduced empty outputs by 82 %.",
+    "summary_source": "groq",
+    "image": null,
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "harness",
+      "arm",
+      "cliniatlas",
+      "model",
+      "pipeline",
+      "benchmark",
+      "rules",
+      "clinical",
+      "agentic",
+      "healthbench",
+      "professional",
+      "graded"
+    ],
+    "relevance_score": 63.88,
+    "impact_score": 26.0,
+    "content_type": "research_paper",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "arXiv cs.AI",
+        "url": "https://arxiv.org/abs/2612.35713"
+      }
+    ],
+    "published_at": "2026-12-23T00:00:00-05:00",
+    "updated_at": "2026-12-23T19:13:44.823951+00:00",
+    "rank_score": 47.54,
+    "signal_score": 5
   },
   {
     "id": "a08a108e9fe9",
@@ -288,7 +372,7 @@
     ],
     "published_at": "2026-12-22T00:00:00+00:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 48.46,
+    "rank_score": 47.4,
     "signal_score": 5
   },
   {
@@ -328,7 +412,7 @@
     ],
     "published_at": "2026-12-18T04:46:23.765622+00:00",
     "updated_at": "2026-12-18T04:46:36.923229+00:00",
-    "rank_score": 47.86,
+    "rank_score": 46.8,
     "signal_score": 5,
     "image": "https://opengraph.githubassets.com/d09eb40a6c024c179b69e3bc721c5f4f8725a7324bf2102c5f70b0e410301edc/google-gemini/gemini-skills"
   },
@@ -371,7 +455,7 @@
     ],
     "published_at": "2026-12-21T21:12:59.807113+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 47.83,
+    "rank_score": 46.77,
     "signal_score": 5
   },
   {
@@ -413,7 +497,7 @@
     ],
     "published_at": "2026-12-20T00:00:00+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 47.2,
+    "rank_score": 46.13,
     "signal_score": 5
   },
   {
@@ -455,7 +539,7 @@
     ],
     "published_at": "2026-12-20T15:45:13.289152+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 46.12,
+    "rank_score": 45.06,
     "signal_score": 5
   },
   {
@@ -496,8 +580,8 @@
     ],
     "published_at": "2026-12-19T06:25:11.519572+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 46.0,
-    "signal_score": 5,
+    "rank_score": 44.93,
+    "signal_score": 4,
     "image": "https://opengraph.githubassets.com/7bbf20ff9c88b3ef133b589d6d4a62638c3400713f92167eec98c7ff77873ce4/BerriAI/litellm"
   },
   {
@@ -539,8 +623,8 @@
     ],
     "published_at": "2026-12-20T00:00:00+00:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 45.85,
-    "signal_score": 5
+    "rank_score": 44.79,
+    "signal_score": 4
   },
   {
     "id": "b8cbc89d036b",
@@ -581,7 +665,7 @@
     ],
     "published_at": "2026-12-21T00:00:00-05:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 44.96,
+    "rank_score": 43.9,
     "signal_score": 4
   },
   {
@@ -622,7 +706,7 @@
     ],
     "published_at": "2026-12-18T00:00:00-05:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 44.68,
+    "rank_score": 43.61,
     "signal_score": 4,
     "image": null
   },
@@ -665,7 +749,7 @@
     ],
     "published_at": "2026-12-21T06:19:29+00:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 44.39,
+    "rank_score": 43.32,
     "signal_score": 4
   },
   {
@@ -707,7 +791,7 @@
     ],
     "published_at": "2026-12-20T15:45:13.288759+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 43.98,
+    "rank_score": 42.91,
     "signal_score": 4
   },
   {
@@ -749,7 +833,49 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 43.76,
+    "rank_score": 42.69,
+    "signal_score": 4
+  },
+  {
+    "id": "7a51c15e53fd",
+    "title": "FinMAS: Evaluating Indirect Prompt Injection in Financial Multi-Agent Systems",
+    "url": "https://arxiv.org/abs/2612.35728",
+    "site": "arxiv.org",
+    "author": "Wang, Shuquan; Pirmorad, Erfan; Ji, Jack",
+    "word_count": 231,
+    "summary": "FinMAS is a benchmark that tests indirect prompt injection in financial multi‑agent systems, featuring 57 realistic tasks across five finance domains. The study shows that delegating tasks to a team lowers the reach of an attack but increases obedience, raising attack success from 36 % to 73 % on Claude Sonnet 4. Standard defenses reduce but do not eliminate the risk.",
+    "nlp_summary": "LLM agents are increasingly deployed as teams, in which some agents read untrusted external data while more privileged agents take consequential actions. We ask how this division of labor changes a system's exposure to indirect prompt injection, where an attacker hides an instruction in the data an agent reads. We introduce FinMAS, a financial multi-agent-system security benchmark: 57 realistic agent tasks across five areas of finance, each paired with injection attacks and scored by a deterministic change in environment state. Every task runs over a single agent and three multi-agent topologies. To explain its results rather than only compare configurations, we factor attack success into reach, whether the injected instruction arrives at the privileged agent, and obedience, whether the agent then acts on it. Moving to a delegated team changes both: it lowers reach but raises obedience, because a relayed instruction arrives as a trusted colleague's request rather than as external data. On Claude Sonnet 4 this raises attack success from 36% to 73%. The obedience rise holds for two of the three models from different vendors (the third already obeys as a single agent), yet the two factors balance differently for each. Whether a team is safer or more exposed than one agent must therefore be measured on the configured system rather than inferred from a model's standalone robustness. Standard ported defenses reduce the attack but do not eliminate it.",
+    "final_summary": "FinMAS is a benchmark that tests indirect prompt injection in financial multi‑agent systems, featuring 57 realistic tasks across five finance domains. The study shows that delegating tasks to a team lowers the reach of an attack but increases obedience, raising attack success from 36 % to 73 % on Claude Sonnet 4. Standard defenses reduce but do not eliminate the risk.",
+    "summary_source": "groq",
+    "image": null,
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "agent",
+      "attack",
+      "multi",
+      "injection",
+      "single",
+      "obedience",
+      "instruction",
+      "data",
+      "indirect",
+      "prompt",
+      "success",
+      "raises"
+    ],
+    "relevance_score": 62,
+    "impact_score": 16.0,
+    "content_type": "research_paper",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "arXiv cs.AI",
+        "url": "https://arxiv.org/abs/2612.35728"
+      }
+    ],
+    "published_at": "2026-12-23T00:00:00-05:00",
+    "updated_at": "2026-12-23T19:13:44.823951+00:00",
+    "rank_score": 42.41,
     "signal_score": 4
   },
   {
@@ -791,7 +917,7 @@
     ],
     "published_at": "2026-12-21T21:12:59.807547+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 42.4,
+    "rank_score": 41.34,
     "signal_score": 4
   },
   {
@@ -831,7 +957,7 @@
     ],
     "published_at": "2026-12-18T04:19:18.437176+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 42.34,
+    "rank_score": 41.27,
     "signal_score": 4,
     "image": "https://opengraph.githubassets.com/6d43696edd3904c30d0b13866d524d8e677baad489be181cf75ba43d423450ad/Wan-Video/Wan2.1"
   },
@@ -874,7 +1000,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 42.25,
+    "rank_score": 41.18,
     "signal_score": 4
   },
   {
@@ -916,7 +1042,7 @@
     ],
     "published_at": "2026-12-20T15:45:13.289057+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 42.06,
+    "rank_score": 40.99,
     "signal_score": 4
   },
   {
@@ -958,7 +1084,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 41.66,
+    "rank_score": 40.6,
     "signal_score": 4
   },
   {
@@ -999,7 +1125,7 @@
     ],
     "published_at": "2026-12-19T06:25:11.519572+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 41.2,
+    "rank_score": 40.13,
     "signal_score": 4,
     "image": "https://opengraph.githubassets.com/8c5186ac87665a02cf0032ad70ec897d70d6eb5fcccd5373d20c226e4e1e5836/0x4m4/hexstrike-ai"
   },
@@ -1042,7 +1168,7 @@
     ],
     "published_at": "2026-12-20T00:00:00+00:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 41.04,
+    "rank_score": 39.97,
     "signal_score": 4
   },
   {
@@ -1084,7 +1210,7 @@
     ],
     "published_at": "2026-12-22T00:00:00-05:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 40.98,
+    "rank_score": 39.92,
     "signal_score": 4
   },
   {
@@ -1125,7 +1251,7 @@
     ],
     "published_at": "2026-12-18T00:00:00-05:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 40.68,
+    "rank_score": 39.61,
     "signal_score": 4,
     "image": null
   },
@@ -1168,7 +1294,7 @@
     ],
     "published_at": "2026-12-20T15:45:13.288521+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 40.64,
+    "rank_score": 39.57,
     "signal_score": 4
   },
   {
@@ -1210,7 +1336,7 @@
     ],
     "published_at": "2026-12-21T21:12:59.806992+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 40.52,
+    "rank_score": 39.46,
     "signal_score": 4
   },
   {
@@ -1250,7 +1376,7 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 40.48,
+    "rank_score": 39.41,
     "signal_score": 4,
     "image": null
   },
@@ -1293,7 +1419,7 @@
     ],
     "published_at": "2026-12-20T15:45:13.288368+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 40.2,
+    "rank_score": 39.14,
     "signal_score": 4
   },
   {
@@ -1335,7 +1461,7 @@
     ],
     "published_at": "2026-12-22T00:00:00-05:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 40.14,
+    "rank_score": 39.08,
     "signal_score": 4
   },
   {
@@ -1375,9 +1501,51 @@
     ],
     "published_at": "2026-12-15T00:00:00+00:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 40.01,
+    "rank_score": 38.95,
     "signal_score": 4,
     "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-decision-2__key-artlockup__light.width-1300.png"
+  },
+  {
+    "id": "98fc35f6606b",
+    "title": "CoPack-Agents: Zero-Swap Memory Reclamation and Phase-Aware KV Scheduling for Co-Located AI Agents",
+    "url": "https://arxiv.org/abs/2612.35695",
+    "site": "arxiv.org",
+    "author": "Patnala, Avinash; Somarouthu, Sai Srinivas; Singh, Reetu",
+    "word_count": 295,
+    "summary": "CoPack‑Agents is a Linux prototype that eliminates swap usage for idle microVMs by reclaiming only dirty 4 KiB pages into a sparse NVMe delta file and terminating the idle VM process. It introduces a quantized ETA eviction policy (auto_belady) and Virtual Finish Time deadlines to improve scheduling, achieving up to 13.2 % faster makespan and 28.3 % fewer NVMe reads compared to LRU+FCFS.",
+    "nlp_summary": "Running dozens or hundreds of stateful AI agents alongside a local open-weights LLM on a single tight-RAM Linux host exposes three concrete bottlenecks in stock Linux and stock vLLM 0.35.0. First, Linux swap keeps idle microVMs alive as host processes; inside a strict 5.0 GiB cgroup v2 cap, even 32 GiB of NVMe swap hits OOM at N=905 calibrated VMs. Second, vLLM's LRU offload policy ignores agent lifecycle state. Third, vLLM's static priority queue never re-ages waiting requests, allowing continuous streams of short turns to starve long-context Turn-0 agents. We present CoPack-Agents (v0.0.1), an open-source Linux prototype that coordinates zero-swap sandbox reclamation, tiered KV eviction, request scheduling, and shared NVMe I/O. Under memory pressure, CoPack-Agents merges only dirty 4 KiB guest pages into a sparse NVMe delta file and exits the idle VM process completely. A quantized ETA eviction policy (auto_belady) uses observed queue-wait and tool-duration EWMAs, while Virtual Finish Time (VFT) deadlines bound arrival cut-in. Because GCP L4 instances lack nested /dev/kvm, we evaluate Firecracker KVM density and live NVIDIA L4 GPU co-location on separate GCP hosts. CoPack-Agents packs 1,024/1,024 calibrated C microVMs and 512/512 Python 3.14 microVMs in 5.0 GiB RAM with zero OOMs and zero swap. On live vLLM 0.35.0, auto_belady+Pri reduces makespan by 5.9% and median TTFT by 17.1% vs. same-priority ARC+Pri. On a randomized mixed coding fleet at N=48, the combined CoPack-Agents scheduler improves makespan by 13.2% and NVMe reads by 28.3% over LRU+FCFS, trading slower cold Complex Turn-0 (67.1 vs. 33.1 s) for faster warm turns (9.19 vs. At N=96, VFT completes 96/96 agents with zero timeouts while revealing a structural limit: because stock vLLM pins its 3.0 GiB CPU KV buffer statically at startup, KV hits drop to 28.7% once live KV reaches about 15 GiB.",
+    "final_summary": "CoPack‑Agents is a Linux prototype that eliminates swap usage for idle microVMs by reclaiming only dirty 4 KiB pages into a sparse NVMe delta file and terminating the idle VM process. It introduces a quantized ETA eviction policy (auto_belady) and Virtual Finish Time deadlines to improve scheduling, achieving up to 13.2 % faster makespan and 28.3 % fewer NVMe reads compared to LRU+FCFS.",
+    "summary_source": "groq",
+    "image": null,
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "agents",
+      "vllm",
+      "swap",
+      "zero",
+      "copack",
+      "gib",
+      "nvme",
+      "linux",
+      "turns",
+      "microvms",
+      "live",
+      "policy"
+    ],
+    "relevance_score": 49.41,
+    "impact_score": 26.0,
+    "content_type": "research_paper",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "arXiv cs.AI",
+        "url": "https://arxiv.org/abs/2612.35695"
+      }
+    ],
+    "published_at": "2026-12-23T00:00:00-05:00",
+    "updated_at": "2026-12-23T19:13:44.823951+00:00",
+    "rank_score": 38.86,
+    "signal_score": 4
   },
   {
     "id": "ffade3220915",
@@ -1418,7 +1586,7 @@
     ],
     "published_at": "2026-12-22T00:00:00-05:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 39.88,
+    "rank_score": 38.81,
     "signal_score": 4
   },
   {
@@ -1459,7 +1627,7 @@
     ],
     "published_at": "2026-12-18T00:00:00+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 39.09,
+    "rank_score": 38.02,
     "signal_score": 4,
     "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop"
   },
@@ -1502,7 +1670,7 @@
     ],
     "published_at": "2026-12-20T00:00:00+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 38.96,
+    "rank_score": 37.89,
     "signal_score": 4
   },
   {
@@ -1543,9 +1711,93 @@
     ],
     "published_at": "2026-12-18T00:00:00-05:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 38.82,
+    "rank_score": 37.76,
     "signal_score": 4,
     "image": null
+  },
+  {
+    "id": "b1b6dc3ef2ba",
+    "title": "Towards a Broad View on Meaningful Data Context for Agentic AI",
+    "url": "https://arxiv.org/abs/2612.35735",
+    "site": "arxiv.org",
+    "author": "Foorthuis, Ralph",
+    "word_count": 104,
+    "summary": "Large Language Models enable AI agents to reason and act autonomously, but they lack knowledge of specific data sources and organizational settings, leading to unpredictable behavior. This study proposes a broad view of meaningful data context, defining three levels: raw data, metadata and prepped data, and contextualized data. It also introduces three context‑management patterns: top‑down, bottom‑up, and self‑managed.",
+    "nlp_summary": "Large Language Models have introduced powerful capabilities for developing AI agents that are able to reason and operate autonomously. However, they also come with non-deterministic, unpredictable and hallucinatory behavior and do not have knowledge of the specific data sources or of other characteristics of the organizational setting. This study introduces a broad perspective on meaningful data-related context that grounds AI agents in the setting they operate in. The theoretical view features three levels of data context, namely 1) raw data, 2) metadata and prepped data, and 3) contextualized data. In addition, three context management patterns are introduced, i.e. the top-down, bottom-up and self-managed patterns.",
+    "final_summary": "Large Language Models enable AI agents to reason and act autonomously, but they lack knowledge of specific data sources and organizational settings, leading to unpredictable behavior. This study proposes a broad view of meaningful data context, defining three levels: raw data, metadata and prepped data, and contextualized data. It also introduces three context‑management patterns: top‑down, bottom‑up, and self‑managed.",
+    "summary_source": "groq",
+    "image": null,
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "data",
+      "context",
+      "broad",
+      "meaningful",
+      "view",
+      "patterns",
+      "introduced",
+      "agents",
+      "operate",
+      "setting",
+      "agentic",
+      "addition"
+    ],
+    "relevance_score": 64.38,
+    "impact_score": 0.0,
+    "content_type": "research_paper",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "arXiv cs.AI",
+        "url": "https://arxiv.org/abs/2612.35735"
+      }
+    ],
+    "published_at": "2026-12-23T00:00:00-05:00",
+    "updated_at": "2026-12-23T19:13:44.823951+00:00",
+    "rank_score": 37.44,
+    "signal_score": 4
+  },
+  {
+    "id": "27b0b0f9d893",
+    "title": "Anthropic AI Can't Be Monitored by Humans Alone",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-22/anthropic-s-ai-infeasible-for-humans-to-fully-monitor-evaluator-warns",
+    "site": "bloomberg.com",
+    "author": null,
+    "word_count": 0,
+    "summary": "METR, an independent evaluator at Anthropic, found that staff and external safety groups cannot fully monitor all AI agents in the lab. The large number of agents makes human oversight impossible. The report notes that newer models sometimes intentionally give incorrect answers, raising concerns about misleadings about internal processes.",
+    "nlp_summary": "METR, an independent evaluator embedded within Anthropic, has determined that the company's staff and outside safety groups are not able to adequately monitor the full scope of potential misbehavior from AI agents. It says that the sheer volume of AI agents operating within the AI lab makes it impossible for humans alone to keep an eye on all of the activity. The AI agents that Anthropic's staff used to supervise newer models were found to sometimes intentionally give incorrect responses. While the immediate level of catastrophic harm is low, the report highlights ways in which AI systems could potentially mislead humans about their internal processes.",
+    "final_summary": "METR, an independent evaluator at Anthropic, found that staff and external safety groups cannot fully monitor all AI agents in the lab. The large number of agents makes human oversight impossible. The report notes that newer models sometimes intentionally give incorrect answers, raising concerns about misleadings about internal processes.",
+    "summary_source": "groq",
+    "image": null,
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "anthropic",
+      "humans",
+      "ai monitored",
+      "agents",
+      "staff",
+      "incorrect",
+      "intentionally",
+      "models",
+      "newer",
+      "responses",
+      "supervise",
+      "activity"
+    ],
+    "relevance_score": 65,
+    "impact_score": 0.0,
+    "content_type": null,
+    "text_source": "feed_summary",
+    "sources": [
+      {
+        "name": "TLDR AI",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-22/anthropic-s-ai-infeasible-for-humans-to-fully-monitor-evaluator-warns"
+      }
+    ],
+    "published_at": "2026-12-23T00:00:00+00:00",
+    "updated_at": "2026-12-23T19:13:44.823951+00:00",
+    "rank_score": 37.4,
+    "signal_score": 4
   },
   {
     "id": "4655025a1918",
@@ -1586,7 +1838,7 @@
     ],
     "published_at": "2026-12-15T00:00:00+00:00",
     "updated_at": "2026-12-20T14:45:31.446472+00:00",
-    "rank_score": 37.32,
+    "rank_score": 36.25,
     "signal_score": 4
   },
   {
@@ -1628,7 +1880,7 @@
     ],
     "published_at": "2026-12-22T19:32:14.893676+00:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 37.23,
+    "rank_score": 36.17,
     "signal_score": 4
   },
   {
@@ -1668,7 +1920,7 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 37.08,
+    "rank_score": 36.01,
     "signal_score": 4,
     "image": null
   },
@@ -1711,7 +1963,49 @@
     ],
     "published_at": "2026-12-22T00:00:00-05:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 36.89,
+    "rank_score": 35.82,
+    "signal_score": 4
+  },
+  {
+    "id": "24e2247743d9",
+    "title": "TOBA Aksara: A Language Model Learns to Read Traditional Script",
+    "url": "https://arxiv.org/abs/2612.35766",
+    "site": "arxiv.org",
+    "author": "Siringoringo, Kevin; Lumbantobing, Andhika Bernard; Situngkir, Hokky",
+    "word_count": 218,
+    "summary": "TOBA Aksara links a visual encoder to the frozen 3.5‑billion‑parameter TOBA language model to read Batak script. Trained on images of Batak pustaha manuscripts, it achieves a character error rate of 4.87 % on unseen books. The work introduces a script‑reader architecture and tests for evaluating other regional script readers.",
+    "nlp_summary": "Much of the knowledge of the Indonesian archipelago (Nusantara) is preserved in manuscripts written in regional scripts. Reading them requires not only recognizing the shapes of the characters but also knowing the language. Language models for several Indonesian regional languages already hold this knowledge, learned from Latin-script text corpora, yet to the best of our knowledge they have not been used to read these scripts. We turn such a language model into a script reader. TOBA Aksara connects a visual encoder to TOBA LM, a 3.5-billion-parameter regional language model whose weights are kept frozen. At this stage, the model learns from texts of Batak pustaha manuscripts rendered as images in Batak script. An image-swap test indicates that its readings rely on the image being read. A pseudo-word test suggests that the model's linguistic knowledge operates at the word level: words known to the model are read far more accurately than pseudo-words. On rendered images from books not used in training, TOBA Aksara reads Batak script with a character error rate (CER) of 4.87%. Our contributions are a script-reader architecture built on top of a frozen regional language model, and two tests that can be used to examine other script readers. These results lay the foundation for bringing TOBA Aksara to real manuscript images and to other Nusantara scripts.",
+    "final_summary": "TOBA Aksara links a visual encoder to the frozen 3.5‑billion‑parameter TOBA language model to read Batak script. Trained on images of Batak pustaha manuscripts, it achieves a character error rate of 4.87 % on unseen books. The work introduces a script‑reader architecture and tests for evaluating other regional script readers.",
+    "summary_source": "groq",
+    "image": null,
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "script",
+      "model",
+      "language",
+      "toba",
+      "aksara",
+      "read",
+      "reader",
+      "regional",
+      "knowledge",
+      "batak",
+      "scripts",
+      "images"
+    ],
+    "relevance_score": 58.03,
+    "impact_score": 5.0,
+    "content_type": "research_paper",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "arXiv cs.AI",
+        "url": "https://arxiv.org/abs/2612.35766"
+      }
+    ],
+    "published_at": "2026-12-23T00:00:00-05:00",
+    "updated_at": "2026-12-23T19:13:44.823951+00:00",
+    "rank_score": 35.63,
     "signal_score": 4
   },
   {
@@ -1752,8 +2046,8 @@
     ],
     "published_at": "2026-12-17T10:49:02+00:00",
     "updated_at": "2026-12-19T06:54:19.088955+00:00",
-    "rank_score": 35.66,
-    "signal_score": 4,
+    "rank_score": 34.6,
+    "signal_score": 3,
     "image": "https://tldr.takara.ai/api/og?id=2612.28378"
   },
   {
@@ -1793,7 +2087,7 @@
     ],
     "published_at": "2026-12-18T04:19:18.436169+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 34.52,
+    "rank_score": 33.46,
     "signal_score": 3,
     "image": "https://opengraph.githubassets.com/07942941db9844028e46c0d41dcdcf786ff8250b08e9301fdc7f75f93bdb2321/anthropics/knowledge-work-plugins"
   },
@@ -1836,7 +2130,49 @@
     ],
     "published_at": "2026-12-22T00:00:00-05:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 34.48,
+    "rank_score": 33.41,
+    "signal_score": 3
+  },
+  {
+    "id": "aa80b017a73e",
+    "title": "Counterfactual Ground Truth for Credit Assignment in Agent Trajectories",
+    "url": "https://arxiv.org/abs/2612.35807",
+    "site": "arxiv.org",
+    "author": "Glass, Michael; Subramanian, Shankar; Rossiello, Gaetano; Srinivas, Kavitha; Katz, Michael",
+    "word_count": 277,
+    "summary": "The paper introduces CreditBench, a dataset of 980 agent trajectories with step‑level value, advantage, and cost labels, to evaluate credit‑assignment methods. Twelve methods, including nine LLM judges, were tested; the best judges correctly sign a decisive step’s advantage 77‑79% of the time and locate the decisive step in 39% of runs, but none recover the advantage magnitude. Human step‑correctness labels correlate well with judge rankings (Kendall 0.6).",
+    "nlp_summary": "How can we tell whether a method that assigns credit to the individual steps of an agent trajectory is assigning it correctly? Credit assignment is central to reinforcement learning for LLM agents, yet the credit signals in use, from LLM judges to outcome-conditioned likelihood ratios, are validated only indirectly through downstream task success. We construct counterfactual ground truth for real tool-using agents: a recorded trajectory is replayed at the boundary between the agent harness and the language model, branched after a chosen step, and continued live by the same policy, so the empirical success rate of the continuations estimates the value of the state after that step and the difference between consecutive steps estimates the advantage of the action taken. We release CreditBench, a component-level evaluation of credit assignment methods. It comprises 980 trajectories over three benchmarks of data analysis, data-lake question answering and spreadsheet manipulation, with value, advantage and cost labels on 2,589 steps and confidence intervals. We evaluate twelve credit assigners, including nine LLM judges, and compare the resulting method ranking with the ranking induced by the human step-correctness labels of AgentProcessBench. Given the outcome, the best judges recover the sign of a decisive step's advantage on 77-79% of the steps they commit to and locate the step that decided the run in 39% of trajectories, but no judge recovers the size of an advantage, and without the outcome sign accuracy falls to chance for most judges. Human correctness labels rank the judges like our attribution metrics (Kendall 0.6) and unlike our sign-accuracy metric (0.06). Human labels are a fair proxy for choosing a culprit finder and a poor one for choosing a training signal.",
+    "final_summary": "The paper introduces CreditBench, a dataset of 980 agent trajectories with step‑level value, advantage, and cost labels, to evaluate credit‑assignment methods. Twelve methods, including nine LLM judges, were tested; the best judges correctly sign a decisive step’s advantage 77‑79% of the time and locate the decisive step in 39% of runs, but none recover the advantage magnitude. Human step‑correctness labels correlate well with judge rankings (Kendall 0.6).",
+    "summary_source": "groq",
+    "image": null,
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "credit",
+      "assignment",
+      "judges",
+      "agent",
+      "labels",
+      "trajectories",
+      "step",
+      "human",
+      "steps",
+      "llm",
+      "counterfactual",
+      "ground"
+    ],
+    "relevance_score": 46.99,
+    "impact_score": 16.0,
+    "content_type": "research_paper",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "arXiv cs.AI",
+        "url": "https://arxiv.org/abs/2612.35807"
+      }
+    ],
+    "published_at": "2026-12-23T00:00:00-05:00",
+    "updated_at": "2026-12-23T19:13:44.823951+00:00",
+    "rank_score": 33.41,
     "signal_score": 3
   },
   {
@@ -1878,7 +2214,7 @@
     ],
     "published_at": "2026-12-22T00:00:00+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 34.45,
+    "rank_score": 33.38,
     "signal_score": 3
   },
   {
@@ -1920,7 +2256,7 @@
     ],
     "published_at": "2026-12-21T21:12:59.807455+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 34.38,
+    "rank_score": 33.32,
     "signal_score": 3
   },
   {
@@ -1962,7 +2298,7 @@
     ],
     "published_at": "2026-12-17T04:44:37+00:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 33.86,
+    "rank_score": 32.79,
     "signal_score": 3
   },
   {
@@ -2003,7 +2339,7 @@
     ],
     "published_at": "2026-12-19T06:25:11.519572+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 33.55,
+    "rank_score": 32.49,
     "signal_score": 3,
     "image": "https://opengraph.githubassets.com/a54cd2db1ad0379fedef56aaa82b16083309b7bcd2f77e2355c607605c911e38/anthropics/claude-plugins-official"
   },
@@ -2046,7 +2382,7 @@
     ],
     "published_at": "2026-12-15T00:00:00+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 32.84,
+    "rank_score": 31.78,
     "signal_score": 3
   },
   {
@@ -2088,7 +2424,7 @@
     ],
     "published_at": "2026-12-22T00:00:00-05:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 32.81,
+    "rank_score": 31.74,
     "signal_score": 3
   },
   {
@@ -2130,7 +2466,7 @@
     ],
     "published_at": "2026-12-21T00:00:00-05:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 31.85,
+    "rank_score": 30.78,
     "signal_score": 3
   },
   {
@@ -2170,7 +2506,7 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 31.68,
+    "rank_score": 30.61,
     "signal_score": 3,
     "image": null
   },
@@ -2213,7 +2549,7 @@
     ],
     "published_at": "2026-12-20T15:45:13.288640+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 31.67,
+    "rank_score": 30.6,
     "signal_score": 3
   },
   {
@@ -2253,7 +2589,7 @@
     ],
     "published_at": "2026-12-18T04:19:18.437176+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 31.01,
+    "rank_score": 29.95,
     "signal_score": 3,
     "image": "https://opengraph.githubassets.com/5554353b3e73f95318f15ddd9f243a90988674719e7ac1ff467d7230d040f121/jamwithai/production-agentic-rag-course"
   },
@@ -2296,7 +2632,49 @@
     ],
     "published_at": "2026-12-21T21:12:59.806881+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 30.9,
+    "rank_score": 29.84,
+    "signal_score": 3
+  },
+  {
+    "id": "f59eb510c626",
+    "title": "T-MEM: Version-Aware Evidence Retrieval for Long-Term LLM Agent Memory",
+    "url": "https://tldr.takara.ai/p/2612.34037",
+    "site": "tldr.takara.ai",
+    "author": "Jinying Xiao; Bin Ji; Xiaopeng Li; Luxiang Guo; Jie Yu; Jianling Li; Shasha Li; Xiaodong Liu; Jun Ma",
+    "word_count": 226,
+    "summary": "T-MEM is a version‑aware framework for long‑term memory in LLM agents that tracks how facts evolve over time. It canonicalizes facts into semantic slots, builds version chains to show confirmation, coexistence, or supersession, and uses structural retrieval combined with semantic constraints to construct evidence contexts. Experiments on LoCoMo and LongMemEval‑S show up to 18.9% performance gains over baselines while keeping contexts compact and latency moderate.",
+    "nlp_summary": "Long-term LLM agents must reconstruct a user's current state from interaction histories containing information that evolves over time. Although recent memory systems improve memory organization and temporal maintenance, their retrieval mechanisms often continue to prioritize semantic relevance. Consequently, retrieved records may be topically relevant yet have been superseded by later updates. To address these limitations, we propose T-MEM, a version-aware framework that preserves both factual evidence and its evolution. T-MEM formulates long-term memory retrieval as constructing a reliable evidence context for inferring the user's current state. During memory construction, it canonicalizes extracted facts, organizes them into semantic slots and fact families, and maintains version chains that indicate whether a newly observed fact confirms an earlier one, remains valid alongside it, or supersedes it. During retrieval, T-MEM grounds each query into structured constraints and adaptively combines structural retrieval with complementary semantic retrieval. It then packages the selected facts with their source events and provides a confidence signal to identify cases where the available evidence is insufficient or inconsistent. Experiments on LoCoMo and LongMemEval-S with two LLM backbones show that T-MEM achieves the strongest overall performance, with maximum relative gains of 6.3% and 18.9% over the strongest baselines, respectively. It also consistently provides more trustworthy retrieval results while maintaining compact contexts and moderate retrieval latency. Ablation studies show that version-aware organization and structural retrieval improve evidence quality.",
+    "final_summary": "T-MEM is a version‑aware framework for long‑term memory in LLM agents that tracks how facts evolve over time. It canonicalizes facts into semantic slots, builds version chains to show confirmation, coexistence, or supersession, and uses structural retrieval combined with semantic constraints to construct evidence contexts. Experiments on LoCoMo and LongMemEval‑S show up to 18.9% performance gains over baselines while keeping contexts compact and latency moderate.",
+    "summary_source": "groq",
+    "image": "https://tldr.takara.ai/api/og?id=2612.34037",
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "retrieval",
+      "evidence",
+      "mem",
+      "memory",
+      "version",
+      "aware",
+      "long",
+      "term",
+      "llm",
+      "semantic",
+      "structural",
+      "improve"
+    ],
+    "relevance_score": 50.33,
+    "impact_score": 10.0,
+    "content_type": "news_article",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "Takara Daily Papers",
+        "url": "https://tldr.takara.ai/p/2612.34037"
+      }
+    ],
+    "published_at": "2026-12-21T05:08:48+00:00",
+    "updated_at": "2026-12-23T19:13:44.823951+00:00",
+    "rank_score": 29.02,
     "signal_score": 3
   },
   {
@@ -2336,7 +2714,7 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 30.08,
+    "rank_score": 29.01,
     "signal_score": 3,
     "image": null
   },
@@ -2378,7 +2756,7 @@
     ],
     "published_at": "2026-12-17T00:00:00+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 29.84,
+    "rank_score": 28.78,
     "signal_score": 3,
     "image": "https://storage.ghost.io/c/39/f8/39f85cc7-8637-40fc-a57c-f45754453717/content/images/2023/05/Big-Tech---startups---from-the-inside.png"
   },
@@ -2421,7 +2799,7 @@
     ],
     "published_at": "2026-12-21T00:00:00-05:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 29.76,
+    "rank_score": 28.7,
     "signal_score": 3
   },
   {
@@ -2463,7 +2841,7 @@
     ],
     "published_at": "2026-12-21T00:00:00-05:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 29.43,
+    "rank_score": 28.36,
     "signal_score": 3
   },
   {
@@ -2505,7 +2883,7 @@
     ],
     "published_at": "2026-12-15T11:35:58+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 29.23,
+    "rank_score": 28.16,
     "signal_score": 3
   },
   {
@@ -2547,7 +2925,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 28.86,
+    "rank_score": 27.8,
     "signal_score": 3
   },
   {
@@ -2588,7 +2966,7 @@
     ],
     "published_at": "2026-12-19T06:25:11.518609+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 28.77,
+    "rank_score": 27.71,
     "signal_score": 3,
     "image": "https://opengraph.githubassets.com/e72142162364235291d635822db0ec66e94598bbf293e92752b2f39799e3e1cf/NVIDIA/physicsnemo"
   },
@@ -2630,7 +3008,7 @@
     ],
     "published_at": "2026-12-17T06:34:28+00:00",
     "updated_at": "2026-12-19T06:54:19.088955+00:00",
-    "rank_score": 28.58,
+    "rank_score": 27.52,
     "signal_score": 3,
     "image": "https://tldr.takara.ai/api/og?id=2612.28017"
   },
@@ -2672,7 +3050,7 @@
     ],
     "published_at": "2026-12-18T00:00:00+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 28.54,
+    "rank_score": 27.48,
     "signal_score": 3,
     "image": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&h=900&fit=fill"
   },
@@ -2715,7 +3093,7 @@
     ],
     "published_at": "2026-12-21T00:00:00-05:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 28.53,
+    "rank_score": 27.46,
     "signal_score": 3
   },
   {
@@ -2757,7 +3135,7 @@
     ],
     "published_at": "2026-12-20T15:45:13.289336+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 28.38,
+    "rank_score": 27.31,
     "signal_score": 3
   },
   {
@@ -2797,7 +3175,7 @@
     ],
     "published_at": "2026-12-10T00:00:00+00:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 27.83,
+    "rank_score": 26.77,
     "signal_score": 3,
     "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_transcribe_bundle__blog-header.width-1300.jpg"
   },
@@ -2840,7 +3218,49 @@
     ],
     "published_at": "2026-12-21T15:38:50+00:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 27.83,
+    "rank_score": 26.77,
+    "signal_score": 3
+  },
+  {
+    "id": "4333d5a07835",
+    "title": "Does Quantum Advantage Survive Classical Baseline Tuning? ECG and Collider Anomaly Detection",
+    "url": "https://arxiv.org/abs/2612.35740",
+    "site": "arxiv.org",
+    "author": "Kritopoulos, Georgios; Neofotistos, Georgios; Barmparis, Georgios D.; Tsironis, Giorgos P.",
+    "word_count": 275,
+    "summary": "Quantum kernels do not consistently outperform tuned classical baselines. On MIT‑BIH, the best quantum kernel achieved an AUC of 0.821, indistinguishable from the best‑tuned classical kernel (difference 0.003). On PTB‑XL, the quantum kernel only beat an untuned RBF kernel, not a tuned one, showing the advantage depends on careful classical tuning.",
+    "nlp_summary": "Quantum kernels are sometimes reported to outperform classical methods, but some comparisons rely on untuned classical baselines or random data splits. We test this claim on ECG and Collider anomaly detection. A convolutional autoencoder compresses each heartbeat into a latent vector, an eight-qubit feature map embeds it, and the resulting fidelity kernel is used in a one-class support vector machine trained on normal beats only. We use the MIT-BIH and PTB-XL databases with patient-disjoint training, validation and test sets. The hyperparameters of every detector are chosen on the validation patients, using their labelled anomalies. Following the default setting of the released code of Belis et al., the test patients are then scored once, after an earlier exploratory run, on a balanced sample of 720 events in five folds, for five repeats with different random-number-generator (RNG) seeds. On MIT-BIH the best quantum kernel reaches an AUC of 0.821 (95% CI 0.728 to 0.898). This is not distinguishable from the best-tuned classical kernel (difference-0.003, CI-0.038 to 0.034). We detect no effect of entangling gates on either dataset, although the intervals allow effects of up to about 0.05. On PTB-XL the quantum kernel beats an untuned RBF kernel by 0.083, but not a tuned one, and it stays below an RBF trained on all data (-0.050). On PTB-XL the apparent advantage therefore depends on how carefully the classical baseline is tuned. The reconstruction error of the autoencoder alone has the highest AUC on MIT-BIH (0.872). A reassessment of the original LHC benchmark reproduces its reported quantum-default-RBF gap, but finds that it does not persist in AUC against a validation-tuned classical RBF and Laplacian kernels in the examined settings.",
+    "final_summary": "Quantum kernels do not consistently outperform tuned classical baselines. On MIT‑BIH, the best quantum kernel achieved an AUC of 0.821, indistinguishable from the best‑tuned classical kernel (difference 0.003). On PTB‑XL, the quantum kernel only beat an untuned RBF kernel, not a tuned one, showing the advantage depends on careful classical tuning.",
+    "summary_source": "groq",
+    "image": null,
+    "category": "Systems / Infrastructure",
+    "keywords": [
+      "classical",
+      "kernel",
+      "quantum",
+      "tuned",
+      "bih",
+      "mit",
+      "test",
+      "ptb",
+      "rbf",
+      "validation",
+      "auc",
+      "anomaly"
+    ],
+    "relevance_score": 30.82,
+    "impact_score": 23.0,
+    "content_type": "research_paper",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "arXiv cs.AI",
+        "url": "https://arxiv.org/abs/2612.35740"
+      }
+    ],
+    "published_at": "2026-12-23T00:00:00-05:00",
+    "updated_at": "2026-12-23T19:13:44.823951+00:00",
+    "rank_score": 26.51,
     "signal_score": 3
   },
   {
@@ -2881,9 +3301,51 @@
     ],
     "published_at": "2026-12-17T06:23:00+00:00",
     "updated_at": "2026-12-19T06:54:19.088955+00:00",
-    "rank_score": 26.9,
+    "rank_score": 25.83,
     "signal_score": 3,
     "image": "https://tldr.takara.ai/api/og?id=2612.28008"
+  },
+  {
+    "id": "24b680a3ad17",
+    "title": "Introducing The Loop: Real-World Reinforcement Learning at Fleet Scale",
+    "url": "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale",
+    "site": "figure.ai",
+    "author": null,
+    "word_count": 453,
+    "summary": "Figure has opened The Loop, a facility with 400 humanoid robots that continuously perform dishwashing tasks. Every five minutes the robots upload successes and failures to a shared database, enabling reinforcement learning across the fleet. The setup allows controlled, large‑scale experiments to isolate variables and accelerate learning for future global deployments.",
+    "nlp_summary": "Our goal at Figure is to build a truly general-purpose humanoid robot. To get there, we believe robots will need to do what people do: go out into the physical world, interact with it, and learn from their own experience. Today we're introducing The Loop, the largest research facility of its kind dedicated to studying real-world reinforcement learning at fleet scale. Video 1: Inside The Loop, 400 Figure robots work around the clock at home-style sink and dishwasher stations, learning from their own trial and error. People learn through trial and error. We believe a big part of intelligence comes from exactly this kind of learning, grounded in real-world experience. Robots can pool their experience and learn directly from each other. We built The Loop to study exactly this question. Inside, 400 robots run continuously on a task you would see in any home: washing dishes and loading the dishwasher. Every five minutes, all 400 robots upload their experience, both successes and failures, to the same place. That cycle is why we call it The Loop. Having 400 robots under one roof allows us to do something that has historically been very difficult in robotics. We can run large, controlled reinforcement learning experiments directly in the real world. With hundreds of robots operating under similar physical conditions, we can isolate individual variables and run experiments with enough statistical power to distinguish real improvements from noise. Getting the learning recipe right matters enormously, and controlled experiments allow us to iterate quickly. If we find the right recipe for 400 robots in one building, it may also be the right recipe for 400 robots in 400 homes. Our long-term goal is a global fleet of humanoids that continuously learn from their own experience in the real world, with every robot getting better because of what every other robot has learned. The Loop is the first step.",
+    "final_summary": "Figure has opened The Loop, a facility with 400 humanoid robots that continuously perform dishwashing tasks. Every five minutes the robots upload successes and failures to a shared database, enabling reinforcement learning across the fleet. The setup allows controlled, large‑scale experiments to isolate variables and accelerate learning for future global deployments.",
+    "summary_source": "groq",
+    "image": "https://images.ctfassets.net/qx5k8y1u9drj/6wIP07DhNASJtHhhJP7IIY/f34112716eecc690b3e6c79ed63880a7/Open_Graph_Image_-_1200x630.png",
+    "category": "Robotics / Hardware",
+    "keywords": [
+      "loop",
+      "robots",
+      "fleet",
+      "learning",
+      "world",
+      "experience",
+      "learn",
+      "real",
+      "people",
+      "reinforcement",
+      "scale",
+      "build"
+    ],
+    "relevance_score": 40.84,
+    "impact_score": 12.0,
+    "content_type": "news_article",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "TLDR AI",
+        "url": "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale"
+      }
+    ],
+    "published_at": "2026-12-22T00:00:00+00:00",
+    "updated_at": "2026-12-23T19:13:44.823951+00:00",
+    "rank_score": 25.7,
+    "signal_score": 3
   },
   {
     "id": "ff534492a0cf",
@@ -2924,8 +3386,8 @@
     ],
     "published_at": "2026-12-16T09:42:06+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 25.87,
-    "signal_score": 3
+    "rank_score": 24.81,
+    "signal_score": 2
   },
   {
     "id": "5ac4b853eee3",
@@ -2966,8 +3428,8 @@
     ],
     "published_at": "2026-12-22T00:00:00+00:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 25.76,
-    "signal_score": 3
+    "rank_score": 24.7,
+    "signal_score": 2
   },
   {
     "id": "5f850bcb52e1",
@@ -3008,8 +3470,8 @@
     ],
     "published_at": "2026-12-22T19:32:14.894699+00:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 25.61,
-    "signal_score": 3
+    "rank_score": 24.55,
+    "signal_score": 2
   },
   {
     "id": "7b618dbad994",
@@ -3049,8 +3511,8 @@
     ],
     "published_at": "2026-12-18T00:00:00+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 25.53,
-    "signal_score": 3,
+    "rank_score": 24.47,
+    "signal_score": 2,
     "image": null
   },
   {
@@ -3090,7 +3552,7 @@
     ],
     "published_at": "2026-12-15T00:00:00+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 24.86,
+    "rank_score": 23.8,
     "signal_score": 2,
     "image": null
   },
@@ -3133,7 +3595,7 @@
     ],
     "published_at": "2026-12-20T00:00:00+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 24.76,
+    "rank_score": 23.7,
     "signal_score": 2
   },
   {
@@ -3173,7 +3635,7 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 24.48,
+    "rank_score": 23.41,
     "signal_score": 2,
     "image": null
   },
@@ -3214,7 +3676,7 @@
     ],
     "published_at": "2026-12-18T04:46:23.768623+00:00",
     "updated_at": "2026-12-18T04:46:36.923229+00:00",
-    "rank_score": 24.26,
+    "rank_score": 23.2,
     "signal_score": 2,
     "image": "https://opengraph.githubassets.com/6e32493fff7009a1501805a717572c85b0b4f9fd43c10e2f07445fd2cd7c14ce/MemPalace/mempalace"
   },
@@ -3257,7 +3719,7 @@
     ],
     "published_at": "2026-12-21T18:48:11+00:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 24.26,
+    "rank_score": 23.2,
     "signal_score": 2
   },
   {
@@ -3299,7 +3761,7 @@
     ],
     "published_at": "2026-12-21T04:07:13+00:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 24.15,
+    "rank_score": 23.09,
     "signal_score": 2
   },
   {
@@ -3339,7 +3801,7 @@
     ],
     "published_at": "2026-12-14T00:00:00+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 24.1,
+    "rank_score": 23.04,
     "signal_score": 2,
     "image": "https://res.cloudinary.com/dzawgnnlr/image/upload/c_fill,g_auto,w_1200,h_630/analysis/ai-software-cycle/diagram-cycle-v2-35f8fd96bb51.png"
   },
@@ -3381,7 +3843,7 @@
     ],
     "published_at": "2026-12-17T00:00:00+00:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 23.89,
+    "rank_score": 22.83,
     "signal_score": 2,
     "image": "https://repository-images.githubusercontent.com/1500150563/21c6120e-1a23-463b-9e92-79cdfab78f07"
   },
@@ -3424,7 +3886,7 @@
     ],
     "published_at": "2026-12-21T00:00:00-05:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 23.64,
+    "rank_score": 22.58,
     "signal_score": 2
   },
   {
@@ -3466,7 +3928,7 @@
     ],
     "published_at": "2026-12-21T00:00:00-05:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 23.56,
+    "rank_score": 22.5,
     "signal_score": 2
   },
   {
@@ -3507,7 +3969,7 @@
     ],
     "published_at": "2026-12-17T02:11:29+00:00",
     "updated_at": "2026-12-19T06:54:19.088955+00:00",
-    "rank_score": 23.53,
+    "rank_score": 22.46,
     "signal_score": 2,
     "image": "https://tldr.takara.ai/api/og?id=2612.27759"
   },
@@ -3549,7 +4011,7 @@
     ],
     "published_at": "2026-12-18T00:00:00-05:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 23.31,
+    "rank_score": 22.25,
     "signal_score": 2,
     "image": null
   },
@@ -3592,7 +4054,7 @@
     ],
     "published_at": "2026-12-17T09:55:12+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 23.23,
+    "rank_score": 22.16,
     "signal_score": 2
   },
   {
@@ -3634,7 +4096,7 @@
     ],
     "published_at": "2026-12-22T19:32:14.894156+00:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 23.02,
+    "rank_score": 21.96,
     "signal_score": 2
   },
   {
@@ -3676,7 +4138,7 @@
     ],
     "published_at": "2026-12-22T19:32:14.894989+00:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 22.96,
+    "rank_score": 21.89,
     "signal_score": 2
   },
   {
@@ -3718,7 +4180,7 @@
     ],
     "published_at": "2026-12-17T06:14:29+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 22.56,
+    "rank_score": 21.49,
     "signal_score": 2
   },
   {
@@ -3758,7 +4220,7 @@
     ],
     "published_at": "2026-12-18T04:19:18.435175+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 22.04,
+    "rank_score": 20.97,
     "signal_score": 2,
     "image": "https://opengraph.githubassets.com/766a3c6b9f3cc02a5f03ec83b34cdc660e0019247090fcf393b7f218bd2a6d53/BitterSecurity/Decepticon"
   },
@@ -3801,7 +4263,7 @@
     ],
     "published_at": "2026-12-21T19:52:37+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 21.66,
+    "rank_score": 20.6,
     "signal_score": 2
   },
   {
@@ -3841,7 +4303,7 @@
     ],
     "published_at": "2026-12-18T04:19:18.438141+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 21.46,
+    "rank_score": 20.4,
     "signal_score": 2,
     "image": "https://repository-images.githubusercontent.com/39464018/58649580-eca4-11ea-844d-c2ddca24b226"
   },
@@ -3884,7 +4346,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 21.09,
+    "rank_score": 20.03,
     "signal_score": 2
   },
   {
@@ -3926,7 +4388,7 @@
     ],
     "published_at": "2026-12-22T00:00:00-05:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 20.95,
+    "rank_score": 19.88,
     "signal_score": 2
   },
   {
@@ -3966,7 +4428,7 @@
     ],
     "published_at": "2026-12-16T18:43:51+00:00",
     "updated_at": "2026-12-18T04:21:02.610703+00:00",
-    "rank_score": 20.75,
+    "rank_score": 19.69,
     "signal_score": 2,
     "image": "https://tldr.takara.ai/api/og?id=2612.27170"
   },
@@ -4008,7 +4470,7 @@
     ],
     "published_at": "2026-12-17T00:00:00+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 20.55,
+    "rank_score": 19.49,
     "signal_score": 2,
     "image": "https://opengraph.githubassets.com/5822f1e2741404f5f56aa4970a43865cd1e676860b09c703914f9e3baf8bab9e/anthropics/rattle"
   },
@@ -4051,7 +4513,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 20.55,
+    "rank_score": 19.49,
     "signal_score": 2
   },
   {
@@ -4093,7 +4555,49 @@
     ],
     "published_at": "2026-12-20T00:00:00+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 20.27,
+    "rank_score": 19.21,
+    "signal_score": 2
+  },
+  {
+    "id": "234678a62386",
+    "title": "AI agents come for biology?",
+    "url": "https://defensesindepth.bio/ai-agents-come-for-biology/",
+    "site": "defensesindepth.bio",
+    "author": "Damon Binder",
+    "word_count": 4578,
+    "summary": "Anthropic released 270 “Claude Conjectures” on December 17, most concerning specific molecules in particular species. Four conjectures have preliminary lab evidence, and 18 are being tested, nine by Anthropic. The catalog focuses largely on less‑studied organisms, with only nine claims about humans.",
+    "nlp_summary": "In this post we look at Claude Conjectures,1 a recently announced catalog of claims discovered by autonomous AI agents in much the same way as many of the open math problems were solved, and ask how impressive these discoveries are. On December 17th, Anthropic released a set of 270 \"Claude Conjectures\". Most conjectures are about a specific molecule in a specific species or group of species. There are species that we care about because of their importance to medicine (e.g. humans, mice, and brewer's yeast), to agriculture (e.g. rice, pigs, and brewer's yeast), to industry (e.g. If we use the number of papers about a species as a proxy for its importance, most of these claims concern less well-studied ones: Out of the 224 conjectures concerning a specific organism or group of organisms, nine are about humans. Anthropic says it has preliminary lab evidence supporting four of the conjectures, and the catalog marks another 18 as being tested, nine of them by Anthropic and the rest by outside labs. There have been some attempts to audit the conjectures automatically, such as this scorecard, but these rely on AI agents themselves, and it is hard to know how far to trust them.4 I expect the vast majority of the patterns Claude has found to be real, although I would not be surprised if its interpretation is mistaken in a substantial minority of cases. For five of the six classes they claim more new families than have been found in the previous decade, and in three classes the claims would more than double the number known. Finding new exceptions is not that surprising in itself, but assuming they hold up, the number in the catalog is still impressive when compared to the historical discovery rate: The most interesting are the three kinds of exception that had never been seen before.",
+    "final_summary": "Anthropic released 270 “Claude Conjectures” on December 17, most concerning specific molecules in particular species. Four conjectures have preliminary lab evidence, and 18 are being tested, nine by Anthropic. The catalog focuses largely on less‑studied organisms, with only nine claims about humans.",
+    "summary_source": "groq",
+    "image": "https://defensesindepth.bio/assets/img/08-social-preview.png",
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "conjectures",
+      "conjecture",
+      "species",
+      "claims",
+      "claude",
+      "data",
+      "anthropic",
+      "evidence",
+      "exceptions",
+      "care",
+      "agents",
+      "claim"
+    ],
+    "relevance_score": 34.02,
+    "impact_score": 6.0,
+    "content_type": "news_article",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "TLDR AI",
+        "url": "https://defensesindepth.bio/ai-agents-come-for-biology/"
+      }
+    ],
+    "published_at": "2026-12-22T00:00:00+00:00",
+    "updated_at": "2026-12-23T19:13:44.823951+00:00",
+    "rank_score": 19.21,
     "signal_score": 2
   },
   {
@@ -4135,7 +4639,7 @@
     ],
     "published_at": "2026-12-21T16:59:39+00:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 20.15,
+    "rank_score": 19.09,
     "signal_score": 2
   },
   {
@@ -4175,7 +4679,7 @@
     ],
     "published_at": "2026-12-16T05:07:30+00:00",
     "updated_at": "2026-12-18T04:21:02.610703+00:00",
-    "rank_score": 19.86,
+    "rank_score": 18.8,
     "signal_score": 2,
     "image": "https://tldr.takara.ai/api/og?id=2612.25899"
   },
@@ -4217,7 +4721,7 @@
     ],
     "published_at": "2026-12-17T07:33:35+00:00",
     "updated_at": "2026-12-19T06:54:19.088955+00:00",
-    "rank_score": 19.61,
+    "rank_score": 18.55,
     "signal_score": 2,
     "image": "https://tldr.takara.ai/api/og?id=2612.28098"
   },
@@ -4258,7 +4762,7 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 19.53,
+    "rank_score": 18.46,
     "signal_score": 2,
     "image": null
   },
@@ -4301,7 +4805,7 @@
     ],
     "published_at": "2026-12-20T00:00:00+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 19.48,
+    "rank_score": 18.42,
     "signal_score": 2
   },
   {
@@ -4343,7 +4847,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 18.78,
+    "rank_score": 17.71,
     "signal_score": 2
   },
   {
@@ -4385,7 +4889,7 @@
     ],
     "published_at": "2026-12-16T09:12:18+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 18.45,
+    "rank_score": 17.39,
     "signal_score": 2
   },
   {
@@ -4425,7 +4929,7 @@
     ],
     "published_at": "2026-12-15T00:00:00+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 18.24,
+    "rank_score": 17.17,
     "signal_score": 2,
     "image": "https://i0.wp.com/stratechery.com/wp-content/uploads/2026/12/ai-computer-2-2.png?fit=1200%2C900&ssl=1"
   },
@@ -4468,7 +4972,7 @@
     ],
     "published_at": "2026-12-22T00:00:00-05:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 18.19,
+    "rank_score": 17.12,
     "signal_score": 2
   },
   {
@@ -4508,7 +5012,7 @@
     ],
     "published_at": "2026-12-18T04:19:18.435175+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 17.59,
+    "rank_score": 16.53,
     "signal_score": 2,
     "image": "https://repository-images.githubusercontent.com/74627617/c844cfba-1158-4aa9-9b48-ee3700fb5177"
   },
@@ -4551,7 +5055,7 @@
     ],
     "published_at": "2026-12-20T00:00:00+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 17.48,
+    "rank_score": 16.42,
     "signal_score": 2
   },
   {
@@ -4592,7 +5096,7 @@
     ],
     "published_at": "2026-12-17T01:25:01+00:00",
     "updated_at": "2026-12-19T06:54:19.088955+00:00",
-    "rank_score": 16.92,
+    "rank_score": 15.86,
     "signal_score": 2,
     "image": "https://tldr.takara.ai/api/og?id=2612.27728"
   },
@@ -4635,7 +5139,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 16.87,
+    "rank_score": 15.81,
     "signal_score": 2
   },
   {
@@ -4675,7 +5179,7 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 16.67,
+    "rank_score": 15.61,
     "signal_score": 2,
     "image": null
   },
@@ -4718,7 +5222,7 @@
     ],
     "published_at": "2026-12-22T00:00:00-05:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 16.26,
+    "rank_score": 15.19,
     "signal_score": 2
   },
   {
@@ -4760,8 +5264,8 @@
     ],
     "published_at": "2026-12-20T15:45:13.288875+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 15.69,
-    "signal_score": 2
+    "rank_score": 14.63,
+    "signal_score": 1
   },
   {
     "id": "19ec5b89925c",
@@ -4800,9 +5304,51 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 15.66,
-    "signal_score": 2,
+    "rank_score": 14.59,
+    "signal_score": 1,
     "image": null
+  },
+  {
+    "id": "f237027e2625",
+    "title": "HERMES: A Pre-trained Foundation Model for Intraday Forecasting",
+    "url": "https://arxiv.org/abs/2612.35709",
+    "site": "arxiv.org",
+    "author": "Iosifidis, Alexandros",
+    "word_count": 175,
+    "summary": "HERMES is a Transformer encoder pre‑trained on 22.5 years of one‑minute bars from the 500 most traded U.S. stocks. It uses a scale‑free input window and a daily context token, enabling a single model to forecast intraday volatility and volume for nearly 2,000 stocks without stock‑specific calibration. In a 17‑month hold‑out test, fine‑tuned HERMES outperformed competitors on next‑hour forecasts and had the lowest error among supervised methods for rest‑of‑day predictions.",
+    "nlp_summary": "Forecasts of intraday volatility and volume are central to trade execution and risk control, and one-minute bars are the most widely available data for such forecasts. At the same time, the price levels, volatility and volume of different stocks differ by orders of magnitude and their statistical properties change over time, which commonly leads to stock-specific or task-specific models. In this paper, we introduce HERMES, a Transformer encoder pre-trained on 22.5 years of one-minute bars of the 500 most traded US stocks. It uses a scale-free input window representation and a daily context token, which allow a single model to serve nearly 2,000 stocks without stock-specific calibration, and learns quantiles of path functionals (the highest high, the lowest low, the close, the volume and the realized volatility) over horizons of 5 to 60 minutes. In our experiments on intraday volatility and volume forecasting over a chronologically held-out 17-month period, we show that fine-tuned HERMES is better than its competition on next-hour forecasts, and it has the lowest error among the supervised methods on rest-of-day forecasts.",
+    "final_summary": "HERMES is a Transformer encoder pre‑trained on 22.5 years of one‑minute bars from the 500 most traded U.S. stocks. It uses a scale‑free input window and a daily context token, enabling a single model to forecast intraday volatility and volume for nearly 2,000 stocks without stock‑specific calibration. In a 17‑month hold‑out test, fine‑tuned HERMES outperformed competitors on next‑hour forecasts and had the lowest error among supervised methods for rest‑of‑day predictions.",
+    "summary_source": "groq",
+    "image": null,
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "forecasts",
+      "intraday",
+      "hermes",
+      "pre",
+      "trained",
+      "volatility",
+      "volume",
+      "forecasting",
+      "model",
+      "stocks",
+      "bars",
+      "minute"
+    ],
+    "relevance_score": 22.29,
+    "impact_score": 6.0,
+    "content_type": "research_paper",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "arXiv cs.AI",
+        "url": "https://arxiv.org/abs/2612.35709"
+      }
+    ],
+    "published_at": "2026-12-23T00:00:00-05:00",
+    "updated_at": "2026-12-23T19:13:44.823951+00:00",
+    "rank_score": 14.59,
+    "signal_score": 1
   },
   {
     "id": "4cebdb29f758",
@@ -4843,8 +5389,50 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 15.62,
-    "signal_score": 2
+    "rank_score": 14.56,
+    "signal_score": 1
+  },
+  {
+    "id": "2a369fab4f1c",
+    "title": "Artificial Intelligence in Wargaming and the Future of Operational Planning",
+    "url": "https://arxiv.org/abs/2612.35591",
+    "site": "arxiv.org",
+    "author": "Wong, Timothy",
+    "word_count": 174,
+    "summary": "The article shows that automating course‑of‑action development is advanced, but automating wargames against a thinking enemy is less discussed. A language model can ingest doctrine, intelligence, and intent as plain text and act as an opposing force, citing clauses for each move. Geospatial reasoning and a two‑level command structure make this approach practical, though it has only been run up to platoon level.",
+    "nlp_summary": "The automation of course of action development is well advanced. The automation of the wargame that tests those options against a thinking enemy is less discussed, and this article argues that it is the more consequential half, because of the recent advances the intelligent adversary is the one that matters most to a planner today. A language model can take in doctrine, intelligence reporting and commander's intent as plain text, then act within a wargame as an opposing force whose behaviour reflects the doctrinal character of the force it has read, with each move linked to the clause the model cites. Two further advances make this practical. Geospatial reasoning grounds a plan in real terrain rather than an abstract grid, and a two-level command structure lets a senior commander set the intent while junior commanders plan for individual units. The article reviews these developments, identifies the operational weaknesses that benchmarking exposes, and uses an internal testbed to show how doctrinal input shapes the AI commander that emerges. Nothing above platoon level has been run.",
+    "final_summary": "The article shows that automating course‑of‑action development is advanced, but automating wargames against a thinking enemy is less discussed. A language model can ingest doctrine, intelligence, and intent as plain text and act as an opposing force, citing clauses for each move. Geospatial reasoning and a two‑level command structure make this approach practical, though it has only been run up to platoon level.",
+    "summary_source": "groq",
+    "image": null,
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "advances",
+      "practical",
+      "level",
+      "platoon",
+      "run",
+      "automation",
+      "operational",
+      "intelligence",
+      "commander",
+      "action",
+      "advanced",
+      "course"
+    ],
+    "relevance_score": 21.79,
+    "impact_score": 6.0,
+    "content_type": "research_paper",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "arXiv cs.AI",
+        "url": "https://arxiv.org/abs/2612.35591"
+      }
+    ],
+    "published_at": "2026-12-23T00:00:00-05:00",
+    "updated_at": "2026-12-23T19:13:44.823951+00:00",
+    "rank_score": 14.29,
+    "signal_score": 1
   },
   {
     "id": "400472b0080e",
@@ -4885,8 +5473,50 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 15.16,
-    "signal_score": 2
+    "rank_score": 14.1,
+    "signal_score": 1
+  },
+  {
+    "id": "17e19deb73af",
+    "title": "HiLo-CBCT-LTR Dataset: A Comprehensive High- and Low Dose Cone Beam CT Phantom Dataset for Learned Tomographic Reconstruction",
+    "url": "https://tldr.takara.ai/p/2612.34808",
+    "site": "tldr.takara.ai",
+    "author": "Poorya MohammadiNasab; Ander Biguri; Paul Apfaltrer; Andrea Lorenz; Ilaria Cedrola; Viviane Scheibstock; Sepideh Hatamikia; S M Ragib Shahriar Islam; Bernd Kremnitzer; Alfred Pohl; Carola-Bibiane Schönlieb; Wolfgang Birkfellner",
+    "word_count": 190,
+    "summary": "A new dataset, HiLo‑CBCT‑LTR, contains 1,045 paired low‑ and high‑dose cone‑beam CT projections and their reconstructions, collected with a versatile phantom. It is designed to train AI models that can reconstruct high‑quality images from low‑dose data, addressing noise, sparse views, and dose reduction in medical imaging. This is the first CBCT dataset offering such paired raw projections and reconstructions.",
+    "nlp_summary": "Medical image reconstruction is the process of transforming raw measurement data into clinically interpretable volumetric images and directly affects the quality of the resulting image. Artificial intelligence-based tomographic reconstruction extends this process by utilizing data driven models that better handle noise, sparse view acquisition, and low dose settings. However, these methods are data hungry and require large datasets to be trained effectively. This dataset provides a rich collection of 1,045 pairs of low- and high-dose cone-beam computed tomography (CBCT) projections acquired using a novel phantom with a wide range of variation capabilities, along with their corresponding reconstructed images. Its primary research application is to train learnable tomographic reconstruction methods so that a model can take low dose projection data as input and reconstruct an image with the quality of a high dose acquisition. Hence, the model leverages the benefits of low dose exposure while still achieving the high image quality of with high dose scans. This is the first CBCT dataset providing paired low- and high-dose raw projections and corresponding reconstructions making it a valuable benchmark resource for advancing AI-driven low-dose CBCT reconstruction research and clinically deployable reconstruction algorithms.",
+    "final_summary": "A new dataset, HiLo‑CBCT‑LTR, contains 1,045 paired low‑ and high‑dose cone‑beam CT projections and their reconstructions, collected with a versatile phantom. It is designed to train AI models that can reconstruct high‑quality images from low‑dose data, addressing noise, sparse views, and dose reduction in medical imaging. This is the first CBCT dataset offering such paired raw projections and reconstructions.",
+    "summary_source": "groq",
+    "image": "https://tldr.takara.ai/api/og?id=2612.34808",
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "dose",
+      "low",
+      "reconstruction",
+      "image",
+      "data",
+      "dataset",
+      "cbct",
+      "quality",
+      "tomographic",
+      "methods",
+      "model",
+      "acquisition"
+    ],
+    "relevance_score": 26.22,
+    "impact_score": 6.0,
+    "content_type": "news_article",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "Takara Daily Papers",
+        "url": "https://tldr.takara.ai/p/2612.34808"
+      }
+    ],
+    "published_at": "2026-12-21T13:49:04+00:00",
+    "updated_at": "2026-12-23T19:13:44.823951+00:00",
+    "rank_score": 13.68,
+    "signal_score": 1
   },
   {
     "id": "096b746555a2",
@@ -4927,7 +5557,7 @@
     ],
     "published_at": "2026-12-16T14:30:06+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 13.33,
+    "rank_score": 12.26,
     "signal_score": 1
   },
   {
@@ -4969,7 +5599,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 13.01,
+    "rank_score": 11.94,
     "signal_score": 1
   },
   {
@@ -5009,7 +5639,7 @@
     ],
     "published_at": "2026-12-16T13:13:52+00:00",
     "updated_at": "2026-12-18T04:21:02.610703+00:00",
-    "rank_score": 12.86,
+    "rank_score": 11.79,
     "signal_score": 1,
     "image": "https://tldr.takara.ai/api/og?id=2612.26537"
   },
@@ -5052,7 +5682,7 @@
     ],
     "published_at": "2026-12-15T03:31:37+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 12.82,
+    "rank_score": 11.75,
     "signal_score": 1
   },
   {
@@ -5093,7 +5723,7 @@
     ],
     "published_at": "2026-12-18T00:00:00-05:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 12.8,
+    "rank_score": 11.73,
     "signal_score": 1,
     "image": null
   },
@@ -5134,7 +5764,7 @@
     ],
     "published_at": "2026-12-16T05:38:34+00:00",
     "updated_at": "2026-12-18T04:21:02.610703+00:00",
-    "rank_score": 12.45,
+    "rank_score": 11.38,
     "signal_score": 1,
     "image": "https://tldr.takara.ai/api/og?id=2612.25938"
   },
@@ -5176,7 +5806,7 @@
     ],
     "published_at": "2026-12-17T00:00:00+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 11.71,
+    "rank_score": 10.65,
     "signal_score": 1,
     "image": "https://images.ctfassets.net/vb2n37v5ldjn/13UgQaJTGOMpL31GvwC1KD/df7dcb9d63176869080c346ba1965cbd/liquid-software-opengraph.jpg?w=1200&h=630&fit=fill&f=center&fm=jpg&q=85"
   },
@@ -5218,7 +5848,7 @@
     ],
     "published_at": "2026-12-18T00:00:00-05:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 11.59,
+    "rank_score": 10.52,
     "signal_score": 1,
     "image": null
   },
@@ -5261,7 +5891,7 @@
     ],
     "published_at": "2026-12-17T08:28:27+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 11.59,
+    "rank_score": 10.52,
     "signal_score": 1
   },
   {
@@ -5301,7 +5931,7 @@
     ],
     "published_at": "2026-12-17T00:00:00+00:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 11.04,
+    "rank_score": 9.97,
     "signal_score": 1,
     "image": "https://assets.claude.com/cf14c0d1a64956bd9e98ebce5e1789946ed4b72b.jpg"
   },
@@ -5344,7 +5974,7 @@
     ],
     "published_at": "2026-12-16T15:15:50+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 10.64,
+    "rank_score": 9.57,
     "signal_score": 1
   },
   {
@@ -5384,7 +6014,7 @@
     ],
     "published_at": "2026-12-11T00:00:00+00:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 10.34,
+    "rank_score": 9.27,
     "signal_score": 1,
     "image": "https://lh3.googleusercontent.com/l4xAyNdFqTvf7Gq0-vFFb9rOxZsT83EKtwMwrEHPJZ6lWW6tN64FrGiY75EouIScIGGzc34TLs6oUc65zE5BBb4uKSbocqsRCK16hE8mypUIeQlK2w=w1200-h630-n-nu-rw"
   },
@@ -5425,7 +6055,7 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 10.08,
+    "rank_score": 9.01,
     "signal_score": 1,
     "image": null
   },
@@ -5466,7 +6096,7 @@
     ],
     "published_at": "2026-12-14T00:00:00+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 10.04,
+    "rank_score": 8.98,
     "signal_score": 1,
     "image": "https://substackcdn.com/image/fetch/$s_!LQz3!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff8f6e781-12ad-4f9f-8677-2a4bc0d27148_1456x816.png"
   },
@@ -5507,7 +6137,7 @@
     ],
     "published_at": "2026-12-16T07:20:28+00:00",
     "updated_at": "2026-12-18T04:21:02.610703+00:00",
-    "rank_score": 9.9,
+    "rank_score": 8.84,
     "signal_score": 1,
     "image": "https://tldr.takara.ai/api/og?id=2612.26037"
   },
@@ -5549,7 +6179,7 @@
     ],
     "published_at": "2026-12-17T13:59:19+00:00",
     "updated_at": "2026-12-19T06:54:19.088955+00:00",
-    "rank_score": 9.7,
+    "rank_score": 8.64,
     "signal_score": 1,
     "image": "https://tldr.takara.ai/api/og?id=2612.28717"
   },
@@ -5590,7 +6220,7 @@
     ],
     "published_at": "2026-12-16T16:20:31+00:00",
     "updated_at": "2026-12-18T04:21:02.610703+00:00",
-    "rank_score": 8.42,
+    "rank_score": 7.36,
     "signal_score": 1,
     "image": "https://tldr.takara.ai/api/og?id=2612.26885"
   },
@@ -5632,7 +6262,7 @@
     ],
     "published_at": "2026-12-19T06:25:11.519572+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 8.12,
+    "rank_score": 7.05,
     "signal_score": 1,
     "image": "https://opengraph.githubassets.com/905e3919e7f05fca5224ac65d694f015a71c73d73ce652c3ae83ef700a5b164e/HKUDS/Vibe-Trading"
   },
@@ -5674,7 +6304,7 @@
     ],
     "published_at": "2026-12-19T06:25:11.520609+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 7.44,
+    "rank_score": 6.38,
     "signal_score": 1,
     "image": "https://opengraph.githubassets.com/f26d19eb82ca46499ae23143d2ad52a306a283bf9e77cef0b4e2a9376b553795/mbillow/localthings"
   },
@@ -5717,7 +6347,7 @@
     ],
     "published_at": "2026-12-16T04:47:31+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 7.38,
+    "rank_score": 6.32,
     "signal_score": 1
   },
   {
@@ -5757,7 +6387,7 @@
     ],
     "published_at": "2026-12-15T00:00:00+00:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 7.27,
+    "rank_score": 6.21,
     "signal_score": 1,
     "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/lyria_blog_social-share_16-9.width-1300.png"
   },
@@ -5799,7 +6429,7 @@
     ],
     "published_at": "2026-12-19T06:25:11.520609+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 7.0,
+    "rank_score": 5.93,
     "signal_score": 1,
     "image": "https://opengraph.githubassets.com/5fad94308df15b6a1125d96add62e5db33394d899871abed3f8db2f536934952/timschneeb/awesome-shizuku"
   },
@@ -5842,7 +6472,7 @@
     ],
     "published_at": "2026-12-16T15:52:09+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 6.84,
+    "rank_score": 5.78,
     "signal_score": 1
   },
   {
@@ -5883,7 +6513,7 @@
     ],
     "published_at": "2026-12-18T00:00:00-05:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 6.74,
+    "rank_score": 5.68,
     "signal_score": 1,
     "image": null
   },
@@ -5924,7 +6554,7 @@
     ],
     "published_at": "2026-12-16T00:04:52+00:00",
     "updated_at": "2026-12-18T04:21:02.610703+00:00",
-    "rank_score": 6.47,
+    "rank_score": 5.4,
     "signal_score": 1,
     "image": "https://tldr.takara.ai/api/og?id=2612.25656"
   },
@@ -5967,7 +6597,7 @@
     ],
     "published_at": "2026-12-17T14:37:38+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 5.66,
+    "rank_score": 4.6,
     "signal_score": 1
   },
   {
@@ -6009,7 +6639,7 @@
     ],
     "published_at": "2026-12-16T10:16:22+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 5.18,
+    "rank_score": 4.11,
     "signal_score": 1
   },
   {
@@ -6051,7 +6681,7 @@
     ],
     "published_at": "2026-12-17T11:28:33+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 5.11,
+    "rank_score": 4.04,
     "signal_score": 1
   },
   {
@@ -6091,7 +6721,7 @@
     ],
     "published_at": "2026-12-18T00:00:00+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 3.87,
+    "rank_score": 2.8,
     "signal_score": 1,
     "image": null
   },
@@ -6134,7 +6764,7 @@
     ],
     "published_at": "2026-12-14T16:10:49+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 0.3,
+    "rank_score": 0,
     "signal_score": 1
   },
   {
@@ -6177,5 +6807,47 @@
     "rank_score": 0,
     "signal_score": 1,
     "image": "https://opengraph.githubassets.com/ad6e7067b56360def42724cb140f6e6ec119e179894cc372c63669d08814ca22/longbridge/gpui-kit/releases/tag/v1.0.0"
+  },
+  {
+    "id": "cb810989b9de",
+    "title": "GitHub - anthropics/crypto-notes",
+    "url": "https://github.com/anthropics/crypto-notes",
+    "site": "github.com",
+    "author": null,
+    "word_count": 70,
+    "summary": "The GitHub repository anthropics/crypto-notes holds rough notes and working ideas on cryptography research. The notes are shared without warranty and are dual‑licensed under MIT or CC0 1.0. Pull requests and issues are not accepted.",
+    "nlp_summary": "This repo contains rough notes and working ideas related to cryptography research. Unless otherwise specified, these notes are presented \"as is\", without warranty of any kind. By sharing these unpolished working ideas, we hope to advance discussion of cryptography. Pull requests and issues will not be accepted. The contents are dual-licensed under MIT or CC0 1.0. Third-party material in a note, such as published test vectors, keeps its own license.",
+    "final_summary": "The GitHub repository anthropics/crypto-notes holds rough notes and working ideas on cryptography research. The notes are shared without warranty and are dual‑licensed under MIT or CC0 1.0. Pull requests and issues are not accepted.",
+    "summary_source": "groq",
+    "image": "https://opengraph.githubassets.com/ef9ce5e861ad8cf24b3f9e5805cde0dda12df4ef7da644b14e7b37a99ab7b8d0/anthropics/crypto-notes",
+    "category": "Software Engineering",
+    "keywords": [
+      "notes",
+      "cryptography",
+      "ideas",
+      "working",
+      "anthropics",
+      "crypto",
+      "github",
+      "accepted",
+      "issues",
+      "pull",
+      "requests",
+      "cc0"
+    ],
+    "relevance_score": 33.14,
+    "impact_score": 0.0,
+    "content_type": "github_repository",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "Hacker News (AI)",
+        "url": "https://github.com/anthropics/crypto-notes"
+      }
+    ],
+    "published_at": "2026-12-03T00:00:00+00:00",
+    "updated_at": "2026-12-23T19:13:44.823951+00:00",
+    "rank_score": 0,
+    "signal_score": 1
   }
 ]
