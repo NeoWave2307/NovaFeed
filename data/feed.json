@@ -1,5 +1,47 @@
 [
   {
+    "id": "f3e7113f70ed",
+    "title": "Real-time security oversight for autonomous AI agents",
+    "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+    "site": "deepmind.google",
+    "author": "Pushmeet Kohli; Raluca Ada Popa",
+    "word_count": 515,
+    "summary": "Google DeepMind has released a security oversight agent that monitors autonomous AI agents before they execute real actions such as running commands or accessing web links. In live deployment, the agent cuts prompt‑injection attacks by 4× compared to a purely AI monitor, 3× in third‑party tests, and halves attacks from coordinated red‑team attacks, while allowing 99 % of actions to proceed.",
+    "nlp_summary": "Unlike traditional chatbots, autonomous AI agents take real actions—running commands, reading external content, and accessing files across multi-step workflows. That's why today we're sharing an early assessment of Google DeepMind's built-in security oversight agent, along with a technical white paper that describes how it defends against prompt injection attacks. Working alongside Google DeepMind's existing model-level and system-level safeguards, our security oversight agent is an active defense that governs what an autonomous agent does before it acts—inspecting real actions across multi-step workflows rather than just checking prompts and outputs. It already protects tens of millions of live internal developer actions at Google, and we've begun an initial rollout for individuals in Google Antigravity's Auto mode—starting with key actions like running commands and accessing web links—as well as for code execution in the Gemini app. Across live deployment, adversarial testing, and third-party evaluations, the security oversight agent cuts successful attacks while keeping workflows moving: - 4x fewer attacks than a purely AI-based monitor: When an adversarial agent targeted the system directly using an external open-source attack framework, attacks went through 4x less often than with a purely AI-based monitor. - Nearly 3x fewer attacks in third-party testing: In Gray Swan AI evaluations on an agent using Gemini 3.8 Flash, pairing it with existing safeguards cut successful prompt injection attacks by nearly 3x compared to those safeguards alone. - Increased resilience to automated red-teaming attacks: In tests based on our recent red-teaming research—where coordinated groups of AI agents collaborate to craft indirect prompt injection attacks—it cut successful attacks against an agent in half. - Low interruption in live workflows: While helping catch attacks, the system lets nearly 99% of actions across Google's live internal workflows pass without interruption. Even before introducing this security oversight agent, Google had already built a range of defense-in-depth protections for AI agents, guided by our AI Control Roadmap.",
+    "final_summary": "Google DeepMind has released a security oversight agent that monitors autonomous AI agents before they execute real actions such as running commands or accessing web links. In live deployment, the agent cuts prompt‑injection attacks by 4× compared to a purely AI monitor, 3× in third‑party tests, and halves attacks from coordinated red‑team attacks, while allowing 99 % of actions to proceed.",
+    "summary_source": "groq",
+    "image": "https://lh3.googleusercontent.com/ZhM8IQLqznSEvNgPz5cIS2Y8XdnM8v8VvXVpNyuyVQPm0uEnw4t1nJL6CN2Z2lkL4lRbnvCu7PaHQ789CKLIU87IINwXApI9c25vTQCgracm9nPIrw=w1200-h630-n-nu-rw",
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "security",
+      "agents",
+      "agent",
+      "oversight",
+      "autonomous",
+      "google",
+      "real",
+      "actions",
+      "code",
+      "advances",
+      "layer",
+      "specific"
+    ],
+    "relevance_score": 86,
+    "impact_score": 19.0,
+    "content_type": "engineering_blog",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "Google DeepMind",
+        "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
+      }
+    ],
+    "published_at": "2026-12-21T00:00:00+00:00",
+    "updated_at": "2026-12-23T06:26:56.754382+00:00",
+    "rank_score": 54.66,
+    "signal_score": 5
+  },
+  {
     "id": "164c1d5c01d2",
     "title": "Refit: LLM-Driven Adaptation of MAPF Algorithms to New Agent Models",
     "url": "https://arxiv.org/abs/2612.27557",
@@ -37,7 +79,7 @@
     ],
     "published_at": "2026-12-18T00:00:00-05:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 54.39,
+    "rank_score": 53.48,
     "signal_score": 5,
     "image": null
   },
@@ -78,7 +120,7 @@
     ],
     "published_at": "2026-12-16T00:00:00+00:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 53.97,
+    "rank_score": 53.06,
     "signal_score": 5,
     "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16-9.width-1300.png"
   },
@@ -121,7 +163,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 53.74,
+    "rank_score": 52.84,
     "signal_score": 5
   },
   {
@@ -162,7 +204,7 @@
     ],
     "published_at": "2026-12-18T00:00:00+00:00",
     "updated_at": "2026-12-19T06:54:19.088955+00:00",
-    "rank_score": 51.94,
+    "rank_score": 51.03,
     "signal_score": 5,
     "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-helium__blog-cover.width-1300.png"
   },
@@ -203,7 +245,7 @@
     ],
     "published_at": "2026-12-16T00:00:00+00:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 50.77,
+    "rank_score": 49.86,
     "signal_score": 5,
     "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini-live-1-bundle.width-1300_xoCI79j.png"
   },
@@ -246,7 +288,7 @@
     ],
     "published_at": "2026-12-22T00:00:00+00:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 49.37,
+    "rank_score": 48.46,
     "signal_score": 5
   },
   {
@@ -286,7 +328,7 @@
     ],
     "published_at": "2026-12-18T04:46:23.765622+00:00",
     "updated_at": "2026-12-18T04:46:36.923229+00:00",
-    "rank_score": 48.77,
+    "rank_score": 47.86,
     "signal_score": 5,
     "image": "https://opengraph.githubassets.com/d09eb40a6c024c179b69e3bc721c5f4f8725a7324bf2102c5f70b0e410301edc/google-gemini/gemini-skills"
   },
@@ -329,7 +371,7 @@
     ],
     "published_at": "2026-12-21T21:12:59.807113+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 48.74,
+    "rank_score": 47.83,
     "signal_score": 5
   },
   {
@@ -371,7 +413,7 @@
     ],
     "published_at": "2026-12-20T00:00:00+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 48.1,
+    "rank_score": 47.2,
     "signal_score": 5
   },
   {
@@ -413,7 +455,7 @@
     ],
     "published_at": "2026-12-20T15:45:13.289152+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 47.03,
+    "rank_score": 46.12,
     "signal_score": 5
   },
   {
@@ -454,7 +496,7 @@
     ],
     "published_at": "2026-12-19T06:25:11.519572+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 46.91,
+    "rank_score": 46.0,
     "signal_score": 5,
     "image": "https://opengraph.githubassets.com/7bbf20ff9c88b3ef133b589d6d4a62638c3400713f92167eec98c7ff77873ce4/BerriAI/litellm"
   },
@@ -497,7 +539,7 @@
     ],
     "published_at": "2026-12-20T00:00:00+00:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 46.76,
+    "rank_score": 45.85,
     "signal_score": 5
   },
   {
@@ -539,8 +581,8 @@
     ],
     "published_at": "2026-12-21T00:00:00-05:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 45.87,
-    "signal_score": 5
+    "rank_score": 44.96,
+    "signal_score": 4
   },
   {
     "id": "e9ab975cabb2",
@@ -580,9 +622,51 @@
     ],
     "published_at": "2026-12-18T00:00:00-05:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 45.59,
-    "signal_score": 5,
+    "rank_score": 44.68,
+    "signal_score": 4,
     "image": null
+  },
+  {
+    "id": "c584592f8577",
+    "title": "From Design Automation to Research Automation: A Thermal Modeling Case Study in Advanced Packaging",
+    "url": "https://tldr.takara.ai/p/2612.34105",
+    "site": "tldr.takara.ai",
+    "author": "Zhen Hang; Kuiye Ding; Hongshang Liao; Jack Wei; Wei Xing",
+    "word_count": 208,
+    "summary": "ThermArena uses AI agents to automate thermal surrogate development for advanced packaging. In 21 autonomous runs, the agents produced models that beat nine human‑designed baselines and a four‑model ensemble, reducing median RMSE by 27 % and peak‑temperature error by 53 %. The agents also identified effective strategies, such as separating global temperature from spatial variations.",
+    "nlp_summary": "Thermal surrogates accelerate chiplet design, but developing them requires researchers to decide which models to build, which experiments to run, and which ideas to abandon. We introduce ThermArena, a framework that delegates these research decisions to AI agents. Given a prediction objective, training data, and a four- to eight-hour active-work budget, agents independently formulate hypotheses, design controlled experiments, and refine their models based on experimental evidence. Across 21 autonomous research runs under seven settings, every submitted model outperforms nine human-designed baselines and a four-model ensemble of the strongest baseline on 3,000 held-out temperature fields. Median RMSE and peak-temperature error decrease by 27.0% and 53.0%, respectively, relative to the strongest single-model baseline. Beyond accuracy improvements, the agents converge on effective modeling strategies, such as separating global temperature from spatial variations, and reject seemingly promising designs through controlled comparisons. After retraining, 14 of the 21 model recipes outperform the strongest baselines on both layout and material variation tasks. Although zero-shot generalization to unseen packages remains challenging, changing the validation objective leads agents to favor physics-informed designs. These results suggest that AI agents can assume substantial responsibility for developing EDA models, while researchers retain control over research objectives and evaluation criteria. Code, logs, and model weights are available at",
+    "final_summary": "ThermArena uses AI agents to automate thermal surrogate development for advanced packaging. In 21 autonomous runs, the agents produced models that beat nine human‑designed baselines and a four‑model ensemble, reducing median RMSE by 27 % and peak‑temperature error by 53 %. The agents also identified effective strategies, such as separating global temperature from spatial variations.",
+    "summary_source": "groq",
+    "image": "https://tldr.takara.ai/api/og?id=2612.34105",
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "model",
+      "agents",
+      "research",
+      "design",
+      "strongest",
+      "models",
+      "temperature",
+      "automation",
+      "code",
+      "logs",
+      "weights",
+      "thermal"
+    ],
+    "relevance_score": 62,
+    "impact_score": 28.0,
+    "content_type": "news_article",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "Takara Daily Papers",
+        "url": "https://tldr.takara.ai/p/2612.34105"
+      }
+    ],
+    "published_at": "2026-12-21T06:19:29+00:00",
+    "updated_at": "2026-12-23T06:26:56.754382+00:00",
+    "rank_score": 44.39,
+    "signal_score": 4
   },
   {
     "id": "983f23e99302",
@@ -623,7 +707,7 @@
     ],
     "published_at": "2026-12-20T15:45:13.288759+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 44.88,
+    "rank_score": 43.98,
     "signal_score": 4
   },
   {
@@ -665,7 +749,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 44.67,
+    "rank_score": 43.76,
     "signal_score": 4
   },
   {
@@ -707,7 +791,7 @@
     ],
     "published_at": "2026-12-21T21:12:59.807547+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 43.31,
+    "rank_score": 42.4,
     "signal_score": 4
   },
   {
@@ -747,7 +831,7 @@
     ],
     "published_at": "2026-12-18T04:19:18.437176+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 43.24,
+    "rank_score": 42.34,
     "signal_score": 4,
     "image": "https://opengraph.githubassets.com/6d43696edd3904c30d0b13866d524d8e677baad489be181cf75ba43d423450ad/Wan-Video/Wan2.1"
   },
@@ -790,7 +874,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 43.16,
+    "rank_score": 42.25,
     "signal_score": 4
   },
   {
@@ -832,7 +916,7 @@
     ],
     "published_at": "2026-12-20T15:45:13.289057+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 42.96,
+    "rank_score": 42.06,
     "signal_score": 4
   },
   {
@@ -874,7 +958,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 42.57,
+    "rank_score": 41.66,
     "signal_score": 4
   },
   {
@@ -915,7 +999,7 @@
     ],
     "published_at": "2026-12-19T06:25:11.519572+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 42.11,
+    "rank_score": 41.2,
     "signal_score": 4,
     "image": "https://opengraph.githubassets.com/8c5186ac87665a02cf0032ad70ec897d70d6eb5fcccd5373d20c226e4e1e5836/0x4m4/hexstrike-ai"
   },
@@ -958,7 +1042,49 @@
     ],
     "published_at": "2026-12-20T00:00:00+00:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 41.94,
+    "rank_score": 41.04,
+    "signal_score": 4
+  },
+  {
+    "id": "3b00b0b12b4f",
+    "title": "Privacy-First Multi-Agent AI Powered Virtual Counselor for SBIRT: Integrating Large Avatar Models with Zero-Retention Architectures",
+    "url": "https://arxiv.org/abs/2612.31537",
+    "site": "arxiv.org",
+    "author": "Yu, Ruiheng; Bray, James H.; Liu, Yunqi; Qin, Xinyu; Wang, Lu",
+    "word_count": 199,
+    "summary": "A privacy‑first virtual counselor uses a multi‑agent system to run the SBIRT framework, with LLMs acting as protocol‑driven generators guided by a state machine. The blackboard architecture coordinates agents for AUDIT, DAST, motivational interviewing, and crisis response, achieving 97.2 % protocol accuracy and 98.8 % crisis‑detection recall on 500 simulated profiles. Data security is ensured by a hybrid zero‑retention design that processes data only in RAM and offers optional client‑side encryption.",
+    "nlp_summary": "The Screening, Brief Intervention, and Referral to Treatment (SBIRT) framework is critical for early detection of substance use problems, yet its clinical adoption is impeded by resource constraints and patient reluctance to disclose sen- sitive behaviors. While Large Language Models (LLMs) offer conversational capabilities, their clinical deployment is limited by unreliable protocol adherence and privacy concerns. We introduce a Privacy-First Multi-Agent Virtual Counselor that operationalizes SBIRT by treating LLMs as protocol-driven generators governed by an explicit state machine, rather than autonomous decision-makers. Our blackboard-based architecture orchestrates specialized agents for screening such as AUDIT (Alcohol Use Disorders Identification Tests) and DAST (Drug Abuse Screening Test), motivational interviewing, and crisis response, achieving 97.2% protocol accuracy and 98.8% crisis detection recall on 500 simulated profiles. We address data se- curity through a Hybrid Privacy Architecture combining server- side zero-retention design (RAM-only processing, no persistent storage on our infrastructure) with optional client-side encrypted state, supported by an explicit threat model and auditable en- gineering controls. To support therapeutic alliance, we integrate a Large Avatar Model providing synchronized non-verbal cues as a presentation layer. This work demonstrates an auditable architectural approach to protocol-constrained behavioral health interaction; clinical efficacy is reserved for future human-subjects studies.",
+    "final_summary": "A privacy‑first virtual counselor uses a multi‑agent system to run the SBIRT framework, with LLMs acting as protocol‑driven generators guided by a state machine. The blackboard architecture coordinates agents for AUDIT, DAST, motivational interviewing, and crisis response, achieving 97.2 % protocol accuracy and 98.8 % crisis‑detection recall on 500 simulated profiles. Data security is ensured by a hybrid zero‑retention design that processes data only in RAM and offers optional client‑side encryption.",
+    "summary_source": "groq",
+    "image": null,
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "privacy",
+      "large",
+      "protocol",
+      "clinical",
+      "sbirt",
+      "avatar",
+      "models",
+      "agent",
+      "counselor",
+      "multi",
+      "virtual",
+      "screening"
+    ],
+    "relevance_score": 65.17,
+    "impact_score": 10.0,
+    "content_type": "research_paper",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "arXiv cs.AI",
+        "url": "https://arxiv.org/abs/2612.31537"
+      }
+    ],
+    "published_at": "2026-12-22T00:00:00-05:00",
+    "updated_at": "2026-12-23T06:26:56.754382+00:00",
+    "rank_score": 40.98,
     "signal_score": 4
   },
   {
@@ -999,7 +1125,7 @@
     ],
     "published_at": "2026-12-18T00:00:00-05:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 41.59,
+    "rank_score": 40.68,
     "signal_score": 4,
     "image": null
   },
@@ -1042,7 +1168,7 @@
     ],
     "published_at": "2026-12-20T15:45:13.288521+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 41.55,
+    "rank_score": 40.64,
     "signal_score": 4
   },
   {
@@ -1084,7 +1210,7 @@
     ],
     "published_at": "2026-12-21T21:12:59.806992+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 41.43,
+    "rank_score": 40.52,
     "signal_score": 4
   },
   {
@@ -1124,7 +1250,7 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 41.39,
+    "rank_score": 40.48,
     "signal_score": 4,
     "image": null
   },
@@ -1167,7 +1293,49 @@
     ],
     "published_at": "2026-12-20T15:45:13.288368+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 41.11,
+    "rank_score": 40.2,
+    "signal_score": 4
+  },
+  {
+    "id": "44a6b20459c8",
+    "title": "Knowing When to Ask: Multi-LLM Disagreement for Biomedical Mapping Review",
+    "url": "https://arxiv.org/abs/2612.31608",
+    "site": "arxiv.org",
+    "author": "Aderinko, Hussein; Ojetola, Abodunrin; Ahmed, Shibbir",
+    "word_count": 213,
+    "summary": "Researchers tested large language models for assessing biomedical concept mappings to the OMOP Common Data Model using 220 expert‑graded examples. The best single model, Claude, achieved 80.9% accuracy, matching or exceeding a four‑model jury (77.3%) and a Cohen’s κ of 0.840. Model disagreement, measured by vote margin, offered a stronger signal for selective abstention than verbalized confidence, though its practical benefit remains uncertain.",
+    "nlp_summary": "Assessing the quality of concept mappings to the Observational Medical Outcomes Partnership (OMOP) Common Data Model using the five mapping-relation categories of the Simple Standard for Sharing Ontological Mappings (SSSOM) requires expert judgment, making large-scale assessment difficult. We investigate large language models (LLMs) for this task through a selective-prediction framework, using a benchmark of 220 expert-graded mappings. We find that the strongest individual model (Claude, 80.9% accuracy) performs at least as well as a four-model jury (77.3%), with near-identical semantic cost-weighted Cohen's $\\kappa$ (0.840 vs. This pattern holds across five cost matrices. For this mixed-capability panel under the tested token budget, majority voting did not improve accuracy over its strongest member. We also find that disagreement among models, measured by vote margin, provides a stronger signal for selective abstention than verbalized confidence, retaining higher selective accuracy at matched coverage (e.g., 0.87 vs. However, this in-sample advantage did not survive held-out threshold selection, limiting conclusions about its practical effectiveness. These findings suggest that model disagreement may help prioritize mappings for expert review, although larger datasets are needed to establish its reliability. We contextualize the results using inter-curator agreement ($\\kappa$ = 0.617 on 34 overlapping mappings) and release the benchmark, prompts, cost matrix, and analysis code at this https URL.",
+    "final_summary": "Researchers tested large language models for assessing biomedical concept mappings to the OMOP Common Data Model using 220 expert‑graded examples. The best single model, Claude, achieved 80.9% accuracy, matching or exceeding a four‑model jury (77.3%) and a Cohen’s κ of 0.840. Model disagreement, measured by vote margin, offered a stronger signal for selective abstention than verbalized confidence, though its practical benefit remains uncertain.",
+    "summary_source": "groq",
+    "image": null,
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "cost",
+      "mappings",
+      "disagreement",
+      "model",
+      "review",
+      "expert",
+      "selective",
+      "accuracy",
+      "holds",
+      "matrices",
+      "pattern",
+      "did"
+    ],
+    "relevance_score": 56.44,
+    "impact_score": 21.0,
+    "content_type": "research_paper",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "arXiv cs.AI",
+        "url": "https://arxiv.org/abs/2612.31608"
+      }
+    ],
+    "published_at": "2026-12-22T00:00:00-05:00",
+    "updated_at": "2026-12-23T06:26:56.754382+00:00",
+    "rank_score": 40.14,
     "signal_score": 4
   },
   {
@@ -1207,9 +1375,51 @@
     ],
     "published_at": "2026-12-15T00:00:00+00:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 40.92,
+    "rank_score": 40.01,
     "signal_score": 4,
     "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-decision-2__key-artlockup__light.width-1300.png"
+  },
+  {
+    "id": "ffade3220915",
+    "title": "Pirates of America: A Simulated Environment for Evaluating Agentic Systems in Conflict Scenarios",
+    "url": "https://arxiv.org/abs/2612.31562",
+    "site": "arxiv.org",
+    "author": "Killian Jr., Joseph; Alama, Youssef Ait; Bunescu, Razvan; Strzalkowski, Tomek",
+    "word_count": 215,
+    "summary": "Pirates of America (PoA) is an open‑source naval simulation that lets researchers evaluate large language model agents in conflict scenarios. It combines adversarial dynamics, imperfect information, and both backbone models and harnesses into a single platform, offering single‑player and multi‑agent tests. The framework includes baseline harnesses, rule‑extraction methods, and benchmark results to expose failure modes.",
+    "nlp_summary": "Evaluating LLM-based agents in conflict settings requires environments that can simulate adversarial dynamics and imperfect information, as well as frameworks that stress test not just the backbone models but also the harnesses that modulate their interaction with the environment. Existing benchmarks often isolate these properties, rather than combine them into one platform. Pirates of America (PoA) fills this gap by providing an open-source framework for evaluating backbone models and their harnesses in a complex and customizable naval environment. PoA encompasses a simulator that supports two rival teams competing to complete various tasks, and the infrastructure for testing models and harnesses in both single-player and adversarial scenarios, using both single- and multi-agent harnesses. This work presents the simulator's specifications, a suite of baseline harnesses, and results across multiple predefined game scenarios. We additionally utilize a rule extraction method that distills interpretable strategies from past traces of agent decision-making, which are then leveraged to improve performance in subsequent runs. Experimental evaluations surface failure modes that illustrate the importance of evaluating backbone LLMs in tandem with, and not separate from, the various harness components steering their agentic behavior. Overall, PoA offers a general-purpose platform for benchmarking agentic systems as new models, harnesses, and model capabilities emerge. Supplemental material, benchmark environment, and harnesses are available at this https URL.",
+    "final_summary": "Pirates of America (PoA) is an open‑source naval simulation that lets researchers evaluate large language model agents in conflict scenarios. It combines adversarial dynamics, imperfect information, and both backbone models and harnesses into a single platform, offering single‑player and multi‑agent tests. The framework includes baseline harnesses, rule‑extraction methods, and benchmark results to expose failure modes.",
+    "summary_source": "groq",
+    "image": null,
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "harnesses",
+      "environment",
+      "evaluating",
+      "scenarios",
+      "agentic",
+      "models",
+      "platform",
+      "poa",
+      "systems",
+      "america",
+      "pirates",
+      "backbone"
+    ],
+    "relevance_score": 66,
+    "impact_score": 6.0,
+    "content_type": "research_paper",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "arXiv cs.AI",
+        "url": "https://arxiv.org/abs/2612.31562"
+      }
+    ],
+    "published_at": "2026-12-22T00:00:00-05:00",
+    "updated_at": "2026-12-23T06:26:56.754382+00:00",
+    "rank_score": 39.88,
+    "signal_score": 4
   },
   {
     "id": "1e81f7a864f1",
@@ -1249,7 +1459,7 @@
     ],
     "published_at": "2026-12-18T00:00:00+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 40.0,
+    "rank_score": 39.09,
     "signal_score": 4,
     "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop"
   },
@@ -1292,7 +1502,7 @@
     ],
     "published_at": "2026-12-20T00:00:00+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 39.86,
+    "rank_score": 38.96,
     "signal_score": 4
   },
   {
@@ -1333,7 +1543,7 @@
     ],
     "published_at": "2026-12-18T00:00:00-05:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 39.73,
+    "rank_score": 38.82,
     "signal_score": 4,
     "image": null
   },
@@ -1376,7 +1586,7 @@
     ],
     "published_at": "2026-12-15T00:00:00+00:00",
     "updated_at": "2026-12-20T14:45:31.446472+00:00",
-    "rank_score": 38.22,
+    "rank_score": 37.32,
     "signal_score": 4
   },
   {
@@ -1418,7 +1628,7 @@
     ],
     "published_at": "2026-12-22T19:32:14.893676+00:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 38.14,
+    "rank_score": 37.23,
     "signal_score": 4
   },
   {
@@ -1458,7 +1668,7 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 37.99,
+    "rank_score": 37.08,
     "signal_score": 4,
     "image": null
   },
@@ -1501,7 +1711,7 @@
     ],
     "published_at": "2026-12-22T00:00:00-05:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 37.8,
+    "rank_score": 36.89,
     "signal_score": 4
   },
   {
@@ -1542,7 +1752,7 @@
     ],
     "published_at": "2026-12-17T10:49:02+00:00",
     "updated_at": "2026-12-19T06:54:19.088955+00:00",
-    "rank_score": 36.57,
+    "rank_score": 35.66,
     "signal_score": 4,
     "image": "https://tldr.takara.ai/api/og?id=2612.28378"
   },
@@ -1583,8 +1793,8 @@
     ],
     "published_at": "2026-12-18T04:19:18.436169+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 35.43,
-    "signal_score": 4,
+    "rank_score": 34.52,
+    "signal_score": 3,
     "image": "https://opengraph.githubassets.com/07942941db9844028e46c0d41dcdcf786ff8250b08e9301fdc7f75f93bdb2321/anthropics/knowledge-work-plugins"
   },
   {
@@ -1626,8 +1836,8 @@
     ],
     "published_at": "2026-12-22T00:00:00-05:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 35.39,
-    "signal_score": 4
+    "rank_score": 34.48,
+    "signal_score": 3
   },
   {
     "id": "fd53a814b1e8",
@@ -1668,8 +1878,8 @@
     ],
     "published_at": "2026-12-22T00:00:00+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 35.35,
-    "signal_score": 4
+    "rank_score": 34.45,
+    "signal_score": 3
   },
   {
     "id": "a34a8b549763",
@@ -1710,8 +1920,8 @@
     ],
     "published_at": "2026-12-21T21:12:59.807455+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 35.29,
-    "signal_score": 4
+    "rank_score": 34.38,
+    "signal_score": 3
   },
   {
     "id": "483d25d1ef9b",
@@ -1752,7 +1962,7 @@
     ],
     "published_at": "2026-12-17T04:44:37+00:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 34.77,
+    "rank_score": 33.86,
     "signal_score": 3
   },
   {
@@ -1793,7 +2003,7 @@
     ],
     "published_at": "2026-12-19T06:25:11.519572+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 34.46,
+    "rank_score": 33.55,
     "signal_score": 3,
     "image": "https://opengraph.githubassets.com/a54cd2db1ad0379fedef56aaa82b16083309b7bcd2f77e2355c607605c911e38/anthropics/claude-plugins-official"
   },
@@ -1836,7 +2046,7 @@
     ],
     "published_at": "2026-12-15T00:00:00+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 33.75,
+    "rank_score": 32.84,
     "signal_score": 3
   },
   {
@@ -1878,7 +2088,7 @@
     ],
     "published_at": "2026-12-22T00:00:00-05:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 33.72,
+    "rank_score": 32.81,
     "signal_score": 3
   },
   {
@@ -1920,7 +2130,7 @@
     ],
     "published_at": "2026-12-21T00:00:00-05:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 32.76,
+    "rank_score": 31.85,
     "signal_score": 3
   },
   {
@@ -1960,7 +2170,7 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 32.59,
+    "rank_score": 31.68,
     "signal_score": 3,
     "image": null
   },
@@ -2003,7 +2213,7 @@
     ],
     "published_at": "2026-12-20T15:45:13.288640+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 32.57,
+    "rank_score": 31.67,
     "signal_score": 3
   },
   {
@@ -2043,7 +2253,7 @@
     ],
     "published_at": "2026-12-18T04:19:18.437176+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 31.92,
+    "rank_score": 31.01,
     "signal_score": 3,
     "image": "https://opengraph.githubassets.com/5554353b3e73f95318f15ddd9f243a90988674719e7ac1ff467d7230d040f121/jamwithai/production-agentic-rag-course"
   },
@@ -2086,7 +2296,7 @@
     ],
     "published_at": "2026-12-21T21:12:59.806881+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 31.81,
+    "rank_score": 30.9,
     "signal_score": 3
   },
   {
@@ -2126,7 +2336,7 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 30.99,
+    "rank_score": 30.08,
     "signal_score": 3,
     "image": null
   },
@@ -2168,7 +2378,7 @@
     ],
     "published_at": "2026-12-17T00:00:00+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 30.75,
+    "rank_score": 29.84,
     "signal_score": 3,
     "image": "https://storage.ghost.io/c/39/f8/39f85cc7-8637-40fc-a57c-f45754453717/content/images/2023/05/Big-Tech---startups---from-the-inside.png"
   },
@@ -2211,7 +2421,7 @@
     ],
     "published_at": "2026-12-21T00:00:00-05:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 30.67,
+    "rank_score": 29.76,
     "signal_score": 3
   },
   {
@@ -2253,7 +2463,7 @@
     ],
     "published_at": "2026-12-21T00:00:00-05:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 30.34,
+    "rank_score": 29.43,
     "signal_score": 3
   },
   {
@@ -2295,7 +2505,7 @@
     ],
     "published_at": "2026-12-15T11:35:58+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 30.14,
+    "rank_score": 29.23,
     "signal_score": 3
   },
   {
@@ -2337,7 +2547,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 29.77,
+    "rank_score": 28.86,
     "signal_score": 3
   },
   {
@@ -2378,7 +2588,7 @@
     ],
     "published_at": "2026-12-19T06:25:11.518609+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 29.68,
+    "rank_score": 28.77,
     "signal_score": 3,
     "image": "https://opengraph.githubassets.com/e72142162364235291d635822db0ec66e94598bbf293e92752b2f39799e3e1cf/NVIDIA/physicsnemo"
   },
@@ -2420,7 +2630,7 @@
     ],
     "published_at": "2026-12-17T06:34:28+00:00",
     "updated_at": "2026-12-19T06:54:19.088955+00:00",
-    "rank_score": 29.49,
+    "rank_score": 28.58,
     "signal_score": 3,
     "image": "https://tldr.takara.ai/api/og?id=2612.28017"
   },
@@ -2462,7 +2672,7 @@
     ],
     "published_at": "2026-12-18T00:00:00+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 29.45,
+    "rank_score": 28.54,
     "signal_score": 3,
     "image": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&h=900&fit=fill"
   },
@@ -2505,7 +2715,7 @@
     ],
     "published_at": "2026-12-21T00:00:00-05:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 29.44,
+    "rank_score": 28.53,
     "signal_score": 3
   },
   {
@@ -2547,7 +2757,7 @@
     ],
     "published_at": "2026-12-20T15:45:13.289336+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 29.28,
+    "rank_score": 28.38,
     "signal_score": 3
   },
   {
@@ -2587,9 +2797,51 @@
     ],
     "published_at": "2026-12-10T00:00:00+00:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 28.74,
+    "rank_score": 27.83,
     "signal_score": 3,
     "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_transcribe_bundle__blog-header.width-1300.jpg"
+  },
+  {
+    "id": "6fe16156192a",
+    "title": "The Depth Tax: How Looped Language Models Spend Recurrence Across Languages",
+    "url": "https://tldr.takara.ai/p/2612.35043",
+    "site": "tldr.takara.ai",
+    "author": "SVSLN Surya Suhas Vaddhiparthy; Harshitha Chollangi; Sri Surya Sameer Vaddhiparthy",
+    "word_count": 223,
+    "summary": "Looped language models reuse a single block of layers multiple times, allowing depth to be increased or cut by an exit rule. In tests on 29 languages, Ouro-1.4B and Ouro-2.6B reduced English loss by 20‑33% but 31‑71% for other resource classes, narrowing the loss gap to 1.8‑3.7×. Per‑language thresholds on 200 unlabelled sentences cut the worst class gap from 2.1% to 0.45%.",
+    "nlp_summary": "Looped language models reuse one block of layers a variable number of times, so the depth each token receives can be raised at test time or cut short by an exit rule. However, these exit rules were designed and evaluated in English, and whether the depth they grant is shared fairly across languages has not been examined. To address this, we measure how Ouro-1.4B, Ouro-2.6B, Huginn-0125 and a recurrence-retrofitted Llama spend their loops in 29 languages across six resource classes, reading every loop through each model's own output head on parallel FLORES+, Belebele and MultiBLiMP data. On Ouro and Huginn, the loops remove 20-33% of English sentence loss but 31-71% for the other resource classes, shrinking Ouro-2.6B's loss gap to English from 3.9-7.8x to 1.8-3.7x, and low-resource Latin-script languages converge later on Huginn (loop 10-12 against 6 for English). Loops raise grammaticality in every MultiBLiMP language on Ouro, yet Belebele comprehension in resource classes 0-2 stays near chance (at most 29%) at every depth. The cost appears at exit: at Huginn's default argmax rule, English forgoes 2.5% of its depth gain and class-2 languages 6.0%. Per-language thresholds calibrated on 200 unlabelled sentences reduce the worst class gap from 2.1% to 0.45% for 7% more compute. A native-head lens further shows that Ouro passes through English inside every loop rather than across loops.",
+    "final_summary": "Looped language models reuse a single block of layers multiple times, allowing depth to be increased or cut by an exit rule. In tests on 29 languages, Ouro-1.4B and Ouro-2.6B reduced English loss by 20‑33% but 31‑71% for other resource classes, narrowing the loss gap to 1.8‑3.7×. Per‑language thresholds on 200 unlabelled sentences cut the worst class gap from 2.1% to 0.45%.",
+    "summary_source": "groq",
+    "image": "https://tldr.takara.ai/api/og?id=2612.35043",
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "depth",
+      "english",
+      "ouro",
+      "languages",
+      "language",
+      "loops",
+      "exit",
+      "huginn",
+      "resource",
+      "looped",
+      "models",
+      "loop"
+    ],
+    "relevance_score": 33.11,
+    "impact_score": 28.0,
+    "content_type": "news_article",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "Takara Daily Papers",
+        "url": "https://tldr.takara.ai/p/2612.35043"
+      }
+    ],
+    "published_at": "2026-12-21T15:38:50+00:00",
+    "updated_at": "2026-12-23T06:26:56.754382+00:00",
+    "rank_score": 27.83,
+    "signal_score": 3
   },
   {
     "id": "491e9253d6c8",
@@ -2629,7 +2881,7 @@
     ],
     "published_at": "2026-12-17T06:23:00+00:00",
     "updated_at": "2026-12-19T06:54:19.088955+00:00",
-    "rank_score": 27.81,
+    "rank_score": 26.9,
     "signal_score": 3,
     "image": "https://tldr.takara.ai/api/og?id=2612.28008"
   },
@@ -2672,7 +2924,49 @@
     ],
     "published_at": "2026-12-16T09:42:06+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 26.78,
+    "rank_score": 25.87,
+    "signal_score": 3
+  },
+  {
+    "id": "5ac4b853eee3",
+    "title": "Mistral Discovery: Open Science Research Team | Mistral",
+    "url": "https://mistral.ai/news/mistral-discovery/",
+    "site": "mistral.ai",
+    "author": null,
+    "word_count": 1576,
+    "summary": "Mistral AI has launched Mistral Discovery, a research team focused on advancing scientific discovery with open, sovereign AI models. The team integrates AI into workflows from quantum physics simulations to interactive research tools, aiming to expand computational possibilities for scientists. Early results show Mistral 5 Flash and Nano leading frontier physics and mathematics benchmarks.",
+    "nlp_summary": "Mistral AI has launched Mistral Discovery, a new research team focused on advancing scientific discovery through open, sovereign, and frontier AI models. By integrating AI into scientific workflows—from quantum physics simulations to interactive research tools—Mistral Discovery aims to push the boundaries of what's computationally possible while empowering the next generation of scientists. This is our contribution to scientific sovereignty: open access to the methods and tools behind discovery, now including AI models. Today, we are announcing Mistral Discovery, a new research team and partnership inside Mistral dedicated to scientific discovery. Mistral Discovery has two missions: conducting ambitious research with scientists inside and outside Mistral, and leveraging the hardest scientific problems to shape the next generation of open models and AI tools that scientists can build upon. That work is already paying off: Mistral 5 Flash and Nano lead open-weight models on frontier physics and mathematics benchmarks, ahead of Claude Fable 5.1 on CritPt and RiemannBench. Our goal is to give scientists new instruments for the physical world, not only better language models: computational tools that predict the properties of these systems and expand what is computationally accessible through ML-powered simulations, bridging quantum physics to macroscopic behavior. None of this will remain open unless we keep building it in the open, together with the research community. We are actively growing the team across seniority levels and looking for deeply curious scientists and builders who want to work on problems beyond the reach of a single group, backed by frontier models and compute: - Research Interns (domain experts and LLM experts interested in AI for science; select \"Discovery science\" as your field of expertise): Apply here Our work is collective, and this video offers one perspective within it. Here, Sophie Marbach gives a glimpse inside Mistral Discovery and walks through the computational tools we are building with the team to help scientists simulate and understand the physical world.",
+    "final_summary": "Mistral AI has launched Mistral Discovery, a research team focused on advancing scientific discovery with open, sovereign AI models. The team integrates AI into workflows from quantum physics simulations to interactive research tools, aiming to expand computational possibilities for scientists. Early results show Mistral 5 Flash and Nano leading frontier physics and mathematics benchmarks.",
+    "summary_source": "groq",
+    "image": "https://mistral.ai/cms-media/api/media/file/Social%20post.png",
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "mistral",
+      "research",
+      "open",
+      "science",
+      "scientists",
+      "models",
+      "discovery",
+      "scientific",
+      "tools",
+      "team",
+      "physics",
+      "build"
+    ],
+    "relevance_score": 29.83,
+    "impact_score": 26.0,
+    "content_type": "news_article",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "Hacker News (AI)",
+        "url": "https://mistral.ai/news/mistral-discovery/"
+      }
+    ],
+    "published_at": "2026-12-22T00:00:00+00:00",
+    "updated_at": "2026-12-23T06:26:56.754382+00:00",
+    "rank_score": 25.76,
     "signal_score": 3
   },
   {
@@ -2714,7 +3008,7 @@
     ],
     "published_at": "2026-12-22T19:32:14.894699+00:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 26.52,
+    "rank_score": 25.61,
     "signal_score": 3
   },
   {
@@ -2755,7 +3049,7 @@
     ],
     "published_at": "2026-12-18T00:00:00+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 26.44,
+    "rank_score": 25.53,
     "signal_score": 3,
     "image": null
   },
@@ -2796,8 +3090,8 @@
     ],
     "published_at": "2026-12-15T00:00:00+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 25.77,
-    "signal_score": 3,
+    "rank_score": 24.86,
+    "signal_score": 2,
     "image": null
   },
   {
@@ -2839,8 +3133,8 @@
     ],
     "published_at": "2026-12-20T00:00:00+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 25.67,
-    "signal_score": 3
+    "rank_score": 24.76,
+    "signal_score": 2
   },
   {
     "id": "e617365201db",
@@ -2879,8 +3173,8 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 25.39,
-    "signal_score": 3,
+    "rank_score": 24.48,
+    "signal_score": 2,
     "image": null
   },
   {
@@ -2920,9 +3214,93 @@
     ],
     "published_at": "2026-12-18T04:46:23.768623+00:00",
     "updated_at": "2026-12-18T04:46:36.923229+00:00",
-    "rank_score": 25.17,
-    "signal_score": 3,
+    "rank_score": 24.26,
+    "signal_score": 2,
     "image": "https://opengraph.githubassets.com/6e32493fff7009a1501805a717572c85b0b4f9fd43c10e2f07445fd2cd7c14ce/MemPalace/mempalace"
+  },
+  {
+    "id": "46cdc0a27f89",
+    "title": "NutriMind: Personalized Dietary Analysis via Multimodal LLMs Grounded by Quantitative Nutrition Estimates",
+    "url": "https://tldr.takara.ai/p/2612.35468",
+    "site": "tldr.takara.ai",
+    "author": "Weiqing Min; Xin Jin; Qian Jiang; Shuqiang Jiang; Fayuan Leng; Dongjian Yu",
+    "word_count": 208,
+    "summary": "NutriMind is a framework that combines a Visual Nutrition Estimator with a Food‑Domain‑Adapted multimodal language model to provide personalized dietary analysis. It fuses appearance and depth cues through a Channel‑Decoupled Hybrid Fusion module for accurate nutrition estimation, then uses the estimated food mass and user profile to generate tailored nutrient assessments and recommendations. Experiments on Nutrition5k show competitive nutrient and portion estimation, with nutrition experts confirming the reliability of the analyses.",
+    "nlp_summary": "Personalized dietary analysis requires accurate nutrition estimation together with consideration of individual needs and goals. Recent advances in multimodal language models have shown promise in supporting this task, but they still struggle to estimate food portions accurately when high precision is required. This limitation can lead to inaccurate nutrient estimates and leave the resulting reports without a reliable quantitative basis. To address these limitations, we propose NutriMind as a structured and evidence-driven framework that generates personalized dietary analysis grounded by quantitative nutrition estimates and user profile information. First, we propose a Visual Nutrition Estimator (VNE) based on food appearance and estimated depth. It incorporates a Channel-Decoupled Hybrid Fusion (CDHF) module to progressively fuse appearance and geometric cues for more accurate nutrition estimation. Second, the food image and predicted food mass jointly guide a Food-Domain-Adapted (FDA) multimodal language model to perform fine-grained ingredient identification and portion estimation. Finally, user profile information, estimated nutrient values, and ingredient portions are combined to generate personalized dietary analysis covering nutritional assessment, suitability for the user, and recommendations. Experiments on Nutrition5k demonstrate that NutriMind achieves competitive performance in nutrient and portion estimation, while evaluations by nutrition experts support the reliability and personalization of the generated dietary analyses.",
+    "final_summary": "NutriMind is a framework that combines a Visual Nutrition Estimator with a Food‑Domain‑Adapted multimodal language model to provide personalized dietary analysis. It fuses appearance and depth cues through a Channel‑Decoupled Hybrid Fusion module for accurate nutrition estimation, then uses the estimated food mass and user profile to generate tailored nutrient assessments and recommendations. Experiments on Nutrition5k show competitive nutrient and portion estimation, with nutrition experts confirming the reliability of the analyses.",
+    "summary_source": "groq",
+    "image": "https://tldr.takara.ai/api/og?id=2612.35468",
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "nutrition",
+      "dietary",
+      "analysis",
+      "personalized",
+      "food",
+      "estimates",
+      "quantitative",
+      "estimation",
+      "nutrimind",
+      "multimodal",
+      "nutrient",
+      "user"
+    ],
+    "relevance_score": 45.39,
+    "impact_score": 0.0,
+    "content_type": "news_article",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "Takara Daily Papers",
+        "url": "https://tldr.takara.ai/p/2612.35468"
+      }
+    ],
+    "published_at": "2026-12-21T18:48:11+00:00",
+    "updated_at": "2026-12-23T06:26:56.754382+00:00",
+    "rank_score": 24.26,
+    "signal_score": 2
+  },
+  {
+    "id": "93499cf08ecc",
+    "title": "Are Well-Trained Surrogates Optimal? Rethinking the Surrogate Role with Instability for Unlearnable Examples",
+    "url": "https://tldr.takara.ai/p/2612.33967",
+    "site": "tldr.takara.ai",
+    "author": "Binze Wang; Jinyu Tian; Xingrun Wang; Jianqing Li",
+    "word_count": 210,
+    "summary": "Unlearnable Examples protect data by adding tiny perturbations that hurt model generalization. This study shows that weaker, less robust surrogate models actually produce stronger poisoning, contrary to common practice. Using a stability metric to pick such surrogates, the authors reduce target model accuracy by an average of 18 % and achieve 10 % accuracy on CIFAR‑10 with a 1/255 perturbation budget.",
+    "nlp_summary": "Unlearnable Examples (UEs) aim to protect data from unauthorized model training by injecting imperceptible perturbations that degrade model generalization. Existing methods typically rely on well-trained surrogate models to generate such perturbations, implicitly assuming that stronger surrogates yield better degradation. In this work, we challenge this widely adopted assumption and show that it is fundamentally suboptimal. We provide theoretical insights by establishing an upper bound on the target model's generalization error, showing that perturbation effectiveness is closely related to the surrogate's sensitivity to input perturbations. Specifically, a less robust surrogate model leads to stronger poisoning performance. Motivated by this analysis, we propose a simple yet effective stability metric to select optimal surrogate models for single-level methods. We further extend this principle to bi-level optimization frameworks. Beyond revealing the bi-level method's implicit reliance on non-robust surrogates, we substantially boost its poisoning performance by the stability-based surrogate selection as well. Experiments on five datasets and four representative UE methods show that our stability-based surrogate model selection strategy reduces the target model's test accuracy by an average of 18% compared with well-trained surrogates. Notably, this is the first work to reduce CIFAR-10 test accuracy to 10% under a perturbation budget of 1/255, whereas prior UE methods typically rely on the budget of 8/255.",
+    "final_summary": "Unlearnable Examples protect data by adding tiny perturbations that hurt model generalization. This study shows that weaker, less robust surrogate models actually produce stronger poisoning, contrary to common practice. Using a stability metric to pick such surrogates, the authors reduce target model accuracy by an average of 18 % and achieve 10 % accuracy on CIFAR‑10 with a 1/255 perturbation budget.",
+    "summary_source": "groq",
+    "image": "https://tldr.takara.ai/api/og?id=2612.33967",
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "surrogate",
+      "model",
+      "surrogates",
+      "level",
+      "methods",
+      "trained",
+      "stability",
+      "perturbations",
+      "stronger",
+      "performance",
+      "poisoning",
+      "robust"
+    ],
+    "relevance_score": 40.58,
+    "impact_score": 10.0,
+    "content_type": "news_article",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "Takara Daily Papers",
+        "url": "https://tldr.takara.ai/p/2612.33967"
+      }
+    ],
+    "published_at": "2026-12-21T04:07:13+00:00",
+    "updated_at": "2026-12-23T06:26:56.754382+00:00",
+    "rank_score": 24.15,
+    "signal_score": 2
   },
   {
     "id": "1a2e57699405",
@@ -2961,8 +3339,8 @@
     ],
     "published_at": "2026-12-14T00:00:00+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 25.01,
-    "signal_score": 3,
+    "rank_score": 24.1,
+    "signal_score": 2,
     "image": "https://res.cloudinary.com/dzawgnnlr/image/upload/c_fill,g_auto,w_1200,h_630/analysis/ai-software-cycle/diagram-cycle-v2-35f8fd96bb51.png"
   },
   {
@@ -3003,7 +3381,7 @@
     ],
     "published_at": "2026-12-17T00:00:00+00:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 24.8,
+    "rank_score": 23.89,
     "signal_score": 2,
     "image": "https://repository-images.githubusercontent.com/1500150563/21c6120e-1a23-463b-9e92-79cdfab78f07"
   },
@@ -3046,7 +3424,7 @@
     ],
     "published_at": "2026-12-21T00:00:00-05:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 24.55,
+    "rank_score": 23.64,
     "signal_score": 2
   },
   {
@@ -3088,7 +3466,7 @@
     ],
     "published_at": "2026-12-21T00:00:00-05:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 24.47,
+    "rank_score": 23.56,
     "signal_score": 2
   },
   {
@@ -3129,7 +3507,7 @@
     ],
     "published_at": "2026-12-17T02:11:29+00:00",
     "updated_at": "2026-12-19T06:54:19.088955+00:00",
-    "rank_score": 24.44,
+    "rank_score": 23.53,
     "signal_score": 2,
     "image": "https://tldr.takara.ai/api/og?id=2612.27759"
   },
@@ -3171,7 +3549,7 @@
     ],
     "published_at": "2026-12-18T00:00:00-05:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 24.22,
+    "rank_score": 23.31,
     "signal_score": 2,
     "image": null
   },
@@ -3214,7 +3592,7 @@
     ],
     "published_at": "2026-12-17T09:55:12+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 24.14,
+    "rank_score": 23.23,
     "signal_score": 2
   },
   {
@@ -3256,7 +3634,7 @@
     ],
     "published_at": "2026-12-22T19:32:14.894156+00:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 23.93,
+    "rank_score": 23.02,
     "signal_score": 2
   },
   {
@@ -3298,7 +3676,7 @@
     ],
     "published_at": "2026-12-22T19:32:14.894989+00:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 23.87,
+    "rank_score": 22.96,
     "signal_score": 2
   },
   {
@@ -3340,7 +3718,7 @@
     ],
     "published_at": "2026-12-17T06:14:29+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 23.46,
+    "rank_score": 22.56,
     "signal_score": 2
   },
   {
@@ -3380,7 +3758,7 @@
     ],
     "published_at": "2026-12-18T04:19:18.435175+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 22.94,
+    "rank_score": 22.04,
     "signal_score": 2,
     "image": "https://opengraph.githubassets.com/766a3c6b9f3cc02a5f03ec83b34cdc660e0019247090fcf393b7f218bd2a6d53/BitterSecurity/Decepticon"
   },
@@ -3423,7 +3801,7 @@
     ],
     "published_at": "2026-12-21T19:52:37+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 22.57,
+    "rank_score": 21.66,
     "signal_score": 2
   },
   {
@@ -3463,9 +3841,93 @@
     ],
     "published_at": "2026-12-18T04:19:18.438141+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 22.37,
+    "rank_score": 21.46,
     "signal_score": 2,
     "image": "https://repository-images.githubusercontent.com/39464018/58649580-eca4-11ea-844d-c2ddca24b226"
+  },
+  {
+    "id": "3497d17adf44",
+    "title": "I Audited Rattle, Anthropic's New Language: 70% From Open Source: Gary Gitton",
+    "url": "https://www.garygitton.com/notes/rattle-lineage-audit",
+    "site": "garygitton.com",
+    "author": "Gary Gitton",
+    "word_count": 5049,
+    "summary": "The audit of Anthropic’s Rattle language found that about 70 % of its code comes from open‑source projects. All third‑party components are licensed MIT or Apache‑2.0, listed in a NOTICE file, and none of the code lines were duplicated from the originals. The audit lists several libraries such as indexmap, itertools, itoa, miniz_oxide, parking, parking_lot, petgraph, polling, and polonius.",
+    "nlp_summary": "Ported (3rdParty) · 0 ported LOC (LICENSE + 2 NOTICE refs) · MIT OR Apache-2.0 · Destination: third_party/indexmap/: Listed in NOTICE for design/ideas with a LICENSE file in third_party/ (0 duplicated code lines; no GitHub diff link). Ported (3rdParty) · 0 ported LOC (LICENSE + 4 NOTICE refs) · MIT OR Apache-2.0 · Destination: third_party/itertools/: Listed in NOTICE for design/ideas with a LICENSE file in third_party/ (0 duplicated code lines; no GitHub diff link). Ported (3rdParty) · 0 ported LOC (LICENSE + 3 NOTICE refs) · MIT OR Apache-2.0 · Destination: third_party/itoa/: Listed in NOTICE for design/ideas with a LICENSE file in third_party/ (0 duplicated code lines; no GitHub diff link). Ported (3rdParty) · 0 ported LOC (LICENSE + 4 NOTICE refs) · MIT OR Apache-2.0 · Destination: third_party/miniz_oxide/: Listed in NOTICE for design/ideas with a LICENSE file in third_party/ (0 duplicated code lines; no GitHub diff link). Ported (3rdParty) · 0 ported LOC (LICENSE + 4 NOTICE refs) · MIT OR Apache-2.0 · Destination: third_party/parking/: Listed in NOTICE for design/ideas with a LICENSE file in third_party/ (0 duplicated code lines; no GitHub diff link). Ported (3rdParty) · 0 ported LOC (LICENSE + 1 NOTICE refs) · MIT OR Apache-2.0 · Destination: third_party/parking_lot/: Listed in NOTICE for design/ideas with a LICENSE file in third_party/ (0 duplicated code lines; no GitHub diff link). Ported (3rdParty) · 0 ported LOC (LICENSE + 3 NOTICE refs) · MIT OR Apache-2.0 · Destination: third_party/petgraph/: Listed in NOTICE for design/ideas with a LICENSE file in third_party/ (0 duplicated code lines; no GitHub diff link). Ported (3rdParty) · 0 ported LOC (LICENSE + 1 NOTICE refs) · MIT OR Apache-2.0 · Destination: third_party/polling/: Listed in NOTICE for design/ideas with a LICENSE file in third_party/ (0 duplicated code lines; no GitHub diff link). Ported (3rdParty) · 0 ported LOC (LICENSE + 4 NOTICE refs) · MIT OR Apache-2.0 · Destination: third_party/polonius/: Listed in NOTICE for design/ideas with a LICENSE file in third_party/ (0 duplicated code lines; no GitHub diff link).",
+    "final_summary": "The audit of Anthropic’s Rattle language found that about 70 % of its code comes from open‑source projects. All third‑party components are licensed MIT or Apache‑2.0, listed in a NOTICE file, and none of the code lines were duplicated from the originals. The audit lists several libraries such as indexmap, itertools, itoa, miniz_oxide, parking, parking_lot, petgraph, polling, and polonius.",
+    "summary_source": "groq",
+    "image": "https://www.garygitton.com/assets/card_rattle_audit_og.png",
+    "category": "Software Engineering",
+    "keywords": [
+      "license",
+      "notice",
+      "third_party",
+      "ported",
+      "3rdparty",
+      "mit",
+      "code lines",
+      "design",
+      "diff",
+      "duplicated",
+      "ideas",
+      "lines github"
+    ],
+    "relevance_score": 35.38,
+    "impact_score": 11.0,
+    "content_type": "news_article",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "Hacker News (AI)",
+        "url": "https://www.garygitton.com/notes/rattle-lineage-audit"
+      }
+    ],
+    "published_at": "2026-12-21T00:00:00+00:00",
+    "updated_at": "2026-12-23T06:26:56.754382+00:00",
+    "rank_score": 21.09,
+    "signal_score": 2
+  },
+  {
+    "id": "f4c8e0cbbcf1",
+    "title": "Hierarchical Embedding of DNA Barcode Taxonomy with Hyperbolic Entailment Cones",
+    "url": "https://arxiv.org/abs/2612.31618",
+    "site": "arxiv.org",
+    "author": "Gong, ZeMing; Wang, Austin T.; Tang, Chuanqi; Taylor, Graham W.; Chang, Angel X.; Haurum, Joakim Bruslund; Lowe, Scott C.",
+    "word_count": 183,
+    "summary": "Researchers embed DNA barcode labels and taxonomic categories in a shared hyperbolic space, ensuring each taxon's entailment cone lies inside its parent’s cone and does not overlap siblings. This approach detects unseen species with 84.62 % recall and classifies them at genus level with 73.09 % accuracy, while maintaining 99.98 % of species cones inside their genus cones.",
+    "nlp_summary": "DNA barcodes are widely used to assign specimens to taxa, but existing barcode encoders learn embeddings that do not reflect the taxonomic hierarchy. We embed taxonomic labels and DNA barcodes in a shared hyperbolic space in which each taxon's entailment cone lies inside its parent's cone and does not overlap its siblings' cones. Unlike methods that classify barcodes by matching them against a labelled reference library of exemplar samples, our method can be deployed on barcodes of species not seen during training. Samples are detected as unseen if they lie outside all learnt species cones (84.62% recall), whilst also classifying them at genus level (73.09% accuracy) and higher ranks via nearest-label retrieval. Compared with stacked entailment loss (SEL), our method keeps almost all species cones fully inside their genus cones (99.98% vs. 22.29% for SEL) and SEL detects no unseen species. Relative to an entailment and contrastive baseline adapted from MERU, which does not maintain hierarchical structure between label embeddings from different ranks, our method preserves the hierarchy while flagging far fewer seen-species samples as unseen (8.80% vs.",
+    "final_summary": "Researchers embed DNA barcode labels and taxonomic categories in a shared hyperbolic space, ensuring each taxon's entailment cone lies inside its parent’s cone and does not overlap siblings. This approach detects unseen species with 84.62 % recall and classifies them at genus level with 73.09 % accuracy, while maintaining 99.98 % of species cones inside their genus cones.",
+    "summary_source": "groq",
+    "image": null,
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "cones",
+      "sel",
+      "species",
+      "entailment",
+      "barcodes",
+      "dna",
+      "unseen",
+      "barcode",
+      "method",
+      "hyperbolic",
+      "hierarchical",
+      "samples"
+    ],
+    "relevance_score": 21.11,
+    "impact_score": 26.0,
+    "content_type": "research_paper",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "arXiv cs.AI",
+        "url": "https://arxiv.org/abs/2612.31618"
+      }
+    ],
+    "published_at": "2026-12-22T00:00:00-05:00",
+    "updated_at": "2026-12-23T06:26:56.754382+00:00",
+    "rank_score": 20.95,
+    "signal_score": 2
   },
   {
     "id": "f61fe8ce1dc7",
@@ -3504,7 +3966,7 @@
     ],
     "published_at": "2026-12-16T18:43:51+00:00",
     "updated_at": "2026-12-18T04:21:02.610703+00:00",
-    "rank_score": 21.66,
+    "rank_score": 20.75,
     "signal_score": 2,
     "image": "https://tldr.takara.ai/api/og?id=2612.27170"
   },
@@ -3546,7 +4008,7 @@
     ],
     "published_at": "2026-12-17T00:00:00+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 21.46,
+    "rank_score": 20.55,
     "signal_score": 2,
     "image": "https://opengraph.githubassets.com/5822f1e2741404f5f56aa4970a43865cd1e676860b09c703914f9e3baf8bab9e/anthropics/rattle"
   },
@@ -3589,7 +4051,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 21.46,
+    "rank_score": 20.55,
     "signal_score": 2
   },
   {
@@ -3631,7 +4093,49 @@
     ],
     "published_at": "2026-12-20T00:00:00+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 21.18,
+    "rank_score": 20.27,
+    "signal_score": 2
+  },
+  {
+    "id": "cb1aa7b1a562",
+    "title": "Testing the Test Oracles of Enterprise Agents: An Execution-Grounded Audit of EnterpriseOps-Gym",
+    "url": "https://tldr.takara.ai/p/2612.35219",
+    "site": "tldr.takara.ai",
+    "author": "Jhih-ci Chao; Win Moe; Aung San Khaing",
+    "word_count": 199,
+    "summary": "The study examined 649 public tasks in EnterpriseOps‑Gym, finding contradictory assertions, duplicate‑record checks, and expected values that tools cannot produce. For 475 retained tasks, workers could reach a passing state, showing checks are satisfiable under the protocol. Restricting the task set increased pass rates by 1.4‑12.0 percentage points, and 58 % of task‑bootstrap samples showed consistent rankings between full and retained sets.",
+    "nlp_summary": "Do the SQL checks in EnterpriseOps-Gym capture what enterprise users ask agents to do, and how do errors in those checks affect reported scores? We investigate all 649 public tasks through mechanical screening, human execution and review of recorded traces. We find contradictory assertions, checks that accept duplicate records and expected values that the available tools cannot produce. For each of 475 retained tasks, a worker reached a passing state on the unmodified task. Each worker could inspect assertion names and pass/fail feedback and make up to four submissions per task. A pass establishes that the checks are satisfiable under this protocol. How often these checks accept incomplete or incorrect solutions remains unknown. Using 6,490 saved attempts from ten model configurations, we recompute scores on the retained tasks and separately examine how changing the checks affects individual verdicts. Restricting the task set raises every configuration's pass rate by 1.4-12.0 percentage points. The full and retained rankings agree in the observed data and in 58% of paired task-bootstrap samples. On 19 tasks where the evaluator compares numeric strings with integers, numeric comparison reclassifies 36 of 190 failures as SQL passes. Changes to task instructions or tools require fresh executions.",
+    "final_summary": "The study examined 649 public tasks in EnterpriseOps‑Gym, finding contradictory assertions, duplicate‑record checks, and expected values that tools cannot produce. For 475 retained tasks, workers could reach a passing state, showing checks are satisfiable under the protocol. Restricting the task set increased pass rates by 1.4‑12.0 percentage points, and 58 % of task‑bootstrap samples showed consistent rankings between full and retained sets.",
+    "summary_source": "groq",
+    "image": "https://tldr.takara.ai/api/og?id=2612.35219",
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "checks",
+      "task",
+      "pass",
+      "tasks",
+      "retained",
+      "accept",
+      "tools",
+      "worker",
+      "execution",
+      "agents",
+      "enterprise",
+      "enterpriseops"
+    ],
+    "relevance_score": 32.12,
+    "impact_score": 10.0,
+    "content_type": "news_article",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "Takara Daily Papers",
+        "url": "https://tldr.takara.ai/p/2612.35219"
+      }
+    ],
+    "published_at": "2026-12-21T16:59:39+00:00",
+    "updated_at": "2026-12-23T06:26:56.754382+00:00",
+    "rank_score": 20.15,
     "signal_score": 2
   },
   {
@@ -3671,7 +4175,7 @@
     ],
     "published_at": "2026-12-16T05:07:30+00:00",
     "updated_at": "2026-12-18T04:21:02.610703+00:00",
-    "rank_score": 20.77,
+    "rank_score": 19.86,
     "signal_score": 2,
     "image": "https://tldr.takara.ai/api/og?id=2612.25899"
   },
@@ -3713,7 +4217,7 @@
     ],
     "published_at": "2026-12-17T07:33:35+00:00",
     "updated_at": "2026-12-19T06:54:19.088955+00:00",
-    "rank_score": 20.52,
+    "rank_score": 19.61,
     "signal_score": 2,
     "image": "https://tldr.takara.ai/api/og?id=2612.28098"
   },
@@ -3754,7 +4258,7 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 20.44,
+    "rank_score": 19.53,
     "signal_score": 2,
     "image": null
   },
@@ -3797,7 +4301,7 @@
     ],
     "published_at": "2026-12-20T00:00:00+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 20.39,
+    "rank_score": 19.48,
     "signal_score": 2
   },
   {
@@ -3839,7 +4343,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 19.68,
+    "rank_score": 18.78,
     "signal_score": 2
   },
   {
@@ -3881,7 +4385,7 @@
     ],
     "published_at": "2026-12-16T09:12:18+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 19.36,
+    "rank_score": 18.45,
     "signal_score": 2
   },
   {
@@ -3921,9 +4425,51 @@
     ],
     "published_at": "2026-12-15T00:00:00+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 19.15,
+    "rank_score": 18.24,
     "signal_score": 2,
     "image": "https://i0.wp.com/stratechery.com/wp-content/uploads/2026/12/ai-computer-2-2.png?fit=1200%2C900&ssl=1"
+  },
+  {
+    "id": "c8516cce5575",
+    "title": "Interpretable Multimodal Depression Screening on Cam-CAN via fMRI Connectivity Graph Neural Networks and Clinical Measures",
+    "url": "https://arxiv.org/abs/2612.31555",
+    "site": "arxiv.org",
+    "author": "Yu, Ruiheng; Katzman, Martin; Greifenberger, Alexandria; Toumeh, Elssa; Lokuge, Sachinthya; Sternat, Tia; Qin, Xinyu; Wang, Lu",
+    "word_count": 130,
+    "summary": "A study used a Graph Isomorphism Network with Risk‑Union Fusion to combine resting‑state fMRI connectivity graphs and clinical measures (sleep quality, anxiety, age) for depression screening in 652 Cam‑CAN participants. The model achieved an AUC of 0.85, 62 % sensitivity at 90 % specificity, and identified temporal and cingulate connectivity biomarkers via Integrated Gradients.",
+    "nlp_summary": "Population-based screening for Major Depressive Disorder requires balancing sensitivity against specificity to avoid overwhelming clinical resources. Existing screening pipelines often rely on self-report questionnaires and do not integrate neuroimaging with clinical phenotypes. We evaluate multimodal decision-level fusion that combines resting-state fMRI connectivity graphs with clinical measures (sleep quality, anxiety, age) for depression screening. Using the Cam-CAN cohort (N=652; $\\sim$15\\% reporting depression requiring treatment), we compare graph neural network (GNN) architectures and fusion policies under 5-fold cross-validation with nested validation. A Graph Isomorphism Network with Risk-Union Fusion (RUF) achieves AUC of 0.85 with 62\\% sensitivity at 90\\% specificity, supporting sensitivity-oriented first-stage screening by flagging risk detected by either modality. Integrated Gradients identifies connectivity biomarkers localizing predominantly to temporal and cingulate regions. These results support interpretable multimodal integration for population-based depression screening.",
+    "final_summary": "A study used a Graph Isomorphism Network with Risk‑Union Fusion to combine resting‑state fMRI connectivity graphs and clinical measures (sleep quality, anxiety, age) for depression screening in 652 Cam‑CAN participants. The model achieved an AUC of 0.85, 62 % sensitivity at 90 % specificity, and identified temporal and cingulate connectivity biomarkers via Integrated Gradients.",
+    "summary_source": "groq",
+    "image": null,
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "screening",
+      "depression",
+      "clinical",
+      "multimodal",
+      "connectivity",
+      "interpretable",
+      "population",
+      "graph",
+      "sensitivity",
+      "fmri",
+      "measures",
+      "fusion"
+    ],
+    "relevance_score": 33.85,
+    "impact_score": 0.0,
+    "content_type": "research_paper",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "arXiv cs.AI",
+        "url": "https://arxiv.org/abs/2612.31555"
+      }
+    ],
+    "published_at": "2026-12-22T00:00:00-05:00",
+    "updated_at": "2026-12-23T06:26:56.754382+00:00",
+    "rank_score": 18.19,
+    "signal_score": 2
   },
   {
     "id": "be23179984c7",
@@ -3962,7 +4508,7 @@
     ],
     "published_at": "2026-12-18T04:19:18.435175+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 18.5,
+    "rank_score": 17.59,
     "signal_score": 2,
     "image": "https://repository-images.githubusercontent.com/74627617/c844cfba-1158-4aa9-9b48-ee3700fb5177"
   },
@@ -4005,7 +4551,7 @@
     ],
     "published_at": "2026-12-20T00:00:00+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 18.39,
+    "rank_score": 17.48,
     "signal_score": 2
   },
   {
@@ -4046,7 +4592,7 @@
     ],
     "published_at": "2026-12-17T01:25:01+00:00",
     "updated_at": "2026-12-19T06:54:19.088955+00:00",
-    "rank_score": 17.83,
+    "rank_score": 16.92,
     "signal_score": 2,
     "image": "https://tldr.takara.ai/api/og?id=2612.27728"
   },
@@ -4089,7 +4635,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 17.78,
+    "rank_score": 16.87,
     "signal_score": 2
   },
   {
@@ -4129,7 +4675,7 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 17.58,
+    "rank_score": 16.67,
     "signal_score": 2,
     "image": null
   },
@@ -4172,7 +4718,7 @@
     ],
     "published_at": "2026-12-22T00:00:00-05:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 17.17,
+    "rank_score": 16.26,
     "signal_score": 2
   },
   {
@@ -4214,7 +4760,7 @@
     ],
     "published_at": "2026-12-20T15:45:13.288875+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 16.6,
+    "rank_score": 15.69,
     "signal_score": 2
   },
   {
@@ -4254,7 +4800,7 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 16.57,
+    "rank_score": 15.66,
     "signal_score": 2,
     "image": null
   },
@@ -4297,7 +4843,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 16.53,
+    "rank_score": 15.62,
     "signal_score": 2
   },
   {
@@ -4339,7 +4885,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 16.07,
+    "rank_score": 15.16,
     "signal_score": 2
   },
   {
@@ -4381,7 +4927,49 @@
     ],
     "published_at": "2026-12-16T14:30:06+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 14.24,
+    "rank_score": 13.33,
+    "signal_score": 1
+  },
+  {
+    "id": "817f3317d116",
+    "title": "Claude Opus 5.6 and data retention",
+    "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+    "site": "claude.com",
+    "author": null,
+    "word_count": 245,
+    "summary": "Claude Opus 5.6 introduces Zero Data Retention (ZDR) for enterprise customers on the Claude Platform or through partnered cloud providers. Data is still stored for 30 days by Anthropic or the cloud provider for self‑serve customers, then deleted except in limited cases. Enterprise Frontier Safeguards (EFS) let customers encrypt and store their own data, preventing Anthropic or cloud personnel from accessing it.",
+    "nlp_summary": "There are no changes to data retention for Claude Free, Pro, Max, or Ultra plans, including on Claude Code. Opus 5.6 is available with Zero Data Retention (ZDR) for enterprise customers on the Claude Platform or through cloud platforms that have a relationship with Anthropic or our partners. Data retention is important for safety because it allows us to identify and interrupt sophisticated attacks that are often spread across multiple sessions. (In such cases, each request might look harmless on its own.) We don't train Claude on commercial customers' data without their explicit permission, but we understand many customers have additional legal, contractual, or internal requirements that restrict outside vendors like Anthropic from storing their data. To make sure we can continue to combat abuse while honoring those requirements, we developed Enterprise Frontier Safeguards (EFS). With EFS, customers encrypt and store their own data, and our automated systems monitor it for abuse. Neither Anthropic personnel nor your cloud provider's personnel can access your inputs and outputs. We recommend that customers begin the process to implement EFS, though it is not required for Opus 5.6. For self-serve Claude Platform customers, Opus 5.6 is available with data retention. Data is stored for 30 days by Anthropic or your cloud provider. It is then deleted, except in limited cases. Companies that do not currently have an account team can apply for ZDR through our Verification Portal. Updated December 22: clarified who this affects and expanded details.",
+    "final_summary": "Claude Opus 5.6 introduces Zero Data Retention (ZDR) for enterprise customers on the Claude Platform or through partnered cloud providers. Data is still stored for 30 days by Anthropic or the cloud provider for self‑serve customers, then deleted except in limited cases. Enterprise Frontier Safeguards (EFS) let customers encrypt and store their own data, preventing Anthropic or cloud personnel from accessing it.",
+    "summary_source": "groq",
+    "image": "https://assets.claude.com/f66071070c4701ea2c37fc01b3c0f83623cf29d3.jpg?w=2400&h=1260&fit=crop",
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "data",
+      "claude",
+      "opus",
+      "retention",
+      "customers",
+      "anthropic",
+      "cloud",
+      "efs",
+      "cases",
+      "provider",
+      "deleted",
+      "limited"
+    ],
+    "relevance_score": 29.24,
+    "impact_score": 0.0,
+    "content_type": "news_article",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "Hacker News (AI)",
+        "url": "https://claude.com/changelog/claude-opus-5-6-data-retention"
+      }
+    ],
+    "published_at": "2026-12-21T00:00:00+00:00",
+    "updated_at": "2026-12-23T06:26:56.754382+00:00",
+    "rank_score": 13.01,
     "signal_score": 1
   },
   {
@@ -4421,7 +5009,7 @@
     ],
     "published_at": "2026-12-16T13:13:52+00:00",
     "updated_at": "2026-12-18T04:21:02.610703+00:00",
-    "rank_score": 13.76,
+    "rank_score": 12.86,
     "signal_score": 1,
     "image": "https://tldr.takara.ai/api/og?id=2612.26537"
   },
@@ -4464,7 +5052,7 @@
     ],
     "published_at": "2026-12-15T03:31:37+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 13.72,
+    "rank_score": 12.82,
     "signal_score": 1
   },
   {
@@ -4505,7 +5093,7 @@
     ],
     "published_at": "2026-12-18T00:00:00-05:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 13.7,
+    "rank_score": 12.8,
     "signal_score": 1,
     "image": null
   },
@@ -4546,7 +5134,7 @@
     ],
     "published_at": "2026-12-16T05:38:34+00:00",
     "updated_at": "2026-12-18T04:21:02.610703+00:00",
-    "rank_score": 13.35,
+    "rank_score": 12.45,
     "signal_score": 1,
     "image": "https://tldr.takara.ai/api/og?id=2612.25938"
   },
@@ -4588,7 +5176,7 @@
     ],
     "published_at": "2026-12-17T00:00:00+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 12.62,
+    "rank_score": 11.71,
     "signal_score": 1,
     "image": "https://images.ctfassets.net/vb2n37v5ldjn/13UgQaJTGOMpL31GvwC1KD/df7dcb9d63176869080c346ba1965cbd/liquid-software-opengraph.jpg?w=1200&h=630&fit=fill&f=center&fm=jpg&q=85"
   },
@@ -4630,7 +5218,7 @@
     ],
     "published_at": "2026-12-18T00:00:00-05:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 12.5,
+    "rank_score": 11.59,
     "signal_score": 1,
     "image": null
   },
@@ -4673,7 +5261,7 @@
     ],
     "published_at": "2026-12-17T08:28:27+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 12.49,
+    "rank_score": 11.59,
     "signal_score": 1
   },
   {
@@ -4713,7 +5301,7 @@
     ],
     "published_at": "2026-12-17T00:00:00+00:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 11.94,
+    "rank_score": 11.04,
     "signal_score": 1,
     "image": "https://assets.claude.com/cf14c0d1a64956bd9e98ebce5e1789946ed4b72b.jpg"
   },
@@ -4756,7 +5344,7 @@
     ],
     "published_at": "2026-12-16T15:15:50+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 11.54,
+    "rank_score": 10.64,
     "signal_score": 1
   },
   {
@@ -4796,7 +5384,7 @@
     ],
     "published_at": "2026-12-11T00:00:00+00:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 11.24,
+    "rank_score": 10.34,
     "signal_score": 1,
     "image": "https://lh3.googleusercontent.com/l4xAyNdFqTvf7Gq0-vFFb9rOxZsT83EKtwMwrEHPJZ6lWW6tN64FrGiY75EouIScIGGzc34TLs6oUc65zE5BBb4uKSbocqsRCK16hE8mypUIeQlK2w=w1200-h630-n-nu-rw"
   },
@@ -4837,7 +5425,7 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 10.99,
+    "rank_score": 10.08,
     "signal_score": 1,
     "image": null
   },
@@ -4878,7 +5466,7 @@
     ],
     "published_at": "2026-12-14T00:00:00+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 10.95,
+    "rank_score": 10.04,
     "signal_score": 1,
     "image": "https://substackcdn.com/image/fetch/$s_!LQz3!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff8f6e781-12ad-4f9f-8677-2a4bc0d27148_1456x816.png"
   },
@@ -4919,7 +5507,7 @@
     ],
     "published_at": "2026-12-16T07:20:28+00:00",
     "updated_at": "2026-12-18T04:21:02.610703+00:00",
-    "rank_score": 10.81,
+    "rank_score": 9.9,
     "signal_score": 1,
     "image": "https://tldr.takara.ai/api/og?id=2612.26037"
   },
@@ -4961,7 +5549,7 @@
     ],
     "published_at": "2026-12-17T13:59:19+00:00",
     "updated_at": "2026-12-19T06:54:19.088955+00:00",
-    "rank_score": 10.61,
+    "rank_score": 9.7,
     "signal_score": 1,
     "image": "https://tldr.takara.ai/api/og?id=2612.28717"
   },
@@ -5002,7 +5590,7 @@
     ],
     "published_at": "2026-12-16T16:20:31+00:00",
     "updated_at": "2026-12-18T04:21:02.610703+00:00",
-    "rank_score": 9.33,
+    "rank_score": 8.42,
     "signal_score": 1,
     "image": "https://tldr.takara.ai/api/og?id=2612.26885"
   },
@@ -5044,7 +5632,7 @@
     ],
     "published_at": "2026-12-19T06:25:11.519572+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 9.02,
+    "rank_score": 8.12,
     "signal_score": 1,
     "image": "https://opengraph.githubassets.com/905e3919e7f05fca5224ac65d694f015a71c73d73ce652c3ae83ef700a5b164e/HKUDS/Vibe-Trading"
   },
@@ -5086,7 +5674,7 @@
     ],
     "published_at": "2026-12-19T06:25:11.520609+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 8.35,
+    "rank_score": 7.44,
     "signal_score": 1,
     "image": "https://opengraph.githubassets.com/f26d19eb82ca46499ae23143d2ad52a306a283bf9e77cef0b4e2a9376b553795/mbillow/localthings"
   },
@@ -5129,7 +5717,7 @@
     ],
     "published_at": "2026-12-16T04:47:31+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 8.29,
+    "rank_score": 7.38,
     "signal_score": 1
   },
   {
@@ -5169,7 +5757,7 @@
     ],
     "published_at": "2026-12-15T00:00:00+00:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 8.18,
+    "rank_score": 7.27,
     "signal_score": 1,
     "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/lyria_blog_social-share_16-9.width-1300.png"
   },
@@ -5211,7 +5799,7 @@
     ],
     "published_at": "2026-12-19T06:25:11.520609+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 7.91,
+    "rank_score": 7.0,
     "signal_score": 1,
     "image": "https://opengraph.githubassets.com/5fad94308df15b6a1125d96add62e5db33394d899871abed3f8db2f536934952/timschneeb/awesome-shizuku"
   },
@@ -5254,7 +5842,7 @@
     ],
     "published_at": "2026-12-16T15:52:09+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 7.75,
+    "rank_score": 6.84,
     "signal_score": 1
   },
   {
@@ -5295,7 +5883,7 @@
     ],
     "published_at": "2026-12-18T00:00:00-05:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 7.65,
+    "rank_score": 6.74,
     "signal_score": 1,
     "image": null
   },
@@ -5336,7 +5924,7 @@
     ],
     "published_at": "2026-12-16T00:04:52+00:00",
     "updated_at": "2026-12-18T04:21:02.610703+00:00",
-    "rank_score": 7.38,
+    "rank_score": 6.47,
     "signal_score": 1,
     "image": "https://tldr.takara.ai/api/og?id=2612.25656"
   },
@@ -5379,7 +5967,7 @@
     ],
     "published_at": "2026-12-17T14:37:38+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 6.57,
+    "rank_score": 5.66,
     "signal_score": 1
   },
   {
@@ -5421,7 +6009,7 @@
     ],
     "published_at": "2026-12-16T10:16:22+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 6.08,
+    "rank_score": 5.18,
     "signal_score": 1
   },
   {
@@ -5463,49 +6051,7 @@
     ],
     "published_at": "2026-12-17T11:28:33+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 6.01,
-    "signal_score": 1
-  },
-  {
-    "id": "afd572105817",
-    "title": "EY study finds AI is everywhere, but value is lost where work hasn’t been redesigned",
-    "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
-    "site": "ey.com",
-    "author": "Authorsalutation; Authorfirstnamelaura; Authorlastnamefurness; Authorjobtitleey Global Media Relations; Social Media Leader; Consulting; EY-Parthenon; Authorurlhttps; Www Ey Com; En Gl; People; Laura-Furness; Hiddenfalse; Laura Furness",
-    "word_count": 1390,
-    "summary": "EY’s 2026 Work Reimagined study surveyed 21,500 employees in 70+ countries and found a gap between AI adoption and value creation. Employees who feel supported by their organization are eight times more likely to report high performance, while only 45% of AI‑cautious workers see AI improving job effectiveness. The study calls for redesigning work to unlock AI’s benefits.",
-    "nlp_summary": "The EY 2026 Work Reimagined study, a survey of 21,500 employees across over 70 countries and 19 sectors, finds a gap between employee AI adoption and value creation, as employees embrace AI faster than organizations are redesigning work to use it well. AI-confident employees – those best supported by their organizations to use AI effectively – are eight times more likely to report high organizational performance than AI-cautious employees – those working in environments with lower levels of organizational support. Nine in 10 (90%) AI-confident employees say AI can improve their overall effectiveness and believe it can help free up time for higher-value activities and support innovation. Among AI-cautious employees only 45% say AI improves their job effectiveness, while less than one-third believe it can help free up time for high-value work (32%), support innovation (29%), or collaboration with coworkers (19%). Employees are moving quickly and organizations now need to move with them by redesigning work and giving people the clear guardrails, team support and access to the right tools and training they need to use AI effectively.\" As AI becomes embedded in everyday work, the survey highlights growing pressures for organizations. Among AI-confident employees, 94% of respondents trust their organization to act in employees' best interests and 75% would strongly recommend their employer as a great place to work, compared with 45% and 19% of AI-cautious employees, respectively. For leaders, closing the value gap means rethinking how work and organizational culture are designed around people and AI, while protecting human judgment and accountability – even as AI takes on more of the work, building the skills employees need and directing time toward higher-value work. For reporting purposes, findings focus on two segments: AI-confident employees (the top 18% of respondents, based on the organizational support they receive) and AI-cautious employees (the bottom 19%).",
-    "final_summary": "EY’s 2026 Work Reimagined study surveyed 21,500 employees in 70+ countries and found a gap between AI adoption and value creation. Employees who feel supported by their organization are eight times more likely to report high performance, while only 45% of AI‑cautious workers see AI improving job effectiveness. The study calls for redesigning work to unlock AI’s benefits.",
-    "summary_source": "groq",
-    "image": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/insights/ey-a-man-tends-a-bonsai-tree-with-pink-leaves-background.jpg",
-    "category": "AI / Machine Learning",
-    "keywords": [
-      "employees",
-      "organizations",
-      "value",
-      "organization",
-      "confidence",
-      "skills",
-      "global",
-      "time",
-      "people",
-      "support",
-      "clear",
-      "say"
-    ],
-    "relevance_score": 36.93,
-    "impact_score": 26.0,
-    "content_type": "news_article",
-    "text_source": "article",
-    "sources": [
-      {
-        "name": "Hacker News (AI)",
-        "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned"
-      }
-    ],
-    "published_at": "2026-12-09T00:00:00+00:00",
-    "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 4.93,
+    "rank_score": 5.11,
     "signal_score": 1
   },
   {
@@ -5545,7 +6091,7 @@
     ],
     "published_at": "2026-12-18T00:00:00+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 4.78,
+    "rank_score": 3.87,
     "signal_score": 1,
     "image": null
   },
@@ -5588,7 +6134,7 @@
     ],
     "published_at": "2026-12-14T16:10:49+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 1.21,
+    "rank_score": 0.3,
     "signal_score": 1
   },
   {
@@ -5631,47 +6177,5 @@
     "rank_score": 0,
     "signal_score": 1,
     "image": "https://opengraph.githubassets.com/ad6e7067b56360def42724cb140f6e6ec119e179894cc372c63669d08814ca22/longbridge/gpui-kit/releases/tag/v1.0.0"
-  },
-  {
-    "id": "ed1124da3174",
-    "title": "GitHub - githubnext/pdd-kit: PDD Kit makes formal verification practical for software engineers by giving coding agents the skills and tools to specify, prove, and ship verified software.",
-    "url": "https://github.com/githubnext/pdd-kit",
-    "site": "github.com",
-    "author": null,
-    "word_count": 2433,
-    "summary": "PDD Kit is a tool that lets coding agents specify, prove, and ship verified software. It converts a developer’s description into logical rules, writes proofs that the code satisfies those rules, and runs a verifier to check them. The verifier’s results are added to CI, ensuring the code continues to meet the specification as it changes.",
-    "nlp_summary": "PDD Kit is built with PDD Kit. Proof-Driven Development Kit (PDD Kit) gives your coding agent skills and tools for formal verification. Your agent helps you describe what your code should do and turns that description into logical rules. It then writes proofs that the code satisfies these rules and runs a verifier to check them. It also adds these checks to your CI, so the code keeps following the rules as it changes. Suppose your store offers free shipping on orders of $50 or more. Tests at $49.99 and $50.01 both pass, but your code still charges shipping at exactly $50. With formal verification, you can prove mathematically that the fee is correct for every valid order total, including the ones you didn't test. A verifier checks that your code meets a set of logical rules called a specification (or spec). Your job is to make sure the spec captures what you want your code to do. In fact, this is your only job with PDD Kit, and PDD Kit gives you lots of help with it. Getting the spec right is critical. You can prove that your shipping function meets its spec for any total it receives. But if the spec is incomplete or wrong, your code can still calculate the wrong fee for some or all of those totals. PDD Kit helps you get the spec right in several ways.",
-    "final_summary": "PDD Kit is a tool that lets coding agents specify, prove, and ship verified software. It converts a developer’s description into logical rules, writes proofs that the code satisfies those rules, and runs a verifier to check them. The verifier’s results are added to CI, ensuring the code continues to meet the specification as it changes.",
-    "summary_source": "groq",
-    "image": "https://opengraph.githubassets.com/8d8134d1ca7805380b6ded512681a159d0a35af553f90b1e4cb37337ddbb9cc5/githubnext/pdd-kit",
-    "category": "AI / Machine Learning",
-    "keywords": [
-      "kit",
-      "pdd",
-      "spec",
-      "code",
-      "rules",
-      "right",
-      "shipping",
-      "job",
-      "prove",
-      "logical",
-      "agent",
-      "meets"
-    ],
-    "relevance_score": 30.08,
-    "impact_score": 0.0,
-    "content_type": "github_repository",
-    "text_source": "article",
-    "sources": [
-      {
-        "name": "TLDR AI",
-        "url": "https://github.com/githubnext/pdd-kit"
-      }
-    ],
-    "published_at": "2026-12-09T00:00:00+00:00",
-    "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 0,
-    "signal_score": 1
   }
 ]
