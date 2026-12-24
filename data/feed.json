@@ -38,7 +38,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 53.6,
+    "rank_score": 52.65,
     "signal_score": 5
   },
   {
@@ -79,7 +79,7 @@
     ],
     "published_at": "2026-12-18T00:00:00-05:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 52.41,
+    "rank_score": 51.46,
     "signal_score": 5,
     "image": null
   },
@@ -120,7 +120,7 @@
     ],
     "published_at": "2026-12-16T00:00:00+00:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 52.0,
+    "rank_score": 51.05,
     "signal_score": 5,
     "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16-9.width-1300.png"
   },
@@ -163,7 +163,49 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 51.77,
+    "rank_score": 50.82,
+    "signal_score": 5
+  },
+  {
+    "id": "2b56bbb76b0c",
+    "title": "GitHub - erfanzar/inferrax: Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
+    "url": "https://github.com/erfanzar/inferrax",
+    "site": "github.com",
+    "author": null,
+    "word_count": 1277,
+    "summary": "Inferrax is a Rust and Metal 4.1 inference engine that runs 95‑Billion‑parameter MoE LLMs on Apple Silicon using only ~23 GiB of unified memory. It loads MLX SafeTensors checkpoints via read‑only mmap, avoiding Python or the MLX runtime, and supports greedy decoding with 128 output tokens. The engine works on M5 Max and M5 Pro Macs, automatically using Metal 4.1 matmul kernels.",
+    "nlp_summary": "Inferrax is an inference-only LLM engine and OpenAI/Anthropic server built from scratch in Rust and Metal 4.1. It reads MLX SafeTensors checkpoints directly via read-only mmap — without Python, the MLX runtime, or llama.cpp — and hosts 95B-A7B MoE models in ~23 GiB of unified memory. Apple M5 Max (40-core GPU, 64 GiB, macOS 27.3, Metal 4.1). Greedy decoding, 128 output tokens, Mach phys_footprint peak memory. Full methodology and reproduction script in BENCHMARKS.md. Metal 4.1 NAX tensor_ops::matmul2d kernels activate automatically on M5 and fall back cleanly on Metal 3+. Inference-only; text-only runtime (multimodal attachments are normalized to deterministic placeholders so prefix caching stays intact). # Host a 95B-A7B MoE (46.55 GiB on disk) in ~23 GiB RAM on a 32–36 GiB M5 Pro: # Serve Qwen4-35B-A3B with MXFP4 DFlash2 speculative decoding (275 tok/s, exact greedy parity): Point any OpenAI SDK or Claude Code straight at it: Conventional local runtimes load or mmap-fault the entire model into unified memory. On a 95B-A7B MoE checkpoint (46.55 GiB on disk, 512 routed experts per layer), full-model loading takes 42.6 GiB in Apple MLX — overflowing 32–36 GiB Pro Macs and adding +5.2 GiB of macOS swap even on a 64 GiB M5 Max. Yet each token only activates 10 / 512 experts (1.95%), and real sessions follow a heavily skewed working set where >50% of the checkpoint never needs to leave SSD.",
+    "final_summary": "Inferrax is a Rust and Metal 4.1 inference engine that runs 95‑Billion‑parameter MoE LLMs on Apple Silicon using only ~23 GiB of unified memory. It loads MLX SafeTensors checkpoints via read‑only mmap, avoiding Python or the MLX runtime, and supports greedy decoding with 128 output tokens. The engine works on M5 Max and M5 Pro Macs, automatically using Metal 4.1 matmul kernels.",
+    "summary_source": "groq",
+    "image": "https://opengraph.githubassets.com/1bfc582009457ffa9378d388ab6b27fe581b6d08bed559fad4cb47231d75510d/erfanzar/inferrax",
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "gib",
+      "metal",
+      "apple",
+      "95b",
+      "moe",
+      "memory",
+      "inference",
+      "mlx",
+      "engine",
+      "inferrax",
+      "llm",
+      "rust"
+    ],
+    "relevance_score": 77.05,
+    "impact_score": 22.0,
+    "content_type": "github_repository",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "Hacker News (AI)",
+        "url": "https://github.com/erfanzar/inferrax"
+      }
+    ],
+    "published_at": "2026-12-22T00:00:00+00:00",
+    "updated_at": "2026-12-24T06:37:23.310956+00:00",
+    "rank_score": 50.48,
     "signal_score": 5
   },
   {
@@ -204,7 +246,7 @@
     ],
     "published_at": "2026-12-18T00:00:00+00:00",
     "updated_at": "2026-12-19T06:54:19.088955+00:00",
-    "rank_score": 49.97,
+    "rank_score": 49.02,
     "signal_score": 5,
     "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-helium__blog-cover.width-1300.png"
   },
@@ -247,7 +289,7 @@
     ],
     "published_at": "2026-12-23T00:00:00-05:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 49.75,
+    "rank_score": 48.8,
     "signal_score": 5
   },
   {
@@ -287,7 +329,7 @@
     ],
     "published_at": "2026-12-16T00:00:00+00:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 48.8,
+    "rank_score": 47.85,
     "signal_score": 5,
     "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini-live-1-bundle.width-1300_xoCI79j.png"
   },
@@ -330,7 +372,7 @@
     ],
     "published_at": "2026-12-23T00:00:00-05:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 47.54,
+    "rank_score": 46.59,
     "signal_score": 5
   },
   {
@@ -372,7 +414,7 @@
     ],
     "published_at": "2026-12-22T00:00:00+00:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 47.4,
+    "rank_score": 46.45,
     "signal_score": 5
   },
   {
@@ -412,7 +454,7 @@
     ],
     "published_at": "2026-12-18T04:46:23.765622+00:00",
     "updated_at": "2026-12-18T04:46:36.923229+00:00",
-    "rank_score": 46.8,
+    "rank_score": 45.85,
     "signal_score": 5,
     "image": "https://opengraph.githubassets.com/d09eb40a6c024c179b69e3bc721c5f4f8725a7324bf2102c5f70b0e410301edc/google-gemini/gemini-skills"
   },
@@ -455,7 +497,7 @@
     ],
     "published_at": "2026-12-21T21:12:59.807113+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 46.77,
+    "rank_score": 45.82,
     "signal_score": 5
   },
   {
@@ -497,7 +539,7 @@
     ],
     "published_at": "2026-12-20T00:00:00+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 46.13,
+    "rank_score": 45.18,
     "signal_score": 5
   },
   {
@@ -539,8 +581,8 @@
     ],
     "published_at": "2026-12-20T15:45:13.289152+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 45.06,
-    "signal_score": 5
+    "rank_score": 44.11,
+    "signal_score": 4
   },
   {
     "id": "e2820020cd6d",
@@ -580,7 +622,7 @@
     ],
     "published_at": "2026-12-19T06:25:11.519572+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 44.93,
+    "rank_score": 43.98,
     "signal_score": 4,
     "image": "https://opengraph.githubassets.com/7bbf20ff9c88b3ef133b589d6d4a62638c3400713f92167eec98c7ff77873ce4/BerriAI/litellm"
   },
@@ -623,7 +665,7 @@
     ],
     "published_at": "2026-12-20T00:00:00+00:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 44.79,
+    "rank_score": 43.84,
     "signal_score": 4
   },
   {
@@ -665,7 +707,7 @@
     ],
     "published_at": "2026-12-21T00:00:00-05:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 43.9,
+    "rank_score": 42.95,
     "signal_score": 4
   },
   {
@@ -706,7 +748,7 @@
     ],
     "published_at": "2026-12-18T00:00:00-05:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 43.61,
+    "rank_score": 42.66,
     "signal_score": 4,
     "image": null
   },
@@ -749,7 +791,7 @@
     ],
     "published_at": "2026-12-21T06:19:29+00:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 43.32,
+    "rank_score": 42.38,
     "signal_score": 4
   },
   {
@@ -791,7 +833,7 @@
     ],
     "published_at": "2026-12-20T15:45:13.288759+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 42.91,
+    "rank_score": 41.96,
     "signal_score": 4
   },
   {
@@ -833,7 +875,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 42.69,
+    "rank_score": 41.74,
     "signal_score": 4
   },
   {
@@ -875,7 +917,7 @@
     ],
     "published_at": "2026-12-23T00:00:00-05:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 42.41,
+    "rank_score": 41.46,
     "signal_score": 4
   },
   {
@@ -917,7 +959,7 @@
     ],
     "published_at": "2026-12-21T21:12:59.807547+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 41.34,
+    "rank_score": 40.39,
     "signal_score": 4
   },
   {
@@ -957,7 +999,7 @@
     ],
     "published_at": "2026-12-18T04:19:18.437176+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 41.27,
+    "rank_score": 40.32,
     "signal_score": 4,
     "image": "https://opengraph.githubassets.com/6d43696edd3904c30d0b13866d524d8e677baad489be181cf75ba43d423450ad/Wan-Video/Wan2.1"
   },
@@ -1000,7 +1042,49 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 41.18,
+    "rank_score": 40.23,
+    "signal_score": 4
+  },
+  {
+    "id": "fb82faff098d",
+    "title": "Identifying Semantic Changes Across Arbitrary Resolutions",
+    "url": "https://tldr.takara.ai/p/2612.36230",
+    "site": "tldr.takara.ai",
+    "author": "Shutao Li; Bin Sun; Puhong Duan; Yuan Luo",
+    "word_count": 212,
+    "summary": "The paper introduces a new task for semantic change detection in remote sensing where bi‑temporal images can have arbitrary resolution differences. It proposes a unified framework with a Semantic Fusion Module, Change Enhancement Module, and Semantic‑Change Calibration Module to align semantic and change representations across resolution variations. Experiments on three benchmarks show the framework outperforms existing methods.",
+    "nlp_summary": "Remote sensing semantic change detection (SCD) aims to simultaneously identify changed regions and recognize their semantic transitions from bi-temporal images. Existing SCD methods typically assume that the two observations share identical spatial resolutions, which limits their applicability in practical scenarios involving different sensors, platforms, or imaging conditions. Resolution variations may alter object appearances and spatial details across temporal observations, leading to inconsistent semantic representations, distorted change responses, and unreliable semantic transition predictions. This paper introduces the task of identifying semantic changes across arbitrary resolutions, where bi-temporal remote sensing images may exhibit arbitrary resolution variations. To address this problem, a unified framework is proposed by exploiting the complementary characteristics of foundation-model priors and task-specific representations. Specifically, the Semantic Fusion Module (SFM) integrates task-specific representations with resolution-consistent semantic priors to alleviate semantic representation discrepancy. The Change Enhancement Module (CEM) incorporates complementary change information to refine change representations by suppressing resolution-induced distortions while preserving genuine temporal variations. Furthermore, the Semantic-Change Calibration Module (SCCM) establishes bidirectional interactions between semantic and change representations to improve their consistency for reliable semantic change identification. Extensive experiments on three semantic change detection benchmarks under both seen and unseen resolution variations demonstrate that the proposed framework consistently outperforms existing approaches, validating its effectiveness in identifying semantic changes across arbitrary resolutions.",
+    "final_summary": "The paper introduces a new task for semantic change detection in remote sensing where bi‑temporal images can have arbitrary resolution differences. It proposes a unified framework with a Semantic Fusion Module, Change Enhancement Module, and Semantic‑Change Calibration Module to align semantic and change representations across resolution variations. Experiments on three benchmarks show the framework outperforms existing methods.",
+    "summary_source": "groq",
+    "image": "https://tldr.takara.ai/api/og?id=2612.36230",
+    "category": "Data / Databases",
+    "keywords": [
+      "semantic",
+      "change",
+      "arbitrary",
+      "resolutions",
+      "changes",
+      "identifying",
+      "representations",
+      "resolution",
+      "temporal",
+      "variations",
+      "task",
+      "module"
+    ],
+    "relevance_score": 62,
+    "impact_score": 18.0,
+    "content_type": "news_article",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "Takara Daily Papers",
+        "url": "https://tldr.takara.ai/p/2612.36230"
+      }
+    ],
+    "published_at": "2026-12-22T03:49:20+00:00",
+    "updated_at": "2026-12-24T06:37:23.310956+00:00",
+    "rank_score": 40.17,
     "signal_score": 4
   },
   {
@@ -1042,7 +1126,7 @@
     ],
     "published_at": "2026-12-20T15:45:13.289057+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 40.99,
+    "rank_score": 40.04,
     "signal_score": 4
   },
   {
@@ -1084,7 +1168,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 40.6,
+    "rank_score": 39.65,
     "signal_score": 4
   },
   {
@@ -1125,7 +1209,7 @@
     ],
     "published_at": "2026-12-19T06:25:11.519572+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 40.13,
+    "rank_score": 39.18,
     "signal_score": 4,
     "image": "https://opengraph.githubassets.com/8c5186ac87665a02cf0032ad70ec897d70d6eb5fcccd5373d20c226e4e1e5836/0x4m4/hexstrike-ai"
   },
@@ -1168,7 +1252,7 @@
     ],
     "published_at": "2026-12-20T00:00:00+00:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 39.97,
+    "rank_score": 39.02,
     "signal_score": 4
   },
   {
@@ -1210,7 +1294,7 @@
     ],
     "published_at": "2026-12-22T00:00:00-05:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 39.92,
+    "rank_score": 38.97,
     "signal_score": 4
   },
   {
@@ -1251,7 +1335,7 @@
     ],
     "published_at": "2026-12-18T00:00:00-05:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 39.61,
+    "rank_score": 38.66,
     "signal_score": 4,
     "image": null
   },
@@ -1294,7 +1378,7 @@
     ],
     "published_at": "2026-12-20T15:45:13.288521+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 39.57,
+    "rank_score": 38.62,
     "signal_score": 4
   },
   {
@@ -1336,7 +1420,7 @@
     ],
     "published_at": "2026-12-21T21:12:59.806992+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 39.46,
+    "rank_score": 38.51,
     "signal_score": 4
   },
   {
@@ -1376,7 +1460,7 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 39.41,
+    "rank_score": 38.46,
     "signal_score": 4,
     "image": null
   },
@@ -1419,7 +1503,7 @@
     ],
     "published_at": "2026-12-20T15:45:13.288368+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 39.14,
+    "rank_score": 38.19,
     "signal_score": 4
   },
   {
@@ -1461,7 +1545,7 @@
     ],
     "published_at": "2026-12-22T00:00:00-05:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 39.08,
+    "rank_score": 38.13,
     "signal_score": 4
   },
   {
@@ -1501,7 +1585,7 @@
     ],
     "published_at": "2026-12-15T00:00:00+00:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 38.95,
+    "rank_score": 38.0,
     "signal_score": 4,
     "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-decision-2__key-artlockup__light.width-1300.png"
   },
@@ -1544,7 +1628,7 @@
     ],
     "published_at": "2026-12-23T00:00:00-05:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 38.86,
+    "rank_score": 37.91,
     "signal_score": 4
   },
   {
@@ -1586,7 +1670,7 @@
     ],
     "published_at": "2026-12-22T00:00:00-05:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 38.81,
+    "rank_score": 37.86,
     "signal_score": 4
   },
   {
@@ -1627,7 +1711,7 @@
     ],
     "published_at": "2026-12-18T00:00:00+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 38.02,
+    "rank_score": 37.07,
     "signal_score": 4,
     "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop"
   },
@@ -1670,7 +1754,7 @@
     ],
     "published_at": "2026-12-20T00:00:00+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 37.89,
+    "rank_score": 36.94,
     "signal_score": 4
   },
   {
@@ -1711,7 +1795,7 @@
     ],
     "published_at": "2026-12-18T00:00:00-05:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 37.76,
+    "rank_score": 36.81,
     "signal_score": 4,
     "image": null
   },
@@ -1754,7 +1838,7 @@
     ],
     "published_at": "2026-12-23T00:00:00-05:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 37.44,
+    "rank_score": 36.49,
     "signal_score": 4
   },
   {
@@ -1796,7 +1880,7 @@
     ],
     "published_at": "2026-12-23T00:00:00+00:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 37.4,
+    "rank_score": 36.45,
     "signal_score": 4
   },
   {
@@ -1838,7 +1922,7 @@
     ],
     "published_at": "2026-12-15T00:00:00+00:00",
     "updated_at": "2026-12-20T14:45:31.446472+00:00",
-    "rank_score": 36.25,
+    "rank_score": 35.3,
     "signal_score": 4
   },
   {
@@ -1880,7 +1964,7 @@
     ],
     "published_at": "2026-12-22T19:32:14.893676+00:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 36.17,
+    "rank_score": 35.22,
     "signal_score": 4
   },
   {
@@ -1920,7 +2004,7 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 36.01,
+    "rank_score": 35.06,
     "signal_score": 4,
     "image": null
   },
@@ -1963,8 +2047,8 @@
     ],
     "published_at": "2026-12-22T00:00:00-05:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 35.82,
-    "signal_score": 4
+    "rank_score": 34.87,
+    "signal_score": 3
   },
   {
     "id": "24e2247743d9",
@@ -2005,8 +2089,8 @@
     ],
     "published_at": "2026-12-23T00:00:00-05:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 35.63,
-    "signal_score": 4
+    "rank_score": 34.68,
+    "signal_score": 3
   },
   {
     "id": "051855144f82",
@@ -2046,7 +2130,7 @@
     ],
     "published_at": "2026-12-17T10:49:02+00:00",
     "updated_at": "2026-12-19T06:54:19.088955+00:00",
-    "rank_score": 34.6,
+    "rank_score": 33.65,
     "signal_score": 3,
     "image": "https://tldr.takara.ai/api/og?id=2612.28378"
   },
@@ -2087,7 +2171,7 @@
     ],
     "published_at": "2026-12-18T04:19:18.436169+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 33.46,
+    "rank_score": 32.51,
     "signal_score": 3,
     "image": "https://opengraph.githubassets.com/07942941db9844028e46c0d41dcdcf786ff8250b08e9301fdc7f75f93bdb2321/anthropics/knowledge-work-plugins"
   },
@@ -2130,7 +2214,7 @@
     ],
     "published_at": "2026-12-22T00:00:00-05:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 33.41,
+    "rank_score": 32.46,
     "signal_score": 3
   },
   {
@@ -2172,7 +2256,7 @@
     ],
     "published_at": "2026-12-23T00:00:00-05:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 33.41,
+    "rank_score": 32.46,
     "signal_score": 3
   },
   {
@@ -2214,7 +2298,7 @@
     ],
     "published_at": "2026-12-22T00:00:00+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 33.38,
+    "rank_score": 32.43,
     "signal_score": 3
   },
   {
@@ -2256,7 +2340,7 @@
     ],
     "published_at": "2026-12-21T21:12:59.807455+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 33.32,
+    "rank_score": 32.37,
     "signal_score": 3
   },
   {
@@ -2298,7 +2382,49 @@
     ],
     "published_at": "2026-12-17T04:44:37+00:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 32.79,
+    "rank_score": 31.84,
+    "signal_score": 3
+  },
+  {
+    "id": "20b8f6c30a9f",
+    "title": "Material-Informed Agentic Framework for Unified STEM Image Restoration",
+    "url": "https://tldr.takara.ai/p/2612.36403",
+    "site": "tldr.takara.ai",
+    "author": "Yu Zhang; Jiale Cao; Yanwei Pang; Haoming Tong; Jin Xie; Ronghua Xu; Jing Nie",
+    "word_count": 202,
+    "summary": "STEM-AIR is an adaptive framework that coordinates specialized restoration tools for atomic-resolution STEM images, addressing coupled degradations such as electron counting noise, detector anomalies, and scan distortions. It uses a paired benchmark dataset of seven degradation types and four mixed scenarios, along with a vision‑language quality assessment model, to dynamically select and sequence tools. Experiments show STEM‑AIR outperforms existing methods and raises downstream crystal‑structure retrieval accuracy by 2.48%.",
+    "nlp_summary": "Atomic-resolution scanning transmission electron microscopy (STEM) images often suffer from coupled degradations, including electron counting fluctuations, detector anomalies, and scan distortions. STEM image restoration requires suppressing these degradations while preserving atomic-column positions and intensities. Although specialized restoration models can address different degradation types, their effects may overlap, and each restoration step changes the image state, making fixed tool execution sequences difficult to adapt to complex mixed-degradation conditions. To address this challenge, we propose STEM-AIR, an adaptive STEM image restoration framework that dynamically coordinates specialized tools through domain-specific degradation perception and execution feedback. Specifically, we construct a paired benchmark dataset covering seven degradation types and four practical mixed-degradation scenarios to train a library of scenario-specific restoration tools. We adapt a vision-language quality assessment model to assess restoration needs in STEM images through domain-specific instruction fine-tuning and incorporate no-reference metrics for complementary feedback. Guided by real-time observations and prior tool skills, STEM-AIR dynamically adjusts tool invocation sequences and termination decisions through rolling planning, candidate result selection, reflection, and rollback. Experiments show that STEM-AIR outperforms existing restoration methods on most evaluated metrics across four degradation scenarios and improves overall Top-1 accuracy in downstream crystal-structure template retrieval by 2.48% compared with an existing STEM-to-structure pipeline.",
+    "final_summary": "STEM-AIR is an adaptive framework that coordinates specialized restoration tools for atomic-resolution STEM images, addressing coupled degradations such as electron counting noise, detector anomalies, and scan distortions. It uses a paired benchmark dataset of seven degradation types and four mixed scenarios, along with a vision‑language quality assessment model, to dynamically select and sequence tools. Experiments show STEM‑AIR outperforms existing methods and raises downstream crystal‑structure retrieval accuracy by 2.48%.",
+    "summary_source": "groq",
+    "image": "https://tldr.takara.ai/api/og?id=2612.36403",
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "stem",
+      "restoration",
+      "degradation",
+      "image",
+      "framework",
+      "specific",
+      "air",
+      "tool",
+      "atomic",
+      "degradations",
+      "tools",
+      "agentic"
+    ],
+    "relevance_score": 43.93,
+    "impact_score": 23.0,
+    "content_type": "news_article",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "Takara Daily Papers",
+        "url": "https://tldr.takara.ai/p/2612.36403"
+      }
+    ],
+    "published_at": "2026-12-22T06:49:29+00:00",
+    "updated_at": "2026-12-24T06:37:23.310956+00:00",
+    "rank_score": 31.57,
     "signal_score": 3
   },
   {
@@ -2339,7 +2465,7 @@
     ],
     "published_at": "2026-12-19T06:25:11.519572+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 32.49,
+    "rank_score": 31.54,
     "signal_score": 3,
     "image": "https://opengraph.githubassets.com/a54cd2db1ad0379fedef56aaa82b16083309b7bcd2f77e2355c607605c911e38/anthropics/claude-plugins-official"
   },
@@ -2382,7 +2508,7 @@
     ],
     "published_at": "2026-12-15T00:00:00+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 31.78,
+    "rank_score": 30.83,
     "signal_score": 3
   },
   {
@@ -2424,7 +2550,7 @@
     ],
     "published_at": "2026-12-22T00:00:00-05:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 31.74,
+    "rank_score": 30.79,
     "signal_score": 3
   },
   {
@@ -2466,7 +2592,7 @@
     ],
     "published_at": "2026-12-21T00:00:00-05:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 30.78,
+    "rank_score": 29.83,
     "signal_score": 3
   },
   {
@@ -2506,7 +2632,7 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 30.61,
+    "rank_score": 29.66,
     "signal_score": 3,
     "image": null
   },
@@ -2549,7 +2675,7 @@
     ],
     "published_at": "2026-12-20T15:45:13.288640+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 30.6,
+    "rank_score": 29.65,
     "signal_score": 3
   },
   {
@@ -2589,7 +2715,7 @@
     ],
     "published_at": "2026-12-18T04:19:18.437176+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 29.95,
+    "rank_score": 29.0,
     "signal_score": 3,
     "image": "https://opengraph.githubassets.com/5554353b3e73f95318f15ddd9f243a90988674719e7ac1ff467d7230d040f121/jamwithai/production-agentic-rag-course"
   },
@@ -2632,7 +2758,7 @@
     ],
     "published_at": "2026-12-21T21:12:59.806881+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 29.84,
+    "rank_score": 28.89,
     "signal_score": 3
   },
   {
@@ -2674,7 +2800,7 @@
     ],
     "published_at": "2026-12-21T05:08:48+00:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 29.02,
+    "rank_score": 28.07,
     "signal_score": 3
   },
   {
@@ -2714,7 +2840,7 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 29.01,
+    "rank_score": 28.06,
     "signal_score": 3,
     "image": null
   },
@@ -2756,7 +2882,7 @@
     ],
     "published_at": "2026-12-17T00:00:00+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 28.78,
+    "rank_score": 27.83,
     "signal_score": 3,
     "image": "https://storage.ghost.io/c/39/f8/39f85cc7-8637-40fc-a57c-f45754453717/content/images/2023/05/Big-Tech---startups---from-the-inside.png"
   },
@@ -2799,7 +2925,7 @@
     ],
     "published_at": "2026-12-21T00:00:00-05:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 28.7,
+    "rank_score": 27.75,
     "signal_score": 3
   },
   {
@@ -2841,7 +2967,7 @@
     ],
     "published_at": "2026-12-21T00:00:00-05:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 28.36,
+    "rank_score": 27.41,
     "signal_score": 3
   },
   {
@@ -2883,7 +3009,7 @@
     ],
     "published_at": "2026-12-15T11:35:58+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 28.16,
+    "rank_score": 27.21,
     "signal_score": 3
   },
   {
@@ -2925,7 +3051,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 27.8,
+    "rank_score": 26.85,
     "signal_score": 3
   },
   {
@@ -2966,7 +3092,7 @@
     ],
     "published_at": "2026-12-19T06:25:11.518609+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 27.71,
+    "rank_score": 26.76,
     "signal_score": 3,
     "image": "https://opengraph.githubassets.com/e72142162364235291d635822db0ec66e94598bbf293e92752b2f39799e3e1cf/NVIDIA/physicsnemo"
   },
@@ -3008,7 +3134,7 @@
     ],
     "published_at": "2026-12-17T06:34:28+00:00",
     "updated_at": "2026-12-19T06:54:19.088955+00:00",
-    "rank_score": 27.52,
+    "rank_score": 26.57,
     "signal_score": 3,
     "image": "https://tldr.takara.ai/api/og?id=2612.28017"
   },
@@ -3050,7 +3176,7 @@
     ],
     "published_at": "2026-12-18T00:00:00+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 27.48,
+    "rank_score": 26.53,
     "signal_score": 3,
     "image": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&h=900&fit=fill"
   },
@@ -3093,7 +3219,7 @@
     ],
     "published_at": "2026-12-21T00:00:00-05:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 27.46,
+    "rank_score": 26.51,
     "signal_score": 3
   },
   {
@@ -3135,49 +3261,50 @@
     ],
     "published_at": "2026-12-20T15:45:13.289336+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 27.31,
+    "rank_score": 26.36,
     "signal_score": 3
   },
   {
-    "id": "5c32d3a91dda",
-    "title": "Accurate, robust transcription for real-world audio",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
-    "site": "blog.google",
-    "author": "Parisa Haghani; Anton Beckerman",
-    "word_count": 911,
-    "summary": "Today we're announcing Gemini Transcribe Live 1 and Gemini Transcribe 1, building on our previously released transcription models. Both models deliver higher accuracy and let you add up to 1,000 custom terms to improve recognition, tailored for two core transcription workflows: - Gemini Transcribe Live 1: Built for real-time streaming cascaded voice agents and live phone calls (8kHz telephony), and stronger recognition for short, noisy spoken replies and alphanumerics. - Gemini Transcribe 1: Built for batch transcription on audio up to 8 hours long, offering word-level timestamps and recognition of up to 8 speakers on recordings under 15 minutes. Across external benchmarks, both Gemini Transcribe Live 1 and Gemini Transcribe 1 deliver clear accuracy gains over our previous transcription models, in both streaming and on pre-recorded audio use-cases. On Voice Arena, Gemini Transcribe Live 1 ranks #1 for streaming on both word error rate (WER) and entity accuracy, staying accurate even through background chatter, and #3 for pre-recorded audio. Both models also deliver major accuracy gains on Artificial Analysis over their predecessors, Gemini 3.5 Transcribe Live and Gemini 3.5 Transcribe. Real-time voice platforms like Pipecat, Agora, LiveKit, and Stream are already integrating Gemini Transcribe Live 1, so teams can drop streaming transcription directly into voice agents, telephony pipelines, and web apps: Early access teams are already putting Gemini Transcribe 1 and Gemini Transcribe Live 1 to work across multilingual speech therapy, audiobook quality control, contact centers, and real-time voice-agent captions: Gemini Transcribe Live 1 and Gemini Transcribe 1 are rolling out starting today: - For Developers: Available today via the Gemini API and Google AI Studio. - For Enterprises: Generally available in Gemini for business via API and the console. - For Consumers: Available today in the Gemini app and on YouTube for automatic captions on all videos, including Shorts, and rolling out on Chrome and Google Antigravity.",
-    "nlp_summary": "Today we're announcing Gemini Transcribe Live 1 and Gemini Transcribe 1, building on our previously released transcription models. Both models deliver higher accuracy and let you add up to 1,000 custom terms to improve recognition, tailored for two core transcription workflows: - Gemini Transcribe Live 1: Built for real-time streaming cascaded voice agents and live phone calls (8kHz telephony), and stronger recognition for short, noisy spoken replies and alphanumerics. - Gemini Transcribe 1: Built for batch transcription on audio up to 8 hours long, offering word-level timestamps and recognition of up to 8 speakers on recordings under 15 minutes. Across external benchmarks, both Gemini Transcribe Live 1 and Gemini Transcribe 1 deliver clear accuracy gains over our previous transcription models, in both streaming and on pre-recorded audio use-cases. On Voice Arena, Gemini Transcribe Live 1 ranks #1 for streaming on both word error rate (WER) and entity accuracy, staying accurate even through background chatter, and #3 for pre-recorded audio. Both models also deliver major accuracy gains on Artificial Analysis over their predecessors, Gemini 3.5 Transcribe Live and Gemini 3.5 Transcribe. Real-time voice platforms like Pipecat, Agora, LiveKit, and Stream are already integrating Gemini Transcribe Live 1, so teams can drop streaming transcription directly into voice agents, telephony pipelines, and web apps: Early access teams are already putting Gemini Transcribe 1 and Gemini Transcribe Live 1 to work across multilingual speech therapy, audiobook quality control, contact centers, and real-time voice-agent captions: Gemini Transcribe Live 1 and Gemini Transcribe 1 are rolling out starting today: - For Developers: Available today via the Gemini API and Google AI Studio. - For Enterprises: Generally available in Gemini for business via API and the console. - For Consumers: Available today in the Gemini app and on YouTube for automatic captions on all videos, including Shorts, and rolling out on Chrome and Google Antigravity.",
-    "final_summary": null,
+    "id": "838522de5eff",
+    "title": "Anthropic announces Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+    "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+    "site": "notebookcheck.net",
+    "author": "Yuval Goel",
+    "word_count": 500,
+    "summary": "Anthropic has removed its guarantee that Claude 5.6 will return valid JSON. The company now warns that schema‑based requests may produce empty, incomplete, or incorrect JSON, and that failures can still incur charges. Developers must route schema requests explicitly to older models or adjust token limits to avoid billing surprises.",
+    "nlp_summary": "Anthropic is walking back one of its biggest API promises, leaving developers unable to count on valid JSON with Claude 5.6. The company quietly updated its Structured Outputs documentation to warn that on models later than Claude 5.5, output might never match your schema. Because the cutoff follows version numbers rather than release dates, Claude 5.5, Fable 5.2, and Mythos Preview remain unaffected, and schema requests will not hit newer models unless developers explicitly route them there. Apps can end up with empty responses, half-written JSON, or missing tool calls that also wipe out any follow-up actions queued behind them. Behavior even splits across platforms, with Amazon Bedrock rejecting bad calls outright while apps running Claude through OpenAI-compatible setups are wrongly told the response just hit a length limit. Anthropic explicitly states that customers are charged for failed schema responses, even when those broken outputs show up inside batch jobs that the platform still labels as \"succeeded.\" The billing surprises go even deeper because you can end up paying for text Claude generates behind the scenes before starting its JSON or tool call, even though the API never sends that text back to you. As those invisible tokens also count toward your response limit, Anthropic now suggests roughly doubling your max_tokens budget just to keep outputs from getting cut short. Even when Claude 5.6 does return valid JSON, developers still have a fresh batch of quirks to deal with. Anthropic warns that newer models can invent details to fill missing fields, ignore optional data that was clearly provided, or stop lists after just one item. Anthropic did not leave developers completely empty-handed, though. Teams also get some breathing room because Anthropic will not silently reroute schema-based requests to newer releases via aliases or default fallbacks unless developers explicitly opt in.",
+    "final_summary": "Anthropic has removed its guarantee that Claude 5.6 will return valid JSON. The company now warns that schema‑based requests may produce empty, incomplete, or incorrect JSON, and that failures can still incur charges. Developers must route schema requests explicitly to older models or adjust token limits to avoid billing surprises.",
+    "summary_source": "groq",
+    "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Claude-5.5-structured-output-guarantee-vs.-later-models-in-Anthropics-documentation.png",
     "category": "AI / Machine Learning",
     "keywords": [
-      "gemini",
-      "transcribe",
-      "live",
-      "audio",
-      "transcription",
+      "claude",
+      "anthropic",
+      "developers",
+      "json",
+      "outputs",
+      "schema",
       "models",
-      "voice",
-      "speakers",
-      "word",
-      "background",
-      "accuracy",
-      "hours"
+      "apps",
+      "limit",
+      "follow",
+      "api",
+      "completely"
     ],
-    "relevance_score": 53.28,
-    "impact_score": 56.0,
-    "content_type": "engineering_blog",
+    "relevance_score": 45.4,
+    "impact_score": 8.0,
+    "content_type": "news_article",
     "text_source": "article",
     "sources": [
       {
-        "name": "Google DeepMind",
-        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+        "name": "Hacker News (AI)",
+        "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html"
       }
     ],
-    "published_at": "2026-12-10T00:00:00+00:00",
-    "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 26.77,
-    "signal_score": 3,
-    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_transcribe_bundle__blog-header.width-1300.jpg"
+    "published_at": "2026-12-22T00:00:00+00:00",
+    "updated_at": "2026-12-24T06:37:23.310956+00:00",
+    "rank_score": 25.89,
+    "signal_score": 3
   },
   {
     "id": "6fe16156192a",
@@ -3218,7 +3345,7 @@
     ],
     "published_at": "2026-12-21T15:38:50+00:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 26.77,
+    "rank_score": 25.82,
     "signal_score": 3
   },
   {
@@ -3260,7 +3387,7 @@
     ],
     "published_at": "2026-12-23T00:00:00-05:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 26.51,
+    "rank_score": 25.56,
     "signal_score": 3
   },
   {
@@ -3301,8 +3428,8 @@
     ],
     "published_at": "2026-12-17T06:23:00+00:00",
     "updated_at": "2026-12-19T06:54:19.088955+00:00",
-    "rank_score": 25.83,
-    "signal_score": 3,
+    "rank_score": 24.88,
+    "signal_score": 2,
     "image": "https://tldr.takara.ai/api/og?id=2612.28008"
   },
   {
@@ -3344,8 +3471,8 @@
     ],
     "published_at": "2026-12-22T00:00:00+00:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 25.7,
-    "signal_score": 3
+    "rank_score": 24.75,
+    "signal_score": 2
   },
   {
     "id": "ff534492a0cf",
@@ -3386,7 +3513,7 @@
     ],
     "published_at": "2026-12-16T09:42:06+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 24.81,
+    "rank_score": 23.86,
     "signal_score": 2
   },
   {
@@ -3428,7 +3555,7 @@
     ],
     "published_at": "2026-12-22T00:00:00+00:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 24.7,
+    "rank_score": 23.75,
     "signal_score": 2
   },
   {
@@ -3470,7 +3597,7 @@
     ],
     "published_at": "2026-12-22T19:32:14.894699+00:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 24.55,
+    "rank_score": 23.6,
     "signal_score": 2
   },
   {
@@ -3511,9 +3638,51 @@
     ],
     "published_at": "2026-12-18T00:00:00+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 24.47,
+    "rank_score": 23.52,
     "signal_score": 2,
     "image": null
+  },
+  {
+    "id": "2dddb68f8580",
+    "title": "Hacker News sentiment towards AI labs",
+    "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+    "site": "adriankrebs.ch",
+    "author": null,
+    "word_count": 7038,
+    "summary": "The study measures how often Hacker News comments mention an AI lab and whether they praise or criticize the company. It finds that most comments that name a lab are negative, yet the overall sentiment scores of the models remain positive. This discrepancy shows that the models over‑estimate positive sentiment compared to the actual lab‑specific comments.",
+    "nlp_summary": "Share of the comments naming a lab that praise or criticize the company. That's why most models score positive even though most labs score negative.",
+    "final_summary": "The study measures how often Hacker News comments mention an AI lab and whether they praise or criticize the company. It finds that most comments that name a lab are negative, yet the overall sentiment scores of the models remain positive. This discrepancy shows that the models over‑estimate positive sentiment compared to the actual lab‑specific comments.",
+    "summary_source": "groq",
+    "image": "https://www.adriankrebs.ch/_astro/hn-lab-sentiment.R3C1LzCI.png",
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "score",
+      "labs",
+      "hacker",
+      "news",
+      "sentiment",
+      "models",
+      "negative",
+      "positive",
+      "comments",
+      "company",
+      "criticize",
+      "lab"
+    ],
+    "relevance_score": 29.6,
+    "impact_score": 20.0,
+    "content_type": "news_article",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "Hacker News (AI)",
+        "url": "https://www.adriankrebs.ch/hn-lab-sentiment/"
+      }
+    ],
+    "published_at": "2026-12-23T00:00:00+00:00",
+    "updated_at": "2026-12-24T06:37:23.310956+00:00",
+    "rank_score": 23.21,
+    "signal_score": 2
   },
   {
     "id": "1bdb95b72e9b",
@@ -3552,7 +3721,7 @@
     ],
     "published_at": "2026-12-15T00:00:00+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 23.8,
+    "rank_score": 22.85,
     "signal_score": 2,
     "image": null
   },
@@ -3595,7 +3764,7 @@
     ],
     "published_at": "2026-12-20T00:00:00+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 23.7,
+    "rank_score": 22.75,
     "signal_score": 2
   },
   {
@@ -3635,7 +3804,7 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 23.41,
+    "rank_score": 22.46,
     "signal_score": 2,
     "image": null
   },
@@ -3676,7 +3845,7 @@
     ],
     "published_at": "2026-12-18T04:46:23.768623+00:00",
     "updated_at": "2026-12-18T04:46:36.923229+00:00",
-    "rank_score": 23.2,
+    "rank_score": 22.25,
     "signal_score": 2,
     "image": "https://opengraph.githubassets.com/6e32493fff7009a1501805a717572c85b0b4f9fd43c10e2f07445fd2cd7c14ce/MemPalace/mempalace"
   },
@@ -3719,7 +3888,7 @@
     ],
     "published_at": "2026-12-21T18:48:11+00:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 23.2,
+    "rank_score": 22.25,
     "signal_score": 2
   },
   {
@@ -3761,7 +3930,7 @@
     ],
     "published_at": "2026-12-21T04:07:13+00:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 23.09,
+    "rank_score": 22.14,
     "signal_score": 2
   },
   {
@@ -3801,7 +3970,7 @@
     ],
     "published_at": "2026-12-14T00:00:00+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 23.04,
+    "rank_score": 22.09,
     "signal_score": 2,
     "image": "https://res.cloudinary.com/dzawgnnlr/image/upload/c_fill,g_auto,w_1200,h_630/analysis/ai-software-cycle/diagram-cycle-v2-35f8fd96bb51.png"
   },
@@ -3843,7 +4012,7 @@
     ],
     "published_at": "2026-12-17T00:00:00+00:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 22.83,
+    "rank_score": 21.88,
     "signal_score": 2,
     "image": "https://repository-images.githubusercontent.com/1500150563/21c6120e-1a23-463b-9e92-79cdfab78f07"
   },
@@ -3886,7 +4055,7 @@
     ],
     "published_at": "2026-12-21T00:00:00-05:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 22.58,
+    "rank_score": 21.63,
     "signal_score": 2
   },
   {
@@ -3928,7 +4097,7 @@
     ],
     "published_at": "2026-12-21T00:00:00-05:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 22.5,
+    "rank_score": 21.55,
     "signal_score": 2
   },
   {
@@ -3969,9 +4138,51 @@
     ],
     "published_at": "2026-12-17T02:11:29+00:00",
     "updated_at": "2026-12-19T06:54:19.088955+00:00",
-    "rank_score": 22.46,
+    "rank_score": 21.51,
     "signal_score": 2,
     "image": "https://tldr.takara.ai/api/og?id=2612.27759"
+  },
+  {
+    "id": "07314d2231ea",
+    "title": "500 days and counting: No Human or AI Has Collected Our $10k Security Bounty (Yet)",
+    "url": "https://blog.okturtles.org/2026/12/chelonia-bounty/",
+    "site": "blog.okturtles.org",
+    "author": "Greg Slepak",
+    "word_count": 514,
+    "summary": "The team offered a $10,000 bounty for anyone who could hack Shelter Protocol, the first implementation of Chelonia. Participants receive the database and must find a private key hidden in a chatroom to sweep a small Bitcoin amount. Despite multiple attempts, no human or AI has yet claimed the bounty.",
+    "nlp_summary": "It took eight years, but we were finally ready for the hackers. I was at DEF CON 33 handing out fliers with our bounty and putting them up all over the conference center. We were offering to pay $10k if anyone could hack Shelter Protocol. And it's a unique bounty; I don't think it's ever been done before or since. That's not how our bounty works though. We give hackers the database for free. The flag is a message in a Group Income chatroom on this server that contains the private key to a small amount of Bitcoin. Use this key to sweep the Bitcoin, tell us how you did it (see \"Rules\" below), and the bounty is yours. To win the bounty, you need to break Shelter Protocol / Chelonia (the first implementation) by reading the only chatroom on the bounty server. Not: Or any other third-party software that we might be relying on. (EDIT: however, we will take responsibility for existing bugs in third-party libraries we've chosen. That wouldn't be Chelonia that you are hacking in that case: it would be a fake version of it that you modified to hack it. The point is to hack Chelonia — not something else. If you manage to do it, follow the instructions given in the chatroom and the bounty is yours. Part of the instructions is moving the Bitcoin using the private key that's in the chatroom. We've had multiple people attempt this bounty with AI. Today we continue to add features to Chelonia with AI assistance, but its core was hand-written, designed, and completed by man without any AI assistance. We're putting the finishing touches on Chelonia. Apps that can withstand the world's top hackers, whether man or machine. Subscribe to our newsletter 👇 and follow our social media to be the first to know when Chelonia is released.",
+    "final_summary": "The team offered a $10,000 bounty for anyone who could hack Shelter Protocol, the first implementation of Chelonia. Participants receive the database and must find a private key hidden in a chatroom to sweep a small Bitcoin amount. Despite multiple attempts, no human or AI has yet claimed the bounty.",
+    "summary_source": "groq",
+    "image": null,
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "bounty",
+      "chelonia",
+      "hackers",
+      "hack",
+      "key",
+      "database",
+      "chatroom",
+      "bitcoin",
+      "10k",
+      "win",
+      "moved",
+      "putting"
+    ],
+    "relevance_score": 35.91,
+    "impact_score": 6.0,
+    "content_type": "news_article",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "Hacker News (AI)",
+        "url": "https://blog.okturtles.org/2026/12/chelonia-bounty/"
+      }
+    ],
+    "published_at": "2026-12-23T00:00:00+00:00",
+    "updated_at": "2026-12-24T06:37:23.310956+00:00",
+    "rank_score": 21.39,
+    "signal_score": 2
   },
   {
     "id": "8526c3b6e8b4",
@@ -4011,7 +4222,7 @@
     ],
     "published_at": "2026-12-18T00:00:00-05:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 22.25,
+    "rank_score": 21.3,
     "signal_score": 2,
     "image": null
   },
@@ -4054,7 +4265,7 @@
     ],
     "published_at": "2026-12-17T09:55:12+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 22.16,
+    "rank_score": 21.21,
     "signal_score": 2
   },
   {
@@ -4096,7 +4307,7 @@
     ],
     "published_at": "2026-12-22T19:32:14.894156+00:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 21.96,
+    "rank_score": 21.01,
     "signal_score": 2
   },
   {
@@ -4138,7 +4349,7 @@
     ],
     "published_at": "2026-12-22T19:32:14.894989+00:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 21.89,
+    "rank_score": 20.94,
     "signal_score": 2
   },
   {
@@ -4180,7 +4391,7 @@
     ],
     "published_at": "2026-12-17T06:14:29+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 21.49,
+    "rank_score": 20.54,
     "signal_score": 2
   },
   {
@@ -4220,7 +4431,7 @@
     ],
     "published_at": "2026-12-18T04:19:18.435175+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 20.97,
+    "rank_score": 20.02,
     "signal_score": 2,
     "image": "https://opengraph.githubassets.com/766a3c6b9f3cc02a5f03ec83b34cdc660e0019247090fcf393b7f218bd2a6d53/BitterSecurity/Decepticon"
   },
@@ -4263,7 +4474,7 @@
     ],
     "published_at": "2026-12-21T19:52:37+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 20.6,
+    "rank_score": 19.65,
     "signal_score": 2
   },
   {
@@ -4303,7 +4514,7 @@
     ],
     "published_at": "2026-12-18T04:19:18.438141+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 20.4,
+    "rank_score": 19.45,
     "signal_score": 2,
     "image": "https://repository-images.githubusercontent.com/39464018/58649580-eca4-11ea-844d-c2ddca24b226"
   },
@@ -4346,7 +4557,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 20.03,
+    "rank_score": 19.08,
     "signal_score": 2
   },
   {
@@ -4388,7 +4599,7 @@
     ],
     "published_at": "2026-12-22T00:00:00-05:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 19.88,
+    "rank_score": 18.93,
     "signal_score": 2
   },
   {
@@ -4428,7 +4639,7 @@
     ],
     "published_at": "2026-12-16T18:43:51+00:00",
     "updated_at": "2026-12-18T04:21:02.610703+00:00",
-    "rank_score": 19.69,
+    "rank_score": 18.74,
     "signal_score": 2,
     "image": "https://tldr.takara.ai/api/og?id=2612.27170"
   },
@@ -4470,7 +4681,7 @@
     ],
     "published_at": "2026-12-17T00:00:00+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 19.49,
+    "rank_score": 18.54,
     "signal_score": 2,
     "image": "https://opengraph.githubassets.com/5822f1e2741404f5f56aa4970a43865cd1e676860b09c703914f9e3baf8bab9e/anthropics/rattle"
   },
@@ -4513,7 +4724,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 19.49,
+    "rank_score": 18.54,
     "signal_score": 2
   },
   {
@@ -4555,7 +4766,7 @@
     ],
     "published_at": "2026-12-20T00:00:00+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 19.21,
+    "rank_score": 18.26,
     "signal_score": 2
   },
   {
@@ -4597,7 +4808,49 @@
     ],
     "published_at": "2026-12-22T00:00:00+00:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 19.21,
+    "rank_score": 18.26,
+    "signal_score": 2
+  },
+  {
+    "id": "74ab684e386f",
+    "title": "Within-Day Movement of Wildfire Ignition Risk: A Forecast-Driven Detection and Intensity Framework",
+    "url": "https://tldr.takara.ai/p/2612.36067",
+    "site": "tldr.takara.ai",
+    "author": "Miguel Esparza; Ali Mostafavi",
+    "word_count": 288,
+    "summary": "The study introduces a sub‑daily wildfire risk framework that splits daily forecasts into four 6‑hour windows and pairs ignition risk with a static intensity surface. Using an XGBoost detection model and a fire‑radiative‑power intensity estimate, the Texas application outperformed daily models, moving risk clusters within the day and improving fire‑preparation decisions.",
+    "nlp_summary": "Wildfire ignitions are not spread evenly across the day, yet the forecasts used to prepare for them are issued as a single daily map. This creates a temporal mismatch as response resources are staged hour by hour, while ignition risk is reported as one value per day. Furthermore, ignition forecasts are typically read in isolation from the intensity a fire would reach once it starts. This research addresses these gaps by establishing a forecast-driven sub-daily framework that resolves ignition risk into four 6-hour windows and pairs it with a static ignition intensity surface. The framework integrates two predictive components. The detection component is an XGBoost model that uses day-ahead High-Resolution Rapid Refresh (HRRR) weather forecasts with terrain, fuel, human access and calendar features to rank cells by the likelihood of a first satellite fire detection in each window. The intensity component estimates the fire radiative power a cell would produce if ignited. A bivariate local spatial association analysis then links the two surfaces. The framework was applied to Texas using GOES first detections from 2022 to 2026. The results demonstrate that the sub-daily model catches more fires than a daily model at every flagged budget on the full Texas population, and that its risk surface moves within the day, with over half of the hexagons changing cluster class in at least one window. Mechanism analysis shows that landscape and human access carry the model's skill, while an hour-of-day prior carries its movement, and that the fires it misses most fall overnight and on forecast-lightning days. By separating where fires start from how hard they would burn and when, the framework supports decision-makers in pre-positioning crews, timing patrols and identifying where the forecast should be trusted or supplemented.",
+    "final_summary": "The study introduces a sub‑daily wildfire risk framework that splits daily forecasts into four 6‑hour windows and pairs ignition risk with a static intensity surface. Using an XGBoost detection model and a fire‑radiative‑power intensity estimate, the Texas application outperformed daily models, moving risk clusters within the day and improving fire‑preparation decisions.",
+    "summary_source": "groq",
+    "image": "https://tldr.takara.ai/api/og?id=2612.36067",
+    "category": "Software Engineering",
+    "keywords": [
+      "framework",
+      "ignition",
+      "day",
+      "intensity",
+      "risk",
+      "forecast",
+      "hour",
+      "daily",
+      "forecasts",
+      "detection",
+      "model",
+      "wildfire"
+    ],
+    "relevance_score": 37.72,
+    "impact_score": 0.0,
+    "content_type": "news_article",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "Takara Daily Papers",
+        "url": "https://tldr.takara.ai/p/2612.36067"
+      }
+    ],
+    "published_at": "2026-12-22T00:57:15+00:00",
+    "updated_at": "2026-12-24T06:37:23.310956+00:00",
+    "rank_score": 18.16,
     "signal_score": 2
   },
   {
@@ -4639,7 +4892,7 @@
     ],
     "published_at": "2026-12-21T16:59:39+00:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 19.09,
+    "rank_score": 18.14,
     "signal_score": 2
   },
   {
@@ -4679,7 +4932,7 @@
     ],
     "published_at": "2026-12-16T05:07:30+00:00",
     "updated_at": "2026-12-18T04:21:02.610703+00:00",
-    "rank_score": 18.8,
+    "rank_score": 17.85,
     "signal_score": 2,
     "image": "https://tldr.takara.ai/api/og?id=2612.25899"
   },
@@ -4721,7 +4974,7 @@
     ],
     "published_at": "2026-12-17T07:33:35+00:00",
     "updated_at": "2026-12-19T06:54:19.088955+00:00",
-    "rank_score": 18.55,
+    "rank_score": 17.6,
     "signal_score": 2,
     "image": "https://tldr.takara.ai/api/og?id=2612.28098"
   },
@@ -4762,7 +5015,7 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 18.46,
+    "rank_score": 17.51,
     "signal_score": 2,
     "image": null
   },
@@ -4805,7 +5058,7 @@
     ],
     "published_at": "2026-12-20T00:00:00+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 18.42,
+    "rank_score": 17.47,
     "signal_score": 2
   },
   {
@@ -4847,7 +5100,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 17.71,
+    "rank_score": 16.76,
     "signal_score": 2
   },
   {
@@ -4889,7 +5142,49 @@
     ],
     "published_at": "2026-12-16T09:12:18+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 17.39,
+    "rank_score": 16.44,
+    "signal_score": 2
+  },
+  {
+    "id": "c38f326ed670",
+    "title": "GitHub - anomalyco/blood: A stupidly fast language for building anything.",
+    "url": "https://github.com/anomalyco/blood",
+    "site": "github.com",
+    "author": null,
+    "word_count": 1139,
+    "summary": "Blood is a systems programming language that compiles to native code and WebAssembly. It offers incremental checks, compile‑time ownership verification, and structured concurrency, but its cryptography and TLS are unaudited and it is not yet production ready. The repository includes libraries for UI, SQL, HTTP, and small WebAssembly binaries.",
+    "nlp_summary": "Blood is early pre-alpha and will change a lot, with no backward compatibility before 1.0. The ownership checker has known gaps. The cryptography and TLS are unaudited. Do not use them in production. Blood is a systems programming language. It compiles to native code and WebAssembly. - Incremental checks. blood check reuses earlier results, and blood test skips tests whose results can't have changed. In Blood's own 3.6 million lines, checking a one-line change to a compiler function took about 0.2 seconds. - Easy to test. Functions list the services they use, such as the file system or the clock, so tests can replace them. The compiler resolves service calls at compile time. - Property-based testing runs a test with generated input and shrinks failures to small examples. - Model checking tests a condition in every reachable state of a finite model, using the verify library. - Memory safety. Blood checks ownership at compile time, with no garbage collector and no lifetime parameters. - Structured concurrency. Tasks can race, run in parallel or have a time limit. A scope waits for all of its tasks before it returns. - Compile-time code generation. @derive generates JSON, command-line and HTTP code. - Batteries included. The repository includes libraries for native UI, SQL, HTTP and more. - Small WebAssembly. Our benchmark module is 25% to 27% smaller than the Rust version after gzip compression.",
+    "final_summary": "Blood is a systems programming language that compiles to native code and WebAssembly. It offers incremental checks, compile‑time ownership verification, and structured concurrency, but its cryptography and TLS are unaudited and it is not yet production ready. The repository includes libraries for UI, SQL, HTTP, and small WebAssembly binaries.",
+    "summary_source": "groq",
+    "image": "https://opengraph.githubassets.com/00fb1783e39488c5d1b5a73eb467636dce658a660a8674a1064d08f707831c41/anomalyco/blood",
+    "category": "Software Engineering",
+    "keywords": [
+      "blood",
+      "production",
+      "time",
+      "language",
+      "ownership",
+      "tests",
+      "cryptography",
+      "tls",
+      "unaudited",
+      "tasks",
+      "compile",
+      "change"
+    ],
+    "relevance_score": 48.17,
+    "impact_score": 30.0,
+    "content_type": "github_repository",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "TLDR AI",
+        "url": "https://github.com/anomalyco/blood"
+      }
+    ],
+    "published_at": "2026-12-12T00:00:00+00:00",
+    "updated_at": "2026-12-24T06:37:23.310956+00:00",
+    "rank_score": 16.35,
     "signal_score": 2
   },
   {
@@ -4929,7 +5224,7 @@
     ],
     "published_at": "2026-12-15T00:00:00+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 17.17,
+    "rank_score": 16.22,
     "signal_score": 2,
     "image": "https://i0.wp.com/stratechery.com/wp-content/uploads/2026/12/ai-computer-2-2.png?fit=1200%2C900&ssl=1"
   },
@@ -4972,7 +5267,7 @@
     ],
     "published_at": "2026-12-22T00:00:00-05:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 17.12,
+    "rank_score": 16.17,
     "signal_score": 2
   },
   {
@@ -5012,7 +5307,7 @@
     ],
     "published_at": "2026-12-18T04:19:18.435175+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 16.53,
+    "rank_score": 15.58,
     "signal_score": 2,
     "image": "https://repository-images.githubusercontent.com/74627617/c844cfba-1158-4aa9-9b48-ee3700fb5177"
   },
@@ -5055,7 +5350,7 @@
     ],
     "published_at": "2026-12-20T00:00:00+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 16.42,
+    "rank_score": 15.47,
     "signal_score": 2
   },
   {
@@ -5096,8 +5391,8 @@
     ],
     "published_at": "2026-12-17T01:25:01+00:00",
     "updated_at": "2026-12-19T06:54:19.088955+00:00",
-    "rank_score": 15.86,
-    "signal_score": 2,
+    "rank_score": 14.91,
+    "signal_score": 1,
     "image": "https://tldr.takara.ai/api/og?id=2612.27728"
   },
   {
@@ -5139,8 +5434,8 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 15.81,
-    "signal_score": 2
+    "rank_score": 14.86,
+    "signal_score": 1
   },
   {
     "id": "87873746dd12",
@@ -5179,8 +5474,8 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 15.61,
-    "signal_score": 2,
+    "rank_score": 14.66,
+    "signal_score": 1,
     "image": null
   },
   {
@@ -5222,8 +5517,8 @@
     ],
     "published_at": "2026-12-22T00:00:00-05:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 15.19,
-    "signal_score": 2
+    "rank_score": 14.24,
+    "signal_score": 1
   },
   {
     "id": "1c9d47a97945",
@@ -5264,7 +5559,7 @@
     ],
     "published_at": "2026-12-20T15:45:13.288875+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 14.63,
+    "rank_score": 13.68,
     "signal_score": 1
   },
   {
@@ -5304,7 +5599,7 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 14.59,
+    "rank_score": 13.64,
     "signal_score": 1,
     "image": null
   },
@@ -5347,7 +5642,7 @@
     ],
     "published_at": "2026-12-23T00:00:00-05:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 14.59,
+    "rank_score": 13.64,
     "signal_score": 1
   },
   {
@@ -5389,7 +5684,49 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 14.56,
+    "rank_score": 13.61,
+    "signal_score": 1
+  },
+  {
+    "id": "c5ec419310c1",
+    "title": "GitHub - context-dot-dev/slopsans: An OpenType font that underlines AI clichés as you type. Try it locally in your browser.",
+    "url": "https://github.com/context-dot-dev/slopsans",
+    "site": "github.com",
+    "author": null,
+    "word_count": 633,
+    "summary": "SlopSans is an OpenType font that underlines AI clichés as you type. It uses contextual alternates to remove the underline when a phrase changes, such as turning “in” into “into.” The browser‑based editor counts words, checks the first 160 words of drafts, and can export PDFs or download the font for local use.",
+    "nlp_summary": "A font that underlines AI clichés as you type. Paste a draft, spot the stock phrases, and decide what sounds like you. Now add to the sand directly after the last letter. The underline disappears as soon as \"in\" becomes \"into.\" The font does this with OpenType contextual alternates. The editor saves drafts in this browser, counts words and checks the first 160 words of drafts of at least 45 words. Your text stays in the browser. Open Examples for five editable drafts, or use Drafts to import Markdown or plain text. Export downloads a copy or opens the print dialog for PDF. The offline editor also has optional passage scorers distilled from DualDet-v3-9B by EcoGPT. On your computer, download SlopSans.ttf, open it, and choose Install. Select a draft in an editor that supports contextual alternates and switch its font to Slop Sans. Switch back to your usual typeface when you're done. On the web, put SlopSans.woff2 beside your stylesheet. Chrome on macOS is the tested reference. Some apps disable contextual alternates, split phrases at line breaks, or display the underline in monochrome. For the Next.js editor, run these commands from the repository root with Node.js 24. The app copies the font, film, captions and benchmark report at startup. Run npm run build for a static site in playground/out/. For the full offline editor, open dist/index.html in Chrome after cloning the repository. Choose Tech to try a longer sample.",
+    "final_summary": "SlopSans is an OpenType font that underlines AI clichés as you type. It uses contextual alternates to remove the underline when a phrase changes, such as turning “in” into “into.” The browser‑based editor counts words, checks the first 160 words of drafts, and can export PDFs or download the font for local use.",
+    "summary_source": "groq",
+    "image": "https://opengraph.githubassets.com/4a3aca9e6b3ba355a8cb2800fb8c9f9a1efec31013b2745a49955f206b48747c/context-dot-dev/slopsans",
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "font",
+      "editor",
+      "browser",
+      "slopsans",
+      "drafts",
+      "text",
+      "open",
+      "run",
+      "switch",
+      "alternates",
+      "contextual",
+      "chrome"
+    ],
+    "relevance_score": 25.88,
+    "impact_score": 6.0,
+    "content_type": "github_repository",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "TLDR AI",
+        "url": "https://github.com/context-dot-dev/slopsans"
+      }
+    ],
+    "published_at": "2026-12-22T00:00:00+00:00",
+    "updated_at": "2026-12-24T06:37:23.310956+00:00",
+    "rank_score": 13.38,
     "signal_score": 1
   },
   {
@@ -5431,7 +5768,7 @@
     ],
     "published_at": "2026-12-23T00:00:00-05:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 14.29,
+    "rank_score": 13.34,
     "signal_score": 1
   },
   {
@@ -5473,7 +5810,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 14.1,
+    "rank_score": 13.15,
     "signal_score": 1
   },
   {
@@ -5515,7 +5852,133 @@
     ],
     "published_at": "2026-12-21T13:49:04+00:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 13.68,
+    "rank_score": 12.73,
+    "signal_score": 1
+  },
+  {
+    "id": "e4ba9f9b2a47",
+    "title": "Certifying Physics-Informed Surrogates for PDE-Constrained Optimization",
+    "url": "https://tldr.takara.ai/p/2612.36920",
+    "site": "tldr.takara.ai",
+    "author": "Smajil Halilovic; Oliver Heinzel",
+    "word_count": 256,
+    "summary": "Physics‑informed neural surrogates can lower the cost of PDE‑constrained optimization, but they risk unreliability in some regions. The paper introduces SA‑CPITR, a solver‑assisted certified trust‑region method that bounds surrogate errors online using a posteriori majorants, guaranteeing objective descent without evaluating the true objective. On five PDE control problems, SA‑CPITR certifies terminal criticality with only three anchor events.",
+    "nlp_summary": "Physics-informed neural surrogates can reduce the cost of PDE-constrained optimization, but an optimizer itself can drive iterates into regions where the surrogate is least reliable. We introduce SA-CPITR, a solver-assisted certified trust-region method that treats a learned PDE surrogate as an inexact optimization oracle whose errors are bounded online. A posteriori majorants convert PDE residual information into computable error bounds for the state and sensitivities, which we assemble into certificates for the reduced objective and its gradient. Since the majorants hold for any conforming candidate, the same formulas certify both the neural surrogate and the high-fidelity solver outputs. These certificates control trust-region acceptance and termination, guaranteeing objective descent for every accepted step without evaluating the true objective. When a certificate becomes insufficient, the method spends state or gradient high-fidelity solves to generate a reusable anchor that tightens subsequent certificates. If the target tolerance cannot be certified within the anchor event budget, the algorithm returns its best certified bound rather than an uncertified solution. We prove certificate validity, guaranteed descent, and convergence to first-order criticality under explicit assumptions. On five PDE control problems, from linear elliptic to nonlinear and hyperbolic classes, SA-CPITR certifies terminal criticality on all five with a total of only three anchor events, while the corresponding solver-free variant certifies two. A sixth problem extends the method to state constraints, with certified feasibility and descent. The experiments use a fixed quadrature grid to evaluate integrals inside the optimization loop, and then independently re-verify certificates at every returned point by exact integration or continuum-valid enclosures.",
+    "final_summary": "Physics‑informed neural surrogates can lower the cost of PDE‑constrained optimization, but they risk unreliability in some regions. The paper introduces SA‑CPITR, a solver‑assisted certified trust‑region method that bounds surrogate errors online using a posteriori majorants, guaranteeing objective descent without evaluating the true objective. On five PDE control problems, SA‑CPITR certifies terminal criticality with only three anchor events.",
+    "summary_source": "groq",
+    "image": "https://tldr.takara.ai/api/og?id=2612.36920",
+    "category": "Research / Computer Science",
+    "keywords": [
+      "pde",
+      "certified",
+      "optimization",
+      "descent",
+      "certificates",
+      "state",
+      "method",
+      "surrogate",
+      "objective",
+      "constrained",
+      "informed",
+      "physics"
+    ],
+    "relevance_score": 26.41,
+    "impact_score": 0.0,
+    "content_type": "news_article",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "Takara Daily Papers",
+        "url": "https://tldr.takara.ai/p/2612.36920"
+      }
+    ],
+    "published_at": "2026-12-22T12:33:35+00:00",
+    "updated_at": "2026-12-24T06:37:23.310956+00:00",
+    "rank_score": 12.34,
+    "signal_score": 1
+  },
+  {
+    "id": "c0ee2e4f8d00",
+    "title": "Congress Cracks Down on US AI Chips to China: What You Need to Know",
+    "url": "https://www.wsj.com/tech/chip-export-ban-smuggling-china-explained-7a1f6790?st=bYXNwh&reflink=desktopwebshare_permalink",
+    "site": "wsj.com",
+    "author": null,
+    "word_count": 0,
+    "summary": "The U.S. Congress has introduced the Export Controls Modernization Act to block China from importing, producing, or remotely accessing AI chips. The bill consolidates earlier stalled measures and still requires President Trump’s signature. China has warned of unspecified retaliation, while international reactions remain mixed.",
+    "nlp_summary": "The US Congress has introduced new legislation that aims to block China from importing AI chips, make their own chips, or remotely access AI computing power. The Export Controls Modernization Act combines several separate measures that had earlier stalled. The bill still needs President Trump's signature. International response to the bill has been mixed, and China has threatened unspecified retaliation. Details about the new restrictions the bill introduces are available in the article.",
+    "final_summary": "The U.S. Congress has introduced the Export Controls Modernization Act to block China from importing, producing, or remotely accessing AI chips. The bill consolidates earlier stalled measures and still requires President Trump’s signature. China has warned of unspecified retaliation, while international reactions remain mixed.",
+    "summary_source": "groq",
+    "image": null,
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "china",
+      "chips",
+      "congress",
+      "article",
+      "details",
+      "introduces",
+      "needs",
+      "president",
+      "restrictions",
+      "signature",
+      "trump",
+      "cracks"
+    ],
+    "relevance_score": 24.44,
+    "impact_score": 0.0,
+    "content_type": null,
+    "text_source": "feed_summary",
+    "sources": [
+      {
+        "name": "TLDR AI",
+        "url": "https://www.wsj.com/tech/chip-export-ban-smuggling-china-explained-7a1f6790?st=bYXNwh&reflink=desktopwebshare_permalink"
+      }
+    ],
+    "published_at": "2026-12-23T00:00:00+00:00",
+    "updated_at": "2026-12-24T06:37:23.310956+00:00",
+    "rank_score": 12.11,
+    "signal_score": 1
+  },
+  {
+    "id": "a47c8665096d",
+    "title": "CueDuet: Distilling What to Say and How to Speak for Paralinguistic-Aware Spoken Dialogue",
+    "url": "https://tldr.takara.ai/p/2612.36528",
+    "site": "tldr.takara.ai",
+    "author": "Yun Hong; Yan Zhou; Yang Feng",
+    "word_count": 197,
+    "summary": "CueDuet is a dual‑stream on‑policy distillation framework that improves how dialogue systems adapt to paralinguistic cues. It uses a teacher to evaluate responses from cue‑aware and cue‑agnostic perspectives, focusing supervision on cue‑responsive positions, and a speech teacher conditioned on expressive text‑speech pairs to guide vocal style. Experiments on emotion‑ and age‑sensitive dialogue show CueDuet outperforms offline and standard on‑policy distillation, especially in cue‑grounded safety.",
+    "nlp_summary": "Speech language models have made substantial progress in spoken interaction, yet adapting response content and vocal delivery to paralinguistic cues remains challenging. Teacher-guided adaptation can transfer cue-informed dialogue behavior, but its supervision mixes general response capabilities with the local adjustments needed for paralinguistic cues. Moreover, appropriate wording alone does not ensure that the generated speech conveys a suitable vocal style. We propose CueDuet, a dual-stream on-policy distillation framework that addresses these complementary needs through teacher supervision on student-generated responses. For the text stream, a single teacher evaluates the same response prefix from cue-aware and cue-agnostic perspectives; divergence between its predictions determines where to emphasize supervision for paralinguistic adaptation. For the speech stream, a speech teacher adapted on expressive text--speech pairs conditions on the student's reply, guiding speech generation toward faithful content and an appropriate style. The evaluation covers emotion- and age-sensitive dialogue across three benchmarks and two architecturally distinct speech language models, comparing offline distillation and standard on-policy distillation baselines. Across both backbones, CueDuet improves cue-responsive content and vocal delivery over offline and standard on-policy distillation, with particularly strong gains in cue-grounded safety. Text-loss analyses show that CueDuet consistently concentrates supervision on cue-responsive positions throughout training.",
+    "final_summary": "CueDuet is a dual‑stream on‑policy distillation framework that improves how dialogue systems adapt to paralinguistic cues. It uses a teacher to evaluate responses from cue‑aware and cue‑agnostic perspectives, focusing supervision on cue‑responsive positions, and a speech teacher conditioned on expressive text‑speech pairs to guide vocal style. Experiments on emotion‑ and age‑sensitive dialogue show CueDuet outperforms offline and standard on‑policy distillation, especially in cue‑grounded safety.",
+    "summary_source": "groq",
+    "image": "https://tldr.takara.ai/api/og?id=2612.36528",
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "speech",
+      "cue",
+      "cueduet",
+      "paralinguistic",
+      "supervision",
+      "distillation",
+      "teacher",
+      "dialogue",
+      "vocal",
+      "text",
+      "policy",
+      "content"
+    ],
+    "relevance_score": 21.43,
+    "impact_score": 6.0,
+    "content_type": "news_article",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "Takara Daily Papers",
+        "url": "https://tldr.takara.ai/p/2612.36528"
+      }
+    ],
+    "published_at": "2026-12-22T08:21:57+00:00",
+    "updated_at": "2026-12-24T06:37:23.310956+00:00",
+    "rank_score": 11.4,
     "signal_score": 1
   },
   {
@@ -5557,7 +6020,7 @@
     ],
     "published_at": "2026-12-16T14:30:06+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 12.26,
+    "rank_score": 11.31,
     "signal_score": 1
   },
   {
@@ -5599,7 +6062,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 11.94,
+    "rank_score": 10.99,
     "signal_score": 1
   },
   {
@@ -5639,7 +6102,7 @@
     ],
     "published_at": "2026-12-16T13:13:52+00:00",
     "updated_at": "2026-12-18T04:21:02.610703+00:00",
-    "rank_score": 11.79,
+    "rank_score": 10.84,
     "signal_score": 1,
     "image": "https://tldr.takara.ai/api/og?id=2612.26537"
   },
@@ -5682,7 +6145,7 @@
     ],
     "published_at": "2026-12-15T03:31:37+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 11.75,
+    "rank_score": 10.8,
     "signal_score": 1
   },
   {
@@ -5723,7 +6186,7 @@
     ],
     "published_at": "2026-12-18T00:00:00-05:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 11.73,
+    "rank_score": 10.78,
     "signal_score": 1,
     "image": null
   },
@@ -5764,7 +6227,7 @@
     ],
     "published_at": "2026-12-16T05:38:34+00:00",
     "updated_at": "2026-12-18T04:21:02.610703+00:00",
-    "rank_score": 11.38,
+    "rank_score": 10.43,
     "signal_score": 1,
     "image": "https://tldr.takara.ai/api/og?id=2612.25938"
   },
@@ -5806,7 +6269,7 @@
     ],
     "published_at": "2026-12-17T00:00:00+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 10.65,
+    "rank_score": 9.7,
     "signal_score": 1,
     "image": "https://images.ctfassets.net/vb2n37v5ldjn/13UgQaJTGOMpL31GvwC1KD/df7dcb9d63176869080c346ba1965cbd/liquid-software-opengraph.jpg?w=1200&h=630&fit=fill&f=center&fm=jpg&q=85"
   },
@@ -5848,7 +6311,7 @@
     ],
     "published_at": "2026-12-18T00:00:00-05:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 10.52,
+    "rank_score": 9.57,
     "signal_score": 1,
     "image": null
   },
@@ -5891,7 +6354,7 @@
     ],
     "published_at": "2026-12-17T08:28:27+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 10.52,
+    "rank_score": 9.57,
     "signal_score": 1
   },
   {
@@ -5931,7 +6394,7 @@
     ],
     "published_at": "2026-12-17T00:00:00+00:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 9.97,
+    "rank_score": 9.02,
     "signal_score": 1,
     "image": "https://assets.claude.com/cf14c0d1a64956bd9e98ebce5e1789946ed4b72b.jpg"
   },
@@ -5974,7 +6437,7 @@
     ],
     "published_at": "2026-12-16T15:15:50+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 9.57,
+    "rank_score": 8.62,
     "signal_score": 1
   },
   {
@@ -6014,7 +6477,7 @@
     ],
     "published_at": "2026-12-11T00:00:00+00:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 9.27,
+    "rank_score": 8.32,
     "signal_score": 1,
     "image": "https://lh3.googleusercontent.com/l4xAyNdFqTvf7Gq0-vFFb9rOxZsT83EKtwMwrEHPJZ6lWW6tN64FrGiY75EouIScIGGzc34TLs6oUc65zE5BBb4uKSbocqsRCK16hE8mypUIeQlK2w=w1200-h630-n-nu-rw"
   },
@@ -6055,7 +6518,7 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 9.01,
+    "rank_score": 8.06,
     "signal_score": 1,
     "image": null
   },
@@ -6096,7 +6559,7 @@
     ],
     "published_at": "2026-12-14T00:00:00+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 8.98,
+    "rank_score": 8.03,
     "signal_score": 1,
     "image": "https://substackcdn.com/image/fetch/$s_!LQz3!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff8f6e781-12ad-4f9f-8677-2a4bc0d27148_1456x816.png"
   },
@@ -6137,7 +6600,7 @@
     ],
     "published_at": "2026-12-16T07:20:28+00:00",
     "updated_at": "2026-12-18T04:21:02.610703+00:00",
-    "rank_score": 8.84,
+    "rank_score": 7.89,
     "signal_score": 1,
     "image": "https://tldr.takara.ai/api/og?id=2612.26037"
   },
@@ -6179,7 +6642,7 @@
     ],
     "published_at": "2026-12-17T13:59:19+00:00",
     "updated_at": "2026-12-19T06:54:19.088955+00:00",
-    "rank_score": 8.64,
+    "rank_score": 7.69,
     "signal_score": 1,
     "image": "https://tldr.takara.ai/api/og?id=2612.28717"
   },
@@ -6220,7 +6683,7 @@
     ],
     "published_at": "2026-12-16T16:20:31+00:00",
     "updated_at": "2026-12-18T04:21:02.610703+00:00",
-    "rank_score": 7.36,
+    "rank_score": 6.41,
     "signal_score": 1,
     "image": "https://tldr.takara.ai/api/og?id=2612.26885"
   },
@@ -6262,7 +6725,7 @@
     ],
     "published_at": "2026-12-19T06:25:11.519572+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 7.05,
+    "rank_score": 6.1,
     "signal_score": 1,
     "image": "https://opengraph.githubassets.com/905e3919e7f05fca5224ac65d694f015a71c73d73ce652c3ae83ef700a5b164e/HKUDS/Vibe-Trading"
   },
@@ -6304,7 +6767,7 @@
     ],
     "published_at": "2026-12-19T06:25:11.520609+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 6.38,
+    "rank_score": 5.43,
     "signal_score": 1,
     "image": "https://opengraph.githubassets.com/f26d19eb82ca46499ae23143d2ad52a306a283bf9e77cef0b4e2a9376b553795/mbillow/localthings"
   },
@@ -6347,7 +6810,7 @@
     ],
     "published_at": "2026-12-16T04:47:31+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 6.32,
+    "rank_score": 5.37,
     "signal_score": 1
   },
   {
@@ -6387,7 +6850,7 @@
     ],
     "published_at": "2026-12-15T00:00:00+00:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 6.21,
+    "rank_score": 5.26,
     "signal_score": 1,
     "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/lyria_blog_social-share_16-9.width-1300.png"
   },
@@ -6429,7 +6892,7 @@
     ],
     "published_at": "2026-12-19T06:25:11.520609+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 5.93,
+    "rank_score": 4.98,
     "signal_score": 1,
     "image": "https://opengraph.githubassets.com/5fad94308df15b6a1125d96add62e5db33394d899871abed3f8db2f536934952/timschneeb/awesome-shizuku"
   },
@@ -6472,7 +6935,7 @@
     ],
     "published_at": "2026-12-16T15:52:09+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 5.78,
+    "rank_score": 4.83,
     "signal_score": 1
   },
   {
@@ -6513,7 +6976,7 @@
     ],
     "published_at": "2026-12-18T00:00:00-05:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 5.68,
+    "rank_score": 4.73,
     "signal_score": 1,
     "image": null
   },
@@ -6554,7 +7017,7 @@
     ],
     "published_at": "2026-12-16T00:04:52+00:00",
     "updated_at": "2026-12-18T04:21:02.610703+00:00",
-    "rank_score": 5.4,
+    "rank_score": 4.45,
     "signal_score": 1,
     "image": "https://tldr.takara.ai/api/og?id=2612.25656"
   },
@@ -6597,7 +7060,7 @@
     ],
     "published_at": "2026-12-17T14:37:38+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 4.6,
+    "rank_score": 3.65,
     "signal_score": 1
   },
   {
@@ -6639,7 +7102,7 @@
     ],
     "published_at": "2026-12-16T10:16:22+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 4.11,
+    "rank_score": 3.16,
     "signal_score": 1
   },
   {
@@ -6681,7 +7144,7 @@
     ],
     "published_at": "2026-12-17T11:28:33+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 4.04,
+    "rank_score": 3.09,
     "signal_score": 1
   },
   {
@@ -6721,7 +7184,7 @@
     ],
     "published_at": "2026-12-18T00:00:00+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 2.8,
+    "rank_score": 1.85,
     "signal_score": 1,
     "image": null
   },
@@ -6809,44 +7272,44 @@
     "image": "https://opengraph.githubassets.com/ad6e7067b56360def42724cb140f6e6ec119e179894cc372c63669d08814ca22/longbridge/gpui-kit/releases/tag/v1.0.0"
   },
   {
-    "id": "cb810989b9de",
-    "title": "GitHub - anthropics/crypto-notes",
-    "url": "https://github.com/anthropics/crypto-notes",
-    "site": "github.com",
-    "author": null,
-    "word_count": 70,
-    "summary": "The GitHub repository anthropics/crypto-notes holds rough notes and working ideas on cryptography research. The notes are shared without warranty and are dual‑licensed under MIT or CC0 1.0. Pull requests and issues are not accepted.",
-    "nlp_summary": "This repo contains rough notes and working ideas related to cryptography research. Unless otherwise specified, these notes are presented \"as is\", without warranty of any kind. By sharing these unpolished working ideas, we hope to advance discussion of cryptography. Pull requests and issues will not be accepted. The contents are dual-licensed under MIT or CC0 1.0. Third-party material in a note, such as published test vectors, keeps its own license.",
-    "final_summary": "The GitHub repository anthropics/crypto-notes holds rough notes and working ideas on cryptography research. The notes are shared without warranty and are dual‑licensed under MIT or CC0 1.0. Pull requests and issues are not accepted.",
+    "id": "3e4d18d88356",
+    "title": "Decomposition is not microservices",
+    "url": "https://read.mir0n.pro/decomposition/",
+    "site": "read.mir0n.pro",
+    "author": "Yuri Miroshnikov",
+    "word_count": 3000,
+    "summary": "The article explains that the decomposition pattern requires a single decision: one service, one process. In the experiment, Esquire was split into eight programs, then merged to five by combining the entity, credentials, and IAM adapter services into one program while keeping accounting separate. The platform builds a process context from configuration, allowing modules to run in any declared program without rebuilding.",
+    "nlp_summary": "The pattern forces a single decision: one service, one process. Each service owns an area of the business, talks to the others over the network, and is deployed as its own program. The pattern treats business services, and only those. Esquire, the framework this experiment runs on, was split into eight programs: three business services and five on staff. The first three are an entity service, a credentials-and-roles service, and an accounting service. A real one is never quite stateless anyway — it caches tokens and sessions — but with the tree inside, it warms up before it can serve. - The entity service, the credentials service, and the IAM adapter become one. Merged, the adapter no longer needs its own process, and an in-process queue replaces the two wires. - The accounting service stays its own program. Five programs: the three business services merged into two, and three left on staff. The entity service and the credentials service in one, with the IAM adapter inside. On staff: the gateway with the tree cache, the audit writer, and the interface host. In compact, the entity service is a module, not a program. The rest is how the modules are built. - A process context is built from configuration; a program can run any declared module. - A program reads its composition at startup, so regrouping does not require a rebuild. - The platform decides how many programs run, and how callers find them. - Ideally, the merging modules share a runtime stack. Then it needs its own program: every replica of a merged program runs all of its modules. - A module must keep its own release pipeline. Services that share a job form one group; others do not, no matter how convenient the fold might be. - Within a group, merge blocks to remove wires.",
+    "final_summary": "The article explains that the decomposition pattern requires a single decision: one service, one process. In the experiment, Esquire was split into eight programs, then merged to five by combining the entity, credentials, and IAM adapter services into one program while keeping accounting separate. The platform builds a process context from configuration, allowing modules to run in any declared program without rebuilding.",
     "summary_source": "groq",
-    "image": "https://opengraph.githubassets.com/ef9ce5e861ad8cf24b3f9e5805cde0dda12df4ef7da644b14e7b37a99ab7b8d0/anthropics/crypto-notes",
-    "category": "Software Engineering",
+    "image": null,
+    "category": "Systems / Infrastructure",
     "keywords": [
-      "notes",
-      "cryptography",
-      "ideas",
-      "working",
-      "anthropics",
-      "crypto",
-      "github",
-      "accepted",
-      "issues",
-      "pull",
-      "requests",
-      "cc0"
+      "service",
+      "services",
+      "program",
+      "merge",
+      "process",
+      "wire",
+      "deployment",
+      "pattern",
+      "run",
+      "merging",
+      "gateway",
+      "tree"
     ],
-    "relevance_score": 33.14,
-    "impact_score": 0.0,
-    "content_type": "github_repository",
+    "relevance_score": 20.79,
+    "impact_score": 12.0,
+    "content_type": "news_article",
     "text_source": "article",
     "sources": [
       {
-        "name": "Hacker News (AI)",
-        "url": "https://github.com/anthropics/crypto-notes"
+        "name": "TLDR AI",
+        "url": "https://read.mir0n.pro/decomposition/"
       }
     ],
-    "published_at": "2026-12-03T00:00:00+00:00",
-    "updated_at": "2026-12-23T19:13:44.823951+00:00",
+    "published_at": "2014-03-25T00:00:00+00:00",
+    "updated_at": "2026-12-24T06:37:23.310956+00:00",
     "rank_score": 0,
     "signal_score": 1
   }
