@@ -1,135 +1,177 @@
 [
   {
-    "raw_title": "CooperTrace: Cooperative Multi-Modal End-to-End Motion Prediction via V2X Communication",
-    "link": "https://tldr.takara.ai/p/2612.37560",
-    "raw_summary": "Modern autonomous driving stacks transition from modular pipelines to end-to-end learning frameworks. Equipped with diverse sensing modalities, autonomous vehicles are increasingly robust to sensor degradation and long-tail events. In the meantime, leveraging Vehicle-to-everything (V2X) communication, recent cooperative autonomy research also expands from perception to downstream tasks, demonstrating the benefits of situational awareness beyond individual sensing range. However, it is unclear how multi-modal sensing would interact with the end-to-end learning paradigm in the V2X setting. In this paper, we present CooperTrace, a cooperative, multi-modal, and end-to-end motion prediction framework to explore the feasibility and efficacy of this three-fold combination. CooperTrace fuses LiDAR and camera at every agent, attends to the features of connected agents, and trains the forecaster on explicit tracker-generated cooperative histories. Under a unified protocol that counts the agents each method misses, we find that recent query-centric cooperative systems lose accuracy by discarding explicit coordinates and training without realistic tracker noise. Extensive evaluations on both simulated and real-world cooperative datasets show that CooperTrace achieves up to 67% lower minADE@5s and 173% higher MOTA than the state-of-the-art methods. We further evaluate its cooperative gains under emulated sensor degradation, applied to simulated and real-world sensor data, partner delays, ",
-    "source": "Takara Daily Papers",
-    "published": "Tue, 22 Dec 2026 17:39:02 +0000"
-  },
-  {
-    "raw_title": "Make Room for the Text: Self-Evolving Agentic Text-Scene Co-Design for Informative Video Generation",
-    "link": "https://tldr.takara.ai/p/2612.36434",
-    "raw_summary": "Informative videos, such as tutorials, advertisements, and public-service videos, combine visual content and on-screen text to deliver specific messages. Generating such videos requires exact text to appear at the requested times and locations without obscuring the main subject. However, current methods often produce incorrect or poorly placed text and fail to coordinate it with the generated scene. To systematically study this problem, we introduce IVBench, a benchmark across five domains that jointly evaluates on-screen text, scene content and layout, and text-scene coordination. To improve text-scene coordination, we propose ACT, an agentic framework for text-scene co-design that plans text and scene together but renders them separately. ACT uses a shared layout contract to reserve space for text and guide subject placement before scene generation. It then adapts text placement to the generated scene, renders the required strings, and uses verification feedback for targeted repair. To reduce recurring errors and enable persistent system improvement, we further make ACT self-evolving through verifier-guided dual evolution, which uses shared execution feedback to update both the harness and the video generator. Experiments on IVBench show that ACT consistently improves text control and text-scene coordination over strong commercial and open-weight baselines, with further gains from dual evolution. Compared with the best competing methods, ACT raises timing from 0.831 to 0.93",
-    "source": "Takara Daily Papers",
-    "published": "Tue, 22 Dec 2026 07:15:58 +0000"
-  },
-  {
-    "raw_title": "GitHub Repo: mlflow/mlflow",
-    "link": "https://github.com/mlflow/mlflow",
-    "raw_summary": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+    "raw_title": "GitHub Repo: Thysrael/Horizon",
+    "link": "https://github.com/Thysrael/Horizon",
+    "raw_summary": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
     "source": "GitHub Trending",
-    "published": "2026-12-24T06:36:36.626557+00:00"
+    "published": "2026-12-24T19:02:42.017127+00:00"
   },
   {
-    "raw_title": "GitHub Repo: pydantic/pydantic",
-    "link": "https://github.com/pydantic/pydantic",
-    "raw_summary": "Data validation using Python type hints",
+    "raw_title": "GitHub Repo: x119/OpenIHU",
+    "link": "https://github.com/x119/OpenIHU",
+    "raw_summary": "Take control of your Volvo.",
     "source": "GitHub Trending",
-    "published": "2026-12-24T06:36:36.626792+00:00"
+    "published": "2026-12-24T19:02:42.017211+00:00"
   },
   {
-    "raw_title": "GitHub Repo: vllm-project/vllm",
-    "link": "https://github.com/vllm-project/vllm",
-    "raw_summary": "A high-throughput and memory-efficient inference and serving engine for LLMs",
+    "raw_title": "GitHub Repo: wanshuiyin/Auto-claude-code-research-in-sleep",
+    "link": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
+    "raw_summary": "ARIS ⚔️ (Auto-Research-In-Sleep) — Lightweight Markdown-only skills for autonomous ML research: cross-model review loops, idea discovery, and experiment automation. No framework, no lock-in — works with Claude Code, Codex, OpenClaw, or any LLM agent.",
     "source": "GitHub Trending",
-    "published": "2026-12-24T06:36:36.626978+00:00"
+    "published": "2026-12-24T19:02:42.017311+00:00"
   },
   {
-    "raw_title": "GitHub Repo: huggingface/transformers",
-    "link": "https://github.com/huggingface/transformers",
-    "raw_summary": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training.",
-    "source": "GitHub Trending",
-    "published": "2026-12-24T06:36:36.627601+00:00"
+    "raw_title": "Tesla delivers its first Cybercab to a private customer (2 minute read)",
+    "link": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer?utm_source=tldrnewsletter",
+    "raw_summary": "Tesla has delivered its first Cybercab to an external customer. The company is selling the two-seater robotaxi, which lacks a steering wheel or pedals, to select private buyers for $29,990, with an additional $299 monthly subscription. The vehicles can only operate in restricted areas. Federal regulators are still investigating whether the Cybercab meets vehicle safety standards.",
+    "source": "TLDR AI",
+    "published": "Thu, 24 Dec 2026 00:00:00 GMT"
   },
   {
-    "raw_title": "GitHub Repo: streamlit/streamlit",
-    "link": "https://github.com/streamlit/streamlit",
-    "raw_summary": "Streamlit — The agent-native framework for data apps and dashboards.",
-    "source": "GitHub Trending",
-    "published": "2026-12-24T06:36:36.627747+00:00"
+    "raw_title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government' (2 minute read)",
+    "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/?utm_source=tldrnewsletter",
+    "raw_summary": "OpenAI CEO Sam Altman has called on the US government to start a new federal agency tasked with protecting the public from AI harms while also ensuring that people benefit from the technology. Other AI company leaders have also agreed that it is necessary to slow the pace of AI advancement, but note that doing so will require coordination among frontier labs and global governments. Altman's proposed agency would oversee the most capable AI labs and ensure that their systems abide by common capability limits and meet safety case requirements. The agency would eventually place limits on how smart AI can be relative to people to ensure that people stay in control of the future.",
+    "source": "TLDR AI",
+    "published": "Thu, 24 Dec 2026 00:00:00 GMT"
   },
   {
-    "raw_title": "(Why) Are AI Models Dishonest?",
-    "link": "https://arxiv.org/abs/2612.37768",
-    "raw_summary": "arXiv:2612.37768v1 Announce Type: new \nAbstract: Large language models may generate \"dishonest\" claims that contradict their internal beliefs when pressured to do so. Prior work attributes model dishonesty to training that rewards agreeable responses, but leaves open which contextual features lead a model to lie. We treat a model's statement as the outcome of its internal belief, the information and pressure in its context, and the weight it assigns to each, and test this framework with Llama-3.1-8B-Instruct on the MASK benchmark. We measure the model's uncertainty, code each pressure prompt into 13 categories of span by communicative function, measure the attention the model's response gives each category, and manipulate the model's reliance on the prompt by biasing its attention during generation. We find that dishonesty is not explained by uncertainty. Prompts with more explicit threats are less likely to produce lies. Lying is associated with higher attention to the support proof of a false proposition, while honest responses attend more to true statements and to the explicit instructions. The more the model attends to the prompt, the more likely it is to lie, and reducing that attention modestly raises honesty. Testing three closed commercial models, we further find that rates of lying differ widely despite similar accuracy. These findings locate the source of model dishonesty in how a model weighs its context against its prior, and imply that preventing it requires acco",
-    "source": "arXiv cs.AI",
-    "published": "Thu, 24 Dec 2026 00:00:00 -0500"
+    "raw_title": "Neuralink Completes First Surgery of LINK Pivotal Study (1 minute read)",
+    "link": "https://neuralink.com/updates/neuralink-completes-first-surgery-of-link-pivotal-study/?utm_source=tldrnewsletter",
+    "raw_summary": "The first participant in Neuralink's LINK Pivotal study has received their implant. The study will work with participants with amyotrophic lateral sclerosis (ALS) to explore how telepathic computer control can help restore independence in their daily lives. The procedure was performed by surgeons at The Miami Project to Cure Paralysis and the Department of Neurological Surgery at the University of Miami Miller School of Medicine.",
+    "source": "TLDR AI",
+    "published": "Thu, 24 Dec 2026 00:00:00 GMT"
   },
   {
-    "raw_title": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
-    "link": "https://arxiv.org/abs/2612.37838",
-    "raw_summary": "arXiv:2612.37838v1 Announce Type: new \nAbstract: AI agents are increasingly used for complex, real-world engineering work. Yet current frontier benchmarks still grade them with fixed tests in frozen environments, leaving many production-grade situations unevaluated. In production engineering, an agent changes a system that is already running and serving users, ships the change through the team's release process, and makes sure it still works as production moves on. Existing live-system benchmarks focus mostly on incident response, where the agent changes production directly rather than through a release process. We introduce the Production Engineering Benchmark (PEB), 41 tasks drawn from everyday work in data engineering, infrastructure, ML, SRE, and product. Each task gives an agent a running system that keeps operating while the agent works, and an incomplete ticket. The fact that decides whether the obvious change is safe is left out, and the agent must find it in places such as live state, logs, or another team's closed issue. Every change must ship through git and the team's deploy process, and holding back earns credit when shipping is unsafe. The verifier then replays production forward through restarts, scheduled runs, and late data, and grades the resulting state rather than trusting the agent's report. A separate harm score records damage such as outages and data loss, and every grader is tested against control solutions before release. Across 40 models, Gemini 4 Ne",
-    "source": "arXiv cs.AI",
-    "published": "Thu, 24 Dec 2026 00:00:00 -0500"
+    "raw_title": "The strange death of intellectual life (15 minute read)",
+    "link": "https://www.aporiamagazine.com/p/the-strange-death-of-intellectual?utm_source=tldrnewsletter",
+    "raw_summary": "AI will deplete and eventually destroy human intellectual life. Models keep improving at a rate that surpasses some of the most bullish forecasts. The technology's impacts on the fields of software development and mathematics have been devastating. The pursuit of human excellence is shuddering to a halt, and it is perplexing how some prominent intellectuals seem indifferent or are even celebrating our impending intellectual obsolescence.",
+    "source": "TLDR AI",
+    "published": "Thu, 24 Dec 2026 00:00:00 GMT"
   },
   {
-    "raw_title": "The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs",
-    "link": "https://arxiv.org/abs/2612.37840",
-    "raw_summary": "arXiv:2612.37840v1 Announce Type: new \nAbstract: Safety claims about the behavior of large language models (LLMs) are supported by evaluations of a specific system state, yet the systems that such claims are later used to justify keep changing: fine-tuning, distillation, prompting, tool integration, and handoffs between organizations alter the build, the operating context, or the dependencies of a claim. Safety cases, provenance records, and change management can represent these relationships but leave the LLM-specific question of when earlier evidence still supports a current claim to each organization. We define the Narrative Supply Chain (NSC), a claim-centered dependency graph over the artifacts that specify, exemplify, reward, or contextualize model behavior, and the NSC Assurance Manifest, a domain profile over existing assurance formats that binds behavioral evidence to a versioned system build, a target operating domain, the behavior-shaping lineage a claim depends on, and a transfer justification after a material change. Published findings on framing, reward hacking, poisoning, distillation, and context-specific mitigations, arranged in thirteen evidence groups, show that unqualified evidence transfer is unsound for several transformation classes; they do not establish how often handoffs in practice fail in this way. The profile separates evidence applicability, support effect, and overall claim judgment and is implemented as a JSON schema with a reference validator ",
-    "source": "arXiv cs.AI",
-    "published": "Thu, 24 Dec 2026 00:00:00 -0500"
+    "raw_title": "The future of frontend will be malleable software (11 minute read)",
+    "link": "https://alexop.dev/posts/the-future-of-frontends/?utm_source=tldrnewsletter",
+    "raw_summary": "Malleable software is software that users can add features to. This allows customers to build custom features that the developer never thought of adding. This post looks at how this idea could be implemented in a web store. It shows how developers can go straight from a customer conversation to a working change using a software factory.",
+    "source": "TLDR AI",
+    "published": "Thu, 24 Dec 2026 00:00:00 GMT"
   },
   {
-    "raw_title": "MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading",
-    "link": "https://arxiv.org/abs/2612.37875",
-    "raw_summary": "arXiv:2612.37875v1 Announce Type: new \nAbstract: Most mathematical-reasoning benchmarks pair a static question with one reference answer. Computer-aided assessment encodes more: randomized parameters give one question many versions, typed answer fields restrict what can be submitted, and question-specific rules, not a single key, decide equivalence, partial credit, and feedback. Flattening this structure discards the grading contract. We introduce MathStack-DE, a corpus of 2,403 German questions covering university mathematics and numerics courses. Its 1,604 STACK questions, written for computer-aided assessment, retain their executable templates; 1,603 have typed answer fields, teacher answers, and Potential Response Trees, so responses can be graded by replaying the authored contract. Of these 1,603, 45.9% structurally encode logic beyond one all-or-nothing algebraic-equivalence test per answer field, and 152 explicitly encode partial-credit scores. It adds a 271-concept vocabulary, supervised baselines, and 252 generated worked solutions that passed release criteria. Corpus-scale model-generated labels reach 65.8% design-weighted micro-F1 on the 140-question probability sample of a blind 200-question expert reference annotated by the vocabulary author. Across four instances of 60 randomized questions, five model profiles attain STACK full-credit rates of 77.5-95.0%; under the prespecified output format, two similarly scoring profiles differ in their mixtures of gradable no",
-    "source": "arXiv cs.AI",
-    "published": "Thu, 24 Dec 2026 00:00:00 -0500"
+    "raw_title": "My favorite software in 2026 (6 minute read)",
+    "link": "https://luke.hsiao.dev/blog/favorite-software-2026/?utm_source=tldrnewsletter",
+    "raw_summary": "Engineers are always refining the tools in their toolboxes. This post contains a list of tools recommended by Luke Hsiao, a software engineer who has previously worked at Google and Nvidia. He writes a similar post every year. This year's theme is agent-era tooling.",
+    "source": "TLDR AI",
+    "published": "Thu, 24 Dec 2026 00:00:00 GMT"
   },
   {
-    "raw_title": "Rethinking Abstraction in AI",
-    "link": "https://arxiv.org/abs/2612.37879",
-    "raw_summary": "arXiv:2612.37879v1 Announce Type: new \nAbstract: As AI systems, especially foundation models, become societally impactful agents, understanding their abilities and shortcomings becomes increasingly important. Today's statistical AI often learns patterns that fail to generalize to novel contexts, prompting renewed interest in abstraction. We argue that abstraction remains a key challenge for AI meant to empower users reliably, and that progress requires critically examining what abstraction entails. Specifically, four aspects that current AI leaves implicit should become explicit objects of modeling and evaluation: the levels at which abstraction operates, the purpose that selects among them, the ambiguity that keeps alternative interpretations open, and the interaction through which abstractions are revised. We view abstraction as a process of representational reorganization in which levels are constructed and invoked in context. Its purposes range from generalization and problem solving to explanation, communication, and creative exploration, and each goal shapes what an abstraction must preserve. Ambiguity plays a productive role, signaling where an abstraction can be further reified or contextualized. Finally, abstraction is abductive: it proposes, tests, and revises hypotheses about what matters, and interaction with others supplies the surprises and challenges that drive this revision. These observations point to a vision for AI that abstracts, requiring taxonomies of ab",
-    "source": "arXiv cs.AI",
-    "published": "Thu, 24 Dec 2026 00:00:00 -0500"
+    "raw_title": "Field Notes on Amazon's Writing Culture, Six-Month Update (13 minute read)",
+    "link": "https://robotgirlgang.com/2026/12/23/field-notes-on-amazons-writing-culture-six-month-update/?utm_source=tldrnewsletter",
+    "raw_summary": "AI adoption has not resulted in the production cornucopia that AI labs have promised. Speed is not a substitute for quality in decision-making outcomes. This applies even more so in the knowledge labor space. Workplace slop and its cognitive effects put everyone into decision debt as poorly informed and insufficiently thought-through decisions compound. This drives a negative flywheel where a saturated information environment drives poor engagement with work products, which drives lower-quality work products, which then feeds into further poor engagement.",
+    "source": "TLDR AI",
+    "published": "Thu, 24 Dec 2026 00:00:00 GMT"
   },
   {
-    "raw_title": "From Olympiads to Word Problems: Exposing Reasoning Gaps in Large Language Models",
-    "link": "https://arxiv.org/abs/2612.37882",
-    "raw_summary": "arXiv:2612.37882v1 Announce Type: new \nAbstract: While large language models have achieved remarkable success on formal benchmarks, from winning mathematical Olympiads to solving challenging coding competitions, their ability to reason through multi-constraint logic problems grounded in naturalistic contexts remains underexplored. We introduce ReasonBench, a benchmark of carefully curated reasoning problems that test capabilities such as constraint satisfaction, reference disambiguation, temporal reasoning, and trade-off analysis. Unlike formal benchmarks that present problems in clean, structured formats, ReasonBench embeds logic puzzles in realistic scenarios requiring models to extract relevant information, apply implicit knowledge, and integrate context from multiple sources. Our evaluation of both open-source and proprietary frontier models reveals that recent advancements in mathematical and coding reasoning do not transfer to these contextual reasoning challenges. Even the best-performing model fails nearly 40% of the problems, and we identify eight systematic failure patterns, including incomplete context exploration, substitution of the posed question with familiar training patterns, violation of hard constraints in favor of soft preferences, and false certainty under genuine ambiguity. These findings highlight fundamental reasoning gaps whose resolution would advance model capabilities across a broad range of applications.",
-    "source": "arXiv cs.AI",
-    "published": "Thu, 24 Dec 2026 00:00:00 -0500"
+    "raw_title": "Capabilities, replacement, and power (28 minute read)",
+    "link": "https://eigenthoughts.substack.com/p/capabilities-replacement-and-power?utm_source=tldrnewsletter",
+    "raw_summary": "Capability is the wrong lens through which to consider replacement. It really depends on who has a say in shaping the outcomes of cognitive work and who is merely subject to it. AI systems can already do most of the cognitive work that humans do today. Discussions of capability and replacement are inescapably tied to politics.",
+    "source": "TLDR AI",
+    "published": "Thu, 24 Dec 2026 00:00:00 GMT"
   },
   {
-    "raw_title": "Coordinate-Free Hidden-State Diagnostics Measure In-Context Meaning Override",
-    "link": "https://arxiv.org/abs/2612.37899",
-    "raw_summary": "arXiv:2612.37899v1 Announce Type: new \nAbstract: A language model must sometimes follow a local convention that conflicts with a familiar meaning. The same flexibility can let misleading examples re-anchor the meaning of an unchanged literal prompt: a driving assistant told ``turn left'' to avoid an obstacle may then read it as ``turn right'', and no check of the text would catch it. In arithmetic, after seeing 85-62=147, should a model answer 44-42 as 2 or 86? We study when such contextual examples override a prior and what hidden states reveal about that change. Controlled arithmetic, word, and command experiments in three open-weight models show substantial variation in resistance; in the open-ended arithmetic task, abandoning a prior interpretation need not mean adopting its replacement. We formulate hidden-state diagnostics using a covariance metric and a Fisher pullback, prove affine-invariance results, and derive an unbiased squared-distance estimator and an exact one-sided sign-flip test under stated assumptions. Experiments with the covariance metric reveal contextual effects that final answers alone miss. Exploratory readout analyses and interventions, extended to two additional models, show reproducible readout alignment and model-dependent causal organization.",
-    "source": "arXiv cs.AI",
-    "published": "Thu, 24 Dec 2026 00:00:00 -0500"
+    "raw_title": "fframes (GitHub Repo)",
+    "link": "https://github.com/dmtrKovalenko/fframes?utm_source=tldrnewsletter",
+    "raw_summary": "fframes is a framework for rendering videos from code where every frame is an SVG tree returned by a Rust function.",
+    "source": "TLDR AI",
+    "published": "Thu, 24 Dec 2026 00:00:00 GMT"
   },
   {
-    "raw_title": "Reveal Policies in Diffusion Language Models",
-    "link": "https://arxiv.org/abs/2612.37904",
-    "raw_summary": "arXiv:2612.37904v1 Announce Type: new \nAbstract: Masked diffusion language models (DLMs) generate text by repeatedly predicting masked tokens and choosing which position to reveal next. We show that this reveal policy is part of the decoder specification. With the same conditional predictions, different causal policies induce different distributions over final answers. We characterize the polytope of these reachable answer laws recursively, show that completed outputs depend on the policy exactly when the conditionals are incompatible, and give exact Bellman and occupancy-measure programs for terminal-answer utility under hard or expected model-evaluation budgets. We prove a value-of-information result for a two-field construction. In it, response information beyond current per-position marginals can carry nearly half the utility range of the first reveal decision. For voting over policies, an exact finite-ensemble formula gives each mix's accuracy from its per-path answer laws. On trained models, confidence ordering beats random ordering at a matched budget across four DLMs. With four full-length paths and both methods tuned on training prompts, mixing reveal policies beats self-consistency by 2.0 points on LLaDA-1.5 and ties it on Dream-7B on held-out GSM8K problems. Self-consistency that gives each path its own tuned temperature ties the mix on both models. From runs of each policy alone, the exact vote formula predicts how the 70 four-path compositions rank, with rank cor",
-    "source": "arXiv cs.AI",
-    "published": "Thu, 24 Dec 2026 00:00:00 -0500"
+    "raw_title": "My skills were getting in the way (4 minute read)",
+    "link": "https://akdarrah.com/posts/my-skills-were-getting-in-the-way?utm_source=tldrnewsletter",
+    "raw_summary": "A lot of older skills and rules made for previous generations of AI models are now obsolete and may actually be getting in the way.",
+    "source": "TLDR AI",
+    "published": "Thu, 24 Dec 2026 00:00:00 GMT"
   },
   {
-    "raw_title": "SHARP: Structured Hierarchical Agentic Reasoning for Corporate Bond Pricing",
-    "link": "https://arxiv.org/abs/2612.37911",
-    "raw_summary": "arXiv:2612.37911v1 Announce Type: new \nAbstract: Corporate bond pricing is challenging due to wide variations in bond liquidity and high sensitivity to market volatility. We introduce a multi-agent LLM pipeline, SHARP, that adapts to a bond's liquidity and the prevailing market volatility in two ways: spatially, it routes through a hierarchy of pricing agents which look at trades from bonds in progressively broader cohorts, stopping when an agent's elicited confidence crosses a threshold; temporally, each agent selects its lookback window and time-decay profile based on trade density and market conditions. Each SHARP agent has the following features: a structured chain-of-thought (CoT) schema that forces it to declare numerical intermediates before committing to a final prediction, joint yield-spread predictions that provide a complementary reasoning signal, and inputs of past prediction errors that are used for online calibration. We evaluate SHARP on TRACE corporate bond trades from February to May 2026---all beyond the training cutoffs of LLMs that we use. SHARP generally outperforms LightGBM, Chronos-2, a single-agent CoT-LLM, and Last Trade across liquidity tiers and market regimes. Relative to Chronos-2 and the same-backbone CoT-LLM, the largest improvements occur for the least-liquid bonds; relative to LightGBM, the improvement is larger in the volatile period; and relative to Last Trade, SHARP has higher prediction coverage, especially for the least-liquid bonds. In a",
-    "source": "arXiv cs.AI",
-    "published": "Thu, 24 Dec 2026 00:00:00 -0500"
-  },
-  {
-    "raw_title": "From Open-World Ontologies to Runtime Assurance Contracts: An Event-Sourced Knowledge Graph Architecture",
-    "link": "https://arxiv.org/abs/2612.37956",
-    "raw_summary": "arXiv:2612.37956v1 Announce Type: new \nAbstract: Moving from file exchange at BIM Stage 2 to Digital Twin Construction at ISO 19650 Stage 3 requires machine-interpretable schemas and enforceable decision rules. Modular construction ontologies rarely reach live site control due to four mismatches: monolithic ifcOWL reasoning latency; OWL's Open-World Assumption (OWA), which treats missing BIM properties and uninspected hidden works as non-violations; in-place updates that erase 4D history and push payment trust toward blockchains; and missing version-bound revocation after engineering design changes. We pair the four-layer TRACE framework with three-valued Runtime Assurance Contracts (RAC) in an event-sourced architecture, TRACE-aec-kg. A single Competency-Question-driven schema aligned with BOT, DiCon, QUDT, PROV-O, and a federated procurement namespace (pkg:) compiles into an operational property graph, an ISO 19650 Stage 3 OWL/SHACL/SKOS bundle, and an Apache Ossie OLAP model. Six non-compensatory gates evaluate requests over {PASS, VIOLATION, UNDETERMINED}, blocking silent pass-through and expiring approvals across bounded topological DesignChange cascades. Across 20 probes on an IFC4 facility (Site Alpha), executed baselines authorize 10/14 unsafe or incomplete cases under OWL OWA, 12/14 under weighted scoring, 14/14 under structural SHACL shapes alone, and 6/14 under unversioned binary SHACL with 15 SPARQL rules; RAC authorizes none, matches 19/20 target verdicts (ETC_RE",
-    "source": "arXiv cs.AI",
-    "published": "Thu, 24 Dec 2026 00:00:00 -0500"
-  },
-  {
-    "raw_title": "OpenAI just banned Codex from composing music through code",
-    "link": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
+    "raw_title": "Open-source AI backers are organizing for a Washington fight",
+    "link": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
     "raw_summary": "Comments",
     "source": "Hacker News (AI)",
-    "published": "Thu, 24 Dec 2026 05:23:39 +0000"
+    "published": "Wed, 23 Dec 2026 19:17:45 +0000"
   },
   {
-    "raw_title": "Firecracker vs. GVisor for AI Agent Sandboxes",
-    "link": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+    "raw_title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+    "link": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
     "raw_summary": "Comments",
     "source": "Hacker News (AI)",
-    "published": "Wed, 23 Dec 2026 19:56:25 +0000"
+    "published": "Thu, 24 Dec 2026 11:33:09 +0000"
+  },
+  {
+    "raw_title": "LFBx: A Fluency Benchmark from Post-Edits and Synthetic Distractors for 23 European Languages",
+    "link": "https://tldr.takara.ai/p/2612.38906",
+    "raw_summary": "We introduce the Multilingual Lingsoft Fluency Benchmark (LFBx), which tests whether models identify the most fluent continuation in context. It uses professional post-edits of machine-translated EU legal summaries in 23 European languages. We create a linguistically motivated definition of fluency and manually identify fluency-only post-edits in eight languages. We then extend coverage to the remaining 15 languages using LLMs with in-context learning. LFBx consists of two tasks: continuation-scored cloze for base models and round-robin pairwise preference for instruction-tuned models. Each test item contrasts the post-edit with the original machine translation and five synthetic distractors. The tasks separate models of similar sizes, with English-focused models being the weakest. Original machine translation is a challenging distractor even for strong models, while local reformulations and redundant insertions are the hardest synthetic distractors for several models. Native human annotators prefer post-edits over distractors in $92.5\\%$ of nearly 800 pairwise comparisons. In a separate comparison across 11 languages, monolingual models trained on machine-translated data underperform size- and training-budget-matched models trained on cleaned web data by 11.7 percentage points.",
+    "source": "Takara Daily Papers",
+    "published": "Wed, 23 Dec 2026 11:46:17 +0000"
+  },
+  {
+    "raw_title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
+    "link": "https://tldr.takara.ai/p/2612.39625",
+    "raw_summary": "As LLM-based agents take on long-horizon tasks in real-world environments, advancing the capability-safety frontier at compact model scales remains challenging. Stronger competence does not ensure safe execution, while safety alignment often incurs a safety tax of over-refusal and capability regressions. We introduce Agent-Venus, a family of intrinsically safe Mixture-of-Experts agents (Agent-Venus-125BA6B and Agent-Venus-35BA3B) spanning diverse agentic domains alongside corresponding execution and content safety. For capability construction, a tri-engine recursive self-improvement loop uses recurring failures and costly successes to co-evolve verifiable environments, execution harnesses, and process-audited supervision. On the same executable environments, counterfactual controls over intent, evidence, and permission under a unified safety taxonomy train agents to enforce risk and authorization boundaries while completing safe work. We consolidate these signals through three-stage post-training combining early safety exposure, turn-level loss masking, and compact safety annealing, supported by a 256K-context multimodal stack on domestic AI accelerators. Across 20 capability benchmarks, Agent-Venus-125BA6B outperforms all evaluated baselines on 18 with 6B active parameters while cutting generated tokens on 12 of 16 matched-harness benchmarks versus its backbone (up to 61.7%). On safety, both Agent-Venus models outperform all evaluated baselines on the 10-benchmark agentic be",
+    "source": "Takara Daily Papers",
+    "published": "Wed, 23 Dec 2026 17:59:36 +0000"
+  },
+  {
+    "raw_title": "Optimal Spend Perturbation for Campaign Budget Allocation",
+    "link": "https://tldr.takara.ai/p/2612.38547",
+    "raw_summary": "An advertising budget allocator must learn how each campaign's value responds to spend as these responses drift over time. This learning requires exploration, which improves estimates of marginal returns but reduces short-term value. Existing bandit allocators set how much to explore through confidence widths or posterior spreads, which are not tied to what exploration costs or gains. We propose Optimal Spend Perturbation (OSP), which perturbs spend by zero-sum random amounts whose variances balance the immediate cost of exploration against the estimation error it reduces. Under a local loss approximation, we characterize these variances for a shared budget and show that Thompson sampling can overexplore when its prior is informative. In simulations with drifting click-response curves, OSP explores close to the amount prescribed by this analysis and consistently achieves lower regret than Thompson sampling, upper confidence bounds, and controlled variance pricing.",
+    "source": "Takara Daily Papers",
+    "published": "Wed, 23 Dec 2026 08:17:25 +0000"
+  },
+  {
+    "raw_title": "The Price of Noise in Online Imitation Learning",
+    "link": "https://tldr.takara.ai/p/2612.38141",
+    "raw_summary": "An expert can teach by example even if it makes mistakes. In online imitation learning, the learner attempts the task and asks the expert what to do in every situation it reaches. We let each answer come from a known corruption distribution with probability $η$ and ask how many episodes the learner needs to match the trajectories of the clean expert. Known guarantees grow with $H^2$ for the horizon $H$ or with the number $|Π|$ of candidate policies. Does the cost come from frequent mistakes or from long tasks? Up to constant factors, the optimal number of episodes for a squared Hellinger error $\\varepsilon$ is $\\log|Π|/\\varepsilon$ times the price of noise $(1-η+η\\min(κ,H/\\varepsilon))/(1-η)^2$, where $κ$ bounds how much more often the noise plays an action than the candidates do. A single algorithm attains this number, in expectation and with high probability. Neither the error rate nor the horizon sets the price alone. Mistakes on actions that candidates rarely play are expensive, and the horizon matters only when such mistakes hide small differences at many steps. The main tool is a comparison inequality for stochastic policies judged on each other's trajectories. Measured in reward, the price contains $H$ instead of $H/\\varepsilon$.",
+    "source": "Takara Daily Papers",
+    "published": "Wed, 23 Dec 2026 01:36:13 +0000"
+  },
+  {
+    "raw_title": "FiT-QA: A Crop-Calendar Visual Question Answering Resource for Agricultural Document Understanding",
+    "link": "https://tldr.takara.ai/p/2612.38426",
+    "raw_summary": "Crop calendars are central to agricultural planning, but they are difficult for visual document QA because tables, figures, notes, and time-dependent operations are densely combined on a page. We present FiT-QA (Figures and Tables Question Answering), an image-grounded visual question answering resource for crop calendars. FiT-QA is designed to make two aspects of agricultural document understanding explicit: localized reading and integrated reasoning. It contains (1) easy-QA, where automatically generated QA pairs are manually edited and verified to balance scale and quality, and (2) difficult-QA, where QA pairs are manually authored from scratch to require multi-region reasoning. The dataset includes 1,941 Japanese QA pairs over 655 page images from 609 crop-calendar documents, with evidence regions for each item. Human evaluation of three strong VLMs reveals a consistent difficulty gap: mean scores are 0.861-0.909 on easy-QA but only 0.388-0.629 on difficult-QA. Further analysis identifies temporal reasoning, larger evidence regions, and multi-step calculation as major bottlenecks. FiT-QA provides a practical resource for studying evidence selection and document-structured reasoning in agricultural visual document QA.",
+    "source": "Takara Daily Papers",
+    "published": "Wed, 23 Dec 2026 06:28:06 +0000"
+  },
+  {
+    "raw_title": "M2E: Lightweight Motion-to-Emotion Inference for Edge-Oriented Micro-Expression Recognition",
+    "link": "https://tldr.takara.ai/p/2612.39371",
+    "raw_summary": "Micro-expression recognition (MER) requires capturing subtle facial movements with low computational cost and providing interpretable decision evidence for edge deployment, yet existing deep models typically learn latent representations from facial images, incurring substantial resource overhead and offering limited process-level interpretability. In this paper, we propose M2E, a lightweight MER framework that encodes compensated facial dynamics as a compact, semantically explicit 12-dimensional regional representation. M2E suppresses head-motion interference, transforms compensated onset-apex optical flow into FACS-guided regional features, and employs an RBF-SVM with class weighting for efficient and interpretable classification. Under the MEGC2019 Composite Database Evaluation protocol, the lightweight anchor-based configuration achieves 76.94% UF1 and 79.99% UAR on the 3DB dataset, outperforming LAENet, the most lightweight existing baseline, by 1.26 and 5.94 percentage points, respectively, with lower computational overhead. When equipped with MEFlowNet, a more computationally intensive learning-based optical-flow compensation network executed on a GPU, M2E further achieves 79.80% UF1 and 83.20% UAR on the 3DB dataset and matches or surpasses high-capacity expert models on several benchmark metrics. Raspberry Pi experiments, ablation studies, and SHAP analyses further demonstrate its edge applicability, component effectiveness, and process-level interpretability, while e",
+    "source": "Takara Daily Papers",
+    "published": "Wed, 23 Dec 2026 15:42:03 +0000"
+  },
+  {
+    "raw_title": "Evaluating Domain-Specific Language Models for Medical Report-Trial Linkage on a Large Expert-Curated Dataset: A Case Study on Schizophrenia Trials",
+    "link": "https://tldr.takara.ai/p/2612.39258",
+    "raw_summary": "In evidence-based medicine, published reports on clinical trials are often never linked to their corresponding trial, a gap that undermines the systematic reviews and meta-analyses built on this evidence. Because no suitable benchmark existed to study this problem, we constructed one from a Cochrane-originating schizophrenia study-based register, spanning 23,696 reports and 16,125 trials, and use it to evaluate state-of-the-art general-purpose and biomedical embedding models under a realistic, noisy, partially multilingual retrieval setting. Additionally, we show that contrastive fine-tuning alone already substantially improves report-trial linkage performance, raising R@1 from 78.8 for the largest domain-specific model evaluated (7B parameters) to 84.8 with a model 60 times smaller. This fine-tuned model also outperforms OpenAI's much larger general-purpose text-embedding-3-large model. Training on human-annotated medical concepts further improves the model's ability to extract those concepts, with limited benefit for the linkage task itself.",
+    "source": "Takara Daily Papers",
+    "published": "Wed, 23 Dec 2026 14:55:23 +0000"
+  },
+  {
+    "raw_title": "Calibration Without a Calibration Set: Analytic Leave-One-Out Temperature Scaling for Ridge Classifiers",
+    "link": "https://tldr.takara.ai/p/2612.39656",
+    "raw_summary": "Ridge classifiers provide an analytic approach to adapting pretrained models to downstream classification tasks by learning a linear prediction head through regularized least squares on frozen feature representations. However, applying softmax directly to their class scores can produce substantially underconfident predictions, even when classification accuracy is high. To address this problem, we propose an analytic calibration framework that requires no separate calibration set. The framework recovers exact leave-one-out predictions from a single ridge fit by analytically removing each training sample's influence on its own fitted scores. These predictions are used to jointly select the regularization strength and a positive score scale, equivalent to inverse temperature, by minimizing the leave-one-out negative log-likelihood. The computational formulation relies on Cholesky factorization and triangular solves, avoiding both the construction of the full hat matrix and repeated classifier fitting. Experiments on two remote sensing imagery datasets, AIDERv2 and EuroSAT, across four pretrained backbones demonstrate substantial improvements in probabilistic prediction quality, with calibration performance generally comparable to held-out temperature scaling. We further examine the statistical and computational advantages of the proposed framework through comparisons with in-sample scaling, cross-validation-based calibration, and gradient-based linear probing. Among the studied ",
+    "source": "Takara Daily Papers",
+    "published": "Wed, 23 Dec 2026 18:15:10 +0000"
+  },
+  {
+    "raw_title": "SPM-Nav: Persistent Space--Portal Memory for Zero-Shot Object Navigation",
+    "link": "https://tldr.takara.ai/p/2612.39390",
+    "raw_summary": "Zero-shot object navigation requires long-horizon search in unseen environments, where effective decisions depend on both target likelihood and accumulated search history. However, existing spatial representations often leave search evidence and progress fragmented, limiting the persistence and reuse of search experience across revisits. To address this issue, SPM-Nav presents a zero-shot object navigation framework centered on Persistent Space-Portal Memory. Each Space maintains a persistent regional search state that consolidates regional semantics, target evidence, historical observations, negative evidence, and search progress across locations and viewpoints. Portals represent traversal-validated inter-Space transitions and preserve reusable connectivity between regions. Building upon this memory, Adaptive Space Search dynamically adjusts local search effort according to accumulated Space states, reducing redundant inspection while preserving essential inter-region connectivity. SPM-Nav is evaluated on HM3D-v1, HM3D-v2, and MP3D, achieving success rates of 70.6%, 83.8%, and 55.7%, respectively. Component ablations and mechanism analyses provide complementary evidence for the roles of persistent search states, reusable inter-Space transitions, and memory-conditioned adaptive allocation.",
+    "source": "Takara Daily Papers",
+    "published": "Wed, 23 Dec 2026 15:53:17 +0000"
+  },
+  {
+    "raw_title": "RhythmFlow: Adaptive and Uncertainty-Aware Remote Photoplethysmography with Flow Matching",
+    "link": "https://tldr.takara.ai/p/2612.38131",
+    "raw_summary": "Remote photoplethysmography (rPPG) recovers the blood volume pulse waveform from subtle colour and motion changes in facial video. Most deep methods regress a single waveform, yet many waveforms plausibly fit a given video, and the ground-truth label varies with measurement conditions, subject, and the body site where it is recorded. A single estimate is pulled toward their average and cannot provide confidence measurements. Recent generative work recovers this diversity, but it generates from hand-crafted facial summaries rather than the video itself, discarding the spatial detail that backbones operating directly on the video exploit. We present RhythmFlow, a conditional flow-matching formulation of rPPG. A periodic-sparse-attention video backbone transports a Gaussian sample to the pulse waveform, conditioned on two complementary views. The image plane preserves the periphery and motion context, while its UV space provides a pose-invariant facial representation. Since accuracy degrades under unseen capture conditions, we further propose a label-free test-time adaptation built on the equivariance of heart rate to temporal resampling. Predictions on rescaled copies of a clip must agree once mapped back, and their average becomes a pseudo-label. Repeated draws per clip also expose predictive uncertainty, which we calibrate into a per-window band whose width tracks reliability and flags failing windows. RhythmFlow sets the lowest heart-rate RMSE on four benchmarks and the lowe",
+    "source": "Takara Daily Papers",
+    "published": "Wed, 23 Dec 2026 01:21:36 +0000"
   }
 ]

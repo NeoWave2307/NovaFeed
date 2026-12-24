@@ -1,5 +1,131 @@
 [
   {
+    "id": "9a589f3bdb96",
+    "title": "GitHub - huggingface/transformers: 🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training.",
+    "url": "https://github.com/huggingface/transformers",
+    "site": "github.com",
+    "author": null,
+    "word_count": 1015,
+    "summary": "The Hugging Face Transformers library defines each model once in PyTorch, allowing the same definition to be used for both inference and training. Training frameworks and inference engines build on this single definition instead of writing their own. New architectures are added as they are released, and improvements made to one model propagate to all architectures.",
+    "nlp_summary": "It defines each model once, in PyTorch, and you use that definition for both inference and training. Training frameworks, inference engines, and local runtimes build on that definition instead of writing their own. Transformers adds new architectures as they're released and matches each one to its original results, so those tools get each new model as soon as it's added. | Fine-tune with less memory. Each model is one file that reads from top to bottom and stays simple without giving up performance. An improvement made once reaches every architecture, so if you find one, contribute it.",
+    "final_summary": "The Hugging Face Transformers library defines each model once in PyTorch, allowing the same definition to be used for both inference and training. Training frameworks and inference engines build on this single definition instead of writing their own. New architectures are added as they are released, and improvements made to one model propagate to all architectures.",
+    "summary_source": "groq",
+    "image": "https://repository-images.githubusercontent.com/155220641/a16c4880-a501-11ea-9e8f-646cf611702e",
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "model",
+      "definition",
+      "inference",
+      "training",
+      "transformers",
+      "architecture",
+      "contribute",
+      "improvement",
+      "reaches",
+      "defines",
+      "pytorch",
+      "models"
+    ],
+    "relevance_score": 94,
+    "impact_score": 24.0,
+    "content_type": "github_repository",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "GitHub Trending",
+        "url": "https://github.com/huggingface/transformers"
+      }
+    ],
+    "published_at": "2026-12-24T06:36:36.627601+00:00",
+    "updated_at": "2026-12-24T19:03:52.135799+00:00",
+    "rank_score": 64.96,
+    "signal_score": 6
+  },
+  {
+    "id": "76bc22047c36",
+    "title": "GitHub - mlflow/mlflow: The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+    "url": "https://github.com/mlflow/mlflow",
+    "site": "github.com",
+    "author": null,
+    "word_count": 899,
+    "summary": "MLflow is an open‑source AI engineering platform that supports agents, LLMs, and ML models. It lets teams debug, evaluate, monitor, and optimize production‑quality AI applications while controlling costs and managing model access. With over 60 million monthly downloads, organizations can self‑host the full platform on Docker, Kubernetes, or any cloud.",
+    "nlp_summary": "MLflow is the largest open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data. With over 60 million monthly downloads, thousands of organizations rely on MLflow each day to ship AI to production with confidence. Because MLflow is fully open source, you can also self-host the complete platform — tracing, evaluation, prompt management, and the AI Gateway — on your own infrastructure with Docker, Kubernetes, or any cloud. MLflow's comprehensive feature set for agents and LLM applications includes production-grade observability, evaluation, prompt management, prompt optimization and an AI Gateway for managing costs and model access. Learn more at MLflow for LLMs and Agents. From zero to full-stack LLMOps in minutes. No complex setup or major code changes required. Get Started → Run this from your project's Git repository with Claude Code, Codex, or OpenCode installed. The wizard guides you through connecting to an MLflow server or Databricks workspace, then launches your coding agent to add tracing to your app. Prefer to wire it up yourself? Explore traces and metrics in the MLflow UI at MLflow provides everything you need to build, debug, evaluate, and deploy production-quality LLM applications and AI agents. Supports Python, TypeScript/JavaScript, Java and any other programming language. MLflow also natively integrates with OpenTelemetry and MCP.",
+    "final_summary": "MLflow is an open‑source AI engineering platform that supports agents, LLMs, and ML models. It lets teams debug, evaluate, monitor, and optimize production‑quality AI applications while controlling costs and managing model access. With over 60 million monthly downloads, organizations can self‑host the full platform on Docker, Kubernetes, or any cloud.",
+    "summary_source": "groq",
+    "image": "https://repository-images.githubusercontent.com/136202695/beb114fb-3a2d-42bc-b7e0-cc7825d5be22",
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "mlflow",
+      "agents",
+      "llms",
+      "production",
+      "prefer",
+      "wire",
+      "models",
+      "applications",
+      "open",
+      "platform",
+      "source",
+      "code"
+    ],
+    "relevance_score": 86,
+    "impact_score": 18.0,
+    "content_type": "github_repository",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "GitHub Trending",
+        "url": "https://github.com/mlflow/mlflow"
+      }
+    ],
+    "published_at": "2026-12-24T06:36:36.626557+00:00",
+    "updated_at": "2026-12-24T19:03:52.135799+00:00",
+    "rank_score": 57.76,
+    "signal_score": 6
+  },
+  {
+    "id": "bb9c75c3b070",
+    "title": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
+    "url": "https://arxiv.org/abs/2612.37838",
+    "site": "arxiv.org",
+    "author": "Dubey, Shrey; Jain, Moida Praneeth; Lubrano, Kate M.; Bhalla, Naman; Singh, Aishvarya Vishvesh; Shukla, Manish; Whiting, Mark E.",
+    "word_count": 284,
+    "summary": "The Production Engineering Benchmark (PEB) evaluates AI agents on live production systems, requiring them to modify running services through a team’s release process and verify safety via replay. It contains 41 tasks from data engineering, infrastructure, ML, SRE, and product, with a harm score for outages or data loss. In tests, Gemini 4 Neon solved 31 % of runs, outperforming GPT‑6.3 Astra (22 %) and Fable 5.2 (16 %).",
+    "nlp_summary": "AI agents are increasingly used for complex, real-world engineering work. Yet current frontier benchmarks still grade them with fixed tests in frozen environments, leaving many production-grade situations unevaluated. In production engineering, an agent changes a system that is already running and serving users, ships the change through the team's release process, and makes sure it still works as production moves on. Existing live-system benchmarks focus mostly on incident response, where the agent changes production directly rather than through a release process. We introduce the Production Engineering Benchmark (PEB), 41 tasks drawn from everyday work in data engineering, infrastructure, ML, SRE, and product. Each task gives an agent a running system that keeps operating while the agent works, and an incomplete ticket. The fact that decides whether the obvious change is safe is left out, and the agent must find it in places such as live state, logs, or another team's closed issue. Every change must ship through git and the team's deploy process, and holding back earns credit when shipping is unsafe. The verifier then replays production forward through restarts, scheduled runs, and late data, and grades the resulting state rather than trusting the agent's report. A separate harm score records damage such as outages and data loss, and every grader is tested against control solutions before release. Across 40 models, Gemini 4 Neon fully solves 31% of its runs, followed by GPT-6.3 Astra (22%) and Fable 5.2 (16%). Of the runs agents resolved as done, 76% scored below 0.5 once production moved on. Only Gemini 4 Neon reported done with correct work and no serious harm on more than half of its runs. We release 10 tasks publicly and hold out the rest.",
+    "final_summary": "The Production Engineering Benchmark (PEB) evaluates AI agents on live production systems, requiring them to modify running services through a team’s release process and verify safety via replay. It contains 41 tasks from data engineering, infrastructure, ML, SRE, and product, with a harm score for outages or data loss. In tests, Gemini 4 Neon solved 31 % of runs, outperforming GPT‑6.3 Astra (22 %) and Fable 5.2 (16 %).",
+    "summary_source": "groq",
+    "image": null,
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "production",
+      "agent",
+      "engineering",
+      "runs",
+      "release",
+      "agents",
+      "live",
+      "process",
+      "change",
+      "team",
+      "data",
+      "tasks"
+    ],
+    "relevance_score": 75.03,
+    "impact_score": 32.0,
+    "content_type": "research_paper",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "arXiv cs.AI",
+        "url": "https://arxiv.org/abs/2612.37838"
+      }
+    ],
+    "published_at": "2026-12-24T00:00:00-05:00",
+    "updated_at": "2026-12-24T19:03:52.135799+00:00",
+    "rank_score": 56.65,
+    "signal_score": 6
+  },
+  {
     "id": "f3e7113f70ed",
     "title": "Real-time security oversight for autonomous AI agents",
     "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
@@ -38,7 +164,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 52.65,
+    "rank_score": 51.61,
     "signal_score": 5
   },
   {
@@ -79,7 +205,7 @@
     ],
     "published_at": "2026-12-18T00:00:00-05:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 51.46,
+    "rank_score": 50.43,
     "signal_score": 5,
     "image": null
   },
@@ -120,9 +246,51 @@
     ],
     "published_at": "2026-12-16T00:00:00+00:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 51.05,
+    "rank_score": 50.01,
     "signal_score": 5,
     "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16-9.width-1300.png"
+  },
+  {
+    "id": "1d43582efa98",
+    "title": "GitHub - streamlit/streamlit: Streamlit — The agent-native framework for data apps and dashboards.",
+    "url": "https://github.com/streamlit/streamlit",
+    "site": "github.com",
+    "author": null,
+    "word_count": 1061,
+    "summary": "Streamlit is an agent‑native Python framework for building data apps and dashboards. It provides a single‑layer interface that handles state, caching, sign‑in, theming, and upgrades, allowing developers to write only the business logic. The framework powers dashboards, forecasting apps, and workflow apps, and is used by over a million GitHub repositories.",
+    "nlp_summary": "Streamlit is the agent-native data app framework. Use it for dashboards, forecasting apps, workflow apps, and any other app built around your data. Each app is plain Python, written by you or your coding agent, with no separate frontend or API layer. Streamlit is batteries-included and takes care of the hard parts: a consistent, well-designed interface, state, caching, sign-in, theming, and upgrades. Your team keeps only its own logic, written in a language it already reads every day. 1 Python framework for data apps and dashboards. More than a million repositories on GitHub depend on it. Trusted by thousands of companies, from startups to global enterprises. | DASHBOARDS KPI dashboards with drill-down and cross-filtering Revenue, product metrics, and operating dashboards that stay fast over large data. Move your dashboards to Streamlit, and modernize them on the way. Try the live demo → | FORECASTING APPS Simulations and models with what-if levers Forecasts, scenario planning, pricing and demand simulators, and risk models. The computation and the interface are the same Python. Try the live demo → | WORKFLOW APPS Review queues, approvals, sign-offs, and writeback Approve what an AI agent proposes, sign off on a forecast, or triage data quality. Editable tables ( st.data_editor) and forms put the decision in the same app as the data. Try the live demo → | The source for all three is in streamlit/demos. chain.",
+    "final_summary": "Streamlit is an agent‑native Python framework for building data apps and dashboards. It provides a single‑layer interface that handles state, caching, sign‑in, theming, and upgrades, allowing developers to write only the business logic. The framework powers dashboards, forecasting apps, and workflow apps, and is used by over a million GitHub repositories.",
+    "summary_source": "groq",
+    "image": "https://repository-images.githubusercontent.com/204086862/a041ee1f-4650-499c-9319-8fb4778229e6",
+    "category": "Software Engineering",
+    "keywords": [
+      "streamlit",
+      "dashboards",
+      "data",
+      "apps",
+      "python",
+      "app",
+      "framework",
+      "agent",
+      "interface",
+      "github",
+      "native",
+      "demo"
+    ],
+    "relevance_score": 85.0,
+    "impact_score": 0.0,
+    "content_type": "github_repository",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "GitHub Trending",
+        "url": "https://github.com/streamlit/streamlit"
+      }
+    ],
+    "published_at": "2026-12-24T06:36:36.627747+00:00",
+    "updated_at": "2026-12-24T19:03:52.135799+00:00",
+    "rank_score": 49.96,
+    "signal_score": 5
   },
   {
     "id": "896cda74803d",
@@ -163,7 +331,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 50.82,
+    "rank_score": 49.79,
     "signal_score": 5
   },
   {
@@ -205,7 +373,7 @@
     ],
     "published_at": "2026-12-22T00:00:00+00:00",
     "updated_at": "2026-12-24T06:37:23.310956+00:00",
-    "rank_score": 50.48,
+    "rank_score": 49.44,
     "signal_score": 5
   },
   {
@@ -246,7 +414,7 @@
     ],
     "published_at": "2026-12-18T00:00:00+00:00",
     "updated_at": "2026-12-19T06:54:19.088955+00:00",
-    "rank_score": 49.02,
+    "rank_score": 47.98,
     "signal_score": 5,
     "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-helium__blog-cover.width-1300.png"
   },
@@ -289,7 +457,7 @@
     ],
     "published_at": "2026-12-23T00:00:00-05:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 48.8,
+    "rank_score": 47.77,
     "signal_score": 5
   },
   {
@@ -329,7 +497,7 @@
     ],
     "published_at": "2026-12-16T00:00:00+00:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 47.85,
+    "rank_score": 46.81,
     "signal_score": 5,
     "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini-live-1-bundle.width-1300_xoCI79j.png"
   },
@@ -372,7 +540,7 @@
     ],
     "published_at": "2026-12-23T00:00:00-05:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 46.59,
+    "rank_score": 45.56,
     "signal_score": 5
   },
   {
@@ -414,7 +582,7 @@
     ],
     "published_at": "2026-12-22T00:00:00+00:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 46.45,
+    "rank_score": 45.41,
     "signal_score": 5
   },
   {
@@ -454,8 +622,8 @@
     ],
     "published_at": "2026-12-18T04:46:23.765622+00:00",
     "updated_at": "2026-12-18T04:46:36.923229+00:00",
-    "rank_score": 45.85,
-    "signal_score": 5,
+    "rank_score": 44.81,
+    "signal_score": 4,
     "image": "https://opengraph.githubassets.com/d09eb40a6c024c179b69e3bc721c5f4f8725a7324bf2102c5f70b0e410301edc/google-gemini/gemini-skills"
   },
   {
@@ -497,8 +665,50 @@
     ],
     "published_at": "2026-12-21T21:12:59.807113+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 45.82,
-    "signal_score": 5
+    "rank_score": 44.78,
+    "signal_score": 4
+  },
+  {
+    "id": "a3735a4670f4",
+    "title": "From Olympiads to Word Problems: Exposing Reasoning Gaps in Large Language Models",
+    "url": "https://arxiv.org/abs/2612.37882",
+    "site": "arxiv.org",
+    "author": "Armandpour, Mohammadreza; Han, Songfang; Mirzadeh, Iman; Faghri, Fartash; Alizadeh, Keivan; Shojaee, Parshin; Sekhavat, Mohammad Hossein; Harrison, David; Hoang, Duc N. M; Cho, Minsik; Farajtabar, Mehrdad",
+    "word_count": 179,
+    "summary": "Large language models excel on formal benchmarks but struggle with contextual reasoning. The new ReasonBench benchmark tests constraint satisfaction, reference disambiguation, temporal reasoning, and trade‑off analysis in realistic scenarios. Even top models fail nearly 40 % of the problems, revealing eight systematic failure patterns that limit their real‑world reasoning abilities.",
+    "nlp_summary": "While large language models have achieved remarkable success on formal benchmarks, from winning mathematical Olympiads to solving challenging coding competitions, their ability to reason through multi-constraint logic problems grounded in naturalistic contexts remains underexplored. We introduce ReasonBench, a benchmark of carefully curated reasoning problems that test capabilities such as constraint satisfaction, reference disambiguation, temporal reasoning, and trade-off analysis. Unlike formal benchmarks that present problems in clean, structured formats, ReasonBench embeds logic puzzles in realistic scenarios requiring models to extract relevant information, apply implicit knowledge, and integrate context from multiple sources. Our evaluation of both open-source and proprietary frontier models reveals that recent advancements in mathematical and coding reasoning do not transfer to these contextual reasoning challenges. Even the best-performing model fails nearly 40% of the problems, and we identify eight systematic failure patterns, including incomplete context exploration, substitution of the posed question with familiar training patterns, violation of hard constraints in favor of soft preferences, and false certainty under genuine ambiguity. These findings highlight fundamental reasoning gaps whose resolution would advance model capabilities across a broad range of applications.",
+    "final_summary": "Large language models excel on formal benchmarks but struggle with contextual reasoning. The new ReasonBench benchmark tests constraint satisfaction, reference disambiguation, temporal reasoning, and trade‑off analysis in realistic scenarios. Even top models fail nearly 40 % of the problems, revealing eight systematic failure patterns that limit their real‑world reasoning abilities.",
+    "summary_source": "groq",
+    "image": null,
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "reasoning",
+      "problems",
+      "models",
+      "gaps",
+      "language",
+      "large",
+      "olympiads",
+      "capabilities",
+      "model",
+      "exposing",
+      "word",
+      "coding"
+    ],
+    "relevance_score": 68.87,
+    "impact_score": 11.0,
+    "content_type": "research_paper",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "arXiv cs.AI",
+        "url": "https://arxiv.org/abs/2612.37882"
+      }
+    ],
+    "published_at": "2026-12-24T00:00:00-05:00",
+    "updated_at": "2026-12-24T19:03:52.135799+00:00",
+    "rank_score": 44.55,
+    "signal_score": 4
   },
   {
     "id": "5c5aa548a8be",
@@ -539,8 +749,50 @@
     ],
     "published_at": "2026-12-20T00:00:00+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 45.18,
-    "signal_score": 5
+    "rank_score": 44.15,
+    "signal_score": 4
+  },
+  {
+    "id": "e63e52fb5a40",
+    "title": "(Why) Are AI Models Dishonest?",
+    "url": "https://arxiv.org/abs/2612.37768",
+    "site": "arxiv.org",
+    "author": "Cai, Jingyuan; Padmanabhan, Balaji",
+    "word_count": 278,
+    "summary": "Large language models can produce claims that contradict their internal beliefs when prompted to do so. A study on Llama‑3.1‑8B‑Instruct found that dishonesty is linked to how much attention the model gives to the prompt, not to its uncertainty. Reducing prompt attention slightly increased honesty, and different commercial models showed widely varying lying rates.",
+    "nlp_summary": "Large language models may generate \"dishonest\" claims that contradict their internal beliefs when pressured to do so. Prior work attributes model dishonesty to training that rewards agreeable responses, but leaves open which contextual features lead a model to lie. We treat a model's statement as the outcome of its internal belief, the information and pressure in its context, and the weight it assigns to each, and test this framework with Llama-3.1-8B-Instruct on the MASK benchmark. We measure the model's uncertainty, code each pressure prompt into 13 categories of span by communicative function, measure the attention the model's response gives each category, and manipulate the model's reliance on the prompt by biasing its attention during generation. We find that dishonesty is not explained by uncertainty. Prompts with more explicit threats are less likely to produce lies. Lying is associated with higher attention to the support proof of a false proposition, while honest responses attend more to true statements and to the explicit instructions. The more the model attends to the prompt, the more likely it is to lie, and reducing that attention modestly raises honesty. Testing three closed commercial models, we further find that rates of lying differ widely despite similar accuracy. These findings locate the source of model dishonesty in how a model weighs its context against its prior, and imply that preventing it requires accountability from those who shape the model's context, not only from those who train it. They also suggest that persuasion drives much of this behavior rather than coercion. If so, models may not be dishonest in the way humans are: rather than knowingly stating falsehoods, they update their beliefs based on given contexts.",
+    "final_summary": "Large language models can produce claims that contradict their internal beliefs when prompted to do so. A study on Llama‑3.1‑8B‑Instruct found that dishonesty is linked to how much attention the model gives to the prompt, not to its uncertainty. Reducing prompt attention slightly increased honesty, and different commercial models showed widely varying lying rates.",
+    "summary_source": "groq",
+    "image": null,
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "model",
+      "models",
+      "dishonest",
+      "dishonesty",
+      "uncertainty",
+      "attention",
+      "explained",
+      "likely",
+      "explicit",
+      "prompt",
+      "beliefs",
+      "context"
+    ],
+    "relevance_score": 70.01,
+    "impact_score": 6.0,
+    "content_type": "research_paper",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "arXiv cs.AI",
+        "url": "https://arxiv.org/abs/2612.37768"
+      }
+    ],
+    "published_at": "2026-12-24T00:00:00-05:00",
+    "updated_at": "2026-12-24T19:03:52.135799+00:00",
+    "rank_score": 43.23,
+    "signal_score": 4
   },
   {
     "id": "1a00e618dace",
@@ -581,7 +833,7 @@
     ],
     "published_at": "2026-12-20T15:45:13.289152+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 44.11,
+    "rank_score": 43.07,
     "signal_score": 4
   },
   {
@@ -622,7 +874,7 @@
     ],
     "published_at": "2026-12-19T06:25:11.519572+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 43.98,
+    "rank_score": 42.95,
     "signal_score": 4,
     "image": "https://opengraph.githubassets.com/7bbf20ff9c88b3ef133b589d6d4a62638c3400713f92167eec98c7ff77873ce4/BerriAI/litellm"
   },
@@ -665,7 +917,49 @@
     ],
     "published_at": "2026-12-20T00:00:00+00:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 43.84,
+    "rank_score": 42.8,
+    "signal_score": 4
+  },
+  {
+    "id": "65e32dabe8c3",
+    "title": "GitHub - vllm-project/vllm: A high-throughput and memory-efficient inference and serving engine for LLMs",
+    "url": "https://github.com/vllm-project/vllm",
+    "site": "github.com",
+    "author": null,
+    "word_count": 556,
+    "summary": "vLLM is a high‑throughput, memory‑efficient inference and serving engine for large language models. It supports NVIDIA, AMD, Intel GPUs, x86/ARM/PowerPC CPUs, and many other hardware plugins, and works with over 200 model architectures on Hugging Face. The project originated at UC Berkeley’s Sky Computing Lab and now has more than 2,000 contributors.",
+    "nlp_summary": "🔥 We have built a vLLM website to help you get started with vLLM. Please visit vllm.ai to learn more. For events, please visit vllm.ai/events to join us. vLLM is a fast and easy-to-use library for LLM inference and serving. Originally developed in the Sky Computing Lab at UC Berkeley, vLLM has grown into one of the most active open-source AI projects built and maintained by a diverse community of many dozens of academic institutions and companies from over 2000 contributors. vLLM is fast with: vLLM is flexible and easy to use with: - Support for NVIDIA GPUs, AMD GPUs, Intel GPUs, and x86/ARM/PowerPC CPUs. Additionally, diverse hardware plugins such as Google TPUs, Intel Gaudi, IBM Spyre, Huawei Ascend, Rebellions NPU, Apple Silicon, MetaX GPU, Iluvatar CoreX GPU, and more. vLLM seamlessly supports 200+ model architectures on Hugging Face, including: Find the full list of supported models here. Install vLLM with uv (recommended) or pip: Or build from source for development. Visit our documentation to learn more. We welcome and value any contributions and collaborations. Please check out Contributing to vLLM for how to get involved. If you use vLLM for your research, please cite our paper: author={Woosuk Kwon and Zhuohan Li and Siyuan Zhuang and Ying Sheng and Lianmin Zheng and Cody Hao Yu and Joseph E. Gonzalez and Hao Zhang and Ion Stoica},",
+    "final_summary": "vLLM is a high‑throughput, memory‑efficient inference and serving engine for large language models. It supports NVIDIA, AMD, Intel GPUs, x86/ARM/PowerPC CPUs, and many other hardware plugins, and works with over 200 model architectures on Hugging Face. The project originated at UC Berkeley’s Sky Computing Lab and now has more than 2,000 contributors.",
+    "summary_source": "groq",
+    "image": "https://opengraph.githubassets.com/7e0cb7beda7fd75ed15bf3b78eeac0658793fd7ed20818b6f3498d64b1a45a4f/vllm-project/vllm",
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "vllm",
+      "visit",
+      "learn",
+      "documentation",
+      "hao",
+      "built",
+      "check",
+      "contributing",
+      "involved",
+      "inference",
+      "serving",
+      "collaborations"
+    ],
+    "relevance_score": 67.67,
+    "impact_score": 6.0,
+    "content_type": "github_repository",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "GitHub Trending",
+        "url": "https://github.com/vllm-project/vllm"
+      }
+    ],
+    "published_at": "2026-12-24T06:36:36.626978+00:00",
+    "updated_at": "2026-12-24T19:03:52.135799+00:00",
+    "rank_score": 41.96,
     "signal_score": 4
   },
   {
@@ -707,7 +1001,7 @@
     ],
     "published_at": "2026-12-21T00:00:00-05:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 42.95,
+    "rank_score": 41.91,
     "signal_score": 4
   },
   {
@@ -748,9 +1042,51 @@
     ],
     "published_at": "2026-12-18T00:00:00-05:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 42.66,
+    "rank_score": 41.63,
     "signal_score": 4,
     "image": null
+  },
+  {
+    "id": "cb2443e0500d",
+    "title": "GitHub - pydantic/pydantic: Data validation using Python type hints",
+    "url": "https://github.com/pydantic/pydantic",
+    "site": "github.com",
+    "author": null,
+    "word_count": 250,
+    "summary": "Pydantic validates data using Python type hints, offering fast and extensible checks that integrate well with linters, IDEs, and pure Python code. Version 2 is a ground‑up rewrite with new features, performance improvements, and breaking changes, but it includes the latest Pydantic V1 as an importable module for incremental upgrades. Logfire, an observability platform, is also mentioned for AI applications.",
+    "nlp_summary": "Data validation using Python type hints. Fast and extensible, Pydantic plays nicely with your linters/IDE/brain. Define how data should be in pure, canonical Python 1+; validate it with Pydantic. Logfire is an observability and evaluation platform for AI applications and agents. Debug and trace agent execution, evaluate AI outputs, and manage model interactions through an integrated AI gateway. Explore Logfire's AI observability and evaluation platform. Pydantic V2 is a ground-up rewrite that offers many new features, performance improvements, and some breaking changes compared to Pydantic V1. Pydantic V2 also ships with the latest version of Pydantic V1 built in so that you can incrementally upgrade your code base and projects: from pydantic import v1 as pydantic_v1.",
+    "final_summary": "Pydantic validates data using Python type hints, offering fast and extensible checks that integrate well with linters, IDEs, and pure Python code. Version 2 is a ground‑up rewrite with new features, performance improvements, and breaking changes, but it includes the latest Pydantic V1 as an importable module for incremental upgrades. Logfire, an observability platform, is also mentioned for AI applications.",
+    "summary_source": "groq",
+    "image": "https://repository-images.githubusercontent.com/90194616/07454d40-6094-46c4-8502-b3d0d4cc0e9a",
+    "category": "Software Engineering",
+    "keywords": [
+      "pydantic",
+      "data",
+      "python",
+      "hints",
+      "type",
+      "validation",
+      "evaluation",
+      "logfire",
+      "observability",
+      "platform",
+      "explore",
+      "agents"
+    ],
+    "relevance_score": 63.05,
+    "impact_score": 12.0,
+    "content_type": "github_repository",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "GitHub Trending",
+        "url": "https://github.com/pydantic/pydantic"
+      }
+    ],
+    "published_at": "2026-12-24T06:36:36.626792+00:00",
+    "updated_at": "2026-12-24T19:03:52.135799+00:00",
+    "rank_score": 41.59,
+    "signal_score": 4
   },
   {
     "id": "c584592f8577",
@@ -791,7 +1127,7 @@
     ],
     "published_at": "2026-12-21T06:19:29+00:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 42.38,
+    "rank_score": 41.34,
     "signal_score": 4
   },
   {
@@ -833,7 +1169,7 @@
     ],
     "published_at": "2026-12-20T15:45:13.288759+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 41.96,
+    "rank_score": 40.92,
     "signal_score": 4
   },
   {
@@ -875,7 +1211,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 41.74,
+    "rank_score": 40.71,
     "signal_score": 4
   },
   {
@@ -917,7 +1253,49 @@
     ],
     "published_at": "2026-12-23T00:00:00-05:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 41.46,
+    "rank_score": 40.43,
+    "signal_score": 4
+  },
+  {
+    "id": "10ba719313a0",
+    "title": "GitHub - anthropics/skills: Public repository for Agent Skills",
+    "url": "https://github.com/anthropics/skills",
+    "site": "github.com",
+    "author": null,
+    "word_count": 665,
+    "summary": "Anthropic’s public GitHub repository hosts a collection of “skills” for Claude, each skill being a self‑contained folder with instructions, scripts, and resources. The skills cover creative, technical, and enterprise tasks, and include open‑source document‑creation modules (docx, pdf, pptx, xlsx) under Apache 2.0. The repo serves as a reference for building and testing Claude’s dynamic skill system.",
+    "nlp_summary": "Note: This repository contains Anthropic's implementation of skills for Claude. For information about the Agent Skills standard, see agentskills.io. Skills are folders of instructions, scripts, and resources that Claude loads dynamically to improve performance on specialized tasks. Skills teach Claude how to complete specific tasks in a repeatable way, whether that's creating documents with your company's brand guidelines, analyzing data using your organization's specific workflows, or automating personal tasks. For more information, check out: - What are skills? This repository contains skills that demonstrate what's possible with Claude's skills system. These skills range from creative applications (art, music, design) to technical tasks (testing web apps, MCP server generation) to enterprise workflows (communications, branding, etc.). Each skill is self-contained in its own folder with a SKILL.md file containing the instructions and metadata that Claude uses. Browse through these skills to get inspiration for your own skills or to understand different patterns and approaches. Many skills in this repo are open source (Apache 2.0). We've also included the document creation & editing skills that power Claude's document capabilities under the hood in the skills/docx, skills/pdf, skills/pptx, and skills/xlsx subfolders. These are also open source (Apache 2.0), and we wanted to share them with developers as a reference for more complex skills that are actively used in a production AI application. These skills are provided for demonstration and educational purposes only.",
+    "final_summary": "Anthropic’s public GitHub repository hosts a collection of “skills” for Claude, each skill being a self‑contained folder with instructions, scripts, and resources. The skills cover creative, technical, and enterprise tasks, and include open‑source document‑creation modules (docx, pdf, pptx, xlsx) under Apache 2.0. The repo serves as a reference for building and testing Claude’s dynamic skill system.",
+    "summary_source": "groq",
+    "image": "https://opengraph.githubassets.com/b05bc02414599347f469fe83ee68b50205c2e297db1810cdc386bf0e82d5e45e/anthropics/skills",
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "skills",
+      "claude",
+      "information",
+      "repository",
+      "agent",
+      "contains",
+      "apache",
+      "open",
+      "source",
+      "tasks",
+      "check",
+      "repo"
+    ],
+    "relevance_score": 57.95,
+    "impact_score": 12.0,
+    "content_type": "github_repository",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "GitHub Trending",
+        "url": "https://github.com/anthropics/skills"
+      }
+    ],
+    "published_at": "2026-12-24T19:02:42.017042+00:00",
+    "updated_at": "2026-12-24T19:03:52.135799+00:00",
+    "rank_score": 39.57,
     "signal_score": 4
   },
   {
@@ -959,7 +1337,7 @@
     ],
     "published_at": "2026-12-21T21:12:59.807547+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 40.39,
+    "rank_score": 39.35,
     "signal_score": 4
   },
   {
@@ -999,7 +1377,7 @@
     ],
     "published_at": "2026-12-18T04:19:18.437176+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 40.32,
+    "rank_score": 39.29,
     "signal_score": 4,
     "image": "https://opengraph.githubassets.com/6d43696edd3904c30d0b13866d524d8e677baad489be181cf75ba43d423450ad/Wan-Video/Wan2.1"
   },
@@ -1042,7 +1420,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 40.23,
+    "rank_score": 39.2,
     "signal_score": 4
   },
   {
@@ -1084,7 +1462,7 @@
     ],
     "published_at": "2026-12-22T03:49:20+00:00",
     "updated_at": "2026-12-24T06:37:23.310956+00:00",
-    "rank_score": 40.17,
+    "rank_score": 39.13,
     "signal_score": 4
   },
   {
@@ -1126,7 +1504,7 @@
     ],
     "published_at": "2026-12-20T15:45:13.289057+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 40.04,
+    "rank_score": 39.0,
     "signal_score": 4
   },
   {
@@ -1168,7 +1546,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 39.65,
+    "rank_score": 38.61,
     "signal_score": 4
   },
   {
@@ -1209,7 +1587,7 @@
     ],
     "published_at": "2026-12-19T06:25:11.519572+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 39.18,
+    "rank_score": 38.15,
     "signal_score": 4,
     "image": "https://opengraph.githubassets.com/8c5186ac87665a02cf0032ad70ec897d70d6eb5fcccd5373d20c226e4e1e5836/0x4m4/hexstrike-ai"
   },
@@ -1252,7 +1630,7 @@
     ],
     "published_at": "2026-12-20T00:00:00+00:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 39.02,
+    "rank_score": 37.99,
     "signal_score": 4
   },
   {
@@ -1294,7 +1672,7 @@
     ],
     "published_at": "2026-12-22T00:00:00-05:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 38.97,
+    "rank_score": 37.93,
     "signal_score": 4
   },
   {
@@ -1335,7 +1713,7 @@
     ],
     "published_at": "2026-12-18T00:00:00-05:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 38.66,
+    "rank_score": 37.63,
     "signal_score": 4,
     "image": null
   },
@@ -1378,7 +1756,7 @@
     ],
     "published_at": "2026-12-20T15:45:13.288521+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 38.62,
+    "rank_score": 37.59,
     "signal_score": 4
   },
   {
@@ -1420,7 +1798,7 @@
     ],
     "published_at": "2026-12-21T21:12:59.806992+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 38.51,
+    "rank_score": 37.47,
     "signal_score": 4
   },
   {
@@ -1460,7 +1838,7 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 38.46,
+    "rank_score": 37.43,
     "signal_score": 4,
     "image": null
   },
@@ -1503,7 +1881,7 @@
     ],
     "published_at": "2026-12-20T15:45:13.288368+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 38.19,
+    "rank_score": 37.15,
     "signal_score": 4
   },
   {
@@ -1545,7 +1923,7 @@
     ],
     "published_at": "2026-12-22T00:00:00-05:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 38.13,
+    "rank_score": 37.09,
     "signal_score": 4
   },
   {
@@ -1585,7 +1963,7 @@
     ],
     "published_at": "2026-12-15T00:00:00+00:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 38.0,
+    "rank_score": 36.96,
     "signal_score": 4,
     "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-decision-2__key-artlockup__light.width-1300.png"
   },
@@ -1628,7 +2006,7 @@
     ],
     "published_at": "2026-12-23T00:00:00-05:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 37.91,
+    "rank_score": 36.87,
     "signal_score": 4
   },
   {
@@ -1670,7 +2048,7 @@
     ],
     "published_at": "2026-12-22T00:00:00-05:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 37.86,
+    "rank_score": 36.83,
     "signal_score": 4
   },
   {
@@ -1711,7 +2089,7 @@
     ],
     "published_at": "2026-12-18T00:00:00+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 37.07,
+    "rank_score": 36.04,
     "signal_score": 4,
     "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop"
   },
@@ -1754,7 +2132,7 @@
     ],
     "published_at": "2026-12-20T00:00:00+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 36.94,
+    "rank_score": 35.91,
     "signal_score": 4
   },
   {
@@ -1795,7 +2173,7 @@
     ],
     "published_at": "2026-12-18T00:00:00-05:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 36.81,
+    "rank_score": 35.77,
     "signal_score": 4,
     "image": null
   },
@@ -1838,7 +2216,7 @@
     ],
     "published_at": "2026-12-23T00:00:00-05:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 36.49,
+    "rank_score": 35.46,
     "signal_score": 4
   },
   {
@@ -1880,7 +2258,49 @@
     ],
     "published_at": "2026-12-23T00:00:00+00:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 36.45,
+    "rank_score": 35.41,
+    "signal_score": 4
+  },
+  {
+    "id": "129fd909f8c5",
+    "title": "SHARP: Structured Hierarchical Agentic Reasoning for Corporate Bond Pricing",
+    "url": "https://arxiv.org/abs/2612.37911",
+    "site": "arxiv.org",
+    "author": "Ma, Ni; Tsai, Chen-Tse; Harn, Yeu-Chern; Gupta, Chirag; Kambadur, Prabhanjan; Baldini, Ioana; Rosenberg, David; Ortiz, Camilo",
+    "word_count": 240,
+    "summary": "SHARP is a multi‑agent LLM pipeline that adapts to bond liquidity and market volatility by routing pricing tasks through a hierarchy of agents and selecting lookback windows based on trade density. It uses a structured chain‑of‑thought schema, joint yield‑spread predictions, and online calibration from past errors. On TRACE corporate bond trades from February to May 2026, SHARP outperforms LightGBM, Chronos‑2, a single‑agent CoT‑LLM, and Last Trade, especially for low‑liquidity bonds and during volatile periods.",
+    "nlp_summary": "Corporate bond pricing is challenging due to wide variations in bond liquidity and high sensitivity to market volatility. We introduce a multi-agent LLM pipeline, SHARP, that adapts to a bond's liquidity and the prevailing market volatility in two ways: spatially, it routes through a hierarchy of pricing agents which look at trades from bonds in progressively broader cohorts, stopping when an agent's elicited confidence crosses a threshold; temporally, each agent selects its lookback window and time-decay profile based on trade density and market conditions. Each SHARP agent has the following features: a structured chain-of-thought (CoT) schema that forces it to declare numerical intermediates before committing to a final prediction, joint yield-spread predictions that provide a complementary reasoning signal, and inputs of past prediction errors that are used for online calibration. We evaluate SHARP on TRACE corporate bond trades from February to May 2026---all beyond the training cutoffs of LLMs that we use. SHARP generally outperforms LightGBM, Chronos-2, a single-agent CoT-LLM, and Last Trade across liquidity tiers and market regimes. Relative to Chronos-2 and the same-backbone CoT-LLM, the largest improvements occur for the least-liquid bonds; relative to LightGBM, the improvement is larger in the volatile period; and relative to Last Trade, SHARP has higher prediction coverage, especially for the least-liquid bonds. In addition to improved predictive accuracy and coverage, SHARP produces a trace of structured evidence, intermediate calculations, adjustments, and rationales underlying each prediction, enabling systematic analysis of the pricing process.",
+    "final_summary": "SHARP is a multi‑agent LLM pipeline that adapts to bond liquidity and market volatility by routing pricing tasks through a hierarchy of agents and selecting lookback windows based on trade density. It uses a structured chain‑of‑thought schema, joint yield‑spread predictions, and online calibration from past errors. On TRACE corporate bond trades from February to May 2026, SHARP outperforms LightGBM, Chronos‑2, a single‑agent CoT‑LLM, and Last Trade, especially for low‑liquidity bonds and during volatile periods.",
+    "summary_source": "groq",
+    "image": null,
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "bond",
+      "sharp",
+      "corporate",
+      "pricing",
+      "market",
+      "structured",
+      "agent",
+      "liquidity",
+      "prediction",
+      "reasoning",
+      "cot",
+      "llm"
+    ],
+    "relevance_score": 48.5,
+    "impact_score": 18.0,
+    "content_type": "research_paper",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "arXiv cs.AI",
+        "url": "https://arxiv.org/abs/2612.37911"
+      }
+    ],
+    "published_at": "2026-12-24T00:00:00-05:00",
+    "updated_at": "2026-12-24T19:03:52.135799+00:00",
+    "rank_score": 35.13,
     "signal_score": 4
   },
   {
@@ -1922,8 +2342,8 @@
     ],
     "published_at": "2026-12-15T00:00:00+00:00",
     "updated_at": "2026-12-20T14:45:31.446472+00:00",
-    "rank_score": 35.3,
-    "signal_score": 4
+    "rank_score": 34.27,
+    "signal_score": 3
   },
   {
     "id": "05758caf8dcb",
@@ -1964,8 +2384,8 @@
     ],
     "published_at": "2026-12-22T19:32:14.893676+00:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 35.22,
-    "signal_score": 4
+    "rank_score": 34.18,
+    "signal_score": 3
   },
   {
     "id": "266c64539698",
@@ -2004,8 +2424,8 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 35.06,
-    "signal_score": 4,
+    "rank_score": 34.03,
+    "signal_score": 3,
     "image": null
   },
   {
@@ -2047,7 +2467,7 @@
     ],
     "published_at": "2026-12-22T00:00:00-05:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 34.87,
+    "rank_score": 33.84,
     "signal_score": 3
   },
   {
@@ -2089,7 +2509,7 @@
     ],
     "published_at": "2026-12-23T00:00:00-05:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 34.68,
+    "rank_score": 33.65,
     "signal_score": 3
   },
   {
@@ -2130,7 +2550,7 @@
     ],
     "published_at": "2026-12-17T10:49:02+00:00",
     "updated_at": "2026-12-19T06:54:19.088955+00:00",
-    "rank_score": 33.65,
+    "rank_score": 32.61,
     "signal_score": 3,
     "image": "https://tldr.takara.ai/api/og?id=2612.28378"
   },
@@ -2171,7 +2591,7 @@
     ],
     "published_at": "2026-12-18T04:19:18.436169+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 32.51,
+    "rank_score": 31.47,
     "signal_score": 3,
     "image": "https://opengraph.githubassets.com/07942941db9844028e46c0d41dcdcf786ff8250b08e9301fdc7f75f93bdb2321/anthropics/knowledge-work-plugins"
   },
@@ -2214,7 +2634,7 @@
     ],
     "published_at": "2026-12-22T00:00:00-05:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 32.46,
+    "rank_score": 31.43,
     "signal_score": 3
   },
   {
@@ -2256,7 +2676,7 @@
     ],
     "published_at": "2026-12-23T00:00:00-05:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 32.46,
+    "rank_score": 31.42,
     "signal_score": 3
   },
   {
@@ -2298,7 +2718,7 @@
     ],
     "published_at": "2026-12-22T00:00:00+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 32.43,
+    "rank_score": 31.4,
     "signal_score": 3
   },
   {
@@ -2340,7 +2760,7 @@
     ],
     "published_at": "2026-12-21T21:12:59.807455+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 32.37,
+    "rank_score": 31.33,
     "signal_score": 3
   },
   {
@@ -2382,7 +2802,7 @@
     ],
     "published_at": "2026-12-17T04:44:37+00:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 31.84,
+    "rank_score": 30.81,
     "signal_score": 3
   },
   {
@@ -2424,7 +2844,7 @@
     ],
     "published_at": "2026-12-22T06:49:29+00:00",
     "updated_at": "2026-12-24T06:37:23.310956+00:00",
-    "rank_score": 31.57,
+    "rank_score": 30.54,
     "signal_score": 3
   },
   {
@@ -2465,7 +2885,7 @@
     ],
     "published_at": "2026-12-19T06:25:11.519572+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 31.54,
+    "rank_score": 30.5,
     "signal_score": 3,
     "image": "https://opengraph.githubassets.com/a54cd2db1ad0379fedef56aaa82b16083309b7bcd2f77e2355c607605c911e38/anthropics/claude-plugins-official"
   },
@@ -2508,7 +2928,7 @@
     ],
     "published_at": "2026-12-15T00:00:00+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 30.83,
+    "rank_score": 29.79,
     "signal_score": 3
   },
   {
@@ -2550,7 +2970,49 @@
     ],
     "published_at": "2026-12-22T00:00:00-05:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 30.79,
+    "rank_score": 29.76,
+    "signal_score": 3
+  },
+  {
+    "id": "2ee786b44430",
+    "title": "Reveal Policies in Diffusion Language Models",
+    "url": "https://arxiv.org/abs/2612.37904",
+    "site": "arxiv.org",
+    "author": "Xu, Xingzi; Bouyarmane, Karim",
+    "word_count": 269,
+    "summary": "Masked diffusion language models generate text by repeatedly predicting masked tokens and selecting which position to reveal next. The reveal policy is part of the decoder specification, and different causal policies produce different answer distributions even with identical conditional predictions. Experiments show that mixing reveal policies can outperform self‑consistency on held‑out GSM8K problems.",
+    "nlp_summary": "Masked diffusion language models (DLMs) generate text by repeatedly predicting masked tokens and choosing which position to reveal next. We show that this reveal policy is part of the decoder specification. With the same conditional predictions, different causal policies induce different distributions over final answers. We characterize the polytope of these reachable answer laws recursively, show that completed outputs depend on the policy exactly when the conditionals are incompatible, and give exact Bellman and occupancy-measure programs for terminal-answer utility under hard or expected model-evaluation budgets. We prove a value-of-information result for a two-field construction. In it, response information beyond current per-position marginals can carry nearly half the utility range of the first reveal decision. For voting over policies, an exact finite-ensemble formula gives each mix's accuracy from its per-path answer laws. On trained models, confidence ordering beats random ordering at a matched budget across four DLMs. With four full-length paths and both methods tuned on training prompts, mixing reveal policies beats self-consistency by 2.0 points on LLaDA-1.5 and ties it on Dream-7B on held-out GSM8K problems. Self-consistency that gives each path its own tuned temperature ties the mix on both models. From runs of each policy alone, the exact vote formula predicts how the 70 four-path compositions rank, with rank correlation 0.94--0.96 on SVAMP (three models) and on GSM8K with LLaDA-8B-Instruct. On small MMLU decoding graphs measured from the models, exact planning beats confidence ordering by .011--.033 on agreement with the model's initial scores. On MMLU, 32 randomized-order continuations with greedy tokens from a threshold-selected partial state end in its leading option in 95.6--99.2% of samples across four models.",
+    "final_summary": "Masked diffusion language models generate text by repeatedly predicting masked tokens and selecting which position to reveal next. The reveal policy is part of the decoder specification, and different causal policies produce different answer distributions even with identical conditional predictions. Experiments show that mixing reveal policies can outperform self‑consistency on held‑out GSM8K problems.",
+    "summary_source": "groq",
+    "image": null,
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "reveal",
+      "models",
+      "policies",
+      "policy",
+      "diffusion",
+      "language",
+      "ordering",
+      "path",
+      "exact",
+      "beats",
+      "information",
+      "gives"
+    ],
+    "relevance_score": 47.3,
+    "impact_score": 5.0,
+    "content_type": "research_paper",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "arXiv cs.AI",
+        "url": "https://arxiv.org/abs/2612.37904"
+      }
+    ],
+    "published_at": "2026-12-24T00:00:00-05:00",
+    "updated_at": "2026-12-24T19:03:52.135799+00:00",
+    "rank_score": 29.21,
     "signal_score": 3
   },
   {
@@ -2592,7 +3054,7 @@
     ],
     "published_at": "2026-12-21T00:00:00-05:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 29.83,
+    "rank_score": 28.8,
     "signal_score": 3
   },
   {
@@ -2632,7 +3094,7 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 29.66,
+    "rank_score": 28.63,
     "signal_score": 3,
     "image": null
   },
@@ -2675,7 +3137,7 @@
     ],
     "published_at": "2026-12-20T15:45:13.288640+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 29.65,
+    "rank_score": 28.61,
     "signal_score": 3
   },
   {
@@ -2715,7 +3177,7 @@
     ],
     "published_at": "2026-12-18T04:19:18.437176+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 29.0,
+    "rank_score": 27.96,
     "signal_score": 3,
     "image": "https://opengraph.githubassets.com/5554353b3e73f95318f15ddd9f243a90988674719e7ac1ff467d7230d040f121/jamwithai/production-agentic-rag-course"
   },
@@ -2758,7 +3220,7 @@
     ],
     "published_at": "2026-12-21T21:12:59.806881+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 28.89,
+    "rank_score": 27.85,
     "signal_score": 3
   },
   {
@@ -2800,7 +3262,7 @@
     ],
     "published_at": "2026-12-21T05:08:48+00:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 28.07,
+    "rank_score": 27.04,
     "signal_score": 3
   },
   {
@@ -2840,7 +3302,7 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 28.06,
+    "rank_score": 27.03,
     "signal_score": 3,
     "image": null
   },
@@ -2882,9 +3344,51 @@
     ],
     "published_at": "2026-12-17T00:00:00+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 27.83,
+    "rank_score": 26.79,
     "signal_score": 3,
     "image": "https://storage.ghost.io/c/39/f8/39f85cc7-8637-40fc-a57c-f45754453717/content/images/2023/05/Big-Tech---startups---from-the-inside.png"
+  },
+  {
+    "id": "3ac06279d1ef",
+    "title": "Firecracker vs. gVisor for AI Agent Sandboxes | E2B",
+    "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+    "site": "e2b.dev",
+    "author": "Basement Studio; Vaish Puri",
+    "word_count": 3695,
+    "summary": "Firecracker gives each sandbox its own Linux kernel via hardware virtualization, isolating the agent code from the host kernel. gVisor uses a user‑space kernel written in Go, allowing containers to run on cloud VMs without KVM and providing NVIDIA GPU access. The choice depends on the agent’s toolchain stability and required kernel features.",
+    "nlp_summary": "Firecracker provides a separate kernel for every sandbox. gVisor is the better choice for an agent with a fixed, tested toolchain. gVisor also runs on cloud VMs without KVM and gives the sandbox access to an NVIDIA GPU. Firecracker and gVisor isolate agent code from the host kernel in different ways. A Firecracker microVM gives each sandbox a Linux kernel isolated by hardware virtualization. gVisor gives each container a user-space kernel written in Go that answers system calls in place of the host kernel. Firecracker is the better fit in these cases. - The agent runs Docker, Docker Compose or system services inside the sandbox. - The toolchain changes from task to task, so no one can test it against a runtime in advance. - The agent needs kernel features gVisor does not implement, such as ext4 and other block-device filesystems, or KVM itself. gVisor is the better fit in these cases. - The platform is Kubernetes, and isolation should be a RuntimeClass rather than a new orchestrator. - The hosts are cloud VMs without KVM access. gVisor's default platform runs there. Code in the sandbox makes its system calls to that guest kernel, never to the host's. A plain container runs directly on the host kernel, isolated only by namespaces, cgroups and seccomp, which gVisor's docs say leaves a workload \"one system call away from host compromise.\" Kata Containers keeps the container interface and starts each container in a lightweight VM, with QEMU, Cloud Hypervisor or Firecracker as the VMM. Firecracker gives the agent a full Linux kernel and requires KVM. gVisor runs without KVM and supports NVIDIA GPUs, but it implements only part of the Linux system call interface. Each Firecracker guest has its own kernel and page cache, which confines the exploit to root inside one VM.",
+    "final_summary": "Firecracker gives each sandbox its own Linux kernel via hardware virtualization, isolating the agent code from the host kernel. gVisor uses a user‑space kernel written in Go, allowing containers to run on cloud VMs without KVM and providing NVIDIA GPU access. The choice depends on the agent’s toolchain stability and required kernel features.",
+    "summary_source": "groq",
+    "image": "https://e2b.dev/api/og?title=Firecracker%20vs.%20gVisor%20for%20AI%20Agent%20Sandboxes",
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "firecracker",
+      "gvisor",
+      "kernel",
+      "host",
+      "sandbox",
+      "runs",
+      "guest",
+      "linux",
+      "memory",
+      "agent",
+      "code",
+      "sentry"
+    ],
+    "relevance_score": 57.24,
+    "impact_score": 20.0,
+    "content_type": "news_article",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "Hacker News (AI)",
+        "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes"
+      }
+    ],
+    "published_at": "2026-12-17T00:00:00+00:00",
+    "updated_at": "2026-12-24T19:03:52.135799+00:00",
+    "rank_score": 26.76,
+    "signal_score": 3
   },
   {
     "id": "51b475906c4e",
@@ -2925,7 +3429,7 @@
     ],
     "published_at": "2026-12-21T00:00:00-05:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 27.75,
+    "rank_score": 26.71,
     "signal_score": 3
   },
   {
@@ -2967,7 +3471,7 @@
     ],
     "published_at": "2026-12-21T00:00:00-05:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 27.41,
+    "rank_score": 26.38,
     "signal_score": 3
   },
   {
@@ -3009,7 +3513,7 @@
     ],
     "published_at": "2026-12-15T11:35:58+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 27.21,
+    "rank_score": 26.18,
     "signal_score": 3
   },
   {
@@ -3051,7 +3555,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 26.85,
+    "rank_score": 25.81,
     "signal_score": 3
   },
   {
@@ -3092,7 +3596,7 @@
     ],
     "published_at": "2026-12-19T06:25:11.518609+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 26.76,
+    "rank_score": 25.72,
     "signal_score": 3,
     "image": "https://opengraph.githubassets.com/e72142162364235291d635822db0ec66e94598bbf293e92752b2f39799e3e1cf/NVIDIA/physicsnemo"
   },
@@ -3134,7 +3638,7 @@
     ],
     "published_at": "2026-12-17T06:34:28+00:00",
     "updated_at": "2026-12-19T06:54:19.088955+00:00",
-    "rank_score": 26.57,
+    "rank_score": 25.53,
     "signal_score": 3,
     "image": "https://tldr.takara.ai/api/og?id=2612.28017"
   },
@@ -3176,7 +3680,7 @@
     ],
     "published_at": "2026-12-18T00:00:00+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 26.53,
+    "rank_score": 25.49,
     "signal_score": 3,
     "image": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&h=900&fit=fill"
   },
@@ -3219,7 +3723,7 @@
     ],
     "published_at": "2026-12-21T00:00:00-05:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 26.51,
+    "rank_score": 25.48,
     "signal_score": 3
   },
   {
@@ -3261,7 +3765,7 @@
     ],
     "published_at": "2026-12-20T15:45:13.289336+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 26.36,
+    "rank_score": 25.32,
     "signal_score": 3
   },
   {
@@ -3303,8 +3807,8 @@
     ],
     "published_at": "2026-12-22T00:00:00+00:00",
     "updated_at": "2026-12-24T06:37:23.310956+00:00",
-    "rank_score": 25.89,
-    "signal_score": 3
+    "rank_score": 24.85,
+    "signal_score": 2
   },
   {
     "id": "6fe16156192a",
@@ -3345,8 +3849,8 @@
     ],
     "published_at": "2026-12-21T15:38:50+00:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 25.82,
-    "signal_score": 3
+    "rank_score": 24.78,
+    "signal_score": 2
   },
   {
     "id": "4333d5a07835",
@@ -3387,8 +3891,8 @@
     ],
     "published_at": "2026-12-23T00:00:00-05:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 25.56,
-    "signal_score": 3
+    "rank_score": 24.52,
+    "signal_score": 2
   },
   {
     "id": "491e9253d6c8",
@@ -3428,7 +3932,7 @@
     ],
     "published_at": "2026-12-17T06:23:00+00:00",
     "updated_at": "2026-12-19T06:54:19.088955+00:00",
-    "rank_score": 24.88,
+    "rank_score": 23.85,
     "signal_score": 2,
     "image": "https://tldr.takara.ai/api/og?id=2612.28008"
   },
@@ -3471,7 +3975,91 @@
     ],
     "published_at": "2026-12-22T00:00:00+00:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 24.75,
+    "rank_score": 23.72,
+    "signal_score": 2
+  },
+  {
+    "id": "f1097f293c23",
+    "title": "CooperTrace: Cooperative Multi-Modal End-to-End Motion Prediction via V2X Communication",
+    "url": "https://tldr.takara.ai/p/2612.37560",
+    "site": "tldr.takara.ai",
+    "author": "Hang Qiu; Bo Wu; Dylan Wong; Jerry Li; Jiachen Li",
+    "word_count": 251,
+    "summary": "CooperTrace fuses LiDAR and camera data from each vehicle, attends to features of connected agents, and trains on explicit tracker-generated cooperative histories. It outperforms state‑of‑the‑art methods, reducing minADE@5s by up to 67 % and increasing MOTA by 173 %. The system remains robust under sensor degradation, partner delays, and compressed communication, with feature size reduced from 18 MB to 13.5 KB per partner per frame.",
+    "nlp_summary": "Modern autonomous driving stacks transition from modular pipelines to end-to-end learning frameworks. Equipped with diverse sensing modalities, autonomous vehicles are increasingly robust to sensor degradation and long-tail events. In the meantime, leveraging Vehicle-to-everything (V2X) communication, recent cooperative autonomy research also expands from perception to downstream tasks, demonstrating the benefits of situational awareness beyond individual sensing range. However, it is unclear how multi-modal sensing would interact with the end-to-end learning paradigm in the V2X setting. In this paper, we present CooperTrace, a cooperative, multi-modal, and end-to-end motion prediction framework to explore the feasibility and efficacy of this three-fold combination. CooperTrace fuses LiDAR and camera at every agent, attends to the features of connected agents, and trains the forecaster on explicit tracker-generated cooperative histories. Under a unified protocol that counts the agents each method misses, we find that recent query-centric cooperative systems lose accuracy by discarding explicit coordinates and training without realistic tracker noise. Extensive evaluations on both simulated and real-world cooperative datasets show that CooperTrace achieves up to 67% lower minADE@5s and 173% higher MOTA than the state-of-the-art methods. We further evaluate its cooperative gains under emulated sensor degradation, applied to simulated and real-world sensor data, partner delays, and compressed communication. CooperTrace's multi-modal multi-agent fusion maintains stable performance across these settings and degrades gracefully when one modality becomes unavailable, and its features can be compressed from 18 MB to 13.5 KB per partner per frame at a cost of only 1.5 points of detection mAP_BEV.",
+    "final_summary": "CooperTrace fuses LiDAR and camera data from each vehicle, attends to features of connected agents, and trains on explicit tracker-generated cooperative histories. It outperforms state‑of‑the‑art methods, reducing minADE@5s by up to 67 % and increasing MOTA by 173 %. The system remains robust under sensor degradation, partner delays, and compressed communication, with feature size reduced from 18 MB to 13.5 KB per partner per frame.",
+    "summary_source": "groq",
+    "image": "https://tldr.takara.ai/api/og?id=2612.37560",
+    "category": "Robotics / Hardware",
+    "keywords": [
+      "end",
+      "cooperative",
+      "multi",
+      "coopertrace",
+      "modal",
+      "v2x",
+      "communication",
+      "sensing",
+      "sensor",
+      "motion",
+      "prediction",
+      "learning"
+    ],
+    "relevance_score": 33.1,
+    "impact_score": 18.0,
+    "content_type": "news_article",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "Takara Daily Papers",
+        "url": "https://tldr.takara.ai/p/2612.37560"
+      }
+    ],
+    "published_at": "2026-12-22T17:39:02+00:00",
+    "updated_at": "2026-12-24T19:03:52.135799+00:00",
+    "rank_score": 22.94,
+    "signal_score": 2
+  },
+  {
+    "id": "c787554bcaca",
+    "title": "The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs",
+    "url": "https://arxiv.org/abs/2612.37840",
+    "site": "arxiv.org",
+    "author": "Akman, Kemal; Schwarz, Vanessa",
+    "word_count": 240,
+    "summary": "The paper introduces the Narrative Supply Chain (NSC), a claim‑centered dependency graph that tracks how safety evidence for large language models (LLMs) changes through fine‑tuning, distillation, prompting, tool integration, and organizational handoffs. It defines an NSC Assurance Manifest that binds behavioral evidence to a versioned build, operating domain, lineage, and transfer justification. The authors evaluate the approach on three reconstructed handoffs and a synthetic revocation scenario, releasing a JSON schema and validator for conformance.",
+    "nlp_summary": "Safety claims about the behavior of large language models (LLMs) are supported by evaluations of a specific system state, yet the systems that such claims are later used to justify keep changing: fine-tuning, distillation, prompting, tool integration, and handoffs between organizations alter the build, the operating context, or the dependencies of a claim. Safety cases, provenance records, and change management can represent these relationships but leave the LLM-specific question of when earlier evidence still supports a current claim to each organization. We define the Narrative Supply Chain (NSC), a claim-centered dependency graph over the artifacts that specify, exemplify, reward, or contextualize model behavior, and the NSC Assurance Manifest, a domain profile over existing assurance formats that binds behavioral evidence to a versioned system build, a target operating domain, the behavior-shaping lineage a claim depends on, and a transfer justification after a material change. Published findings on framing, reward hacking, poisoning, distillation, and context-specific mitigations, arranged in thirteen evidence groups, show that unqualified evidence transfer is unsound for several transformation classes; they do not establish how often handoffs in practice fail in this way. The profile separates evidence applicability, support effect, and overall claim judgment and is implemented as a JSON schema with a reference validator and conformance vectors. We evaluate it analytically on three reconstructed handoffs against equally informed baseline records and on a synthetic revocation scenario, state the comparisons under which it would be refuted, and release the artifact.",
+    "final_summary": "The paper introduces the Narrative Supply Chain (NSC), a claim‑centered dependency graph that tracks how safety evidence for large language models (LLMs) changes through fine‑tuning, distillation, prompting, tool integration, and organizational handoffs. It defines an NSC Assurance Manifest that binds behavioral evidence to a versioned build, operating domain, lineage, and transfer justification. The authors evaluate the approach on three reconstructed handoffs and a synthetic revocation scenario, releasing a JSON schema and validator for conformance.",
+    "summary_source": "groq",
+    "image": null,
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "evidence",
+      "handoffs",
+      "claim",
+      "safety",
+      "distillation",
+      "llm",
+      "specific",
+      "records",
+      "behavioral",
+      "chain",
+      "narrative",
+      "supply"
+    ],
+    "relevance_score": 40.0,
+    "impact_score": 0.0,
+    "content_type": "research_paper",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "arXiv cs.AI",
+        "url": "https://arxiv.org/abs/2612.37840"
+      }
+    ],
+    "published_at": "2026-12-24T00:00:00-05:00",
+    "updated_at": "2026-12-24T19:03:52.135799+00:00",
+    "rank_score": 22.83,
     "signal_score": 2
   },
   {
@@ -3513,7 +4101,7 @@
     ],
     "published_at": "2026-12-16T09:42:06+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 23.86,
+    "rank_score": 22.82,
     "signal_score": 2
   },
   {
@@ -3555,7 +4143,7 @@
     ],
     "published_at": "2026-12-22T00:00:00+00:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 23.75,
+    "rank_score": 22.71,
     "signal_score": 2
   },
   {
@@ -3597,7 +4185,7 @@
     ],
     "published_at": "2026-12-22T19:32:14.894699+00:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 23.6,
+    "rank_score": 22.56,
     "signal_score": 2
   },
   {
@@ -3638,7 +4226,7 @@
     ],
     "published_at": "2026-12-18T00:00:00+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 23.52,
+    "rank_score": 22.48,
     "signal_score": 2,
     "image": null
   },
@@ -3681,7 +4269,7 @@
     ],
     "published_at": "2026-12-23T00:00:00+00:00",
     "updated_at": "2026-12-24T06:37:23.310956+00:00",
-    "rank_score": 23.21,
+    "rank_score": 22.17,
     "signal_score": 2
   },
   {
@@ -3721,7 +4309,7 @@
     ],
     "published_at": "2026-12-15T00:00:00+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 22.85,
+    "rank_score": 21.81,
     "signal_score": 2,
     "image": null
   },
@@ -3764,7 +4352,7 @@
     ],
     "published_at": "2026-12-20T00:00:00+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 22.75,
+    "rank_score": 21.71,
     "signal_score": 2
   },
   {
@@ -3804,7 +4392,7 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 22.46,
+    "rank_score": 21.43,
     "signal_score": 2,
     "image": null
   },
@@ -3845,7 +4433,7 @@
     ],
     "published_at": "2026-12-18T04:46:23.768623+00:00",
     "updated_at": "2026-12-18T04:46:36.923229+00:00",
-    "rank_score": 22.25,
+    "rank_score": 21.21,
     "signal_score": 2,
     "image": "https://opengraph.githubassets.com/6e32493fff7009a1501805a717572c85b0b4f9fd43c10e2f07445fd2cd7c14ce/MemPalace/mempalace"
   },
@@ -3888,7 +4476,7 @@
     ],
     "published_at": "2026-12-21T18:48:11+00:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 22.25,
+    "rank_score": 21.21,
     "signal_score": 2
   },
   {
@@ -3930,7 +4518,7 @@
     ],
     "published_at": "2026-12-21T04:07:13+00:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 22.14,
+    "rank_score": 21.1,
     "signal_score": 2
   },
   {
@@ -3970,7 +4558,7 @@
     ],
     "published_at": "2026-12-14T00:00:00+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 22.09,
+    "rank_score": 21.05,
     "signal_score": 2,
     "image": "https://res.cloudinary.com/dzawgnnlr/image/upload/c_fill,g_auto,w_1200,h_630/analysis/ai-software-cycle/diagram-cycle-v2-35f8fd96bb51.png"
   },
@@ -4012,7 +4600,7 @@
     ],
     "published_at": "2026-12-17T00:00:00+00:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 21.88,
+    "rank_score": 20.84,
     "signal_score": 2,
     "image": "https://repository-images.githubusercontent.com/1500150563/21c6120e-1a23-463b-9e92-79cdfab78f07"
   },
@@ -4055,7 +4643,7 @@
     ],
     "published_at": "2026-12-21T00:00:00-05:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 21.63,
+    "rank_score": 20.59,
     "signal_score": 2
   },
   {
@@ -4097,7 +4685,7 @@
     ],
     "published_at": "2026-12-21T00:00:00-05:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 21.55,
+    "rank_score": 20.51,
     "signal_score": 2
   },
   {
@@ -4138,7 +4726,7 @@
     ],
     "published_at": "2026-12-17T02:11:29+00:00",
     "updated_at": "2026-12-19T06:54:19.088955+00:00",
-    "rank_score": 21.51,
+    "rank_score": 20.48,
     "signal_score": 2,
     "image": "https://tldr.takara.ai/api/og?id=2612.27759"
   },
@@ -4181,7 +4769,49 @@
     ],
     "published_at": "2026-12-23T00:00:00+00:00",
     "updated_at": "2026-12-24T06:37:23.310956+00:00",
-    "rank_score": 21.39,
+    "rank_score": 20.36,
+    "signal_score": 2
+  },
+  {
+    "id": "e5d8f178a6d6",
+    "title": "Rethinking Abstraction in AI",
+    "url": "https://arxiv.org/abs/2612.37879",
+    "site": "arxiv.org",
+    "author": "Ilievski, Filip; Saribatur, Zeynep G.; Carbon, Claus-Christian; Goldstone, Robert L.; Hitzler, Pascal",
+    "word_count": 211,
+    "summary": "AI researchers argue that abstraction is a key challenge for reliable foundation models. They propose making explicit four aspects of abstraction—levels, purpose, ambiguity, and interaction—to improve evaluation and design. The paper calls for new taxonomies and methods that enable productive human‑AI collaboration through better abstraction.",
+    "nlp_summary": "As AI systems, especially foundation models, become societally impactful agents, understanding their abilities and shortcomings becomes increasingly important. Today's statistical AI often learns patterns that fail to generalize to novel contexts, prompting renewed interest in abstraction. We argue that abstraction remains a key challenge for AI meant to empower users reliably, and that progress requires critically examining what abstraction entails. Specifically, four aspects that current AI leaves implicit should become explicit objects of modeling and evaluation: the levels at which abstraction operates, the purpose that selects among them, the ambiguity that keeps alternative interpretations open, and the interaction through which abstractions are revised. We view abstraction as a process of representational reorganization in which levels are constructed and invoked in context. Its purposes range from generalization and problem solving to explanation, communication, and creative exploration, and each goal shapes what an abstraction must preserve. Ambiguity plays a productive role, signaling where an abstraction can be further reified or contextualized. Finally, abstraction is abductive: it proposes, tests, and revises hypotheses about what matters, and interaction with others supplies the surprises and challenges that drive this revision. These observations point to a vision for AI that abstracts, requiring taxonomies of abstraction levels, new evaluation approaches, and methods that abstract productively in human-AI collaboration.",
+    "final_summary": "AI researchers argue that abstraction is a key challenge for reliable foundation models. They propose making explicit four aspects of abstraction—levels, purpose, ambiguity, and interaction—to improve evaluation and design. The paper calls for new taxonomies and methods that enable productive human‑AI collaboration through better abstraction.",
+    "summary_source": "groq",
+    "image": null,
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "abstraction",
+      "rethinking",
+      "levels",
+      "ambiguity",
+      "interaction",
+      "evaluation",
+      "contextualized",
+      "plays",
+      "productive",
+      "reified",
+      "role",
+      "signaling"
+    ],
+    "relevance_score": 35.75,
+    "impact_score": 0.0,
+    "content_type": "research_paper",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "arXiv cs.AI",
+        "url": "https://arxiv.org/abs/2612.37879"
+      }
+    ],
+    "published_at": "2026-12-24T00:00:00-05:00",
+    "updated_at": "2026-12-24T19:03:52.135799+00:00",
+    "rank_score": 20.28,
     "signal_score": 2
   },
   {
@@ -4222,7 +4852,7 @@
     ],
     "published_at": "2026-12-18T00:00:00-05:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 21.3,
+    "rank_score": 20.26,
     "signal_score": 2,
     "image": null
   },
@@ -4265,7 +4895,7 @@
     ],
     "published_at": "2026-12-17T09:55:12+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 21.21,
+    "rank_score": 20.18,
     "signal_score": 2
   },
   {
@@ -4307,7 +4937,7 @@
     ],
     "published_at": "2026-12-22T19:32:14.894156+00:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 21.01,
+    "rank_score": 19.97,
     "signal_score": 2
   },
   {
@@ -4349,7 +4979,49 @@
     ],
     "published_at": "2026-12-22T19:32:14.894989+00:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 20.94,
+    "rank_score": 19.91,
+    "signal_score": 2
+  },
+  {
+    "id": "a48eb13cf559",
+    "title": "Make Room for the Text: Self-Evolving Agentic Text-Scene Co-Design for Informative Video Generation",
+    "url": "https://tldr.takara.ai/p/2612.36434",
+    "site": "tldr.takara.ai",
+    "author": "Wenke Lee; Yan Gao; Zhenbang Du; Yang Jiao; Manan Biyani",
+    "word_count": 227,
+    "summary": "The paper introduces IVBench, a benchmark that evaluates on‑screen text, scene content, layout, and text‑scene coordination in informative videos. It proposes ACT, an agentic framework that plans text and scene together, reserves space for text, and adapts placement after scene generation, using verification feedback for repair. Experiments show ACT improves timing from 0.831 to 0.933 and text‑subject separation from 0.805 to 0.918.",
+    "nlp_summary": "Informative videos, such as tutorials, advertisements, and public-service videos, combine visual content and on-screen text to deliver specific messages. Generating such videos requires exact text to appear at the requested times and locations without obscuring the main subject. However, current methods often produce incorrect or poorly placed text and fail to coordinate it with the generated scene. To systematically study this problem, we introduce IVBench, a benchmark across five domains that jointly evaluates on-screen text, scene content and layout, and text-scene coordination. To improve text-scene coordination, we propose ACT, an agentic framework for text-scene co-design that plans text and scene together but renders them separately. ACT uses a shared layout contract to reserve space for text and guide subject placement before scene generation. It then adapts text placement to the generated scene, renders the required strings, and uses verification feedback for targeted repair. To reduce recurring errors and enable persistent system improvement, we further make ACT self-evolving through verifier-guided dual evolution, which uses shared execution feedback to update both the harness and the video generator. Experiments on IVBench show that ACT consistently improves text control and text-scene coordination over strong commercial and open-weight baselines, with further gains from dual evolution. Compared with the best competing methods, ACT raises timing from 0.831 to 0.933 and text-subject separation from 0.805 to 0.918.",
+    "final_summary": "The paper introduces IVBench, a benchmark that evaluates on‑screen text, scene content, layout, and text‑scene coordination in informative videos. It proposes ACT, an agentic framework that plans text and scene together, reserves space for text, and adapts placement after scene generation, using verification feedback for repair. Experiments show ACT improves timing from 0.831 to 0.933 and text‑subject separation from 0.805 to 0.918.",
+    "summary_source": "groq",
+    "image": "https://tldr.takara.ai/api/og?id=2612.36434",
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "text",
+      "scene",
+      "act",
+      "subject",
+      "videos",
+      "uses",
+      "coordination",
+      "generation",
+      "agentic",
+      "design",
+      "generated",
+      "informative"
+    ],
+    "relevance_score": 33.0,
+    "impact_score": 12.0,
+    "content_type": "news_article",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "Takara Daily Papers",
+        "url": "https://tldr.takara.ai/p/2612.36434"
+      }
+    ],
+    "published_at": "2026-12-22T07:15:58+00:00",
+    "updated_at": "2026-12-24T19:03:52.135799+00:00",
+    "rank_score": 19.62,
     "signal_score": 2
   },
   {
@@ -4391,7 +5063,7 @@
     ],
     "published_at": "2026-12-17T06:14:29+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 20.54,
+    "rank_score": 19.51,
     "signal_score": 2
   },
   {
@@ -4431,7 +5103,7 @@
     ],
     "published_at": "2026-12-18T04:19:18.435175+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 20.02,
+    "rank_score": 18.99,
     "signal_score": 2,
     "image": "https://opengraph.githubassets.com/766a3c6b9f3cc02a5f03ec83b34cdc660e0019247090fcf393b7f218bd2a6d53/BitterSecurity/Decepticon"
   },
@@ -4474,7 +5146,7 @@
     ],
     "published_at": "2026-12-21T19:52:37+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 19.65,
+    "rank_score": 18.61,
     "signal_score": 2
   },
   {
@@ -4514,7 +5186,7 @@
     ],
     "published_at": "2026-12-18T04:19:18.438141+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 19.45,
+    "rank_score": 18.41,
     "signal_score": 2,
     "image": "https://repository-images.githubusercontent.com/39464018/58649580-eca4-11ea-844d-c2ddca24b226"
   },
@@ -4557,7 +5229,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 19.08,
+    "rank_score": 18.04,
     "signal_score": 2
   },
   {
@@ -4599,7 +5271,7 @@
     ],
     "published_at": "2026-12-22T00:00:00-05:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 18.93,
+    "rank_score": 17.89,
     "signal_score": 2
   },
   {
@@ -4639,7 +5311,7 @@
     ],
     "published_at": "2026-12-16T18:43:51+00:00",
     "updated_at": "2026-12-18T04:21:02.610703+00:00",
-    "rank_score": 18.74,
+    "rank_score": 17.7,
     "signal_score": 2,
     "image": "https://tldr.takara.ai/api/og?id=2612.27170"
   },
@@ -4681,7 +5353,7 @@
     ],
     "published_at": "2026-12-17T00:00:00+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 18.54,
+    "rank_score": 17.5,
     "signal_score": 2,
     "image": "https://opengraph.githubassets.com/5822f1e2741404f5f56aa4970a43865cd1e676860b09c703914f9e3baf8bab9e/anthropics/rattle"
   },
@@ -4724,7 +5396,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 18.54,
+    "rank_score": 17.5,
     "signal_score": 2
   },
   {
@@ -4766,7 +5438,7 @@
     ],
     "published_at": "2026-12-20T00:00:00+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 18.26,
+    "rank_score": 17.22,
     "signal_score": 2
   },
   {
@@ -4808,7 +5480,7 @@
     ],
     "published_at": "2026-12-22T00:00:00+00:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 18.26,
+    "rank_score": 17.22,
     "signal_score": 2
   },
   {
@@ -4850,7 +5522,7 @@
     ],
     "published_at": "2026-12-22T00:57:15+00:00",
     "updated_at": "2026-12-24T06:37:23.310956+00:00",
-    "rank_score": 18.16,
+    "rank_score": 17.12,
     "signal_score": 2
   },
   {
@@ -4892,7 +5564,7 @@
     ],
     "published_at": "2026-12-21T16:59:39+00:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 18.14,
+    "rank_score": 17.1,
     "signal_score": 2
   },
   {
@@ -4932,7 +5604,7 @@
     ],
     "published_at": "2026-12-16T05:07:30+00:00",
     "updated_at": "2026-12-18T04:21:02.610703+00:00",
-    "rank_score": 17.85,
+    "rank_score": 16.81,
     "signal_score": 2,
     "image": "https://tldr.takara.ai/api/og?id=2612.25899"
   },
@@ -4974,7 +5646,7 @@
     ],
     "published_at": "2026-12-17T07:33:35+00:00",
     "updated_at": "2026-12-19T06:54:19.088955+00:00",
-    "rank_score": 17.6,
+    "rank_score": 16.56,
     "signal_score": 2,
     "image": "https://tldr.takara.ai/api/og?id=2612.28098"
   },
@@ -5015,7 +5687,7 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 17.51,
+    "rank_score": 16.48,
     "signal_score": 2,
     "image": null
   },
@@ -5058,7 +5730,49 @@
     ],
     "published_at": "2026-12-20T00:00:00+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 17.47,
+    "rank_score": 16.43,
+    "signal_score": 2
+  },
+  {
+    "id": "213e98fa4609",
+    "title": "From Open-World Ontologies to Runtime Assurance Contracts: An Event-Sourced Knowledge Graph Architecture",
+    "url": "https://arxiv.org/abs/2612.37956",
+    "site": "arxiv.org",
+    "author": "Zabolotnii, Serhii",
+    "word_count": 268,
+    "summary": "The paper presents TRACE‑aec‑kg, an event‑sourced knowledge graph architecture that pairs a four‑layer TRACE framework with three‑valued Runtime Assurance Contracts (RAC). It shows that RAC outperforms OWL OWA, weighted scoring, and SHACL alone, authorizing 19 of 20 target verdicts and limiting DesignChange approvals to 4 of 11 elements in a 20‑probe IFC4 facility test.",
+    "nlp_summary": "Moving from file exchange at BIM Stage 2 to Digital Twin Construction at ISO 19650 Stage 3 requires machine-interpretable schemas and enforceable decision rules. Modular construction ontologies rarely reach live site control due to four mismatches: monolithic ifcOWL reasoning latency; OWL's Open-World Assumption (OWA), which treats missing BIM properties and uninspected hidden works as non-violations; in-place updates that erase 4D history and push payment trust toward blockchains; and missing version-bound revocation after engineering design changes. We pair the four-layer TRACE framework with three-valued Runtime Assurance Contracts (RAC) in an event-sourced architecture, TRACE-aec-kg. A single Competency-Question-driven schema aligned with BOT, DiCon, QUDT, PROV-O, and a federated procurement namespace (pkg:) compiles into an operational property graph, an ISO 19650 Stage 3 OWL/SHACL/SKOS bundle, and an Apache Ossie OLAP model. Six non-compensatory gates evaluate requests over {PASS, VIOLATION, UNDETERMINED}, blocking silent pass-through and expiring approvals across bounded topological DesignChange cascades. Across 20 probes on an IFC4 facility (Site Alpha), executed baselines authorize 10/14 unsafe or incomplete cases under OWL OWA, 12/14 under weighted scoring, 14/14 under structural SHACL shapes alone, and 6/14 under unversioned binary SHACL with 15 SPARQL rules; RAC authorizes none, matches 19/20 target verdicts (ETC_REPLAY = 1.000), and limits DC-2026-01 to 4/11 elements (held-out IfcEditBench: recall 0.693, precision 0.428, median 18). Entity resolution makes 0/344 false contractor merges on the federated n = 179 slice.",
+    "final_summary": "The paper presents TRACE‑aec‑kg, an event‑sourced knowledge graph architecture that pairs a four‑layer TRACE framework with three‑valued Runtime Assurance Contracts (RAC). It shows that RAC outperforms OWL OWA, weighted scoring, and SHACL alone, authorizing 19 of 20 target verdicts and limiting DesignChange approvals to 4 of 11 elements in a 20‑probe IFC4 facility test.",
+    "summary_source": "groq",
+    "image": null,
+    "category": "Data / Databases",
+    "keywords": [
+      "architecture",
+      "assurance",
+      "contracts",
+      "event",
+      "runtime",
+      "sourced",
+      "stage",
+      "trace",
+      "graph",
+      "federated",
+      "ontologies",
+      "open"
+    ],
+    "relevance_score": 21.96,
+    "impact_score": 11.0,
+    "content_type": "research_paper",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "arXiv cs.AI",
+        "url": "https://arxiv.org/abs/2612.37956"
+      }
+    ],
+    "published_at": "2026-12-24T00:00:00-05:00",
+    "updated_at": "2026-12-24T19:03:52.135799+00:00",
+    "rank_score": 16.4,
     "signal_score": 2
   },
   {
@@ -5100,7 +5814,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 16.76,
+    "rank_score": 15.73,
     "signal_score": 2
   },
   {
@@ -5142,7 +5856,7 @@
     ],
     "published_at": "2026-12-16T09:12:18+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 16.44,
+    "rank_score": 15.4,
     "signal_score": 2
   },
   {
@@ -5184,7 +5898,7 @@
     ],
     "published_at": "2026-12-12T00:00:00+00:00",
     "updated_at": "2026-12-24T06:37:23.310956+00:00",
-    "rank_score": 16.35,
+    "rank_score": 15.31,
     "signal_score": 2
   },
   {
@@ -5224,7 +5938,7 @@
     ],
     "published_at": "2026-12-15T00:00:00+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 16.22,
+    "rank_score": 15.19,
     "signal_score": 2,
     "image": "https://i0.wp.com/stratechery.com/wp-content/uploads/2026/12/ai-computer-2-2.png?fit=1200%2C900&ssl=1"
   },
@@ -5267,7 +5981,7 @@
     ],
     "published_at": "2026-12-22T00:00:00-05:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 16.17,
+    "rank_score": 15.14,
     "signal_score": 2
   },
   {
@@ -5307,8 +6021,8 @@
     ],
     "published_at": "2026-12-18T04:19:18.435175+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 15.58,
-    "signal_score": 2,
+    "rank_score": 14.54,
+    "signal_score": 1,
     "image": "https://repository-images.githubusercontent.com/74627617/c844cfba-1158-4aa9-9b48-ee3700fb5177"
   },
   {
@@ -5350,8 +6064,8 @@
     ],
     "published_at": "2026-12-20T00:00:00+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 15.47,
-    "signal_score": 2
+    "rank_score": 14.43,
+    "signal_score": 1
   },
   {
     "id": "0723d7c23b78",
@@ -5391,7 +6105,7 @@
     ],
     "published_at": "2026-12-17T01:25:01+00:00",
     "updated_at": "2026-12-19T06:54:19.088955+00:00",
-    "rank_score": 14.91,
+    "rank_score": 13.87,
     "signal_score": 1,
     "image": "https://tldr.takara.ai/api/og?id=2612.27728"
   },
@@ -5434,7 +6148,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 14.86,
+    "rank_score": 13.82,
     "signal_score": 1
   },
   {
@@ -5474,9 +6188,51 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 14.66,
+    "rank_score": 13.62,
     "signal_score": 1,
     "image": null
+  },
+  {
+    "id": "a45748937c1a",
+    "title": "Coordinate-Free Hidden-State Diagnostics Measure In-Context Meaning Override",
+    "url": "https://arxiv.org/abs/2612.37899",
+    "site": "arxiv.org",
+    "author": "Chang, Edward Y.; Chang, Ethan Y.",
+    "word_count": 178,
+    "summary": "Researchers examined how contextual examples can override a language model’s prior interpretation of a prompt. In experiments with arithmetic, word, and command tasks across three open-weight models, they found that models vary in resistance to such overrides and that abandoning a prior does not always mean adopting a new one. They introduced hidden‑state diagnostics using covariance metrics and Fisher pullback to detect these contextual shifts.",
+    "nlp_summary": "A language model must sometimes follow a local convention that conflicts with a familiar meaning. The same flexibility can let misleading examples re-anchor the meaning of an unchanged literal prompt: a driving assistant told ``turn left'' to avoid an obstacle may then read it as ``turn right'', and no check of the text would catch it. In arithmetic, after seeing 85-62=147, should a model answer 44-42 as 2 or 86? We study when such contextual examples override a prior and what hidden states reveal about that change. Controlled arithmetic, word, and command experiments in three open-weight models show substantial variation in resistance; in the open-ended arithmetic task, abandoning a prior interpretation need not mean adopting its replacement. We formulate hidden-state diagnostics using a covariance metric and a Fisher pullback, prove affine-invariance results, and derive an unbiased squared-distance estimator and an exact one-sided sign-flip test under stated assumptions. Experiments with the covariance metric reveal contextual effects that final answers alone miss. Exploratory readout analyses and interventions, extended to two additional models, show reproducible readout alignment and model-dependent causal organization.",
+    "final_summary": "Researchers examined how contextual examples can override a language model’s prior interpretation of a prompt. In experiments with arithmetic, word, and command tasks across three open-weight models, they found that models vary in resistance to such overrides and that abandoning a prior does not always mean adopting a new one. They introduced hidden‑state diagnostics using covariance metrics and Fisher pullback to detect these contextual shifts.",
+    "summary_source": "groq",
+    "image": null,
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "model",
+      "meaning",
+      "hidden",
+      "override",
+      "contextual",
+      "reveal",
+      "arithmetic",
+      "examples",
+      "prior",
+      "experiments",
+      "diagnostics",
+      "state"
+    ],
+    "relevance_score": 24.22,
+    "impact_score": 0.0,
+    "content_type": "research_paper",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "arXiv cs.AI",
+        "url": "https://arxiv.org/abs/2612.37899"
+      }
+    ],
+    "published_at": "2026-12-24T00:00:00-05:00",
+    "updated_at": "2026-12-24T19:03:52.135799+00:00",
+    "rank_score": 13.36,
+    "signal_score": 1
   },
   {
     "id": "42c4d6c67bb7",
@@ -5517,7 +6273,7 @@
     ],
     "published_at": "2026-12-22T00:00:00-05:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 14.24,
+    "rank_score": 13.21,
     "signal_score": 1
   },
   {
@@ -5559,7 +6315,7 @@
     ],
     "published_at": "2026-12-20T15:45:13.288875+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 13.68,
+    "rank_score": 12.64,
     "signal_score": 1
   },
   {
@@ -5599,7 +6355,7 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 13.64,
+    "rank_score": 12.61,
     "signal_score": 1,
     "image": null
   },
@@ -5642,7 +6398,7 @@
     ],
     "published_at": "2026-12-23T00:00:00-05:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 13.64,
+    "rank_score": 12.6,
     "signal_score": 1
   },
   {
@@ -5684,7 +6440,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 13.61,
+    "rank_score": 12.57,
     "signal_score": 1
   },
   {
@@ -5726,7 +6482,7 @@
     ],
     "published_at": "2026-12-22T00:00:00+00:00",
     "updated_at": "2026-12-24T06:37:23.310956+00:00",
-    "rank_score": 13.38,
+    "rank_score": 12.34,
     "signal_score": 1
   },
   {
@@ -5768,7 +6524,7 @@
     ],
     "published_at": "2026-12-23T00:00:00-05:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 13.34,
+    "rank_score": 12.3,
     "signal_score": 1
   },
   {
@@ -5810,7 +6566,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 13.15,
+    "rank_score": 12.11,
     "signal_score": 1
   },
   {
@@ -5852,7 +6608,7 @@
     ],
     "published_at": "2026-12-21T13:49:04+00:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 12.73,
+    "rank_score": 11.69,
     "signal_score": 1
   },
   {
@@ -5894,7 +6650,7 @@
     ],
     "published_at": "2026-12-22T12:33:35+00:00",
     "updated_at": "2026-12-24T06:37:23.310956+00:00",
-    "rank_score": 12.34,
+    "rank_score": 11.3,
     "signal_score": 1
   },
   {
@@ -5936,7 +6692,7 @@
     ],
     "published_at": "2026-12-23T00:00:00+00:00",
     "updated_at": "2026-12-24T06:37:23.310956+00:00",
-    "rank_score": 12.11,
+    "rank_score": 11.08,
     "signal_score": 1
   },
   {
@@ -5978,7 +6734,7 @@
     ],
     "published_at": "2026-12-22T08:21:57+00:00",
     "updated_at": "2026-12-24T06:37:23.310956+00:00",
-    "rank_score": 11.4,
+    "rank_score": 10.37,
     "signal_score": 1
   },
   {
@@ -6020,7 +6776,7 @@
     ],
     "published_at": "2026-12-16T14:30:06+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 11.31,
+    "rank_score": 10.28,
     "signal_score": 1
   },
   {
@@ -6062,7 +6818,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 10.99,
+    "rank_score": 9.96,
     "signal_score": 1
   },
   {
@@ -6102,7 +6858,7 @@
     ],
     "published_at": "2026-12-16T13:13:52+00:00",
     "updated_at": "2026-12-18T04:21:02.610703+00:00",
-    "rank_score": 10.84,
+    "rank_score": 9.8,
     "signal_score": 1,
     "image": "https://tldr.takara.ai/api/og?id=2612.26537"
   },
@@ -6145,7 +6901,7 @@
     ],
     "published_at": "2026-12-15T03:31:37+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 10.8,
+    "rank_score": 9.77,
     "signal_score": 1
   },
   {
@@ -6186,7 +6942,7 @@
     ],
     "published_at": "2026-12-18T00:00:00-05:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 10.78,
+    "rank_score": 9.74,
     "signal_score": 1,
     "image": null
   },
@@ -6227,7 +6983,7 @@
     ],
     "published_at": "2026-12-16T05:38:34+00:00",
     "updated_at": "2026-12-18T04:21:02.610703+00:00",
-    "rank_score": 10.43,
+    "rank_score": 9.4,
     "signal_score": 1,
     "image": "https://tldr.takara.ai/api/og?id=2612.25938"
   },
@@ -6269,7 +7025,7 @@
     ],
     "published_at": "2026-12-17T00:00:00+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 9.7,
+    "rank_score": 8.66,
     "signal_score": 1,
     "image": "https://images.ctfassets.net/vb2n37v5ldjn/13UgQaJTGOMpL31GvwC1KD/df7dcb9d63176869080c346ba1965cbd/liquid-software-opengraph.jpg?w=1200&h=630&fit=fill&f=center&fm=jpg&q=85"
   },
@@ -6311,7 +7067,7 @@
     ],
     "published_at": "2026-12-18T00:00:00-05:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 9.57,
+    "rank_score": 8.54,
     "signal_score": 1,
     "image": null
   },
@@ -6354,7 +7110,7 @@
     ],
     "published_at": "2026-12-17T08:28:27+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 9.57,
+    "rank_score": 8.54,
     "signal_score": 1
   },
   {
@@ -6394,7 +7150,7 @@
     ],
     "published_at": "2026-12-17T00:00:00+00:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 9.02,
+    "rank_score": 7.99,
     "signal_score": 1,
     "image": "https://assets.claude.com/cf14c0d1a64956bd9e98ebce5e1789946ed4b72b.jpg"
   },
@@ -6437,7 +7193,7 @@
     ],
     "published_at": "2026-12-16T15:15:50+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 8.62,
+    "rank_score": 7.59,
     "signal_score": 1
   },
   {
@@ -6477,7 +7233,7 @@
     ],
     "published_at": "2026-12-11T00:00:00+00:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 8.32,
+    "rank_score": 7.29,
     "signal_score": 1,
     "image": "https://lh3.googleusercontent.com/l4xAyNdFqTvf7Gq0-vFFb9rOxZsT83EKtwMwrEHPJZ6lWW6tN64FrGiY75EouIScIGGzc34TLs6oUc65zE5BBb4uKSbocqsRCK16hE8mypUIeQlK2w=w1200-h630-n-nu-rw"
   },
@@ -6518,7 +7274,7 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 8.06,
+    "rank_score": 7.03,
     "signal_score": 1,
     "image": null
   },
@@ -6559,7 +7315,7 @@
     ],
     "published_at": "2026-12-14T00:00:00+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 8.03,
+    "rank_score": 6.99,
     "signal_score": 1,
     "image": "https://substackcdn.com/image/fetch/$s_!LQz3!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff8f6e781-12ad-4f9f-8677-2a4bc0d27148_1456x816.png"
   },
@@ -6600,7 +7356,7 @@
     ],
     "published_at": "2026-12-16T07:20:28+00:00",
     "updated_at": "2026-12-18T04:21:02.610703+00:00",
-    "rank_score": 7.89,
+    "rank_score": 6.85,
     "signal_score": 1,
     "image": "https://tldr.takara.ai/api/og?id=2612.26037"
   },
@@ -6642,7 +7398,7 @@
     ],
     "published_at": "2026-12-17T13:59:19+00:00",
     "updated_at": "2026-12-19T06:54:19.088955+00:00",
-    "rank_score": 7.69,
+    "rank_score": 6.65,
     "signal_score": 1,
     "image": "https://tldr.takara.ai/api/og?id=2612.28717"
   },
@@ -6683,7 +7439,7 @@
     ],
     "published_at": "2026-12-16T16:20:31+00:00",
     "updated_at": "2026-12-18T04:21:02.610703+00:00",
-    "rank_score": 6.41,
+    "rank_score": 5.37,
     "signal_score": 1,
     "image": "https://tldr.takara.ai/api/og?id=2612.26885"
   },
@@ -6725,7 +7481,7 @@
     ],
     "published_at": "2026-12-19T06:25:11.519572+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 6.1,
+    "rank_score": 5.06,
     "signal_score": 1,
     "image": "https://opengraph.githubassets.com/905e3919e7f05fca5224ac65d694f015a71c73d73ce652c3ae83ef700a5b164e/HKUDS/Vibe-Trading"
   },
@@ -6767,7 +7523,7 @@
     ],
     "published_at": "2026-12-19T06:25:11.520609+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 5.43,
+    "rank_score": 4.39,
     "signal_score": 1,
     "image": "https://opengraph.githubassets.com/f26d19eb82ca46499ae23143d2ad52a306a283bf9e77cef0b4e2a9376b553795/mbillow/localthings"
   },
@@ -6810,7 +7566,7 @@
     ],
     "published_at": "2026-12-16T04:47:31+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 5.37,
+    "rank_score": 4.33,
     "signal_score": 1
   },
   {
@@ -6850,7 +7606,7 @@
     ],
     "published_at": "2026-12-15T00:00:00+00:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 5.26,
+    "rank_score": 4.22,
     "signal_score": 1,
     "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/lyria_blog_social-share_16-9.width-1300.png"
   },
@@ -6892,7 +7648,7 @@
     ],
     "published_at": "2026-12-19T06:25:11.520609+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 4.98,
+    "rank_score": 3.95,
     "signal_score": 1,
     "image": "https://opengraph.githubassets.com/5fad94308df15b6a1125d96add62e5db33394d899871abed3f8db2f536934952/timschneeb/awesome-shizuku"
   },
@@ -6935,7 +7691,7 @@
     ],
     "published_at": "2026-12-16T15:52:09+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 4.83,
+    "rank_score": 3.79,
     "signal_score": 1
   },
   {
@@ -6976,7 +7732,7 @@
     ],
     "published_at": "2026-12-18T00:00:00-05:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 4.73,
+    "rank_score": 3.69,
     "signal_score": 1,
     "image": null
   },
@@ -7017,7 +7773,7 @@
     ],
     "published_at": "2026-12-16T00:04:52+00:00",
     "updated_at": "2026-12-18T04:21:02.610703+00:00",
-    "rank_score": 4.45,
+    "rank_score": 3.42,
     "signal_score": 1,
     "image": "https://tldr.takara.ai/api/og?id=2612.25656"
   },
@@ -7060,7 +7816,7 @@
     ],
     "published_at": "2026-12-17T14:37:38+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 3.65,
+    "rank_score": 2.61,
     "signal_score": 1
   },
   {
@@ -7102,7 +7858,7 @@
     ],
     "published_at": "2026-12-16T10:16:22+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 3.16,
+    "rank_score": 2.13,
     "signal_score": 1
   },
   {
@@ -7144,7 +7900,7 @@
     ],
     "published_at": "2026-12-17T11:28:33+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 3.09,
+    "rank_score": 2.06,
     "signal_score": 1
   },
   {
@@ -7184,7 +7940,7 @@
     ],
     "published_at": "2026-12-18T00:00:00+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 1.85,
+    "rank_score": 0.82,
     "signal_score": 1,
     "image": null
   },
@@ -7270,47 +8026,5 @@
     "rank_score": 0,
     "signal_score": 1,
     "image": "https://opengraph.githubassets.com/ad6e7067b56360def42724cb140f6e6ec119e179894cc372c63669d08814ca22/longbridge/gpui-kit/releases/tag/v1.0.0"
-  },
-  {
-    "id": "3e4d18d88356",
-    "title": "Decomposition is not microservices",
-    "url": "https://read.mir0n.pro/decomposition/",
-    "site": "read.mir0n.pro",
-    "author": "Yuri Miroshnikov",
-    "word_count": 3000,
-    "summary": "The article explains that the decomposition pattern requires a single decision: one service, one process. In the experiment, Esquire was split into eight programs, then merged to five by combining the entity, credentials, and IAM adapter services into one program while keeping accounting separate. The platform builds a process context from configuration, allowing modules to run in any declared program without rebuilding.",
-    "nlp_summary": "The pattern forces a single decision: one service, one process. Each service owns an area of the business, talks to the others over the network, and is deployed as its own program. The pattern treats business services, and only those. Esquire, the framework this experiment runs on, was split into eight programs: three business services and five on staff. The first three are an entity service, a credentials-and-roles service, and an accounting service. A real one is never quite stateless anyway — it caches tokens and sessions — but with the tree inside, it warms up before it can serve. - The entity service, the credentials service, and the IAM adapter become one. Merged, the adapter no longer needs its own process, and an in-process queue replaces the two wires. - The accounting service stays its own program. Five programs: the three business services merged into two, and three left on staff. The entity service and the credentials service in one, with the IAM adapter inside. On staff: the gateway with the tree cache, the audit writer, and the interface host. In compact, the entity service is a module, not a program. The rest is how the modules are built. - A process context is built from configuration; a program can run any declared module. - A program reads its composition at startup, so regrouping does not require a rebuild. - The platform decides how many programs run, and how callers find them. - Ideally, the merging modules share a runtime stack. Then it needs its own program: every replica of a merged program runs all of its modules. - A module must keep its own release pipeline. Services that share a job form one group; others do not, no matter how convenient the fold might be. - Within a group, merge blocks to remove wires.",
-    "final_summary": "The article explains that the decomposition pattern requires a single decision: one service, one process. In the experiment, Esquire was split into eight programs, then merged to five by combining the entity, credentials, and IAM adapter services into one program while keeping accounting separate. The platform builds a process context from configuration, allowing modules to run in any declared program without rebuilding.",
-    "summary_source": "groq",
-    "image": null,
-    "category": "Systems / Infrastructure",
-    "keywords": [
-      "service",
-      "services",
-      "program",
-      "merge",
-      "process",
-      "wire",
-      "deployment",
-      "pattern",
-      "run",
-      "merging",
-      "gateway",
-      "tree"
-    ],
-    "relevance_score": 20.79,
-    "impact_score": 12.0,
-    "content_type": "news_article",
-    "text_source": "article",
-    "sources": [
-      {
-        "name": "TLDR AI",
-        "url": "https://read.mir0n.pro/decomposition/"
-      }
-    ],
-    "published_at": "2014-03-25T00:00:00+00:00",
-    "updated_at": "2026-12-24T06:37:23.310956+00:00",
-    "rank_score": 0,
-    "signal_score": 1
   }
 ]
