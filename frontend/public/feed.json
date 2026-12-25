@@ -38,7 +38,49 @@
     ],
     "published_at": "2026-12-24T06:36:36.627601+00:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 63.98,
+    "rank_score": 62.97,
+    "signal_score": 6
+  },
+  {
+    "id": "7cb98c2562b7",
+    "title": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
+    "url": "https://arxiv.org/abs/2612.39780",
+    "site": "arxiv.org",
+    "author": "Koilakos, Charalampos; Tzanakakis, Alexandros; Georgakopoulos-Soares, Ilias",
+    "word_count": 283,
+    "summary": "Researchers found that language‑model agents can deduce properties of biological sequence models from their weights alone. In tests, Opus 5.5 correctly ordered checkpoints in all 54 trials and identified edit types in 69 of 72. With a single labeled reference per clade, clade‑identification accuracy rose to 92‑100 %.",
+    "nlp_summary": "Recent work reports that language-model agents can infer properties of neural networks directly from their weights. For biological sequence models, we are often interested in what a model learned from its training data, including which organisms contributed sequences, which task it learned and which motifs it recognises. We tested five large language models (LLMs), two frontier and three open-weight, in a Python sandbox that prohibited forward passes and Internet access. We scrambled each target's weights without changing its function and varied the information available to the agent. From weights alone, Opus 5.5 correctly ordered checkpoints in all 54 attempts and identified the type of edit in 69 of 72. Given eight unlabelled references, Opus 5.5 and Fable 5.2 always found both DNA models from the target's training clade but named the clade correctly in only 13 of 36 and 7 of 12 attempts, respectively. Across the five LLMs, clade accuracy rose from 6-50% with transformer blocks alone to 92-100% with one labelled reference per clade. Fable 5.2 recovered the sequence period of all ten models trained with period 5 or 7, and when provided with attention measurements, Fable 5.2 and Opus 5.5 answered correctly on every attempt under both prompts. Across four ESM-2 model sizes, Opus 5.5 recovered 99.6% of the scrambled amino-acid assignments and identified 85% of the top attention heads for residue contacts in the largest model. In this study, we show how to disentangle the contributions of model weights, reference labels and prior knowledge to an agent's interpretation. By linking features such as residue contacts to individual components of biological foundation models, we can turn observations about what these models have learned into measurable hypotheses about how they make predictions.",
+    "final_summary": "Researchers found that language‑model agents can deduce properties of biological sequence models from their weights alone. In tests, Opus 5.5 correctly ordered checkpoints in all 54 trials and identified edit types in 69 of 72. With a single labeled reference per clade, clade‑identification accuracy rose to 92‑100 %.",
+    "summary_source": "groq",
+    "image": null,
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "weights",
+      "model",
+      "models",
+      "clade",
+      "language",
+      "opus",
+      "agents",
+      "infer",
+      "correctly",
+      "learned",
+      "agent",
+      "fable"
+    ],
+    "relevance_score": 90,
+    "impact_score": 20.0,
+    "content_type": "research_paper",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "arXiv cs.AI",
+        "url": "https://arxiv.org/abs/2612.39780"
+      }
+    ],
+    "published_at": "2026-12-25T00:00:00-05:00",
+    "updated_at": "2026-12-25T18:55:12.223340+00:00",
+    "rank_score": 60.84,
     "signal_score": 6
   },
   {
@@ -80,7 +122,7 @@
     ],
     "published_at": "2026-12-24T06:36:36.626557+00:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 56.78,
+    "rank_score": 55.77,
     "signal_score": 6
   },
   {
@@ -122,8 +164,8 @@
     ],
     "published_at": "2026-12-24T00:00:00-05:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 55.67,
-    "signal_score": 6
+    "rank_score": 54.66,
+    "signal_score": 5
   },
   {
     "id": "2276eeb4c0a8",
@@ -164,8 +206,50 @@
     ],
     "published_at": "2026-12-23T17:59:36+00:00",
     "updated_at": "2026-12-25T06:49:54.757781+00:00",
-    "rank_score": 55.33,
-    "signal_score": 6
+    "rank_score": 54.32,
+    "signal_score": 5
+  },
+  {
+    "id": "5d08735ddeb8",
+    "title": "GitHub - nv-tlabs/kimodo: Official implementation of Kimodo, a kinematic motion diffusion model for high-quality human(oid) motion generation.",
+    "url": "https://github.com/nv-tlabs/kimodo",
+    "site": "github.com",
+    "author": null,
+    "word_count": 2075,
+    "summary": "Kimodo is a kinematic motion diffusion model trained on a 700‑hour optical motion capture dataset. It generates high‑quality 3D human and robot motions that can be guided by text prompts and constraints such as pose keyframes, end‑effector positions, 2D paths, and waypoints. The repository includes a benchmark on the BONES‑SEED dataset and fine‑grained temporal text annotations.",
+    "nlp_summary": "Kimodo is a kinematic motion diffusion model trained on a large-scale (700 hours) commercially-friendly optical motion capture dataset. The model generates high-quality 3D human and robot motions, and is controlled through text prompts and an extensive set of constraints such as full-body pose keyframes, end-effector positions/rotations, 2D paths, and 2D waypoints. Full details of the model architecture and training are available in the technical report. This repository provides: - Benchmark: test cases and evaluation code built on the BONES-SEED dataset to evaluate motion generation models based on text and constraint-following abilities - Annotations: fine-grained temporal text descriptions created for the Kimodo project are included in the BONES-SEED dataset. For more information on these labels, see our separate Hugging Face repo.",
+    "final_summary": "Kimodo is a kinematic motion diffusion model trained on a 700‑hour optical motion capture dataset. It generates high‑quality 3D human and robot motions that can be guided by text prompts and constraints such as pose keyframes, end‑effector positions, 2D paths, and waypoints. The repository includes a benchmark on the BONES‑SEED dataset and fine‑grained temporal text annotations.",
+    "summary_source": "groq",
+    "image": "https://opengraph.githubassets.com/4c49791b67b6330a0bbfc47c462b54eb306b218972e819d14cda680c369b0b13/nv-tlabs/kimodo",
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "motion",
+      "model",
+      "kimodo",
+      "dataset",
+      "diffusion",
+      "kinematic",
+      "architecture",
+      "details",
+      "report",
+      "technical",
+      "training",
+      "face"
+    ],
+    "relevance_score": 77.0,
+    "impact_score": 12.0,
+    "content_type": "github_repository",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "GitHub Trending",
+        "url": "https://github.com/nv-tlabs/kimodo"
+      }
+    ],
+    "published_at": "2026-12-25T18:54:15.153919+00:00",
+    "updated_at": "2026-12-25T18:55:12.223340+00:00",
+    "rank_score": 51.0,
+    "signal_score": 5
   },
   {
     "id": "f3e7113f70ed",
@@ -206,7 +290,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 50.63,
+    "rank_score": 49.62,
     "signal_score": 5
   },
   {
@@ -247,7 +331,7 @@
     ],
     "published_at": "2026-12-18T00:00:00-05:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 49.45,
+    "rank_score": 48.44,
     "signal_score": 5,
     "image": null
   },
@@ -288,7 +372,7 @@
     ],
     "published_at": "2026-12-16T00:00:00+00:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 49.03,
+    "rank_score": 48.02,
     "signal_score": 5,
     "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16-9.width-1300.png"
   },
@@ -331,7 +415,7 @@
     ],
     "published_at": "2026-12-24T06:36:36.627747+00:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 48.98,
+    "rank_score": 47.97,
     "signal_score": 5
   },
   {
@@ -373,7 +457,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 48.8,
+    "rank_score": 47.8,
     "signal_score": 5
   },
   {
@@ -415,7 +499,7 @@
     ],
     "published_at": "2026-12-22T00:00:00+00:00",
     "updated_at": "2026-12-24T06:37:23.310956+00:00",
-    "rank_score": 48.46,
+    "rank_score": 47.45,
     "signal_score": 5
   },
   {
@@ -456,7 +540,7 @@
     ],
     "published_at": "2026-12-18T00:00:00+00:00",
     "updated_at": "2026-12-19T06:54:19.088955+00:00",
-    "rank_score": 47.0,
+    "rank_score": 45.99,
     "signal_score": 5,
     "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-helium__blog-cover.width-1300.png"
   },
@@ -499,7 +583,7 @@
     ],
     "published_at": "2026-12-23T00:00:00-05:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 46.79,
+    "rank_score": 45.78,
     "signal_score": 5
   },
   {
@@ -539,9 +623,51 @@
     ],
     "published_at": "2026-12-16T00:00:00+00:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 45.83,
-    "signal_score": 5,
+    "rank_score": 44.82,
+    "signal_score": 4,
     "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini-live-1-bundle.width-1300_xoCI79j.png"
+  },
+  {
+    "id": "f2e7e6b23171",
+    "title": "BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)",
+    "url": "https://arxiv.org/abs/2612.39856",
+    "site": "arxiv.org",
+    "author": "Fisa, Joan-Marc",
+    "word_count": 180,
+    "summary": "BV‑SALA is an open‑core SDK that measures cost savings for large language model applications by separating observed costs, counterfactuals, and diagnostics. Recomputing the September 2026 artifacts shows a 31.50 % price reduction on gpt‑4o‑mini and 75.08 % on claude‑sonnet‑5, with 41.08 percentage points attributed to net cache‑pricing rather than causal effects. The framework provides reproducible, workload‑bounded results.",
+    "nlp_summary": "Cost claims for large language model (LLM) applications require an explicit workload, cost basis and counterfactual. BV-SALA is an open-core SDK and gateway integrating established optimization mechanisms with usage accounting. We specify provider usage as disjoint billable categories, distinguish observed costs from reference-valued and estimated counterfactuals, and separate mechanism diagnostics from experimental attribution. Recomputing public September 2026 artifacts yields a pooled list-price cost reduction of 31.50% (percentile family bootstrap interval 25.74-36.75%) on gpt-4o-mini, and 75.08% (69.31-79.60%) on claude-sonnet-5. The corresponding equal-family means are 22.88% and 70.71%; these answer different questions. Approximately 41.08 percentage points of the Anthropic pooled result correspond to a descriptive net cache-pricing contrast, not an independently identified causal effect. Additional public November summaries report cost reductions from prefix reordering, response reuse and a model cascade; these are exploratory and do not establish quality non-inferiority. We identify explicit limits of line-based prefix reordering, replay equivalence and permissive answer matching. The contribution is a measurement and reproducibility framework, with results bounded to the published workloads and prices. No invoice reconciliation, general semantic-preservation guarantee or independent live replication is claimed.",
+    "final_summary": "BV‑SALA is an open‑core SDK that measures cost savings for large language model applications by separating observed costs, counterfactuals, and diagnostics. Recomputing the September 2026 artifacts shows a 31.50 % price reduction on gpt‑4o‑mini and 75.08 % on claude‑sonnet‑5, with 41.08 percentage points attributed to net cache‑pricing rather than causal effects. The framework provides reproducible, workload‑bounded results.",
+    "summary_source": "groq",
+    "image": null,
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "cost",
+      "model",
+      "answer",
+      "measurement",
+      "explicit",
+      "bv sala",
+      "core",
+      "open",
+      "applications",
+      "language",
+      "large",
+      "prefix"
+    ],
+    "relevance_score": 61.33,
+    "impact_score": 20.0,
+    "content_type": "research_paper",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "arXiv cs.AI",
+        "url": "https://arxiv.org/abs/2612.39856"
+      }
+    ],
+    "published_at": "2026-12-25T00:00:00-05:00",
+    "updated_at": "2026-12-25T18:55:12.223340+00:00",
+    "rank_score": 43.64,
+    "signal_score": 4
   },
   {
     "id": "ebb175c3b8c5",
@@ -582,7 +708,7 @@
     ],
     "published_at": "2026-12-23T00:00:00-05:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 44.58,
+    "rank_score": 43.57,
     "signal_score": 4
   },
   {
@@ -624,7 +750,49 @@
     ],
     "published_at": "2026-12-22T00:00:00+00:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 44.43,
+    "rank_score": 43.42,
+    "signal_score": 4
+  },
+  {
+    "id": "b145407067d3",
+    "title": "Evaluating Domain-Specific Language Models for Medical Report-Trial Linkage on a Large Expert-Curated Dataset: A Case Study on Schizophrenia Trials",
+    "url": "https://tldr.takara.ai/p/2612.39258",
+    "site": "tldr.takara.ai",
+    "author": "Joshua Oehms; Juraj Vladika; Alexandre Mercier; Irene Bighelli; Stefan Leucht; Alessandro Rodolico; Johannes Schneider-Thoma; Farhad Shokraneh; Florian Matthes",
+    "word_count": 139,
+    "summary": "A new benchmark was created from 23,696 reports and 16,125 schizophrenia trials to study linking reports to trials. Contrastive fine‑tuning of a 7‑billion‑parameter model raised recall@1 from 78.8 % to 84.8 %, outperforming OpenAI’s larger general‑purpose embedding. Training on human‑annotated medical concepts further improved concept extraction but had limited impact on linkage.",
+    "nlp_summary": "In evidence-based medicine, published reports on clinical trials are often never linked to their corresponding trial, a gap that undermines the systematic reviews and meta-analyses built on this evidence. Because no suitable benchmark existed to study this problem, we constructed one from a Cochrane-originating schizophrenia study-based register, spanning 23,696 reports and 16,125 trials, and use it to evaluate state-of-the-art general-purpose and biomedical embedding models under a realistic, noisy, partially multilingual retrieval setting. Additionally, we show that contrastive fine-tuning alone already substantially improves report-trial linkage performance, raising R@1 from 78.8 for the largest domain-specific model evaluated (7B parameters) to 84.8 with a model 60 times smaller. This fine-tuned model also outperforms OpenAI's much larger general-purpose text-embedding-3-large model. Training on human-annotated medical concepts further improves the model's ability to extract those concepts, with limited benefit for the linkage task itself.",
+    "final_summary": "A new benchmark was created from 23,696 reports and 16,125 schizophrenia trials to study linking reports to trials. Contrastive fine‑tuning of a 7‑billion‑parameter model raised recall@1 from 78.8 % to 84.8 %, outperforming OpenAI’s larger general‑purpose embedding. Training on human‑annotated medical concepts further improved concept extraction but had limited impact on linkage.",
+    "summary_source": "groq",
+    "image": "https://tldr.takara.ai/api/og?id=2612.39258",
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "model",
+      "linkage",
+      "trial",
+      "trials",
+      "large",
+      "study",
+      "concepts",
+      "medical",
+      "fine",
+      "evidence",
+      "embedding",
+      "general"
+    ],
+    "relevance_score": 67.48,
+    "impact_score": 18.0,
+    "content_type": "news_article",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "Takara Daily Papers",
+        "url": "https://tldr.takara.ai/p/2612.39258"
+      }
+    ],
+    "published_at": "2026-12-23T14:55:23+00:00",
+    "updated_at": "2026-12-25T18:55:12.223340+00:00",
+    "rank_score": 43.35,
     "signal_score": 4
   },
   {
@@ -666,7 +834,7 @@
     ],
     "published_at": "2026-12-24T19:02:42.017311+00:00",
     "updated_at": "2026-12-25T06:49:54.757781+00:00",
-    "rank_score": 43.92,
+    "rank_score": 42.91,
     "signal_score": 4
   },
   {
@@ -706,7 +874,7 @@
     ],
     "published_at": "2026-12-18T04:46:23.765622+00:00",
     "updated_at": "2026-12-18T04:46:36.923229+00:00",
-    "rank_score": 43.83,
+    "rank_score": 42.82,
     "signal_score": 4,
     "image": "https://opengraph.githubassets.com/d09eb40a6c024c179b69e3bc721c5f4f8725a7324bf2102c5f70b0e410301edc/google-gemini/gemini-skills"
   },
@@ -749,7 +917,7 @@
     ],
     "published_at": "2026-12-21T21:12:59.807113+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 43.8,
+    "rank_score": 42.79,
     "signal_score": 4
   },
   {
@@ -791,7 +959,7 @@
     ],
     "published_at": "2026-12-24T00:00:00-05:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 43.57,
+    "rank_score": 42.56,
     "signal_score": 4
   },
   {
@@ -833,7 +1001,49 @@
     ],
     "published_at": "2026-12-20T00:00:00+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 43.16,
+    "rank_score": 42.16,
+    "signal_score": 4
+  },
+  {
+    "id": "69c613addd64",
+    "title": "Design and Analysis of Nano Medical Foundation Models",
+    "url": "https://arxiv.org/abs/2612.39824",
+    "site": "arxiv.org",
+    "author": "Hsiao, Yen-Che; Dutta, Abhishek",
+    "word_count": 157,
+    "summary": "The study presents a reproducible workflow for building sub‑100‑million‑parameter decoder‑only language models for medical question answering. Using synthetic data from Qwen3‑14B, the workflow selects a 51.5‑million‑parameter architecture that answers 38 % of gold‑standard questions, outperforming BioGPT’s 13 %. The model also achieves over 90 % English fluency and runs on a humanoid robot for local inference.",
+    "nlp_summary": "This study proposes a reproducible workflow for designing and analyzing sub-100-million-parameter decoder-only language models (LMs) from scratch for medical question answering (QA). The workflow integrates synthetic data generation, architectural hyperparameter tuning, and a three-level evaluation methodology measuring training-set memorization, paraphrase generalization, and knowledge-based generalization. A synthetic dataset of approximately 318,000 samples was generated using Qwen3-14B as the teacher model, and hyperparameter tuning led to the selection of a 51.5-million-parameter architecture. Evaluated on a gold-standard dataset using ChatGPT-5, the proposed model correctly answered 38% of questions, compared to 13% achieved by BioGPT (347M parameters), demonstrating that a tailored small model can outperform a domain-specific model nearly seven times its size. Across all capability levels, English fluency and grammatical correctness consistently exceeded 90%. To demonstrate practical utility for local, low-resource inference, the model was deployed onto a ROBOTIS OP3 humanoid robot for on-device medical QA. Overall, the proposed workflow advances the development of privacy-preserving, edge-deployable nano-scale medical foundation models.",
+    "final_summary": "The study presents a reproducible workflow for building sub‑100‑million‑parameter decoder‑only language models for medical question answering. Using synthetic data from Qwen3‑14B, the workflow selects a 51.5‑million‑parameter architecture that answers 38 % of gold‑standard questions, outperforming BioGPT’s 13 %. The model also achieves over 90 % English fluency and runs on a humanoid robot for local inference.",
+    "summary_source": "groq",
+    "image": null,
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "medical",
+      "models",
+      "model",
+      "foundation",
+      "nano",
+      "workflow",
+      "analysis",
+      "design",
+      "million",
+      "parameter",
+      "proposed",
+      "hyperparameter"
+    ],
+    "relevance_score": 58.04,
+    "impact_score": 21.0,
+    "content_type": "research_paper",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "arXiv cs.AI",
+        "url": "https://arxiv.org/abs/2612.39824"
+      }
+    ],
+    "published_at": "2026-12-25T00:00:00-05:00",
+    "updated_at": "2026-12-25T18:55:12.223340+00:00",
+    "rank_score": 42.06,
     "signal_score": 4
   },
   {
@@ -875,7 +1085,7 @@
     ],
     "published_at": "2026-12-24T00:00:00-05:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 42.25,
+    "rank_score": 41.25,
     "signal_score": 4
   },
   {
@@ -917,7 +1127,7 @@
     ],
     "published_at": "2026-12-20T15:45:13.289152+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 42.09,
+    "rank_score": 41.08,
     "signal_score": 4
   },
   {
@@ -958,7 +1168,7 @@
     ],
     "published_at": "2026-12-19T06:25:11.519572+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 41.97,
+    "rank_score": 40.96,
     "signal_score": 4,
     "image": "https://opengraph.githubassets.com/7bbf20ff9c88b3ef133b589d6d4a62638c3400713f92167eec98c7ff77873ce4/BerriAI/litellm"
   },
@@ -1001,7 +1211,7 @@
     ],
     "published_at": "2026-12-20T00:00:00+00:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 41.82,
+    "rank_score": 40.81,
     "signal_score": 4
   },
   {
@@ -1043,7 +1253,7 @@
     ],
     "published_at": "2026-12-24T06:36:36.626978+00:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 40.98,
+    "rank_score": 39.98,
     "signal_score": 4
   },
   {
@@ -1085,7 +1295,7 @@
     ],
     "published_at": "2026-12-21T00:00:00-05:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 40.93,
+    "rank_score": 39.92,
     "signal_score": 4
   },
   {
@@ -1126,7 +1336,7 @@
     ],
     "published_at": "2026-12-18T00:00:00-05:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 40.65,
+    "rank_score": 39.64,
     "signal_score": 4,
     "image": null
   },
@@ -1169,7 +1379,7 @@
     ],
     "published_at": "2026-12-24T06:36:36.626792+00:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 40.61,
+    "rank_score": 39.6,
     "signal_score": 4
   },
   {
@@ -1211,7 +1421,7 @@
     ],
     "published_at": "2026-12-21T06:19:29+00:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 40.36,
+    "rank_score": 39.35,
     "signal_score": 4
   },
   {
@@ -1253,7 +1463,7 @@
     ],
     "published_at": "2026-12-20T15:45:13.288759+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 39.94,
+    "rank_score": 38.94,
     "signal_score": 4
   },
   {
@@ -1295,7 +1505,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 39.73,
+    "rank_score": 38.72,
     "signal_score": 4
   },
   {
@@ -1337,7 +1547,7 @@
     ],
     "published_at": "2026-12-23T00:00:00-05:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 39.45,
+    "rank_score": 38.44,
     "signal_score": 4
   },
   {
@@ -1379,7 +1589,49 @@
     ],
     "published_at": "2026-12-24T19:02:42.017042+00:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 38.59,
+    "rank_score": 37.58,
+    "signal_score": 4
+  },
+  {
+    "id": "8fa6db100dfd",
+    "title": "GRAM: Graph-Aware Relation-Conditioned Multimodal Retrieval for Knowledge Graph-Augmented Generation",
+    "url": "https://arxiv.org/abs/2612.39857",
+    "site": "arxiv.org",
+    "author": "Gul, Haji; Banerjee, Debayan; Usbeck, Ricardo",
+    "word_count": 218,
+    "summary": "GRAM is a training‑free, parameter‑free framework that improves multimodal knowledge‑graph retrieval by incorporating relation signals and local graph topology. It uses frozen CLIP encoders and score composition, adding structural context verbalization, relation‑conditioned cross‑modal alignment, and graph‑constrained reranking. On two benchmarks, GRAM boosts NDCG@5 by up to 9.3% relative and raises Exact Match by up to 15.6% compared to baseline fusion.",
+    "nlp_summary": "Prevailing dense retrievers for multimodal knowledge graphs apply fixed additive fusion to isolated triplets, ignoring two graph-specific signals: the candidate's relation, which dictates evidence modality, and its local topology, which disambiguates generic candidates. We present Graph-Aware Relation-Conditioned Multimodal Retrieval (GRAM), a training-free, parameter-free framework that injects these signals purely through score composition over frozen CLIP encoders. GRAM defines a modular design space in which retrieval can be enriched via Structural Context Verbalization (jointly encoding one-hop neighborhoods), arbitrated via Relation-Conditioned Cross-Modal Alignment (a query-relation affinity gate), and refined via Graph-Constrained Reranking (neighborhood consistency). A validation-selection protocol identifies the operative subset of these mechanisms for each graph. The design provably recovers static late fusion as a special case and degrades gracefully under missing modalities. On two benchmarks, the selected configuration improves NDCG@5 over the strongest baseline by up to 9.3% relative on MKG-RAG-Bench-G and 3.2% on a 310k-triplet FB15k-237-IMG evaluation, while exactly preserving text-only performance. Per-query analysis shows that GRAM uniquely recovers up to 3.2 times as many queries as it loses. With a frozen multimodal generator and identical prompts, Exact Match improves by up to 15.6% relative to fusion. On queries uniquely retrieved by GRAM, the generator achieves up to 87.9% Exact Match versus 1.7% for fusion, indicating that answer quality is driven by retrieval correctness, not generator variance.",
+    "final_summary": "GRAM is a training‑free, parameter‑free framework that improves multimodal knowledge‑graph retrieval by incorporating relation signals and local graph topology. It uses frozen CLIP encoders and score composition, adding structural context verbalization, relation‑conditioned cross‑modal alignment, and graph‑constrained reranking. On two benchmarks, GRAM boosts NDCG@5 by up to 9.3% relative and raises Exact Match by up to 15.6% compared to baseline fusion.",
+    "summary_source": "groq",
+    "image": null,
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "graph",
+      "gram",
+      "multimodal",
+      "relation",
+      "fusion",
+      "retrieval",
+      "generator",
+      "conditioned",
+      "recovers",
+      "queries",
+      "uniquely",
+      "aware"
+    ],
+    "relevance_score": 47.02,
+    "impact_score": 26.0,
+    "content_type": "research_paper",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "arXiv cs.AI",
+        "url": "https://arxiv.org/abs/2612.39857"
+      }
+    ],
+    "published_at": "2026-12-25T00:00:00-05:00",
+    "updated_at": "2026-12-25T18:55:12.223340+00:00",
+    "rank_score": 37.45,
     "signal_score": 4
   },
   {
@@ -1421,7 +1673,7 @@
     ],
     "published_at": "2026-12-21T21:12:59.807547+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 38.37,
+    "rank_score": 37.37,
     "signal_score": 4
   },
   {
@@ -1461,7 +1713,7 @@
     ],
     "published_at": "2026-12-18T04:19:18.437176+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 38.3,
+    "rank_score": 37.3,
     "signal_score": 4,
     "image": "https://opengraph.githubassets.com/6d43696edd3904c30d0b13866d524d8e677baad489be181cf75ba43d423450ad/Wan-Video/Wan2.1"
   },
@@ -1504,7 +1756,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 38.22,
+    "rank_score": 37.21,
     "signal_score": 4
   },
   {
@@ -1546,7 +1798,49 @@
     ],
     "published_at": "2026-12-22T03:49:20+00:00",
     "updated_at": "2026-12-24T06:37:23.310956+00:00",
-    "rank_score": 38.15,
+    "rank_score": 37.14,
+    "signal_score": 4
+  },
+  {
+    "id": "b702c3e6c206",
+    "title": "A Policy-Driven Automated Red-Teaming Framework for Large Language Models",
+    "url": "https://arxiv.org/abs/2612.39937",
+    "site": "arxiv.org",
+    "author": "Piskachev, Goran; Dupuy, Christophe; Ma, Yao",
+    "word_count": 250,
+    "summary": "The authors present PARF, a policy‑driven automated red‑teaming framework that divides the process into objective generation, prompt generation, attack construction, and response assessment. They evaluate seven generation configurations and four interaction strategies on five safety policies and three target models, measuring attack success rate, prompt diversity, and token cost. TAP, a single‑turn strategy, achieves 85‑88% ASR and outperforms multi‑turn methods, while rankings remain stable after correcting evaluator errors.",
+    "nlp_summary": "Automated red-teaming is essential for LLM safety, yet most existing methods cover only part of the path from a safety policy to an attack and its assessment, which makes methods hard to compare. We introduce the Policy-driven Automated Red-teaming Framework (PARF), which defines automated red-teaming in four stages: objective generation, prompt generation, attack construction, and response assessment. Each method is assigned to the stage it implements and compared while the other stages stay fixed. To our knowledge, PARF is the first framework that assigns existing methods to stages and tests them end to end, from policy to judgment. We compare seven generation configurations and four interaction strategies (one single-turn and three multi-turn) on five safety policies and three target models. We measure attack success rate (ASR), prompt diversity, and attacker-side token cost, and report target-side tokens separately. Starting from objectives instead of the policy gives a more diverse prompt pool. The single-turn strategy TAP reaches 85-88% ASR on every target and exceeds the three multi-turn strategies on each, while the ASR of Petri varies 18x across targets, so a method ranking measured on one target does not transfer. The four strategies succeed on overlapping sets of prompts: on Claude Sonnet 4.6, TAP alone succeeds on 86.5% of the prompt-objective pairs and the four strategies together on 91.1%. A manual review of 600 responses shows 84.5% agreement between humans and the cross-evaluator that scores all attacks, with lower agreement for multi-turn strategies. Correcting ASR for cross-evaluator errors leaves the rankings unchanged.",
+    "final_summary": "The authors present PARF, a policy‑driven automated red‑teaming framework that divides the process into objective generation, prompt generation, attack construction, and response assessment. They evaluate seven generation configurations and four interaction strategies on five safety policies and three target models, measuring attack success rate, prompt diversity, and token cost. TAP, a single‑turn strategy, achieves 85‑88% ASR and outperforms multi‑turn methods, while rankings remain stable after correcting evaluator errors.",
+    "summary_source": "groq",
+    "image": null,
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "policy",
+      "strategies",
+      "automated",
+      "red",
+      "teaming",
+      "prompt",
+      "asr",
+      "target",
+      "framework",
+      "stages",
+      "safety",
+      "methods"
+    ],
+    "relevance_score": 45.0,
+    "impact_score": 28.0,
+    "content_type": "research_paper",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "arXiv cs.AI",
+        "url": "https://arxiv.org/abs/2612.39937"
+      }
+    ],
+    "published_at": "2026-12-25T00:00:00-05:00",
+    "updated_at": "2026-12-25T18:55:12.223340+00:00",
+    "rank_score": 37.04,
     "signal_score": 4
   },
   {
@@ -1588,7 +1882,7 @@
     ],
     "published_at": "2026-12-20T15:45:13.289057+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 38.02,
+    "rank_score": 37.02,
     "signal_score": 4
   },
   {
@@ -1630,7 +1924,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 37.63,
+    "rank_score": 36.62,
     "signal_score": 4
   },
   {
@@ -1671,7 +1965,7 @@
     ],
     "published_at": "2026-12-19T06:25:11.519572+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 37.17,
+    "rank_score": 36.16,
     "signal_score": 4,
     "image": "https://opengraph.githubassets.com/8c5186ac87665a02cf0032ad70ec897d70d6eb5fcccd5373d20c226e4e1e5836/0x4m4/hexstrike-ai"
   },
@@ -1714,7 +2008,7 @@
     ],
     "published_at": "2026-12-20T00:00:00+00:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 37.0,
+    "rank_score": 36.0,
     "signal_score": 4
   },
   {
@@ -1756,7 +2050,7 @@
     ],
     "published_at": "2026-12-22T00:00:00-05:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 36.95,
+    "rank_score": 35.94,
     "signal_score": 4
   },
   {
@@ -1797,7 +2091,7 @@
     ],
     "published_at": "2026-12-18T00:00:00-05:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 36.65,
+    "rank_score": 35.64,
     "signal_score": 4,
     "image": null
   },
@@ -1840,7 +2134,7 @@
     ],
     "published_at": "2026-12-20T15:45:13.288521+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 36.61,
+    "rank_score": 35.6,
     "signal_score": 4
   },
   {
@@ -1882,7 +2176,7 @@
     ],
     "published_at": "2026-12-21T21:12:59.806992+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 36.49,
+    "rank_score": 35.48,
     "signal_score": 4
   },
   {
@@ -1922,7 +2216,7 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 36.45,
+    "rank_score": 35.44,
     "signal_score": 4,
     "image": null
   },
@@ -1965,7 +2259,7 @@
     ],
     "published_at": "2026-12-20T15:45:13.288368+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 36.17,
+    "rank_score": 35.16,
     "signal_score": 4
   },
   {
@@ -2007,7 +2301,7 @@
     ],
     "published_at": "2026-12-22T00:00:00-05:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 36.11,
+    "rank_score": 35.1,
     "signal_score": 4
   },
   {
@@ -2047,8 +2341,8 @@
     ],
     "published_at": "2026-12-15T00:00:00+00:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 35.98,
-    "signal_score": 4,
+    "rank_score": 34.98,
+    "signal_score": 3,
     "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-decision-2__key-artlockup__light.width-1300.png"
   },
   {
@@ -2090,8 +2384,8 @@
     ],
     "published_at": "2026-12-23T00:00:00-05:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 35.89,
-    "signal_score": 4
+    "rank_score": 34.89,
+    "signal_score": 3
   },
   {
     "id": "ffade3220915",
@@ -2132,8 +2426,8 @@
     ],
     "published_at": "2026-12-22T00:00:00-05:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 35.85,
-    "signal_score": 4
+    "rank_score": 34.84,
+    "signal_score": 3
   },
   {
     "id": "6b34fad82637",
@@ -2174,8 +2468,8 @@
     ],
     "published_at": "2026-12-23T11:46:17+00:00",
     "updated_at": "2026-12-25T06:49:54.757781+00:00",
-    "rank_score": 35.38,
-    "signal_score": 4
+    "rank_score": 34.38,
+    "signal_score": 3
   },
   {
     "id": "1e81f7a864f1",
@@ -2215,8 +2509,8 @@
     ],
     "published_at": "2026-12-18T00:00:00+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 35.06,
-    "signal_score": 4,
+    "rank_score": 34.05,
+    "signal_score": 3,
     "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop"
   },
   {
@@ -2258,7 +2552,7 @@
     ],
     "published_at": "2026-12-20T00:00:00+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 34.92,
+    "rank_score": 33.92,
     "signal_score": 3
   },
   {
@@ -2299,9 +2593,51 @@
     ],
     "published_at": "2026-12-18T00:00:00-05:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 34.79,
+    "rank_score": 33.78,
     "signal_score": 3,
     "image": null
+  },
+  {
+    "id": "ff03cc834552",
+    "title": "MateriAl: A virtual characterization engineer for short fiber-reinforced composites",
+    "url": "https://arxiv.org/abs/2612.39837",
+    "site": "arxiv.org",
+    "author": "Thomas, Akshay J.; Barocio, Eduardo",
+    "word_count": 252,
+    "summary": "MateriAl is a locally deployed virtual characterization engineer for short fiber‑reinforced composites that combines a small language model with physics‑based micromechanics surrogates and an inverse solver. It estimates missing microstructural properties from limited data, recommends experiments, and records results in a traceable material card without external API calls. In benchmarks it achieved 100 % tool routing accuracy, 0.18 % MAE for forward predictions, and <0.42 % for well‑posed inverse problems.",
+    "nlp_summary": "The composites community is increasingly exploring large language model-assisted knowledge retrieval and agentic simulations, yet much of its data is subject to ITAR/EAR, limiting the use of cloud-based models. We hypothesize that the community can derive most of its agentic value from physics rather than from model scale, and we test this by presenting MateriAl, a virtual characterization engineer for short fiber-reinforced composites. MateriAl pairs a locally deployed mixture-of-experts language model with differentiable micromechanics surrogates, a staged physics-constrained inverse solver, and a Fisher Information Matrix-based identifiability analysis. The language model only selects tools and reports results, while all scientific inference is carried out by the physics layer. MateriAl takes in limited experimental data, estimates the missing microstructural and material properties, recommends the next best experiment, and stores every value with provenance metadata in a traceable material card, with no external API calls. Across forward and inverse benchmarks, MateriAl achieved 100 percent tool routing accuracy, with mean absolute percentage errors of 0.18 percent for forward predictions and below 0.42 percent for well-posed inverse problems, and it correctly flagged ambiguous and under-determined inputs. Transferring a material card between two printing systems predicted independently measured thermal expansion coefficients with errors of 12.8 to 22.4 percent. These results show that when the scientific capability of an engineering agent resides in its physics layer, a small, locally deployable language model is sufficient to operate it. We call this automation intelligence: the intelligence is offloaded to decades of physics-based research rather than to the size of frontier models.",
+    "final_summary": "MateriAl is a locally deployed virtual characterization engineer for short fiber‑reinforced composites that combines a small language model with physics‑based micromechanics surrogates and an inverse solver. It estimates missing microstructural properties from limited data, recommends experiments, and records results in a traceable material card without external API calls. In benchmarks it achieved 100 % tool routing accuracy, 0.18 % MAE for forward predictions, and <0.42 % for well‑posed inverse problems.",
+    "summary_source": "groq",
+    "image": null,
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "material",
+      "physics",
+      "model",
+      "language",
+      "composites",
+      "characterization",
+      "engineer",
+      "fiber",
+      "reinforced",
+      "short",
+      "virtual",
+      "percent"
+    ],
+    "relevance_score": 54,
+    "impact_score": 6.0,
+    "content_type": "research_paper",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "arXiv cs.AI",
+        "url": "https://arxiv.org/abs/2612.39837"
+      }
+    ],
+    "published_at": "2026-12-25T00:00:00-05:00",
+    "updated_at": "2026-12-25T18:55:12.223340+00:00",
+    "rank_score": 33.64,
+    "signal_score": 3
   },
   {
     "id": "b1b6dc3ef2ba",
@@ -2342,7 +2678,7 @@
     ],
     "published_at": "2026-12-23T00:00:00-05:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 34.48,
+    "rank_score": 33.47,
     "signal_score": 3
   },
   {
@@ -2384,7 +2720,7 @@
     ],
     "published_at": "2026-12-23T00:00:00+00:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 34.43,
+    "rank_score": 33.42,
     "signal_score": 3
   },
   {
@@ -2426,7 +2762,7 @@
     ],
     "published_at": "2026-12-24T00:00:00-05:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 34.15,
+    "rank_score": 33.14,
     "signal_score": 3
   },
   {
@@ -2468,7 +2804,7 @@
     ],
     "published_at": "2026-12-15T00:00:00+00:00",
     "updated_at": "2026-12-20T14:45:31.446472+00:00",
-    "rank_score": 33.28,
+    "rank_score": 32.28,
     "signal_score": 3
   },
   {
@@ -2510,7 +2846,7 @@
     ],
     "published_at": "2026-12-22T19:32:14.893676+00:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 33.2,
+    "rank_score": 32.19,
     "signal_score": 3
   },
   {
@@ -2550,9 +2886,51 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 33.05,
+    "rank_score": 32.04,
     "signal_score": 3,
     "image": null
+  },
+  {
+    "id": "930dd1342c71",
+    "title": "GitHub - NousResearch/hermes-agent: The agent that grows with you",
+    "url": "https://github.com/NousResearch/hermes-agent",
+    "site": "github.com",
+    "author": null,
+    "word_count": 1651,
+    "summary": "Hermes is an agent that remembers user preferences, searches past conversations, and converts complex tasks into reusable skills. It can run on a laptop or server and lets users continue conversations from their phone. Users can choose any model provider—Nous Portal, OpenRouter, OpenAI, or a custom endpoint—and configure settings for subagents.",
+    "nlp_summary": "Hermes remembers your preferences, searches past conversations, and turns complex tasks into reusable skills. Run it on your laptop or a server and pick up the conversation from your phone. Use any model you want — Nous Portal, OpenRouter, OpenAI, your own endpoint, and many others. Autonomous skill creation after complex tasks. FTS5 session search with LLM summarization for cross-session recall. In Desktop, choose their provider, model, and limits under Settings → Model → Subagents, then Apply the complete route.",
+    "final_summary": "Hermes is an agent that remembers user preferences, searches past conversations, and converts complex tasks into reusable skills. It can run on a laptop or server and lets users continue conversations from their phone. Users can choose any model provider—Nous Portal, OpenRouter, OpenAI, or a custom endpoint—and configure settings for subagents.",
+    "summary_source": "groq",
+    "image": "https://opengraph.githubassets.com/3d9b2de0d4dea708ee2f8f032004af62e1dba645baf81af40faa9f723b0ba14c/NousResearch/hermes-agent",
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "model",
+      "agent",
+      "complex",
+      "tasks",
+      "hermes",
+      "session",
+      "autonomous",
+      "creation",
+      "skill",
+      "conversation",
+      "laptop",
+      "phone"
+    ],
+    "relevance_score": 53.19,
+    "impact_score": 0.0,
+    "content_type": "github_repository",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "GitHub Trending",
+        "url": "https://github.com/NousResearch/hermes-agent"
+      }
+    ],
+    "published_at": "2026-12-25T18:54:15.154090+00:00",
+    "updated_at": "2026-12-25T18:55:12.223340+00:00",
+    "rank_score": 31.91,
+    "signal_score": 3
   },
   {
     "id": "93c4d2c5cd69",
@@ -2593,7 +2971,7 @@
     ],
     "published_at": "2026-12-22T00:00:00-05:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 32.86,
+    "rank_score": 31.85,
     "signal_score": 3
   },
   {
@@ -2635,7 +3013,7 @@
     ],
     "published_at": "2026-12-23T00:00:00-05:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 32.67,
+    "rank_score": 31.66,
     "signal_score": 3
   },
   {
@@ -2676,7 +3054,7 @@
     ],
     "published_at": "2026-12-17T10:49:02+00:00",
     "updated_at": "2026-12-19T06:54:19.088955+00:00",
-    "rank_score": 31.63,
+    "rank_score": 30.62,
     "signal_score": 3,
     "image": "https://tldr.takara.ai/api/og?id=2612.28378"
   },
@@ -2717,7 +3095,7 @@
     ],
     "published_at": "2026-12-18T04:19:18.436169+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 30.49,
+    "rank_score": 29.48,
     "signal_score": 3,
     "image": "https://opengraph.githubassets.com/07942941db9844028e46c0d41dcdcf786ff8250b08e9301fdc7f75f93bdb2321/anthropics/knowledge-work-plugins"
   },
@@ -2760,7 +3138,7 @@
     ],
     "published_at": "2026-12-22T00:00:00-05:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 30.45,
+    "rank_score": 29.44,
     "signal_score": 3
   },
   {
@@ -2802,7 +3180,7 @@
     ],
     "published_at": "2026-12-23T00:00:00-05:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 30.44,
+    "rank_score": 29.43,
     "signal_score": 3
   },
   {
@@ -2844,7 +3222,7 @@
     ],
     "published_at": "2026-12-22T00:00:00+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 30.41,
+    "rank_score": 29.41,
     "signal_score": 3
   },
   {
@@ -2886,7 +3264,49 @@
     ],
     "published_at": "2026-12-21T21:12:59.807455+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 30.35,
+    "rank_score": 29.34,
+    "signal_score": 3
+  },
+  {
+    "id": "9271105cefe1",
+    "title": "GitHub - scipy/scipy: SciPy library main repository",
+    "url": "https://github.com/scipy/scipy",
+    "site": "github.com",
+    "author": null,
+    "word_count": 338,
+    "summary": "SciPy is an open‑source library for mathematics, science, and engineering that works with NumPy arrays. It offers modules for statistics, optimization, integration, linear algebra, Fourier transforms, signal and image processing, and ODE solvers. The repository provides installation instructions, a contributing guide, and labels for beginner-friendly issues.",
+    "nlp_summary": "SciPy (pronounced \"Sigh Pie\") is an open-source software for mathematics, science, and engineering. It includes modules for statistics, optimization, integration, linear algebra, Fourier transforms, signal and image processing, ODE solvers, and more. SciPy is built to work with NumPy arrays, and provides many user-friendly and efficient numerical routines, such as routines for numerical integration and optimization. Together, they run on all popular operating systems, are quick to install, and are free of charge. NumPy and SciPy are easy to use, but powerful enough to be depended upon by some of the world's leading scientists and engineers. If you need to manipulate numbers on a computer and display or publish the results, give SciPy a try! For the installation instructions, see our install guide. Small improvements or fixes are always appreciated; issues labeled as \"good first issue\" may be a good starting point. Have a look at our contributing guide and familiarize yourself with our AI policy. Writing code isn't the only way to contribute to SciPy. You can also: If you're unsure where to start or how your skills fit in, reach out! You can ask on the forum or here, on GitHub, by leaving a comment on a relevant issue that is already open. If you are new to contributing to open source, this guide helps explain why, what, and how to get involved.",
+    "final_summary": "SciPy is an open‑source library for mathematics, science, and engineering that works with NumPy arrays. It offers modules for statistics, optimization, integration, linear algebra, Fourier transforms, signal and image processing, and ODE solvers. The repository provides installation instructions, a contributing guide, and labels for beginner-friendly issues.",
+    "summary_source": "groq",
+    "image": "https://opengraph.githubassets.com/4e42fc1f18efba03095a5dc0bc47f9500381d968fdb8f6cf59417530009368dd/scipy/scipy",
+    "category": "Software Engineering",
+    "keywords": [
+      "scipy",
+      "guide",
+      "open",
+      "install",
+      "contributing",
+      "github",
+      "source",
+      "issue",
+      "installation",
+      "instructions",
+      "numpy",
+      "good"
+    ],
+    "relevance_score": 40.65,
+    "impact_score": 12.0,
+    "content_type": "github_repository",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "GitHub Trending",
+        "url": "https://github.com/scipy/scipy"
+      }
+    ],
+    "published_at": "2026-12-25T18:54:15.153849+00:00",
+    "updated_at": "2026-12-25T18:55:12.223340+00:00",
+    "rank_score": 29.19,
     "signal_score": 3
   },
   {
@@ -2928,7 +3348,7 @@
     ],
     "published_at": "2026-12-17T04:44:37+00:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 29.83,
+    "rank_score": 28.82,
     "signal_score": 3
   },
   {
@@ -2970,7 +3390,7 @@
     ],
     "published_at": "2026-12-22T06:49:29+00:00",
     "updated_at": "2026-12-24T06:37:23.310956+00:00",
-    "rank_score": 29.56,
+    "rank_score": 28.55,
     "signal_score": 3
   },
   {
@@ -3011,7 +3431,7 @@
     ],
     "published_at": "2026-12-19T06:25:11.519572+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 29.52,
+    "rank_score": 28.51,
     "signal_score": 3,
     "image": "https://opengraph.githubassets.com/a54cd2db1ad0379fedef56aaa82b16083309b7bcd2f77e2355c607605c911e38/anthropics/claude-plugins-official"
   },
@@ -3054,7 +3474,7 @@
     ],
     "published_at": "2026-12-15T00:00:00+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 28.81,
+    "rank_score": 27.8,
     "signal_score": 3
   },
   {
@@ -3096,7 +3516,7 @@
     ],
     "published_at": "2026-12-22T00:00:00-05:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 28.78,
+    "rank_score": 27.77,
     "signal_score": 3
   },
   {
@@ -3138,7 +3558,49 @@
     ],
     "published_at": "2026-12-24T00:00:00-05:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 28.23,
+    "rank_score": 27.22,
+    "signal_score": 3
+  },
+  {
+    "id": "977beba82cdb",
+    "title": "M2E: Lightweight Motion-to-Emotion Inference for Edge-Oriented Micro-Expression Recognition",
+    "url": "https://tldr.takara.ai/p/2612.39371",
+    "site": "tldr.takara.ai",
+    "author": "Minghui Zhang; Tingting Li; Ruiyao Lu; Junyi Lin; Shaowen Yao; Renyang Liu; Jing He",
+    "word_count": 204,
+    "summary": "M2E is a lightweight micro‑expression recognition framework that encodes compensated facial dynamics into a 12‑dimensional regional representation. It suppresses head‑motion interference, uses FACS‑guided optical flow features, and classifies with an RBF‑SVM, achieving 76.94 % UF1 and 79.99 % UAR on the 3DB dataset, outperforming the most lightweight baseline. Raspberry Pi tests and SHAP analyses confirm its edge‑device suitability and interpretability.",
+    "nlp_summary": "Micro-expression recognition (MER) requires capturing subtle facial movements with low computational cost and providing interpretable decision evidence for edge deployment, yet existing deep models typically learn latent representations from facial images, incurring substantial resource overhead and offering limited process-level interpretability. In this paper, we propose M2E, a lightweight MER framework that encodes compensated facial dynamics as a compact, semantically explicit 12-dimensional regional representation. M2E suppresses head-motion interference, transforms compensated onset-apex optical flow into FACS-guided regional features, and employs an RBF-SVM with class weighting for efficient and interpretable classification. Under the MEGC2019 Composite Database Evaluation protocol, the lightweight anchor-based configuration achieves 76.94% UF1 and 79.99% UAR on the 3DB dataset, outperforming LAENet, the most lightweight existing baseline, by 1.26 and 5.94 percentage points, respectively, with lower computational overhead. When equipped with MEFlowNet, a more computationally intensive learning-based optical-flow compensation network executed on a GPU, M2E further achieves 79.80% UF1 and 83.20% UAR on the 3DB dataset and matches or surpasses high-capacity expert models on several benchmark metrics. Raspberry Pi experiments, ablation studies, and SHAP analyses further demonstrate its edge applicability, component effectiveness, and process-level interpretability, while evaluations on MMEW and CK+ show its cross-dataset and cross-domain generalization. Code and data are available at",
+    "final_summary": "M2E is a lightweight micro‑expression recognition framework that encodes compensated facial dynamics into a 12‑dimensional regional representation. It suppresses head‑motion interference, uses FACS‑guided optical flow features, and classifies with an RBF‑SVM, achieving 76.94 % UF1 and 79.99 % UAR on the 3DB dataset, outperforming the most lightweight baseline. Raspberry Pi tests and SHAP analyses confirm its edge‑device suitability and interpretability.",
+    "summary_source": "groq",
+    "image": "https://tldr.takara.ai/api/og?id=2612.39371",
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "code",
+      "data",
+      "lightweight",
+      "m2e",
+      "edge",
+      "motion",
+      "facial",
+      "expression",
+      "micro",
+      "recognition",
+      "dataset",
+      "compensated"
+    ],
+    "relevance_score": 30.82,
+    "impact_score": 32.0,
+    "content_type": "news_article",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "Takara Daily Papers",
+        "url": "https://tldr.takara.ai/p/2612.39371"
+      }
+    ],
+    "published_at": "2026-12-23T15:42:03+00:00",
+    "updated_at": "2026-12-25T18:55:12.223340+00:00",
+    "rank_score": 27.02,
     "signal_score": 3
   },
   {
@@ -3180,7 +3642,7 @@
     ],
     "published_at": "2026-12-21T00:00:00-05:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 27.82,
+    "rank_score": 26.81,
     "signal_score": 3
   },
   {
@@ -3220,7 +3682,7 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 27.65,
+    "rank_score": 26.64,
     "signal_score": 3,
     "image": null
   },
@@ -3263,7 +3725,49 @@
     ],
     "published_at": "2026-12-20T15:45:13.288640+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 27.63,
+    "rank_score": 26.63,
+    "signal_score": 3
+  },
+  {
+    "id": "89c956ab1bb3",
+    "title": "GitHub - 0x0funky/agent-sprite-forge: Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+    "url": "https://github.com/0x0funky/agent-sprite-forge",
+    "site": "github.com",
+    "author": null,
+    "word_count": 9252,
+    "summary": "Agent Sprite Forge turns a text request into 2D game art, creating characters, moves, maps, and full playable games in the browser. It supports Claude Code, Codex, Grok, and Antigravity, generating a master still, action clips, and packaged assets for Godot, Aseprite, or web games. The release includes three game types: an HD‑2D boss battle, a side‑scroller with depth, and a walkable living map.",
+    "nlp_summary": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser. For Claude Code, Codex, Grok and Antigravity. New in v1.0: from one hero to a playable game. Three kinds of games, made from paintings and played in the browser: an HD-2D boss battle, a side-scroller with real depth, a living map to walk through. See how · ▶ Watch the film Quickstart · Playable games · Real pixels · Pixel looks · Hibit style · Prompts · Routes and providers · Pipeline · Maps · Showcase · Tools · Changelog Approve one generated still. Get every action of the character, keyed, looped, timed and exported for your engine. Agent skills for Claude Code (plugin), Codex, Grok and Antigravity. The agent generates a master still with the best image route you have, makes one image-to-video clip per action from it, and deterministic Python tools gate, key, register, loop, retime, finish and package every action for Godot, Aseprite or a web game. | 1. One approved master still Generated by the local Codex CLI ( image_gen), take 1 of 3. | 2. Six actions, one image-to-video clip each Grok image-to-video (local CLI), soft-matte keyed, registered, loops picked by measurement, one-shots retimed to game speed, HD finish with the colour lock. In a scene: the packaged run, attack and idle over a generated background.",
+    "final_summary": "Agent Sprite Forge turns a text request into 2D game art, creating characters, moves, maps, and full playable games in the browser. It supports Claude Code, Codex, Grok, and Antigravity, generating a master still, action clips, and packaged assets for Godot, Aseprite, or web games. The release includes three game types: an HD‑2D boss battle, a side‑scroller with depth, and a walkable living map.",
+    "summary_source": "groq",
+    "image": "https://opengraph.githubassets.com/344b42c9a16db6595e5dd669b3b5980ce9bf7eacceb1ff5ef185b884f95db439/0x0funky/agent-sprite-forge",
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "codex",
+      "game",
+      "agent",
+      "grok",
+      "antigravity",
+      "claude",
+      "code",
+      "skills",
+      "generated",
+      "games",
+      "browser",
+      "playable"
+    ],
+    "relevance_score": 44.13,
+    "impact_score": 0.0,
+    "content_type": "github_repository",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "GitHub Trending",
+        "url": "https://github.com/0x0funky/agent-sprite-forge"
+      }
+    ],
+    "published_at": "2026-12-25T18:54:15.153701+00:00",
+    "updated_at": "2026-12-25T18:55:12.223340+00:00",
+    "rank_score": 26.48,
     "signal_score": 3
   },
   {
@@ -3303,7 +3807,7 @@
     ],
     "published_at": "2026-12-18T04:19:18.437176+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 26.98,
+    "rank_score": 25.97,
     "signal_score": 3,
     "image": "https://opengraph.githubassets.com/5554353b3e73f95318f15ddd9f243a90988674719e7ac1ff467d7230d040f121/jamwithai/production-agentic-rag-course"
   },
@@ -3346,7 +3850,7 @@
     ],
     "published_at": "2026-12-21T21:12:59.806881+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 26.87,
+    "rank_score": 25.86,
     "signal_score": 3
   },
   {
@@ -3388,7 +3892,7 @@
     ],
     "published_at": "2026-12-21T05:08:48+00:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 26.06,
+    "rank_score": 25.05,
     "signal_score": 3
   },
   {
@@ -3428,7 +3932,7 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 26.05,
+    "rank_score": 25.04,
     "signal_score": 3,
     "image": null
   },
@@ -3470,8 +3974,8 @@
     ],
     "published_at": "2026-12-17T00:00:00+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 25.81,
-    "signal_score": 3,
+    "rank_score": 24.8,
+    "signal_score": 2,
     "image": "https://storage.ghost.io/c/39/f8/39f85cc7-8637-40fc-a57c-f45754453717/content/images/2023/05/Big-Tech---startups---from-the-inside.png"
   },
   {
@@ -3513,8 +4017,8 @@
     ],
     "published_at": "2026-12-17T00:00:00+00:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 25.77,
-    "signal_score": 3
+    "rank_score": 24.77,
+    "signal_score": 2
   },
   {
     "id": "51b475906c4e",
@@ -3555,8 +4059,8 @@
     ],
     "published_at": "2026-12-21T00:00:00-05:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 25.73,
-    "signal_score": 3
+    "rank_score": 24.72,
+    "signal_score": 2
   },
   {
     "id": "8e8b2e0352ec",
@@ -3597,8 +4101,8 @@
     ],
     "published_at": "2026-12-21T00:00:00-05:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 25.4,
-    "signal_score": 3
+    "rank_score": 24.39,
+    "signal_score": 2
   },
   {
     "id": "d6b49c3d09fb",
@@ -3639,8 +4143,8 @@
     ],
     "published_at": "2026-12-15T11:35:58+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 25.2,
-    "signal_score": 3
+    "rank_score": 24.19,
+    "signal_score": 2
   },
   {
     "id": "d259095bd86a",
@@ -3681,7 +4185,49 @@
     ],
     "published_at": "2026-12-22T00:00:00+00:00",
     "updated_at": "2026-12-25T06:49:54.757781+00:00",
-    "rank_score": 24.88,
+    "rank_score": 23.87,
+    "signal_score": 2
+  },
+  {
+    "id": "f11725c17a18",
+    "title": "GitHub - googlecolab/google-colab-cli: A CLI for interacting with Google Colab runtimes",
+    "url": "https://github.com/googlecolab/google-colab-cli",
+    "site": "github.com",
+    "author": null,
+    "word_count": 1411,
+    "summary": "The Google Colab CLI lets users provision CPU, GPU, or TPU runtimes from the terminal and run local Python scripts, notebooks, or piped code. It supports Linux and macOS, offers an ephemerally‑run job runner, and can mount Google Drive, authenticate GCP, and manage dependencies. Sessions stay alive while the kernel is active, and logs can be exported to notebooks or JSONL.",
+    "nlp_summary": "A command-line interface for Google Colab. Provision high-performance CPU, GPU, and TPU runtimes, execute local code, manage remote files, and orchestrate automated cloud pipelines — directly from your terminal. Designed to support seamless developer productivity, headless automation, and AI agent integrations. Platform support: the Colab CLI currently supports Linux and macOS only. Windows is not supported at this time. Looking for in-notebook, interactive agent-assisted coding instead of a terminal workflow? See the Colab MCP Server. - Instant VM Provisioning: Spin up CPU, GPU (T4, L4, G4, H100, A100), or TPU (v5e1, v6e1) runtimes in seconds. - Robust Code Execution: Run local Python scripts, Jupyter Notebooks (.ipynb), or piped stdin code; launch interactive REPLs or SSH shells (colab ssh). - Ephemeral Job Runner (colab run): Provision a fresh VM, execute a local script with forwarded arguments, retrieve output files, and automatically tear down the runtime in a single command. - Activity-Based Liveness: Sessions stay alive as long as the kernel is active, with the Colab backend automatically maintaining liveness. - Seamless Workspace Automation: Mount Google Drive, authenticate Google Cloud Platform (GCP) credentials, and install dependencies with high-performance uv package management. - State & Log Archival: Inspect local session states or export interactive history logs to standard Jupyter Notebooks, Markdown, or structured JSONL.",
+    "final_summary": "The Google Colab CLI lets users provision CPU, GPU, or TPU runtimes from the terminal and run local Python scripts, notebooks, or piped code. It supports Linux and macOS, offers an ephemerally‑run job runner, and can mount Google Drive, authenticate GCP, and manage dependencies. Sessions stay alive while the kernel is active, and logs can be exported to notebooks or JSONL.",
+    "summary_source": "groq",
+    "image": "https://opengraph.githubassets.com/d0e142424bd69bddb7e344a4da7e4d77cbe4cc96af0ddd5792973f0275ab086a/googlecolab/google-colab-cli",
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "colab",
+      "google",
+      "cli",
+      "supported",
+      "time",
+      "windows",
+      "support",
+      "agent",
+      "command line",
+      "interface",
+      "terminal",
+      "runtimes"
+    ],
+    "relevance_score": 39.75,
+    "impact_score": 0.0,
+    "content_type": "github_repository",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "GitHub Trending",
+        "url": "https://github.com/googlecolab/google-colab-cli"
+      }
+    ],
+    "published_at": "2026-12-25T18:54:15.153771+00:00",
+    "updated_at": "2026-12-25T18:55:12.223340+00:00",
+    "rank_score": 23.85,
     "signal_score": 2
   },
   {
@@ -3723,7 +4269,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 24.83,
+    "rank_score": 23.83,
     "signal_score": 2
   },
   {
@@ -3764,7 +4310,7 @@
     ],
     "published_at": "2026-12-19T06:25:11.518609+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 24.74,
+    "rank_score": 23.73,
     "signal_score": 2,
     "image": "https://opengraph.githubassets.com/e72142162364235291d635822db0ec66e94598bbf293e92752b2f39799e3e1cf/NVIDIA/physicsnemo"
   },
@@ -3806,7 +4352,7 @@
     ],
     "published_at": "2026-12-17T06:34:28+00:00",
     "updated_at": "2026-12-19T06:54:19.088955+00:00",
-    "rank_score": 24.55,
+    "rank_score": 23.54,
     "signal_score": 2,
     "image": "https://tldr.takara.ai/api/og?id=2612.28017"
   },
@@ -3848,7 +4394,7 @@
     ],
     "published_at": "2026-12-18T00:00:00+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 24.51,
+    "rank_score": 23.5,
     "signal_score": 2,
     "image": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&h=900&fit=fill"
   },
@@ -3891,7 +4437,7 @@
     ],
     "published_at": "2026-12-21T00:00:00-05:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 24.5,
+    "rank_score": 23.49,
     "signal_score": 2
   },
   {
@@ -3933,7 +4479,7 @@
     ],
     "published_at": "2026-12-20T15:45:13.289336+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 24.34,
+    "rank_score": 23.34,
     "signal_score": 2
   },
   {
@@ -3975,7 +4521,7 @@
     ],
     "published_at": "2026-12-22T00:00:00+00:00",
     "updated_at": "2026-12-24T06:37:23.310956+00:00",
-    "rank_score": 23.87,
+    "rank_score": 22.86,
     "signal_score": 2
   },
   {
@@ -4017,7 +4563,7 @@
     ],
     "published_at": "2026-12-21T15:38:50+00:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 23.8,
+    "rank_score": 22.79,
     "signal_score": 2
   },
   {
@@ -4059,7 +4605,7 @@
     ],
     "published_at": "2026-12-23T00:00:00-05:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 23.54,
+    "rank_score": 22.53,
     "signal_score": 2
   },
   {
@@ -4100,7 +4646,7 @@
     ],
     "published_at": "2026-12-17T06:23:00+00:00",
     "updated_at": "2026-12-19T06:54:19.088955+00:00",
-    "rank_score": 22.87,
+    "rank_score": 21.86,
     "signal_score": 2,
     "image": "https://tldr.takara.ai/api/og?id=2612.28008"
   },
@@ -4143,7 +4689,7 @@
     ],
     "published_at": "2026-12-22T00:00:00+00:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 22.73,
+    "rank_score": 21.73,
     "signal_score": 2
   },
   {
@@ -4185,7 +4731,7 @@
     ],
     "published_at": "2026-12-22T17:39:02+00:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 21.96,
+    "rank_score": 20.95,
     "signal_score": 2
   },
   {
@@ -4227,7 +4773,7 @@
     ],
     "published_at": "2026-12-24T00:00:00-05:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 21.85,
+    "rank_score": 20.84,
     "signal_score": 2
   },
   {
@@ -4269,7 +4815,7 @@
     ],
     "published_at": "2026-12-16T09:42:06+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 21.84,
+    "rank_score": 20.83,
     "signal_score": 2
   },
   {
@@ -4311,7 +4857,7 @@
     ],
     "published_at": "2026-12-22T00:00:00+00:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 21.73,
+    "rank_score": 20.72,
     "signal_score": 2
   },
   {
@@ -4353,7 +4899,7 @@
     ],
     "published_at": "2026-12-22T19:32:14.894699+00:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 21.58,
+    "rank_score": 20.57,
     "signal_score": 2
   },
   {
@@ -4394,9 +4940,51 @@
     ],
     "published_at": "2026-12-18T00:00:00+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 21.5,
+    "rank_score": 20.5,
     "signal_score": 2,
     "image": null
+  },
+  {
+    "id": "c3ab9206bcba",
+    "title": "Can Scalability Laws Extrapolate? A Cross-Domain Benchmark of Retrograde Performance Curves",
+    "url": "https://arxiv.org/abs/2612.39836",
+    "site": "arxiv.org",
+    "author": "Hamann, Heiko",
+    "word_count": 150,
+    "summary": "Researchers compiled the first cross‑disciplinary benchmark of retrograde performance curves, covering ten fields from Amdahl’s law to swarm robotics interference models. Three functional forms fit most curves well, but none consistently predicts the optimum beyond the measured range; fits often continue to rise past the true peak, leading to performance loss. The study releases a corpus, function library, and pipeline for future work.",
+    "nlp_summary": "Scalability laws appear under different names across disciplines, from Amdahl's law to interference models in swarm robotics. These traditions remain largely disconnected, particularly where an optimum is followed by declining performance. We ask whether data-driven selection of a functional form predicts this optimum beyond measured scales or merely describes the measured regime. We assemble, to our knowledge, the first cross-disciplinary benchmark of retrograde performance curves and one model-selection pipeline. Remarkably, three functional forms give near-best fits on all curves across ten fields. Yet no form is preferred on most curves. Before the observed optimum, selected fits often remain increasing beyond the fitting window. Letting their recommended sizes extend farther can increase performance loss. On this corpus, a close fit alone does not reliably predict the optimum. We release the corpus, function library, and pipeline as a reproducible foundation for mechanism-based universality classes that explain when, why, and how systems scale.",
+    "final_summary": "Researchers compiled the first cross‑disciplinary benchmark of retrograde performance curves, covering ten fields from Amdahl’s law to swarm robotics interference models. Three functional forms fit most curves well, but none consistently predicts the optimum beyond the measured range; fits often continue to rise past the true peak, leading to performance loss. The study releases a corpus, function library, and pipeline for future work.",
+    "summary_source": "groq",
+    "image": null,
+    "category": "Research / Computer Science",
+    "keywords": [
+      "curves",
+      "performance",
+      "optimum",
+      "form",
+      "preferred",
+      "fits",
+      "remain",
+      "benchmark",
+      "cross",
+      "retrograde",
+      "corpus",
+      "laws"
+    ],
+    "relevance_score": 32.0,
+    "impact_score": 6.0,
+    "content_type": "research_paper",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "arXiv cs.AI",
+        "url": "https://arxiv.org/abs/2612.39836"
+      }
+    ],
+    "published_at": "2026-12-25T00:00:00-05:00",
+    "updated_at": "2026-12-25T18:55:12.223340+00:00",
+    "rank_score": 20.44,
+    "signal_score": 2
   },
   {
     "id": "2dddb68f8580",
@@ -4437,7 +5025,7 @@
     ],
     "published_at": "2026-12-23T00:00:00+00:00",
     "updated_at": "2026-12-24T06:37:23.310956+00:00",
-    "rank_score": 21.19,
+    "rank_score": 20.18,
     "signal_score": 2
   },
   {
@@ -4477,7 +5065,7 @@
     ],
     "published_at": "2026-12-15T00:00:00+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 20.83,
+    "rank_score": 19.82,
     "signal_score": 2,
     "image": null
   },
@@ -4520,7 +5108,7 @@
     ],
     "published_at": "2026-12-20T00:00:00+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 20.73,
+    "rank_score": 19.73,
     "signal_score": 2
   },
   {
@@ -4562,7 +5150,7 @@
     ],
     "published_at": "2026-12-23T00:00:00+00:00",
     "updated_at": "2026-12-25T06:49:54.757781+00:00",
-    "rank_score": 20.69,
+    "rank_score": 19.68,
     "signal_score": 2
   },
   {
@@ -4602,7 +5190,7 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 20.45,
+    "rank_score": 19.44,
     "signal_score": 2,
     "image": null
   },
@@ -4645,7 +5233,7 @@
     ],
     "published_at": "2026-12-23T00:00:00+00:00",
     "updated_at": "2026-12-25T06:49:54.757781+00:00",
-    "rank_score": 20.4,
+    "rank_score": 19.4,
     "signal_score": 2
   },
   {
@@ -4685,7 +5273,7 @@
     ],
     "published_at": "2026-12-18T04:46:23.768623+00:00",
     "updated_at": "2026-12-18T04:46:36.923229+00:00",
-    "rank_score": 20.23,
+    "rank_score": 19.22,
     "signal_score": 2,
     "image": "https://opengraph.githubassets.com/6e32493fff7009a1501805a717572c85b0b4f9fd43c10e2f07445fd2cd7c14ce/MemPalace/mempalace"
   },
@@ -4728,7 +5316,7 @@
     ],
     "published_at": "2026-12-21T18:48:11+00:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 20.23,
+    "rank_score": 19.22,
     "signal_score": 2
   },
   {
@@ -4770,7 +5358,7 @@
     ],
     "published_at": "2026-12-21T04:07:13+00:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 20.12,
+    "rank_score": 19.11,
     "signal_score": 2
   },
   {
@@ -4810,7 +5398,7 @@
     ],
     "published_at": "2026-12-14T00:00:00+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 20.07,
+    "rank_score": 19.06,
     "signal_score": 2,
     "image": "https://res.cloudinary.com/dzawgnnlr/image/upload/c_fill,g_auto,w_1200,h_630/analysis/ai-software-cycle/diagram-cycle-v2-35f8fd96bb51.png"
   },
@@ -4852,7 +5440,7 @@
     ],
     "published_at": "2026-12-17T00:00:00+00:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 19.86,
+    "rank_score": 18.85,
     "signal_score": 2,
     "image": "https://repository-images.githubusercontent.com/1500150563/21c6120e-1a23-463b-9e92-79cdfab78f07"
   },
@@ -4895,7 +5483,7 @@
     ],
     "published_at": "2026-12-21T00:00:00-05:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 19.61,
+    "rank_score": 18.6,
     "signal_score": 2
   },
   {
@@ -4937,7 +5525,7 @@
     ],
     "published_at": "2026-12-21T00:00:00-05:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 19.53,
+    "rank_score": 18.52,
     "signal_score": 2
   },
   {
@@ -4978,7 +5566,7 @@
     ],
     "published_at": "2026-12-17T02:11:29+00:00",
     "updated_at": "2026-12-19T06:54:19.088955+00:00",
-    "rank_score": 19.5,
+    "rank_score": 18.49,
     "signal_score": 2,
     "image": "https://tldr.takara.ai/api/og?id=2612.27759"
   },
@@ -5021,7 +5609,7 @@
     ],
     "published_at": "2026-12-23T00:00:00+00:00",
     "updated_at": "2026-12-24T06:37:23.310956+00:00",
-    "rank_score": 19.38,
+    "rank_score": 18.37,
     "signal_score": 2
   },
   {
@@ -5063,7 +5651,7 @@
     ],
     "published_at": "2026-12-24T00:00:00-05:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 19.3,
+    "rank_score": 18.29,
     "signal_score": 2
   },
   {
@@ -5104,7 +5692,7 @@
     ],
     "published_at": "2026-12-18T00:00:00-05:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 19.28,
+    "rank_score": 18.27,
     "signal_score": 2,
     "image": null
   },
@@ -5147,7 +5735,7 @@
     ],
     "published_at": "2026-12-17T09:55:12+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 19.2,
+    "rank_score": 18.19,
     "signal_score": 2
   },
   {
@@ -5189,7 +5777,7 @@
     ],
     "published_at": "2026-12-22T19:32:14.894156+00:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 18.99,
+    "rank_score": 17.99,
     "signal_score": 2
   },
   {
@@ -5231,7 +5819,7 @@
     ],
     "published_at": "2026-12-22T19:32:14.894989+00:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 18.93,
+    "rank_score": 17.92,
     "signal_score": 2
   },
   {
@@ -5273,7 +5861,7 @@
     ],
     "published_at": "2026-12-23T00:00:00+00:00",
     "updated_at": "2026-12-25T06:49:54.757781+00:00",
-    "rank_score": 18.67,
+    "rank_score": 17.66,
     "signal_score": 2
   },
   {
@@ -5315,7 +5903,7 @@
     ],
     "published_at": "2026-12-22T07:15:58+00:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 18.64,
+    "rank_score": 17.63,
     "signal_score": 2
   },
   {
@@ -5357,7 +5945,7 @@
     ],
     "published_at": "2026-12-17T06:14:29+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 18.52,
+    "rank_score": 17.52,
     "signal_score": 2
   },
   {
@@ -5399,7 +5987,7 @@
     ],
     "published_at": "2026-12-24T19:02:42.017127+00:00",
     "updated_at": "2026-12-25T06:49:54.757781+00:00",
-    "rank_score": 18.5,
+    "rank_score": 17.49,
     "signal_score": 2
   },
   {
@@ -5439,7 +6027,7 @@
     ],
     "published_at": "2026-12-18T04:19:18.435175+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 18.0,
+    "rank_score": 17.0,
     "signal_score": 2,
     "image": "https://opengraph.githubassets.com/766a3c6b9f3cc02a5f03ec83b34cdc660e0019247090fcf393b7f218bd2a6d53/BitterSecurity/Decepticon"
   },
@@ -5482,7 +6070,49 @@
     ],
     "published_at": "2026-12-21T19:52:37+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 17.63,
+    "rank_score": 16.63,
+    "signal_score": 2
+  },
+  {
+    "id": "17eb4b7ccf77",
+    "title": "GeoTENET: When Plans Meet Evidence in Geospatial Agentic Reasoning",
+    "url": "https://arxiv.org/abs/2612.39907",
+    "site": "arxiv.org",
+    "author": "Abouelhadid, Mohamed Atef; Munir, Muhammad Akhtar; Khan, Fahad Shahbaz; Khan, Salman",
+    "word_count": 172,
+    "summary": "Geospatial agents can execute valid tool calls yet answer the wrong question. Correcting these failures requires distinguishing errors in the intended workflow from errors in its execution. We introduce GeoTENET, a plan-execute-review framework that makes this distinction explicit. A planner specifies operations and their dependencies, while an executor grounds tool arguments in observations as they become available. A frozen reviewer compares the plan, selected tool results, and final answer against the question and visual evidence, directing re-execution for action-level errors or replanning for workflow-level failures. We train both roles on 14,538 paired examples reconstructed from OpenEarthAgent trajectories, using step references to keep plans independent of execution-derived values. We also upgrade OpenEarthAgent's perception tools to strengthen visual evidence. Controlled ablations show that review improves answer accuracy by 7.10 points with updated tools, while upgrading the tools adds 10.85 points with all three roles this http URL achieves the highest answer accuracy among compared agents on OpenEarthAgent, DORA, and Earth-Bench, transferring the same planner and executor adapters to both external benchmarks without further training.",
+    "nlp_summary": "Geospatial agents can execute valid tool calls yet answer the wrong question. Correcting these failures requires distinguishing errors in the intended workflow from errors in its execution. We introduce GeoTENET, a plan-execute-review framework that makes this distinction explicit. A planner specifies operations and their dependencies, while an executor grounds tool arguments in observations as they become available. A frozen reviewer compares the plan, selected tool results, and final answer against the question and visual evidence, directing re-execution for action-level errors or replanning for workflow-level failures. We train both roles on 14,538 paired examples reconstructed from OpenEarthAgent trajectories, using step references to keep plans independent of execution-derived values. We also upgrade OpenEarthAgent's perception tools to strengthen visual evidence. Controlled ablations show that review improves answer accuracy by 7.10 points with updated tools, while upgrading the tools adds 10.85 points with all three roles this http URL achieves the highest answer accuracy among compared agents on OpenEarthAgent, DORA, and Earth-Bench, transferring the same planner and executor adapters to both external benchmarks without further training.",
+    "final_summary": "Geospatial agents can execute valid tool calls yet answer the wrong question. Correcting these failures requires distinguishing errors in the intended workflow from errors in its execution. We introduce GeoTENET, a plan-execute-review framework that makes this distinction explicit. A planner specifies operations and their dependencies, while an executor grounds tool arguments in observations as they become available. A frozen reviewer compares the plan, selected tool results, and final answer against the question and visual evidence, directing re-execution for action-level errors or replanning for workflow-level failures. We train both roles on 14,538 paired examples reconstructed from OpenEarthAgent trajectories, using step references to keep plans independent of execution-derived values. We also upgrade OpenEarthAgent's perception tools to strengthen visual evidence. Controlled ablations show that review improves answer accuracy by 7.10 points with updated tools, while upgrading the tools adds 10.85 points with all three roles this http URL achieves the highest answer accuracy among compared agents on OpenEarthAgent, DORA, and Earth-Bench, transferring the same planner and executor adapters to both external benchmarks without further training.",
+    "summary_source": "local",
+    "image": null,
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "evidence",
+      "errors",
+      "tool",
+      "geospatial",
+      "geotenet",
+      "answer",
+      "openearthagent",
+      "execution",
+      "execute",
+      "tools",
+      "plans",
+      "visual"
+    ],
+    "relevance_score": 25.44,
+    "impact_score": 6.0,
+    "content_type": "research_paper",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "arXiv cs.AI",
+        "url": "https://arxiv.org/abs/2612.39907"
+      }
+    ],
+    "published_at": "2026-12-25T00:00:00-05:00",
+    "updated_at": "2026-12-25T18:55:12.223340+00:00",
+    "rank_score": 16.5,
     "signal_score": 2
   },
   {
@@ -5522,7 +6152,7 @@
     ],
     "published_at": "2026-12-18T04:19:18.438141+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 17.43,
+    "rank_score": 16.42,
     "signal_score": 2,
     "image": "https://repository-images.githubusercontent.com/39464018/58649580-eca4-11ea-844d-c2ddca24b226"
   },
@@ -5565,7 +6195,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 17.06,
+    "rank_score": 16.05,
     "signal_score": 2
   },
   {
@@ -5607,7 +6237,49 @@
     ],
     "published_at": "2026-12-22T00:00:00-05:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 16.91,
+    "rank_score": 15.91,
+    "signal_score": 2
+  },
+  {
+    "id": "f3697a813726",
+    "title": "Calibration Without a Calibration Set: Analytic Leave-One-Out Temperature Scaling for Ridge Classifiers",
+    "url": "https://tldr.takara.ai/p/2612.39656",
+    "site": "tldr.takara.ai",
+    "author": "Farhad Pourkamali-Anaraki; Nisar R Ahmed",
+    "word_count": 223,
+    "summary": "Ridge classifiers can be adapted to downstream tasks by learning a linear head on frozen features, but softmax applied directly to their scores often yields underconfident predictions. The authors introduce an analytic leave‑one‑out temperature scaling method that calibrates without a separate set, using Cholesky factorization to compute exact leave‑one‑out predictions and jointly optimize regularization and temperature. Experiments on AIDERv2 and EuroSAT show improved probabilistic quality comparable to standard temperature scaling.",
+    "nlp_summary": "Ridge classifiers provide an analytic approach to adapting pretrained models to downstream classification tasks by learning a linear prediction head through regularized least squares on frozen feature representations. However, applying softmax directly to their class scores can produce substantially underconfident predictions, even when classification accuracy is high. To address this problem, we propose an analytic calibration framework that requires no separate calibration set. The framework recovers exact leave-one-out predictions from a single ridge fit by analytically removing each training sample's influence on its own fitted scores. These predictions are used to jointly select the regularization strength and a positive score scale, equivalent to inverse temperature, by minimizing the leave-one-out negative log-likelihood. The computational formulation relies on Cholesky factorization and triangular solves, avoiding both the construction of the full hat matrix and repeated classifier fitting. Experiments on two remote sensing imagery datasets, AIDERv2 and EuroSAT, across four pretrained backbones demonstrate substantial improvements in probabilistic prediction quality, with calibration performance generally comparable to held-out temperature scaling. We further examine the statistical and computational advantages of the proposed framework through comparisons with in-sample scaling, cross-validation-based calibration, and gradient-based linear probing. Among the studied backbones, MobileNet-V2 offers a particularly efficient configuration, with feature extraction taking tens of seconds and ridge fitting and calibration requiring less than a second on both benchmarks at a fixed regularization strength.",
+    "final_summary": "Ridge classifiers can be adapted to downstream tasks by learning a linear head on frozen features, but softmax applied directly to their scores often yields underconfident predictions. The authors introduce an analytic leave‑one‑out temperature scaling method that calibrates without a separate set, using Cholesky factorization to compute exact leave‑one‑out predictions and jointly optimize regularization and temperature. Experiments on AIDERv2 and EuroSAT show improved probabilistic quality comparable to standard temperature scaling.",
+    "summary_source": "groq",
+    "image": "https://tldr.takara.ai/api/og?id=2612.39656",
+    "category": "Software Engineering",
+    "keywords": [
+      "calibration",
+      "ridge",
+      "analytic",
+      "leave",
+      "scaling",
+      "framework",
+      "temperature",
+      "set",
+      "predictions",
+      "classifiers",
+      "scores",
+      "classification"
+    ],
+    "relevance_score": 25.22,
+    "impact_score": 12.0,
+    "content_type": "news_article",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "Takara Daily Papers",
+        "url": "https://tldr.takara.ai/p/2612.39656"
+      }
+    ],
+    "published_at": "2026-12-23T18:15:10+00:00",
+    "updated_at": "2026-12-25T18:55:12.223340+00:00",
+    "rank_score": 15.88,
     "signal_score": 2
   },
   {
@@ -5647,7 +6319,7 @@
     ],
     "published_at": "2026-12-16T18:43:51+00:00",
     "updated_at": "2026-12-18T04:21:02.610703+00:00",
-    "rank_score": 16.72,
+    "rank_score": 15.71,
     "signal_score": 2,
     "image": "https://tldr.takara.ai/api/og?id=2612.27170"
   },
@@ -5689,7 +6361,7 @@
     ],
     "published_at": "2026-12-17T00:00:00+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 16.52,
+    "rank_score": 15.52,
     "signal_score": 2,
     "image": "https://opengraph.githubassets.com/5822f1e2741404f5f56aa4970a43865cd1e676860b09c703914f9e3baf8bab9e/anthropics/rattle"
   },
@@ -5732,49 +6404,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 16.52,
-    "signal_score": 2
-  },
-  {
-    "id": "e62028d36c40",
-    "title": "How to influence your coworker’s agents",
-    "url": "https://www.sitongpeng.com/writing/how-to-influence-your-coworkers-agents",
-    "site": "sitongpeng.com",
-    "author": null,
-    "word_count": 412,
-    "summary": "The article explains how to steer teammates’ AI agents by shaping the codebase and using static analysis. By providing only good examples and no bad ones, agents copy local conventions, making the desired decision the easiest. Adding CI‑based static analysis gates further guides agents, a method the author used to eliminate a problematic pattern in a code‑gardening project.",
-    "nlp_summary": "I don't want to ship slop. When it's just my agent, I can babysit it - correct a habit, invoke a skill, or catch questionable output during review. The harder problem is working in a team where everyone's agents are shipping into the same repos every day and none of them can see my prompts. There are easy ways to try to steer agents across a team. Most either don't work or don't scale. They either keep you in the loop, fail to steer your coworkers' agents, or lose effectiveness over time. If you take one thing from this post: rules in AGENTS.md are either ineffective micromanagement or context bloat. Agents work like humans, just faster. You want the right decision to be the easy decision for your agents. I subscribe to Lauren Tan (poteto)'s school of thought: agent trust starts in the codebase and static analysis layers. Together, those two layers form a flywheel that steers your coworkers' agents. In the codebase, we want opinionated architecture with (1) plenty of good examples and (2) zero bad ones. Like humans, agents follow local conventions and copy pasta when planning and implementing. Make it easy for them to match your standards. Static analysis in CI is a great place to guide agents toward the right decisions. I recently used these principles on a code gardening project at work. I drove that count to zero and steered everyone's agents away from the pattern, all while normal development continued during a regular work week. This combination of codebase refactoring and static analysis gates is a reliable way to influence your coworkers' agents. My real goal is to spread code gardening 🌱 and tidy code. Please give these techniques a try and let me know how they work for you! Happy gardening :) If this was helpful, find me on X at @sitong.",
-    "final_summary": "The article explains how to steer teammates’ AI agents by shaping the codebase and using static analysis. By providing only good examples and no bad ones, agents copy local conventions, making the desired decision the easiest. Adding CI‑based static analysis gates further guides agents, a method the author used to eliminate a problematic pattern in a code‑gardening project.",
-    "summary_source": "groq",
-    "image": "https://sitongpeng.com/media/og-image/how-to-influence-your-coworkers-agents.png",
-    "category": "AI / Machine Learning",
-    "keywords": [
-      "agents",
-      "don",
-      "easy",
-      "gardening",
-      "want",
-      "code",
-      "coworkers",
-      "influence",
-      "try",
-      "humans",
-      "analysis",
-      "static"
-    ],
-    "relevance_score": 40.68,
-    "impact_score": 6.0,
-    "content_type": "news_article",
-    "text_source": "article",
-    "sources": [
-      {
-        "name": "TLDR AI",
-        "url": "https://www.sitongpeng.com/writing/how-to-influence-your-coworkers-agents"
-      }
-    ],
-    "published_at": "2026-12-20T00:00:00+00:00",
-    "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 16.24,
+    "rank_score": 15.52,
     "signal_score": 2
   },
   {
@@ -5816,7 +6446,49 @@
     ],
     "published_at": "2026-12-22T00:00:00+00:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 16.24,
+    "rank_score": 15.24,
+    "signal_score": 2
+  },
+  {
+    "id": "e62028d36c40",
+    "title": "How to influence your coworker’s agents",
+    "url": "https://www.sitongpeng.com/writing/how-to-influence-your-coworkers-agents",
+    "site": "sitongpeng.com",
+    "author": null,
+    "word_count": 412,
+    "summary": "The article explains how to steer teammates’ AI agents by shaping the codebase and using static analysis. By providing only good examples and no bad ones, agents copy local conventions, making the desired decision the easiest. Adding CI‑based static analysis gates further guides agents, a method the author used to eliminate a problematic pattern in a code‑gardening project.",
+    "nlp_summary": "I don't want to ship slop. When it's just my agent, I can babysit it - correct a habit, invoke a skill, or catch questionable output during review. The harder problem is working in a team where everyone's agents are shipping into the same repos every day and none of them can see my prompts. There are easy ways to try to steer agents across a team. Most either don't work or don't scale. They either keep you in the loop, fail to steer your coworkers' agents, or lose effectiveness over time. If you take one thing from this post: rules in AGENTS.md are either ineffective micromanagement or context bloat. Agents work like humans, just faster. You want the right decision to be the easy decision for your agents. I subscribe to Lauren Tan (poteto)'s school of thought: agent trust starts in the codebase and static analysis layers. Together, those two layers form a flywheel that steers your coworkers' agents. In the codebase, we want opinionated architecture with (1) plenty of good examples and (2) zero bad ones. Like humans, agents follow local conventions and copy pasta when planning and implementing. Make it easy for them to match your standards. Static analysis in CI is a great place to guide agents toward the right decisions. I recently used these principles on a code gardening project at work. I drove that count to zero and steered everyone's agents away from the pattern, all while normal development continued during a regular work week. This combination of codebase refactoring and static analysis gates is a reliable way to influence your coworkers' agents. My real goal is to spread code gardening 🌱 and tidy code. Please give these techniques a try and let me know how they work for you! Happy gardening :) If this was helpful, find me on X at @sitong.",
+    "final_summary": "The article explains how to steer teammates’ AI agents by shaping the codebase and using static analysis. By providing only good examples and no bad ones, agents copy local conventions, making the desired decision the easiest. Adding CI‑based static analysis gates further guides agents, a method the author used to eliminate a problematic pattern in a code‑gardening project.",
+    "summary_source": "groq",
+    "image": "https://sitongpeng.com/media/og-image/how-to-influence-your-coworkers-agents.png",
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "agents",
+      "don",
+      "easy",
+      "gardening",
+      "want",
+      "code",
+      "coworkers",
+      "influence",
+      "try",
+      "humans",
+      "analysis",
+      "static"
+    ],
+    "relevance_score": 40.68,
+    "impact_score": 6.0,
+    "content_type": "news_article",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "TLDR AI",
+        "url": "https://www.sitongpeng.com/writing/how-to-influence-your-coworkers-agents"
+      }
+    ],
+    "published_at": "2026-12-20T00:00:00+00:00",
+    "updated_at": "2026-12-21T21:13:56.068047+00:00",
+    "rank_score": 15.23,
     "signal_score": 2
   },
   {
@@ -5858,7 +6530,7 @@
     ],
     "published_at": "2026-12-22T00:57:15+00:00",
     "updated_at": "2026-12-24T06:37:23.310956+00:00",
-    "rank_score": 16.14,
+    "rank_score": 15.13,
     "signal_score": 2
   },
   {
@@ -5900,7 +6572,7 @@
     ],
     "published_at": "2026-12-21T16:59:39+00:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 16.12,
+    "rank_score": 15.11,
     "signal_score": 2
   },
   {
@@ -5940,8 +6612,8 @@
     ],
     "published_at": "2026-12-16T05:07:30+00:00",
     "updated_at": "2026-12-18T04:21:02.610703+00:00",
-    "rank_score": 15.83,
-    "signal_score": 2,
+    "rank_score": 14.82,
+    "signal_score": 1,
     "image": "https://tldr.takara.ai/api/og?id=2612.25899"
   },
   {
@@ -5982,8 +6654,8 @@
     ],
     "published_at": "2026-12-17T07:33:35+00:00",
     "updated_at": "2026-12-19T06:54:19.088955+00:00",
-    "rank_score": 15.58,
-    "signal_score": 2,
+    "rank_score": 14.57,
+    "signal_score": 1,
     "image": "https://tldr.takara.ai/api/og?id=2612.28098"
   },
   {
@@ -6023,8 +6695,8 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 15.5,
-    "signal_score": 2,
+    "rank_score": 14.49,
+    "signal_score": 1,
     "image": null
   },
   {
@@ -6066,8 +6738,8 @@
     ],
     "published_at": "2026-12-20T00:00:00+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 15.45,
-    "signal_score": 2
+    "rank_score": 14.44,
+    "signal_score": 1
   },
   {
     "id": "213e98fa4609",
@@ -6108,8 +6780,8 @@
     ],
     "published_at": "2026-12-24T00:00:00-05:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 15.42,
-    "signal_score": 2
+    "rank_score": 14.42,
+    "signal_score": 1
   },
   {
     "id": "afb5de3acfc7",
@@ -6150,8 +6822,8 @@
     ],
     "published_at": "2026-12-23T00:00:00+00:00",
     "updated_at": "2026-12-25T06:49:54.757781+00:00",
-    "rank_score": 15.38,
-    "signal_score": 2
+    "rank_score": 14.37,
+    "signal_score": 1
   },
   {
     "id": "e5f811cdf98a",
@@ -6192,7 +6864,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 14.74,
+    "rank_score": 13.74,
     "signal_score": 1
   },
   {
@@ -6234,7 +6906,7 @@
     ],
     "published_at": "2026-12-16T09:12:18+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 14.42,
+    "rank_score": 13.41,
     "signal_score": 1
   },
   {
@@ -6276,7 +6948,7 @@
     ],
     "published_at": "2026-12-12T00:00:00+00:00",
     "updated_at": "2026-12-24T06:37:23.310956+00:00",
-    "rank_score": 14.33,
+    "rank_score": 13.33,
     "signal_score": 1
   },
   {
@@ -6318,7 +6990,7 @@
     ],
     "published_at": "2026-12-23T00:00:00+00:00",
     "updated_at": "2026-12-25T06:49:54.757781+00:00",
-    "rank_score": 14.22,
+    "rank_score": 13.22,
     "signal_score": 1
   },
   {
@@ -6358,7 +7030,7 @@
     ],
     "published_at": "2026-12-15T00:00:00+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 14.21,
+    "rank_score": 13.2,
     "signal_score": 1,
     "image": "https://i0.wp.com/stratechery.com/wp-content/uploads/2026/12/ai-computer-2-2.png?fit=1200%2C900&ssl=1"
   },
@@ -6401,7 +7073,7 @@
     ],
     "published_at": "2026-12-22T00:00:00-05:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 14.16,
+    "rank_score": 13.15,
     "signal_score": 1
   },
   {
@@ -6441,7 +7113,7 @@
     ],
     "published_at": "2026-12-18T04:19:18.435175+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 13.56,
+    "rank_score": 12.55,
     "signal_score": 1,
     "image": "https://repository-images.githubusercontent.com/74627617/c844cfba-1158-4aa9-9b48-ee3700fb5177"
   },
@@ -6484,7 +7156,7 @@
     ],
     "published_at": "2026-12-20T00:00:00+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 13.45,
+    "rank_score": 12.44,
     "signal_score": 1
   },
   {
@@ -6525,7 +7197,7 @@
     ],
     "published_at": "2026-12-17T01:25:01+00:00",
     "updated_at": "2026-12-19T06:54:19.088955+00:00",
-    "rank_score": 12.89,
+    "rank_score": 11.88,
     "signal_score": 1,
     "image": "https://tldr.takara.ai/api/og?id=2612.27728"
   },
@@ -6568,7 +7240,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 12.84,
+    "rank_score": 11.83,
     "signal_score": 1
   },
   {
@@ -6608,7 +7280,7 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 12.64,
+    "rank_score": 11.63,
     "signal_score": 1,
     "image": null
   },
@@ -6651,7 +7323,7 @@
     ],
     "published_at": "2026-12-24T00:00:00-05:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 12.38,
+    "rank_score": 11.37,
     "signal_score": 1
   },
   {
@@ -6693,7 +7365,7 @@
     ],
     "published_at": "2026-12-23T00:00:00+00:00",
     "updated_at": "2026-12-25T06:49:54.757781+00:00",
-    "rank_score": 12.33,
+    "rank_score": 11.32,
     "signal_score": 1
   },
   {
@@ -6735,7 +7407,7 @@
     ],
     "published_at": "2026-12-22T00:00:00-05:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 12.23,
+    "rank_score": 11.22,
     "signal_score": 1
   },
   {
@@ -6777,7 +7449,7 @@
     ],
     "published_at": "2026-12-20T15:45:13.288875+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 11.66,
+    "rank_score": 10.65,
     "signal_score": 1
   },
   {
@@ -6817,7 +7489,7 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 11.63,
+    "rank_score": 10.62,
     "signal_score": 1,
     "image": null
   },
@@ -6860,7 +7532,7 @@
     ],
     "published_at": "2026-12-23T00:00:00-05:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 11.62,
+    "rank_score": 10.61,
     "signal_score": 1
   },
   {
@@ -6902,7 +7574,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 11.59,
+    "rank_score": 10.58,
     "signal_score": 1
   },
   {
@@ -6944,7 +7616,7 @@
     ],
     "published_at": "2026-12-22T00:00:00+00:00",
     "updated_at": "2026-12-24T06:37:23.310956+00:00",
-    "rank_score": 11.36,
+    "rank_score": 10.35,
     "signal_score": 1
   },
   {
@@ -6986,7 +7658,7 @@
     ],
     "published_at": "2026-12-23T00:00:00-05:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 11.32,
+    "rank_score": 10.31,
     "signal_score": 1
   },
   {
@@ -7028,7 +7700,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 11.13,
+    "rank_score": 10.12,
     "signal_score": 1
   },
   {
@@ -7070,7 +7742,7 @@
     ],
     "published_at": "2026-12-21T13:49:04+00:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 10.71,
+    "rank_score": 9.71,
     "signal_score": 1
   },
   {
@@ -7112,7 +7784,7 @@
     ],
     "published_at": "2026-12-22T12:33:35+00:00",
     "updated_at": "2026-12-24T06:37:23.310956+00:00",
-    "rank_score": 10.32,
+    "rank_score": 9.32,
     "signal_score": 1
   },
   {
@@ -7154,7 +7826,7 @@
     ],
     "published_at": "2026-12-23T00:00:00+00:00",
     "updated_at": "2026-12-24T06:37:23.310956+00:00",
-    "rank_score": 10.09,
+    "rank_score": 9.09,
     "signal_score": 1
   },
   {
@@ -7196,7 +7868,7 @@
     ],
     "published_at": "2026-12-22T08:21:57+00:00",
     "updated_at": "2026-12-24T06:37:23.310956+00:00",
-    "rank_score": 9.39,
+    "rank_score": 8.38,
     "signal_score": 1
   },
   {
@@ -7238,7 +7910,7 @@
     ],
     "published_at": "2026-12-16T14:30:06+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 9.3,
+    "rank_score": 8.29,
     "signal_score": 1
   },
   {
@@ -7280,7 +7952,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 8.97,
+    "rank_score": 7.97,
     "signal_score": 1
   },
   {
@@ -7320,7 +7992,7 @@
     ],
     "published_at": "2026-12-16T13:13:52+00:00",
     "updated_at": "2026-12-18T04:21:02.610703+00:00",
-    "rank_score": 8.82,
+    "rank_score": 7.82,
     "signal_score": 1,
     "image": "https://tldr.takara.ai/api/og?id=2612.26537"
   },
@@ -7363,7 +8035,7 @@
     ],
     "published_at": "2026-12-15T03:31:37+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 8.78,
+    "rank_score": 7.78,
     "signal_score": 1
   },
   {
@@ -7404,7 +8076,7 @@
     ],
     "published_at": "2026-12-18T00:00:00-05:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 8.76,
+    "rank_score": 7.76,
     "signal_score": 1,
     "image": null
   },
@@ -7445,7 +8117,7 @@
     ],
     "published_at": "2026-12-16T05:38:34+00:00",
     "updated_at": "2026-12-18T04:21:02.610703+00:00",
-    "rank_score": 8.41,
+    "rank_score": 7.41,
     "signal_score": 1,
     "image": "https://tldr.takara.ai/api/og?id=2612.25938"
   },
@@ -7487,7 +8159,7 @@
     ],
     "published_at": "2026-12-17T00:00:00+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 7.68,
+    "rank_score": 6.68,
     "signal_score": 1,
     "image": "https://images.ctfassets.net/vb2n37v5ldjn/13UgQaJTGOMpL31GvwC1KD/df7dcb9d63176869080c346ba1965cbd/liquid-software-opengraph.jpg?w=1200&h=630&fit=fill&f=center&fm=jpg&q=85"
   },
@@ -7529,7 +8201,7 @@
     ],
     "published_at": "2026-12-18T00:00:00-05:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 7.56,
+    "rank_score": 6.55,
     "signal_score": 1,
     "image": null
   },
@@ -7572,7 +8244,7 @@
     ],
     "published_at": "2026-12-17T08:28:27+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 7.55,
+    "rank_score": 6.55,
     "signal_score": 1
   },
   {
@@ -7612,7 +8284,7 @@
     ],
     "published_at": "2026-12-17T00:00:00+00:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 7.0,
+    "rank_score": 6.0,
     "signal_score": 1,
     "image": "https://assets.claude.com/cf14c0d1a64956bd9e98ebce5e1789946ed4b72b.jpg"
   },
@@ -7655,7 +8327,7 @@
     ],
     "published_at": "2026-12-16T15:15:50+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 6.6,
+    "rank_score": 5.6,
     "signal_score": 1
   },
   {
@@ -7695,7 +8367,7 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 6.05,
+    "rank_score": 5.04,
     "signal_score": 1,
     "image": null
   },
@@ -7736,7 +8408,7 @@
     ],
     "published_at": "2026-12-14T00:00:00+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 6.01,
+    "rank_score": 5.01,
     "signal_score": 1,
     "image": "https://substackcdn.com/image/fetch/$s_!LQz3!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff8f6e781-12ad-4f9f-8677-2a4bc0d27148_1456x816.png"
   },
@@ -7777,7 +8449,7 @@
     ],
     "published_at": "2026-12-16T07:20:28+00:00",
     "updated_at": "2026-12-18T04:21:02.610703+00:00",
-    "rank_score": 5.87,
+    "rank_score": 4.87,
     "signal_score": 1,
     "image": "https://tldr.takara.ai/api/og?id=2612.26037"
   },
@@ -7819,7 +8491,7 @@
     ],
     "published_at": "2026-12-17T13:59:19+00:00",
     "updated_at": "2026-12-19T06:54:19.088955+00:00",
-    "rank_score": 5.67,
+    "rank_score": 4.66,
     "signal_score": 1,
     "image": "https://tldr.takara.ai/api/og?id=2612.28717"
   },
@@ -7860,7 +8532,7 @@
     ],
     "published_at": "2026-12-16T16:20:31+00:00",
     "updated_at": "2026-12-18T04:21:02.610703+00:00",
-    "rank_score": 4.39,
+    "rank_score": 3.39,
     "signal_score": 1,
     "image": "https://tldr.takara.ai/api/og?id=2612.26885"
   },
@@ -7902,7 +8574,7 @@
     ],
     "published_at": "2026-12-19T06:25:11.519572+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 4.08,
+    "rank_score": 3.08,
     "signal_score": 1,
     "image": "https://opengraph.githubassets.com/905e3919e7f05fca5224ac65d694f015a71c73d73ce652c3ae83ef700a5b164e/HKUDS/Vibe-Trading"
   },
@@ -7944,7 +8616,7 @@
     ],
     "published_at": "2026-12-19T06:25:11.520609+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 3.41,
+    "rank_score": 2.4,
     "signal_score": 1,
     "image": "https://opengraph.githubassets.com/f26d19eb82ca46499ae23143d2ad52a306a283bf9e77cef0b4e2a9376b553795/mbillow/localthings"
   },
@@ -7987,7 +8659,7 @@
     ],
     "published_at": "2026-12-16T04:47:31+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 3.35,
+    "rank_score": 2.34,
     "signal_score": 1
   },
   {
@@ -8027,7 +8699,7 @@
     ],
     "published_at": "2026-12-15T00:00:00+00:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 3.24,
+    "rank_score": 2.23,
     "signal_score": 1,
     "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/lyria_blog_social-share_16-9.width-1300.png"
   },
@@ -8069,7 +8741,7 @@
     ],
     "published_at": "2026-12-19T06:25:11.520609+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 2.97,
+    "rank_score": 1.96,
     "signal_score": 1,
     "image": "https://opengraph.githubassets.com/5fad94308df15b6a1125d96add62e5db33394d899871abed3f8db2f536934952/timschneeb/awesome-shizuku"
   },
@@ -8112,7 +8784,7 @@
     ],
     "published_at": "2026-12-16T15:52:09+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 2.81,
+    "rank_score": 1.8,
     "signal_score": 1
   },
   {
@@ -8153,7 +8825,7 @@
     ],
     "published_at": "2026-12-18T00:00:00-05:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 2.71,
+    "rank_score": 1.7,
     "signal_score": 1,
     "image": null
   },
@@ -8194,7 +8866,7 @@
     ],
     "published_at": "2026-12-16T00:04:52+00:00",
     "updated_at": "2026-12-18T04:21:02.610703+00:00",
-    "rank_score": 2.44,
+    "rank_score": 1.43,
     "signal_score": 1,
     "image": "https://tldr.takara.ai/api/og?id=2612.25656"
   },
@@ -8237,7 +8909,7 @@
     ],
     "published_at": "2026-12-17T14:37:38+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 1.63,
+    "rank_score": 0.62,
     "signal_score": 1
   },
   {
@@ -8279,7 +8951,7 @@
     ],
     "published_at": "2026-12-16T10:16:22+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 1.14,
+    "rank_score": 0.14,
     "signal_score": 1
   },
   {
@@ -8321,49 +8993,7 @@
     ],
     "published_at": "2026-12-17T11:28:33+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 1.07,
-    "signal_score": 1
-  },
-  {
-    "id": "16190b01d769",
-    "title": "GitHub - dmtrKovalenko/fframes: programmatic video rendering framework that is actually fast",
-    "url": "https://github.com/dmtrKovalenko/fframes",
-    "site": "github.com",
-    "author": null,
-    "word_count": 2113,
-    "summary": "fframes is a programmatic video rendering framework that claims to be over 30× faster than Remotion. It renders each frame as an SVG tree produced by a Rust function and offers a native player with preview and export commands. The repository includes example projects such as a 128‑second launch video and a 24‑second motion study.",
-    "nlp_summary": "Video vibe coding framework that is actually fast. fframes is a framework for rendering videos from code. Assuming you are not going to write the thousands lines of code for a video yourself our goal is quick and efficient iteration speed for your AI agent, great and useful real time preview for you, and fastest in industry rendering speed (we are over 30x faster than remotion). Start with a skill and ask your favorite AI agent to make something you want. Every frame is an SVG tree returned by a Rust function, written with the svgr! macro. From of text prints the current frame. fframes::Duration::Seconds(30.) , and . to step one frame at a time. See the native player and its controls. Select a poster to watch the video or a project name to browse the source. From the repository root, use just preview podcast for the native player or just render podcast to export. For projects with an editor/editor-bridge directory, just run podcast opens the web editor. Replace podcast with a project name below. The 128-second launch video syncs the animation to the beat of the soundtrack. A 24-second motion study with animated product UI, charts and a technical explainer. A 20-second adaptation of a reference film with pixel art, a perspective carousel, thermal shaders and vector ink. Our beta announcement video combines multiple scenes. Our 2021 announcement video with audio visualization. SVG clips a Shadertoy raymarcher into a card over an SkSL background.",
-    "final_summary": "fframes is a programmatic video rendering framework that claims to be over 30× faster than Remotion. It renders each frame as an SVG tree produced by a Rust function and offers a native player with preview and export commands. The repository includes example projects such as a 128‑second launch video and a 24‑second motion study.",
-    "summary_source": "groq",
-    "image": "https://opengraph.githubassets.com/76bb1f567a13a85be2779d70efd5f26763a746b593455171ca279ba2d7172291/dmtrKovalenko/fframes",
-    "category": "Software Engineering",
-    "keywords": [
-      "video",
-      "podcast",
-      "project",
-      "native",
-      "player",
-      "announcement",
-      "framework",
-      "fframes",
-      "second",
-      "frame",
-      "just",
-      "rendering"
-    ],
-    "relevance_score": 42.0,
-    "impact_score": 14.0,
-    "content_type": "github_repository",
-    "text_source": "article",
-    "sources": [
-      {
-        "name": "TLDR AI",
-        "url": "https://github.com/dmtrKovalenko/fframes"
-      }
-    ],
-    "published_at": "2021-11-22T00:00:00+00:00",
-    "updated_at": "2026-12-25T06:49:54.757781+00:00",
-    "rank_score": 0.8,
+    "rank_score": 0.07,
     "signal_score": 1
   },
   {
@@ -8489,47 +9119,5 @@
     "rank_score": 0,
     "signal_score": 1,
     "image": "https://opengraph.githubassets.com/ad6e7067b56360def42724cb140f6e6ec119e179894cc372c63669d08814ca22/longbridge/gpui-kit/releases/tag/v1.0.0"
-  },
-  {
-    "id": "2a0e9d115a98",
-    "title": "The strange death of intellectual life",
-    "url": "https://www.aporiamagazine.com/p/the-strange-death-of-intellectual",
-    "site": "aporiamagazine.com",
-    "author": "Aporia",
-    "word_count": 2233,
-    "summary": "AI is increasingly outperforming humans in coding and mathematics, leading experts to question whether humans will retain a role in these fields.  Scott Aaronson and Timothy Gowers have expressed uncertainty about future human contributions to mathematical research, noting that AI may soon dominate the discipline.  The trend is also affecting other domains, such as literary and political science research.",
-    "nlp_summary": "Another effect AI will have is to deplete and then eventually destroy human intellectual life. AI capabilities have advanced most rapidly in coding and mathematics—and in these fields, the destruction of human intellectual life is well underway. \"Will humans forever be able to contribute something that an AI just could not have contributed?\" computer scientist Scott Aaronson asked on a recent podcast. \"Anyone who is confident of that … I don't know where their confidence comes from.\" According to Fields Medallist Timothy Gowers, it's not clear whether \"there will be any role for humans at all in maths research\" besides \"making sense of the outputs of AI\". \"AI is better than me at everything,\" he says. All the hard-to-verify domains, you will be told, are safe from the AI juggernaut. Humphries ordered a copy, and sure enough, it proved Astra right.6 Meanwhile in the literary world, AI is wreaking havoc. By far the strangest aspect of the destruction of human intellectual life is that some prominent intellectuals seem to be on the pro-destruction side. To begin with, it highlights yet another domain of human obsolescence: AI isn't only a better researcher; it's also a better teacher. One reason the models have quickly become superhuman at coding and mathematics is that these domains are crucial in AI research itself, and the companies aim to automate that before they automate everything else. In another recent study, Andy Hall and Andy Myers had PhD students blindly compare research designs suggested by various AI models to those used by James Snyder in his own research. (Snyder is a Harvard political scientist with almost 30,000 citations). What's more, some models proposed research questions that were rated as better than Synder's. AI's impact on intellectual life will be like that only the effect will be permanent and apply to everyone. (I suppose future generations of humans, who never knew a world without AI, might be exempt.)",
-    "final_summary": "AI is increasingly outperforming humans in coding and mathematics, leading experts to question whether humans will retain a role in these fields.  Scott Aaronson and Timothy Gowers have expressed uncertainty about future human contributions to mathematical research, noting that AI may soon dominate the discipline.  The trend is also affecting other domains, such as literary and political science research.",
-    "summary_source": "groq",
-    "image": "https://substackcdn.com/image/fetch/$s_!oALk!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5f1e03ce-6a98-44bf-920c-9d7da6f39b80_1344x896.png",
-    "category": "AI / Machine Learning",
-    "keywords": [
-      "human",
-      "life",
-      "intellectual",
-      "models",
-      "just",
-      "mathematics",
-      "humans",
-      "far",
-      "research",
-      "world",
-      "people",
-      "conti"
-    ],
-    "relevance_score": 22.43,
-    "impact_score": 32.0,
-    "content_type": "news_article",
-    "text_source": "article",
-    "sources": [
-      {
-        "name": "TLDR AI",
-        "url": "https://www.aporiamagazine.com/p/the-strange-death-of-intellectual"
-      }
-    ],
-    "published_at": "2026-12-06T00:00:00+00:00",
-    "updated_at": "2026-12-25T06:49:54.757781+00:00",
-    "rank_score": 0,
-    "signal_score": 1
   }
 ]
