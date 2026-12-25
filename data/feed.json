@@ -38,7 +38,7 @@
     ],
     "published_at": "2026-12-24T06:36:36.627601+00:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 64.96,
+    "rank_score": 63.98,
     "signal_score": 6
   },
   {
@@ -80,7 +80,7 @@
     ],
     "published_at": "2026-12-24T06:36:36.626557+00:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 57.76,
+    "rank_score": 56.78,
     "signal_score": 6
   },
   {
@@ -122,7 +122,49 @@
     ],
     "published_at": "2026-12-24T00:00:00-05:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 56.65,
+    "rank_score": 55.67,
+    "signal_score": 6
+  },
+  {
+    "id": "2276eeb4c0a8",
+    "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
+    "url": "https://tldr.takara.ai/p/2612.39625",
+    "site": "tldr.takara.ai",
+    "author": "Xinhao Deng; Jianan Ma; Yuqi Qing; Shuo Shao; Wujun Shi; Zhuoer Xu; Lianrun Zhang; Yong Deng; Zhangxuan Gu; Yunzhu Zhang; Jing Zhou; Yanrui Du; Qiwen Wang; Yitong Zhang; Venus Team; Xuanang Gao; Weitong Huang; Xinyan Shi; Minghao Tang; Yuxuan Liu; Kun Yang; Shenglin Yin; Weizhi Chen; Jigang Ding; Changlong Gao; Runze Li; Hexiong Yang; Chunya Liu; Ming Wen; Zhe Zhao; Yuan Guo; Guoqing Wang; Changshuo Zhang; Jinzhen Lin; Wenliang Zeng; Weiqiang Wang; Changle Qu; Beitong Zhou; Shiwen Cui; Zichun Guo; Hongliang Mao; Yuhao Sun; Sibo Yi; Nanjun Yu; Xiaohu Du; Shuheng Shen; Wei Wang; Xiaofeng Wu; Yue Fang; Jialin Wu; Zihan Yan; Changhua Meng; Sunhao Dai; Jianrong Jiang; Qiao Tong",
+    "word_count": 211,
+    "summary": "Agent‑Venus introduces intrinsically safe Mixture‑of‑Experts agents (Agent‑Venus‑125BA6B and Agent‑Venus‑35BA3B) that combine a tri‑engine recursive self‑improvement loop with counterfactual controls over intent, evidence, and permission. Across 20 capability benchmarks, Agent‑Venus‑125BA6B outperforms all baselines on 18 tasks with 6B parameters and reduces token generation on 12 of 16 matched‑harness benchmarks. The models also lead all evaluated baselines on a 10‑benchmark agentic behavioral safety aggregate while maintaining high task utility.",
+    "nlp_summary": "As LLM-based agents take on long-horizon tasks in real-world environments, advancing the capability-safety frontier at compact model scales remains challenging. Stronger competence does not ensure safe execution, while safety alignment often incurs a safety tax of over-refusal and capability regressions. We introduce Agent-Venus, a family of intrinsically safe Mixture-of-Experts agents (Agent-Venus-125BA6B and Agent-Venus-35BA3B) spanning diverse agentic domains alongside corresponding execution and content safety. For capability construction, a tri-engine recursive self-improvement loop uses recurring failures and costly successes to co-evolve verifiable environments, execution harnesses, and process-audited supervision. On the same executable environments, counterfactual controls over intent, evidence, and permission under a unified safety taxonomy train agents to enforce risk and authorization boundaries while completing safe work. We consolidate these signals through three-stage post-training combining early safety exposure, turn-level loss masking, and compact safety annealing, supported by a 256K-context multimodal stack on domestic AI accelerators. Across 20 capability benchmarks, Agent-Venus-125BA6B outperforms all evaluated baselines on 18 with 6B active parameters while cutting generated tokens on 12 of 16 matched-harness benchmarks versus its backbone (up to 61.7%). On safety, both Agent-Venus models outperform all evaluated baselines on the 10-benchmark agentic behavioral safety aggregate while preserving high task utility, and lead all evaluated open-weight models on our locally reproduced Artificial Analysis Safety Index v1.",
+    "final_summary": "Agent‑Venus introduces intrinsically safe Mixture‑of‑Experts agents (Agent‑Venus‑125BA6B and Agent‑Venus‑35BA3B) that combine a tri‑engine recursive self‑improvement loop with counterfactual controls over intent, evidence, and permission. Across 20 capability benchmarks, Agent‑Venus‑125BA6B outperforms all baselines on 18 tasks with 6B parameters and reduces token generation on 12 of 16 matched‑harness benchmarks. The models also lead all evaluated baselines on a 10‑benchmark agentic behavioral safety aggregate while maintaining high task utility.",
+    "summary_source": "groq",
+    "image": "https://tldr.takara.ai/api/og?id=2612.39625",
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "safety",
+      "agent",
+      "venus",
+      "capability",
+      "agentic",
+      "advancing",
+      "frontier",
+      "safe",
+      "execution",
+      "environments",
+      "agents",
+      "evaluated"
+    ],
+    "relevance_score": 78,
+    "impact_score": 29.0,
+    "content_type": "news_article",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "Takara Daily Papers",
+        "url": "https://tldr.takara.ai/p/2612.39625"
+      }
+    ],
+    "published_at": "2026-12-23T17:59:36+00:00",
+    "updated_at": "2026-12-25T06:49:54.757781+00:00",
+    "rank_score": 55.33,
     "signal_score": 6
   },
   {
@@ -164,7 +206,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 51.61,
+    "rank_score": 50.63,
     "signal_score": 5
   },
   {
@@ -205,7 +247,7 @@
     ],
     "published_at": "2026-12-18T00:00:00-05:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 50.43,
+    "rank_score": 49.45,
     "signal_score": 5,
     "image": null
   },
@@ -246,7 +288,7 @@
     ],
     "published_at": "2026-12-16T00:00:00+00:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 50.01,
+    "rank_score": 49.03,
     "signal_score": 5,
     "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16-9.width-1300.png"
   },
@@ -289,7 +331,7 @@
     ],
     "published_at": "2026-12-24T06:36:36.627747+00:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 49.96,
+    "rank_score": 48.98,
     "signal_score": 5
   },
   {
@@ -331,7 +373,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 49.79,
+    "rank_score": 48.8,
     "signal_score": 5
   },
   {
@@ -373,7 +415,7 @@
     ],
     "published_at": "2026-12-22T00:00:00+00:00",
     "updated_at": "2026-12-24T06:37:23.310956+00:00",
-    "rank_score": 49.44,
+    "rank_score": 48.46,
     "signal_score": 5
   },
   {
@@ -414,7 +456,7 @@
     ],
     "published_at": "2026-12-18T00:00:00+00:00",
     "updated_at": "2026-12-19T06:54:19.088955+00:00",
-    "rank_score": 47.98,
+    "rank_score": 47.0,
     "signal_score": 5,
     "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-helium__blog-cover.width-1300.png"
   },
@@ -457,7 +499,7 @@
     ],
     "published_at": "2026-12-23T00:00:00-05:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 47.77,
+    "rank_score": 46.79,
     "signal_score": 5
   },
   {
@@ -497,7 +539,7 @@
     ],
     "published_at": "2026-12-16T00:00:00+00:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 46.81,
+    "rank_score": 45.83,
     "signal_score": 5,
     "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini-live-1-bundle.width-1300_xoCI79j.png"
   },
@@ -540,8 +582,8 @@
     ],
     "published_at": "2026-12-23T00:00:00-05:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 45.56,
-    "signal_score": 5
+    "rank_score": 44.58,
+    "signal_score": 4
   },
   {
     "id": "a08a108e9fe9",
@@ -582,8 +624,50 @@
     ],
     "published_at": "2026-12-22T00:00:00+00:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 45.41,
-    "signal_score": 5
+    "rank_score": 44.43,
+    "signal_score": 4
+  },
+  {
+    "id": "669c488a9c42",
+    "title": "GitHub - wanshuiyin/Auto-claude-code-research-in-sleep: ARIS ⚔️ (Auto-Research-In-Sleep) — Lightweight Markdown-only skills for autonomous ML research: cross-model review loops, idea discovery, and experiment automation. No framework, no lock-in — works with Claude Code, Codex, OpenClaw, or any LLM agent.",
+    "url": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
+    "site": "github.com",
+    "author": null,
+    "word_count": 26177,
+    "summary": "ARIS is a lightweight, markdown‑only workflow for autonomous ML research that can run with Claude Code, Codex, OpenClaw, or any LLM agent. It uses an independent model, typically Codex MCP, to review work while an executor drives experiments, and can be deployed as a CLI or plugins. The system supports team coordination, literature search, LaTeX writing, and iterative review.",
+    "nlp_summary": "🌱 ARIS is a methodology, not a platform. What matters is the research workflow — take it wherever you go. 💡 Use ARIS as a skill-based workflow in Claude Code / Codex CLI / Cursor / Trae / Antigravity / GitHub Copilot CLI / OpenClaw / DeepSeek Harness — enjoy any way you like! The executor drives, an independent model (Codex MCP by default) reviews. Alternative model combinations, including ModelScope-hosted models, need no Claude or OpenAI API. 📦 Those are the skills installed directly. ARIS also ships as a standalone CLI and as plugins: · · · 🌿 EasyARIS by @Ferry1231 brings literature search, experiments, LaTeX writing, and iterative review to Claude Code or Codex in a single autoresearch skill. 🤝 SuperARIS — Your personal research agent with ARIS, powered by a team of agents. Put ARIS workflows in the hands of a persistent team: your main agent coordinates, while engineering and writing run in parallel. Every member can read ARIS skills and project context on demand. Work directly with Codex on experiments and Gemini on ideas and writing, or choose an all-Codex team. The main agent follows up on deliverables; project files carry memory across sessions. Your existing MCP workers and independent reviewers stay in the loop. Demo preview · click to watch the full 1080p video (~21 seconds). ❗ codex-cli 0.154.0 removed codex mcp-server — the entry point every ARIS reviewer call used.",
+    "final_summary": "ARIS is a lightweight, markdown‑only workflow for autonomous ML research that can run with Claude Code, Codex, OpenClaw, or any LLM agent. It uses an independent model, typically Codex MCP, to review work while an executor drives experiments, and can be deployed as a CLI or plugins. The system supports team coordination, literature search, LaTeX writing, and iterative review.",
+    "summary_source": "groq",
+    "image": "https://opengraph.githubassets.com/023bf571ac649d483de41a179989236a50311f3baee73b0e049f078c160c2e48/wanshuiyin/Auto-claude-code-research-in-sleep",
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "aris",
+      "codex",
+      "mcp",
+      "agent",
+      "claude",
+      "methodology",
+      "platform",
+      "independent",
+      "skills",
+      "team",
+      "writing",
+      "project"
+    ],
+    "relevance_score": 69.5,
+    "impact_score": 8.0,
+    "content_type": "github_repository",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "GitHub Trending",
+        "url": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep"
+      }
+    ],
+    "published_at": "2026-12-24T19:02:42.017311+00:00",
+    "updated_at": "2026-12-25T06:49:54.757781+00:00",
+    "rank_score": 43.92,
+    "signal_score": 4
   },
   {
     "id": "9846d6d6f7aa",
@@ -622,7 +706,7 @@
     ],
     "published_at": "2026-12-18T04:46:23.765622+00:00",
     "updated_at": "2026-12-18T04:46:36.923229+00:00",
-    "rank_score": 44.81,
+    "rank_score": 43.83,
     "signal_score": 4,
     "image": "https://opengraph.githubassets.com/d09eb40a6c024c179b69e3bc721c5f4f8725a7324bf2102c5f70b0e410301edc/google-gemini/gemini-skills"
   },
@@ -665,7 +749,7 @@
     ],
     "published_at": "2026-12-21T21:12:59.807113+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 44.78,
+    "rank_score": 43.8,
     "signal_score": 4
   },
   {
@@ -707,7 +791,7 @@
     ],
     "published_at": "2026-12-24T00:00:00-05:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 44.55,
+    "rank_score": 43.57,
     "signal_score": 4
   },
   {
@@ -749,7 +833,7 @@
     ],
     "published_at": "2026-12-20T00:00:00+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 44.15,
+    "rank_score": 43.16,
     "signal_score": 4
   },
   {
@@ -791,7 +875,7 @@
     ],
     "published_at": "2026-12-24T00:00:00-05:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 43.23,
+    "rank_score": 42.25,
     "signal_score": 4
   },
   {
@@ -833,7 +917,7 @@
     ],
     "published_at": "2026-12-20T15:45:13.289152+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 43.07,
+    "rank_score": 42.09,
     "signal_score": 4
   },
   {
@@ -874,7 +958,7 @@
     ],
     "published_at": "2026-12-19T06:25:11.519572+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 42.95,
+    "rank_score": 41.97,
     "signal_score": 4,
     "image": "https://opengraph.githubassets.com/7bbf20ff9c88b3ef133b589d6d4a62638c3400713f92167eec98c7ff77873ce4/BerriAI/litellm"
   },
@@ -917,7 +1001,7 @@
     ],
     "published_at": "2026-12-20T00:00:00+00:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 42.8,
+    "rank_score": 41.82,
     "signal_score": 4
   },
   {
@@ -959,7 +1043,7 @@
     ],
     "published_at": "2026-12-24T06:36:36.626978+00:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 41.96,
+    "rank_score": 40.98,
     "signal_score": 4
   },
   {
@@ -1001,7 +1085,7 @@
     ],
     "published_at": "2026-12-21T00:00:00-05:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 41.91,
+    "rank_score": 40.93,
     "signal_score": 4
   },
   {
@@ -1042,7 +1126,7 @@
     ],
     "published_at": "2026-12-18T00:00:00-05:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 41.63,
+    "rank_score": 40.65,
     "signal_score": 4,
     "image": null
   },
@@ -1085,7 +1169,7 @@
     ],
     "published_at": "2026-12-24T06:36:36.626792+00:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 41.59,
+    "rank_score": 40.61,
     "signal_score": 4
   },
   {
@@ -1127,7 +1211,7 @@
     ],
     "published_at": "2026-12-21T06:19:29+00:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 41.34,
+    "rank_score": 40.36,
     "signal_score": 4
   },
   {
@@ -1169,7 +1253,7 @@
     ],
     "published_at": "2026-12-20T15:45:13.288759+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 40.92,
+    "rank_score": 39.94,
     "signal_score": 4
   },
   {
@@ -1211,7 +1295,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 40.71,
+    "rank_score": 39.73,
     "signal_score": 4
   },
   {
@@ -1253,7 +1337,7 @@
     ],
     "published_at": "2026-12-23T00:00:00-05:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 40.43,
+    "rank_score": 39.45,
     "signal_score": 4
   },
   {
@@ -1295,7 +1379,7 @@
     ],
     "published_at": "2026-12-24T19:02:42.017042+00:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 39.57,
+    "rank_score": 38.59,
     "signal_score": 4
   },
   {
@@ -1337,7 +1421,7 @@
     ],
     "published_at": "2026-12-21T21:12:59.807547+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 39.35,
+    "rank_score": 38.37,
     "signal_score": 4
   },
   {
@@ -1377,7 +1461,7 @@
     ],
     "published_at": "2026-12-18T04:19:18.437176+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 39.29,
+    "rank_score": 38.3,
     "signal_score": 4,
     "image": "https://opengraph.githubassets.com/6d43696edd3904c30d0b13866d524d8e677baad489be181cf75ba43d423450ad/Wan-Video/Wan2.1"
   },
@@ -1420,7 +1504,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 39.2,
+    "rank_score": 38.22,
     "signal_score": 4
   },
   {
@@ -1462,7 +1546,7 @@
     ],
     "published_at": "2026-12-22T03:49:20+00:00",
     "updated_at": "2026-12-24T06:37:23.310956+00:00",
-    "rank_score": 39.13,
+    "rank_score": 38.15,
     "signal_score": 4
   },
   {
@@ -1504,7 +1588,7 @@
     ],
     "published_at": "2026-12-20T15:45:13.289057+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 39.0,
+    "rank_score": 38.02,
     "signal_score": 4
   },
   {
@@ -1546,7 +1630,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 38.61,
+    "rank_score": 37.63,
     "signal_score": 4
   },
   {
@@ -1587,7 +1671,7 @@
     ],
     "published_at": "2026-12-19T06:25:11.519572+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 38.15,
+    "rank_score": 37.17,
     "signal_score": 4,
     "image": "https://opengraph.githubassets.com/8c5186ac87665a02cf0032ad70ec897d70d6eb5fcccd5373d20c226e4e1e5836/0x4m4/hexstrike-ai"
   },
@@ -1630,7 +1714,7 @@
     ],
     "published_at": "2026-12-20T00:00:00+00:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 37.99,
+    "rank_score": 37.0,
     "signal_score": 4
   },
   {
@@ -1672,7 +1756,7 @@
     ],
     "published_at": "2026-12-22T00:00:00-05:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 37.93,
+    "rank_score": 36.95,
     "signal_score": 4
   },
   {
@@ -1713,7 +1797,7 @@
     ],
     "published_at": "2026-12-18T00:00:00-05:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 37.63,
+    "rank_score": 36.65,
     "signal_score": 4,
     "image": null
   },
@@ -1756,7 +1840,7 @@
     ],
     "published_at": "2026-12-20T15:45:13.288521+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 37.59,
+    "rank_score": 36.61,
     "signal_score": 4
   },
   {
@@ -1798,7 +1882,7 @@
     ],
     "published_at": "2026-12-21T21:12:59.806992+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 37.47,
+    "rank_score": 36.49,
     "signal_score": 4
   },
   {
@@ -1838,7 +1922,7 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 37.43,
+    "rank_score": 36.45,
     "signal_score": 4,
     "image": null
   },
@@ -1881,7 +1965,7 @@
     ],
     "published_at": "2026-12-20T15:45:13.288368+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 37.15,
+    "rank_score": 36.17,
     "signal_score": 4
   },
   {
@@ -1923,7 +2007,7 @@
     ],
     "published_at": "2026-12-22T00:00:00-05:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 37.09,
+    "rank_score": 36.11,
     "signal_score": 4
   },
   {
@@ -1963,7 +2047,7 @@
     ],
     "published_at": "2026-12-15T00:00:00+00:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 36.96,
+    "rank_score": 35.98,
     "signal_score": 4,
     "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-decision-2__key-artlockup__light.width-1300.png"
   },
@@ -2006,7 +2090,7 @@
     ],
     "published_at": "2026-12-23T00:00:00-05:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 36.87,
+    "rank_score": 35.89,
     "signal_score": 4
   },
   {
@@ -2048,7 +2132,49 @@
     ],
     "published_at": "2026-12-22T00:00:00-05:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 36.83,
+    "rank_score": 35.85,
+    "signal_score": 4
+  },
+  {
+    "id": "6b34fad82637",
+    "title": "LFBx: A Fluency Benchmark from Post-Edits and Synthetic Distractors for 23 European Languages",
+    "url": "https://tldr.takara.ai/p/2612.38906",
+    "site": "tldr.takara.ai",
+    "author": "Maria Barrett; Filip Ginter; Marko Hlavatý; Věra Kloudová; Veronika Laippala; Georgios Stampoulidis; Tapio Nojonen; Jonathan Burdge; Federica Gamba; Jenna Kanerva; Anna Lokrantz; Lucie Poláková; Sampo Pyysalo; Daniel Zautner",
+    "word_count": 195,
+    "summary": "The Multilingual Lingsoft Fluency Benchmark (LFBx) tests whether models can pick the most fluent continuation in context, using professional post‑edits of EU legal summaries in 23 European languages. It includes a continuation‑scored cloze task for base models and a round‑robin pairwise preference task for instruction‑tuned models, each contrasting a post‑edit with the original translation and five synthetic distractors.",
+    "nlp_summary": "We introduce the Multilingual Lingsoft Fluency Benchmark (LFBx), which tests whether models identify the most fluent continuation in context. It uses professional post-edits of machine-translated EU legal summaries in 23 European languages. We create a linguistically motivated definition of fluency and manually identify fluency-only post-edits in eight languages. We then extend coverage to the remaining 15 languages using LLMs with in-context learning. LFBx consists of two tasks: continuation-scored cloze for base models and round-robin pairwise preference for instruction-tuned models. Each test item contrasts the post-edit with the original machine translation and five synthetic distractors. The tasks separate models of similar sizes, with English-focused models being the weakest. Original machine translation is a challenging distractor even for strong models, while local reformulations and redundant insertions are the hardest synthetic distractors for several models. Native human annotators prefer post-edits over distractors in $92.5\\%$ of nearly 800 pairwise comparisons. In a separate comparison across 11 languages, monolingual models trained on machine-translated data underperform size- and training-budget-matched models trained on cleaned web data by 11.7 percentage points.",
+    "final_summary": "The Multilingual Lingsoft Fluency Benchmark (LFBx) tests whether models can pick the most fluent continuation in context, using professional post‑edits of EU legal summaries in 23 European languages. It includes a continuation‑scored cloze task for base models and a round‑robin pairwise preference task for instruction‑tuned models, each contrasting a post‑edit with the original translation and five synthetic distractors.",
+    "summary_source": "groq",
+    "image": "https://tldr.takara.ai/api/og?id=2612.38906",
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "models",
+      "post",
+      "languages",
+      "fluency",
+      "edits",
+      "distractors",
+      "machine",
+      "synthetic",
+      "lfbx",
+      "23 european",
+      "benchmark",
+      "context"
+    ],
+    "relevance_score": 57.62,
+    "impact_score": 11.0,
+    "content_type": "news_article",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "Takara Daily Papers",
+        "url": "https://tldr.takara.ai/p/2612.38906"
+      }
+    ],
+    "published_at": "2026-12-23T11:46:17+00:00",
+    "updated_at": "2026-12-25T06:49:54.757781+00:00",
+    "rank_score": 35.38,
     "signal_score": 4
   },
   {
@@ -2089,7 +2215,7 @@
     ],
     "published_at": "2026-12-18T00:00:00+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 36.04,
+    "rank_score": 35.06,
     "signal_score": 4,
     "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop"
   },
@@ -2132,8 +2258,8 @@
     ],
     "published_at": "2026-12-20T00:00:00+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 35.91,
-    "signal_score": 4
+    "rank_score": 34.92,
+    "signal_score": 3
   },
   {
     "id": "803b9f5d4a97",
@@ -2173,8 +2299,8 @@
     ],
     "published_at": "2026-12-18T00:00:00-05:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 35.77,
-    "signal_score": 4,
+    "rank_score": 34.79,
+    "signal_score": 3,
     "image": null
   },
   {
@@ -2216,8 +2342,8 @@
     ],
     "published_at": "2026-12-23T00:00:00-05:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 35.46,
-    "signal_score": 4
+    "rank_score": 34.48,
+    "signal_score": 3
   },
   {
     "id": "27b0b0f9d893",
@@ -2258,8 +2384,8 @@
     ],
     "published_at": "2026-12-23T00:00:00+00:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 35.41,
-    "signal_score": 4
+    "rank_score": 34.43,
+    "signal_score": 3
   },
   {
     "id": "129fd909f8c5",
@@ -2300,8 +2426,8 @@
     ],
     "published_at": "2026-12-24T00:00:00-05:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 35.13,
-    "signal_score": 4
+    "rank_score": 34.15,
+    "signal_score": 3
   },
   {
     "id": "4655025a1918",
@@ -2342,7 +2468,7 @@
     ],
     "published_at": "2026-12-15T00:00:00+00:00",
     "updated_at": "2026-12-20T14:45:31.446472+00:00",
-    "rank_score": 34.27,
+    "rank_score": 33.28,
     "signal_score": 3
   },
   {
@@ -2384,7 +2510,7 @@
     ],
     "published_at": "2026-12-22T19:32:14.893676+00:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 34.18,
+    "rank_score": 33.2,
     "signal_score": 3
   },
   {
@@ -2424,7 +2550,7 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 34.03,
+    "rank_score": 33.05,
     "signal_score": 3,
     "image": null
   },
@@ -2467,7 +2593,7 @@
     ],
     "published_at": "2026-12-22T00:00:00-05:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 33.84,
+    "rank_score": 32.86,
     "signal_score": 3
   },
   {
@@ -2509,7 +2635,7 @@
     ],
     "published_at": "2026-12-23T00:00:00-05:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 33.65,
+    "rank_score": 32.67,
     "signal_score": 3
   },
   {
@@ -2550,7 +2676,7 @@
     ],
     "published_at": "2026-12-17T10:49:02+00:00",
     "updated_at": "2026-12-19T06:54:19.088955+00:00",
-    "rank_score": 32.61,
+    "rank_score": 31.63,
     "signal_score": 3,
     "image": "https://tldr.takara.ai/api/og?id=2612.28378"
   },
@@ -2591,7 +2717,7 @@
     ],
     "published_at": "2026-12-18T04:19:18.436169+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 31.47,
+    "rank_score": 30.49,
     "signal_score": 3,
     "image": "https://opengraph.githubassets.com/07942941db9844028e46c0d41dcdcf786ff8250b08e9301fdc7f75f93bdb2321/anthropics/knowledge-work-plugins"
   },
@@ -2634,7 +2760,7 @@
     ],
     "published_at": "2026-12-22T00:00:00-05:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 31.43,
+    "rank_score": 30.45,
     "signal_score": 3
   },
   {
@@ -2676,7 +2802,7 @@
     ],
     "published_at": "2026-12-23T00:00:00-05:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 31.42,
+    "rank_score": 30.44,
     "signal_score": 3
   },
   {
@@ -2718,7 +2844,7 @@
     ],
     "published_at": "2026-12-22T00:00:00+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 31.4,
+    "rank_score": 30.41,
     "signal_score": 3
   },
   {
@@ -2760,7 +2886,7 @@
     ],
     "published_at": "2026-12-21T21:12:59.807455+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 31.33,
+    "rank_score": 30.35,
     "signal_score": 3
   },
   {
@@ -2802,7 +2928,7 @@
     ],
     "published_at": "2026-12-17T04:44:37+00:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 30.81,
+    "rank_score": 29.83,
     "signal_score": 3
   },
   {
@@ -2844,7 +2970,7 @@
     ],
     "published_at": "2026-12-22T06:49:29+00:00",
     "updated_at": "2026-12-24T06:37:23.310956+00:00",
-    "rank_score": 30.54,
+    "rank_score": 29.56,
     "signal_score": 3
   },
   {
@@ -2885,7 +3011,7 @@
     ],
     "published_at": "2026-12-19T06:25:11.519572+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 30.5,
+    "rank_score": 29.52,
     "signal_score": 3,
     "image": "https://opengraph.githubassets.com/a54cd2db1ad0379fedef56aaa82b16083309b7bcd2f77e2355c607605c911e38/anthropics/claude-plugins-official"
   },
@@ -2928,7 +3054,7 @@
     ],
     "published_at": "2026-12-15T00:00:00+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 29.79,
+    "rank_score": 28.81,
     "signal_score": 3
   },
   {
@@ -2970,7 +3096,7 @@
     ],
     "published_at": "2026-12-22T00:00:00-05:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 29.76,
+    "rank_score": 28.78,
     "signal_score": 3
   },
   {
@@ -3012,7 +3138,7 @@
     ],
     "published_at": "2026-12-24T00:00:00-05:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 29.21,
+    "rank_score": 28.23,
     "signal_score": 3
   },
   {
@@ -3054,7 +3180,7 @@
     ],
     "published_at": "2026-12-21T00:00:00-05:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 28.8,
+    "rank_score": 27.82,
     "signal_score": 3
   },
   {
@@ -3094,7 +3220,7 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 28.63,
+    "rank_score": 27.65,
     "signal_score": 3,
     "image": null
   },
@@ -3137,7 +3263,7 @@
     ],
     "published_at": "2026-12-20T15:45:13.288640+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 28.61,
+    "rank_score": 27.63,
     "signal_score": 3
   },
   {
@@ -3177,7 +3303,7 @@
     ],
     "published_at": "2026-12-18T04:19:18.437176+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 27.96,
+    "rank_score": 26.98,
     "signal_score": 3,
     "image": "https://opengraph.githubassets.com/5554353b3e73f95318f15ddd9f243a90988674719e7ac1ff467d7230d040f121/jamwithai/production-agentic-rag-course"
   },
@@ -3220,7 +3346,7 @@
     ],
     "published_at": "2026-12-21T21:12:59.806881+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 27.85,
+    "rank_score": 26.87,
     "signal_score": 3
   },
   {
@@ -3262,7 +3388,7 @@
     ],
     "published_at": "2026-12-21T05:08:48+00:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 27.04,
+    "rank_score": 26.06,
     "signal_score": 3
   },
   {
@@ -3302,7 +3428,7 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 27.03,
+    "rank_score": 26.05,
     "signal_score": 3,
     "image": null
   },
@@ -3344,7 +3470,7 @@
     ],
     "published_at": "2026-12-17T00:00:00+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 26.79,
+    "rank_score": 25.81,
     "signal_score": 3,
     "image": "https://storage.ghost.io/c/39/f8/39f85cc7-8637-40fc-a57c-f45754453717/content/images/2023/05/Big-Tech---startups---from-the-inside.png"
   },
@@ -3387,7 +3513,7 @@
     ],
     "published_at": "2026-12-17T00:00:00+00:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 26.76,
+    "rank_score": 25.77,
     "signal_score": 3
   },
   {
@@ -3429,7 +3555,7 @@
     ],
     "published_at": "2026-12-21T00:00:00-05:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 26.71,
+    "rank_score": 25.73,
     "signal_score": 3
   },
   {
@@ -3471,7 +3597,7 @@
     ],
     "published_at": "2026-12-21T00:00:00-05:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 26.38,
+    "rank_score": 25.4,
     "signal_score": 3
   },
   {
@@ -3513,8 +3639,50 @@
     ],
     "published_at": "2026-12-15T11:35:58+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 26.18,
+    "rank_score": 25.2,
     "signal_score": 3
+  },
+  {
+    "id": "d259095bd86a",
+    "title": "Huang: Nvidia Will Now Be a Frontier AI Model Company",
+    "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+    "site": "vectorwire.ai",
+    "author": "Vector Wire",
+    "word_count": 777,
+    "summary": "Nvidia CEO Jensen Huang said the company will become a frontier AI model company, focusing on open‑model lines such as Nemotron for language, Cosmos for physical AI, Groot for humanoid robotics, Alpamayo for driving, and BioNeMo for biology. He claims Nvidia will lead in four of these areas and will use post‑training to create specialized, high‑performance models.",
+    "nlp_summary": "Nvidia is going to be a frontier AI model company, chief executive Jensen Huang said in an interview released Tuesday, his first since the board reinstated him — staking its next act on open models partners post-train into specialized systems1,2. \"There's a whole new area that, you know, Nvidia's gonna be a frontier AI model company,\" Huang said on the No Priors podcast, alongside investor Gavin Baker. \"We're frontier not just in language, we're frontier in physical AI, robotics technology, biology, transportation\". He counted five open-model lines — Nemotron in language, Cosmos in physical AI, Groot in humanoid robotics, Alpamayo in driving, and BioNeMo in biology — and claimed the lead in four: \"With the exception of language, we are the frontier. \"We build the fundamental core, they fine-tune it, and they reinforcement learn it into extraordinary levels,\" Huang said, naming Perplexity, Mistral and Cognition, and saying Nemotron-4 \"is going to put us very close to the frontier\". It \"doesn't need to be a frontier general purpose model,\" Huang said — OpenAI, Anthropic, Gemini and Grok, he expects, will stay ahead there — because Nvidia's \"goal is to be close, but through that post-training to be super,\" where \"the general purpose model can't compete\". Baker argued a near-frontier run lets firms like Walmart, ExxonMobil and Ford post-train their own models — \"every American company can be an intelligence company\" — and Huang agreed: \"Nemotron's gotta stay close to it\". I was unfaithful to my wife,\" Huang said, adding that \"because of who Nvidia is, my personal mistakes didn't stay personal\"; he later declared himself \"100% back\". ANALYSIS The declaration turns Nvidia's open-model work from a sideline into a stated ambition: define the frontier everywhere but language, and sit close enough in language that specialized post-training wins anyway. \"The pace of innovation at Nvidia is actually accelerating,\" Huang said.",
+    "final_summary": "Nvidia CEO Jensen Huang said the company will become a frontier AI model company, focusing on open‑model lines such as Nemotron for language, Cosmos for physical AI, Groot for humanoid robotics, Alpamayo for driving, and BioNeMo for biology. He claims Nvidia will lead in four of these areas and will use post‑training to create specialized, high‑performance models.",
+    "summary_source": "groq",
+    "image": "https://vectorwire.ai/img/fd117b04-6259-4928-9f8f-e3f51a21510e?ar=16x9",
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "frontier",
+      "nvidia",
+      "huang",
+      "said",
+      "model",
+      "mistral",
+      "language",
+      "company",
+      "going",
+      "nemotron",
+      "personal",
+      "chip"
+    ],
+    "relevance_score": 45.08,
+    "impact_score": 11.0,
+    "content_type": "news_article",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "Hacker News (AI)",
+        "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda"
+      }
+    ],
+    "published_at": "2026-12-22T00:00:00+00:00",
+    "updated_at": "2026-12-25T06:49:54.757781+00:00",
+    "rank_score": 24.88,
+    "signal_score": 2
   },
   {
     "id": "e44907c327de",
@@ -3555,8 +3723,8 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 25.81,
-    "signal_score": 3
+    "rank_score": 24.83,
+    "signal_score": 2
   },
   {
     "id": "2e785fd10fb0",
@@ -3596,8 +3764,8 @@
     ],
     "published_at": "2026-12-19T06:25:11.518609+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 25.72,
-    "signal_score": 3,
+    "rank_score": 24.74,
+    "signal_score": 2,
     "image": "https://opengraph.githubassets.com/e72142162364235291d635822db0ec66e94598bbf293e92752b2f39799e3e1cf/NVIDIA/physicsnemo"
   },
   {
@@ -3638,8 +3806,8 @@
     ],
     "published_at": "2026-12-17T06:34:28+00:00",
     "updated_at": "2026-12-19T06:54:19.088955+00:00",
-    "rank_score": 25.53,
-    "signal_score": 3,
+    "rank_score": 24.55,
+    "signal_score": 2,
     "image": "https://tldr.takara.ai/api/og?id=2612.28017"
   },
   {
@@ -3680,8 +3848,8 @@
     ],
     "published_at": "2026-12-18T00:00:00+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 25.49,
-    "signal_score": 3,
+    "rank_score": 24.51,
+    "signal_score": 2,
     "image": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&h=900&fit=fill"
   },
   {
@@ -3723,8 +3891,8 @@
     ],
     "published_at": "2026-12-21T00:00:00-05:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 25.48,
-    "signal_score": 3
+    "rank_score": 24.5,
+    "signal_score": 2
   },
   {
     "id": "3fac066aaba6",
@@ -3765,8 +3933,8 @@
     ],
     "published_at": "2026-12-20T15:45:13.289336+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 25.32,
-    "signal_score": 3
+    "rank_score": 24.34,
+    "signal_score": 2
   },
   {
     "id": "838522de5eff",
@@ -3807,7 +3975,7 @@
     ],
     "published_at": "2026-12-22T00:00:00+00:00",
     "updated_at": "2026-12-24T06:37:23.310956+00:00",
-    "rank_score": 24.85,
+    "rank_score": 23.87,
     "signal_score": 2
   },
   {
@@ -3849,7 +4017,7 @@
     ],
     "published_at": "2026-12-21T15:38:50+00:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 24.78,
+    "rank_score": 23.8,
     "signal_score": 2
   },
   {
@@ -3891,7 +4059,7 @@
     ],
     "published_at": "2026-12-23T00:00:00-05:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 24.52,
+    "rank_score": 23.54,
     "signal_score": 2
   },
   {
@@ -3932,7 +4100,7 @@
     ],
     "published_at": "2026-12-17T06:23:00+00:00",
     "updated_at": "2026-12-19T06:54:19.088955+00:00",
-    "rank_score": 23.85,
+    "rank_score": 22.87,
     "signal_score": 2,
     "image": "https://tldr.takara.ai/api/og?id=2612.28008"
   },
@@ -3975,7 +4143,7 @@
     ],
     "published_at": "2026-12-22T00:00:00+00:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 23.72,
+    "rank_score": 22.73,
     "signal_score": 2
   },
   {
@@ -4017,7 +4185,7 @@
     ],
     "published_at": "2026-12-22T17:39:02+00:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 22.94,
+    "rank_score": 21.96,
     "signal_score": 2
   },
   {
@@ -4059,7 +4227,7 @@
     ],
     "published_at": "2026-12-24T00:00:00-05:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 22.83,
+    "rank_score": 21.85,
     "signal_score": 2
   },
   {
@@ -4101,7 +4269,7 @@
     ],
     "published_at": "2026-12-16T09:42:06+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 22.82,
+    "rank_score": 21.84,
     "signal_score": 2
   },
   {
@@ -4143,7 +4311,7 @@
     ],
     "published_at": "2026-12-22T00:00:00+00:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 22.71,
+    "rank_score": 21.73,
     "signal_score": 2
   },
   {
@@ -4185,7 +4353,7 @@
     ],
     "published_at": "2026-12-22T19:32:14.894699+00:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 22.56,
+    "rank_score": 21.58,
     "signal_score": 2
   },
   {
@@ -4226,7 +4394,7 @@
     ],
     "published_at": "2026-12-18T00:00:00+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 22.48,
+    "rank_score": 21.5,
     "signal_score": 2,
     "image": null
   },
@@ -4269,7 +4437,7 @@
     ],
     "published_at": "2026-12-23T00:00:00+00:00",
     "updated_at": "2026-12-24T06:37:23.310956+00:00",
-    "rank_score": 22.17,
+    "rank_score": 21.19,
     "signal_score": 2
   },
   {
@@ -4309,7 +4477,7 @@
     ],
     "published_at": "2026-12-15T00:00:00+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 21.81,
+    "rank_score": 20.83,
     "signal_score": 2,
     "image": null
   },
@@ -4352,7 +4520,49 @@
     ],
     "published_at": "2026-12-20T00:00:00+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 21.71,
+    "rank_score": 20.73,
+    "signal_score": 2
+  },
+  {
+    "id": "d446f7293e76",
+    "title": "Do old Claude skills and rules hold newer models back?",
+    "url": "https://akdarrah.com/posts/my-skills-were-getting-in-the-way",
+    "site": "akdarrah.com",
+    "author": "Adam Darrah",
+    "word_count": 733,
+    "summary": "The author notes that many of the skills and rules they built for Claude over the past year were designed for older models and may now hinder newer versions. They observed that videos produced with these rules often looked cartoonish, and that recent models like Opus 5.6 may still be affected. The author questions when rules become unnecessary and suggests removing them if they no longer make a difference.",
+    "nlp_summary": "This is the best-looking video I've ever made, and I made it by giving Claude less. I've built up a lot of skills and rules for Claude over the last year, and most of them were written for older models. Are they still helping, or are they getting in the way? I think they're getting in the way. That line got copied into film after film, and I kept wondering why my videos all looked like cartoons. This is from October, with the skill: And this is from last night, without it: I never told it to use Blender. My skill would have told it not to. Get the next note like this by email. Here's most of what I typed about how the video should look: I want to make a music video for this song that really blows me away [...] Make the target demographic be a 30-year-old man. So I don't want this to look childish. I said \"build the full video in this look\" and went to bed. The model changed and the rules changed at the same time, so I can't say how much of this is Opus 5.6 and how much is me getting out of the way. The day before, I made another one with the same model, and I told it not to use the skill for anything creative there either. This time I said who it was for and what I didn't want it to look like. Mine tells Claude when to plan, when to use subagents and how to check its own work. Every one of those rules was a fix for something a model got wrong once. A better model still shouldn't delete my files. So at what point do the rules get in the way? If you can't tell the difference, you don't need the rule.",
+    "final_summary": "The author notes that many of the skills and rules they built for Claude over the past year were designed for older models and may now hinder newer versions. They observed that videos produced with these rules often looked cartoonish, and that recent models like Opus 5.6 may still be affected. The author questions when rules become unnecessary and suggests removing them if they no longer make a difference.",
+    "summary_source": "groq",
+    "image": "https://akdarrah.com/posts/my-skills-were-getting-in-the-way/og?v=1798050508",
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "rules",
+      "model",
+      "skill",
+      "said",
+      "video",
+      "getting",
+      "claude",
+      "look",
+      "told",
+      "email",
+      "note",
+      "think"
+    ],
+    "relevance_score": 42.1,
+    "impact_score": 0.0,
+    "content_type": "engineering_blog",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "TLDR AI",
+        "url": "https://akdarrah.com/posts/my-skills-were-getting-in-the-way"
+      }
+    ],
+    "published_at": "2026-12-23T00:00:00+00:00",
+    "updated_at": "2026-12-25T06:49:54.757781+00:00",
+    "rank_score": 20.69,
     "signal_score": 2
   },
   {
@@ -4392,9 +4602,51 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 21.43,
+    "rank_score": 20.45,
     "signal_score": 2,
     "image": null
+  },
+  {
+    "id": "026de195031c",
+    "title": "Exclusive: Open-source AI backers are organizing for a Washington fight",
+    "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+    "site": "semafor.com",
+    "author": "J D Capelouto",
+    "word_count": 620,
+    "summary": "A coalition of AI researchers, nonprofits, and tech firms is preparing to lobby Washington on open‑source AI, aiming to educate Congress and counter legislation they view as misguided. They oppose bills like the TRACE Act, which would require platforms such as Hugging Face and GitHub to verify users uploading or downloading models from adversarial countries. The group sees an opening as Nvidia’s CEO Jensen Huang faces congressional scrutiny.",
+    "nlp_summary": "A loose coalition of people advocating for open-source AI is looking to coalesce in Washington ahead of what they suspect will be a drawn-out political fight over AI. A mix of AI researchers, nonprofits, and tech companies have been discussing ways to educate the incoming Congress on open-source AI, push back against legislation they see as misguided, and propose their own alternatives. And with open source's most powerful ally — Nvidia and its CEO Jensen Huang — bogged down in investigations and congressional scrutiny, others see a natural opening to step in. The groups particularly oppose bills like the TRACE Act, a bipartisan House proposal that would require platforms like Hugging Face and GitHub to verify the identity of anyone who uploads or downloads certain AI models from US adversaries like China, Iran, and North Korea. The open-source camp appears to have more allies in the White House than on Capitol Hill. The head of the US Office of Personnel Management, who sits on the White House's Super Intelligence Force, said Tuesday that fostering open-source AI is \"the free market antidote to consolidation of power, enhances security and creates price competition for consumers.\" Ashley Gold contributed to this report. - Hugging Face's Delangue told Semafor earlier this month that when talking to policymakers, he argues for focusing on specific use cases for AI, rather than regulating the technology itself: \"You don't really regulate math, right? You regulate math when it's used in a dangerous context.\" - Democrats are gearing up to regulate AI, but appear to be prioritizing scrutiny of \"the AI economy,\" including the impact on jobs, education, the environment, and wealth distribution, rather than the AI models, Semafor's Ashley Gold and Nicholas Wu wrote. - The scrutiny facing Nvidia has quieted \"the tech industry's most influential proponent of open-weight models,\" The New York Times wrote.",
+    "final_summary": "A coalition of AI researchers, nonprofits, and tech firms is preparing to lobby Washington on open‑source AI, aiming to educate Congress and counter legislation they view as misguided. They oppose bills like the TRACE Act, which would require platforms such as Hugging Face and GitHub to verify users uploading or downloading models from adversarial countries. The group sees an opening as Nvidia’s CEO Jensen Huang faces congressional scrutiny.",
+    "summary_source": "groq",
+    "image": "https://img.semafor.com/4657f89ce21a870b257e104ead9824d490bb88de-5602x3735.jpg?rect=0,398,5602,2941&w=1200&h=630&q=75&auto=format",
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "open",
+      "source",
+      "nvidia",
+      "scrutiny",
+      "face",
+      "hugging",
+      "models",
+      "tech",
+      "fight",
+      "washington",
+      "ceo",
+      "white"
+    ],
+    "relevance_score": 37.62,
+    "impact_score": 6.0,
+    "content_type": "news_article",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "Hacker News (AI)",
+        "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight"
+      }
+    ],
+    "published_at": "2026-12-23T00:00:00+00:00",
+    "updated_at": "2026-12-25T06:49:54.757781+00:00",
+    "rank_score": 20.4,
+    "signal_score": 2
   },
   {
     "id": "0c42f57d5906",
@@ -4433,7 +4685,7 @@
     ],
     "published_at": "2026-12-18T04:46:23.768623+00:00",
     "updated_at": "2026-12-18T04:46:36.923229+00:00",
-    "rank_score": 21.21,
+    "rank_score": 20.23,
     "signal_score": 2,
     "image": "https://opengraph.githubassets.com/6e32493fff7009a1501805a717572c85b0b4f9fd43c10e2f07445fd2cd7c14ce/MemPalace/mempalace"
   },
@@ -4476,7 +4728,7 @@
     ],
     "published_at": "2026-12-21T18:48:11+00:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 21.21,
+    "rank_score": 20.23,
     "signal_score": 2
   },
   {
@@ -4518,7 +4770,7 @@
     ],
     "published_at": "2026-12-21T04:07:13+00:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 21.1,
+    "rank_score": 20.12,
     "signal_score": 2
   },
   {
@@ -4558,7 +4810,7 @@
     ],
     "published_at": "2026-12-14T00:00:00+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 21.05,
+    "rank_score": 20.07,
     "signal_score": 2,
     "image": "https://res.cloudinary.com/dzawgnnlr/image/upload/c_fill,g_auto,w_1200,h_630/analysis/ai-software-cycle/diagram-cycle-v2-35f8fd96bb51.png"
   },
@@ -4600,7 +4852,7 @@
     ],
     "published_at": "2026-12-17T00:00:00+00:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 20.84,
+    "rank_score": 19.86,
     "signal_score": 2,
     "image": "https://repository-images.githubusercontent.com/1500150563/21c6120e-1a23-463b-9e92-79cdfab78f07"
   },
@@ -4643,7 +4895,7 @@
     ],
     "published_at": "2026-12-21T00:00:00-05:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 20.59,
+    "rank_score": 19.61,
     "signal_score": 2
   },
   {
@@ -4685,7 +4937,7 @@
     ],
     "published_at": "2026-12-21T00:00:00-05:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 20.51,
+    "rank_score": 19.53,
     "signal_score": 2
   },
   {
@@ -4726,7 +4978,7 @@
     ],
     "published_at": "2026-12-17T02:11:29+00:00",
     "updated_at": "2026-12-19T06:54:19.088955+00:00",
-    "rank_score": 20.48,
+    "rank_score": 19.5,
     "signal_score": 2,
     "image": "https://tldr.takara.ai/api/og?id=2612.27759"
   },
@@ -4769,7 +5021,7 @@
     ],
     "published_at": "2026-12-23T00:00:00+00:00",
     "updated_at": "2026-12-24T06:37:23.310956+00:00",
-    "rank_score": 20.36,
+    "rank_score": 19.38,
     "signal_score": 2
   },
   {
@@ -4811,7 +5063,7 @@
     ],
     "published_at": "2026-12-24T00:00:00-05:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 20.28,
+    "rank_score": 19.3,
     "signal_score": 2
   },
   {
@@ -4852,7 +5104,7 @@
     ],
     "published_at": "2026-12-18T00:00:00-05:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 20.26,
+    "rank_score": 19.28,
     "signal_score": 2,
     "image": null
   },
@@ -4895,7 +5147,7 @@
     ],
     "published_at": "2026-12-17T09:55:12+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 20.18,
+    "rank_score": 19.2,
     "signal_score": 2
   },
   {
@@ -4937,7 +5189,7 @@
     ],
     "published_at": "2026-12-22T19:32:14.894156+00:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 19.97,
+    "rank_score": 18.99,
     "signal_score": 2
   },
   {
@@ -4979,7 +5231,49 @@
     ],
     "published_at": "2026-12-22T19:32:14.894989+00:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 19.91,
+    "rank_score": 18.93,
+    "signal_score": 2
+  },
+  {
+    "id": "118b9d8e280c",
+    "title": "Field Notes on Amazon's Writing Culture, Six-Month Update - Robot Girl Gang",
+    "url": "https://robotgirlgang.com/2026/12/23/field-notes-on-amazons-writing-culture-six-month-update/",
+    "site": "robotgirlgang.com",
+    "author": "Tina",
+    "word_count": 1955,
+    "summary": "Amazon’s white paper culture has not changed in structure, but the depth of engagement has declined. Employees now rely on LLMs to summarize papers and generate quick questions, favoring System 1 thinking over thorough analysis. This shortcutting leads to lower quality reviews and wasted time, despite the volume of white papers remaining high.",
+    "nlp_summary": "The intent and structure of an Amazon white paper culture haven't changed since my initial post in July 2026. However, I am seeing further drift in the general white paper zeitgeist. In the days of yore, we used white paper length as shorthand for the depth of thinking and time spent that we expected from the author. The friction of creating the cohesive narrative that holds together across that length forced the function of thinking the problem fully through, thus producing the power of the Amazon white paper. When we need to assess that huge volume with limited energy and time, we as human beings take shortcuts because we cannot actually engage with each white paper on its own merits the way the mechanism was intended. To connect it back to the psychologist that everyone loves to cite and no one wants to read3, we're thinking fast (that is, using System 1 thinking) because the saturation of the information space won't let us think slow (System 2 thinking). Having an LLM summarize the document and give you small-potatoes questions to ask as a result while you \"multitask.\" False engagement lets us act as if we have engaged deeply without doing the hard parts. We may even fool ourselves that we have thought deeply about a white paper when we've barely touched it. We use System 2 thinking in the Deep Engagement path and System 1 thinking in the Shallow Engagement path. When someone who has eaten shit for two weeks straight on a white paper that gets the same level of engagement as one that a colleague crapped out in twenty minutes, they've received a clear signal that they have wasted their time. The volume of white papers does not diminish but the quality of analysis drifts downward in direct relation to the engagement spent on reading, responding, and acting on them. The leader, squeezing between three other meetings this afternoon, asks their LLM to summarize the white paper.",
+    "final_summary": "Amazon’s white paper culture has not changed in structure, but the depth of engagement has declined. Employees now rely on LLMs to summarize papers and generate quick questions, favoring System 1 thinking over thorough analysis. This shortcutting leads to lower quality reviews and wasted time, despite the volume of white papers remaining high.",
+    "summary_source": "groq",
+    "image": "https://robotgirlgang.com/wp-content/uploads/2026/12/image-10.png",
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "white",
+      "paper",
+      "engagement",
+      "thinking",
+      "information",
+      "space",
+      "seeing",
+      "follow",
+      "decision",
+      "culture",
+      "llm",
+      "tools"
+    ],
+    "relevance_score": 21.4,
+    "impact_score": 26.0,
+    "content_type": "news_article",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "TLDR AI",
+        "url": "https://robotgirlgang.com/2026/12/23/field-notes-on-amazons-writing-culture-six-month-update/"
+      }
+    ],
+    "published_at": "2026-12-23T00:00:00+00:00",
+    "updated_at": "2026-12-25T06:49:54.757781+00:00",
+    "rank_score": 18.67,
     "signal_score": 2
   },
   {
@@ -5021,7 +5315,7 @@
     ],
     "published_at": "2026-12-22T07:15:58+00:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 19.62,
+    "rank_score": 18.64,
     "signal_score": 2
   },
   {
@@ -5063,7 +5357,49 @@
     ],
     "published_at": "2026-12-17T06:14:29+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 19.51,
+    "rank_score": 18.52,
+    "signal_score": 2
+  },
+  {
+    "id": "9490666391e9",
+    "title": "GitHub - Thysrael/Horizon: 📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+    "url": "https://github.com/Thysrael/Horizon",
+    "site": "github.com",
+    "author": null,
+    "word_count": 1907,
+    "summary": "Horizon is an AI‑powered news radar that gathers feeds from RSS, Hacker News, Reddit, Telegram, X, GitHub, and financial news. It filters, deduplicates, and scores stories using custom 0–10 rubrics, then generates daily briefings in English and Chinese with summaries, background, and community discussion. Users can set quotas and cutoffs to keep digests concise.",
+    "nlp_summary": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 构建你专属的 AI 新闻雷达 📖 Live Demo · ✨ What's New · 📋 Configuration Guide · 💬 QQ Group · 简体中文 · 日本語 Good reads are scattered across feeds, forums, and timelines, while your attention is finite. Horizon collects, filters, and deduplicates them, then brings the worthwhile ones to you with context and community discussion. Your taste shapes both what you read and what you want out of it. Breaking news calls for \"why it matters\"; an engineering deep dive calls for \"what I can use.\" Horizon's Processing Profiles give each kind of content its own scoring rubric and output structure, so your daily briefing reads like it was handpicked for you. - 📡 Bring Your Sources Together — Follow RSS, Hacker News, Reddit, Telegram, X, GitHub, financial news, and more in one place. - 🎯 Decide What's Worth Reading — Define custom 0–10 rubrics with profiles, set individual score cutoffs, and merge repeated coverage per profile. - 🧩 Give Every Read the Right Treatment — Customize summaries, background, solutions, or takeaways with plain Markdown prompts and JSON block definitions. - 💬 Go Beyond the Headline — Pull in past-briefing context (history_search), web background, and community discussion where they add clarity. - ⚖️ Make Room for All Your Interests — Cap total digest length and per-category or per-profile quotas so one noisy topic doesn't crowd out the rest.",
+    "final_summary": "Horizon is an AI‑powered news radar that gathers feeds from RSS, Hacker News, Reddit, Telegram, X, GitHub, and financial news. It filters, deduplicates, and scores stories using custom 0–10 rubrics, then generates daily briefings in English and Chinese with summaries, background, and community discussion. Users can set quotas and cutoffs to keep digests concise.",
+    "summary_source": "groq",
+    "image": "https://opengraph.githubassets.com/4c30204b11fea564189a28456eeec47a6f4eff3c0321abc9d2de4cf04d4ad821/Thysrael/Horizon",
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "news",
+      "ai powered",
+      "radar",
+      "read want",
+      "shapes",
+      "taste",
+      "horizon",
+      "daily",
+      "briefings",
+      "chinese",
+      "english",
+      "generates"
+    ],
+    "relevance_score": 32.47,
+    "impact_score": 0.0,
+    "content_type": "github_repository",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "GitHub Trending",
+        "url": "https://github.com/Thysrael/Horizon"
+      }
+    ],
+    "published_at": "2026-12-24T19:02:42.017127+00:00",
+    "updated_at": "2026-12-25T06:49:54.757781+00:00",
+    "rank_score": 18.5,
     "signal_score": 2
   },
   {
@@ -5103,7 +5439,7 @@
     ],
     "published_at": "2026-12-18T04:19:18.435175+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 18.99,
+    "rank_score": 18.0,
     "signal_score": 2,
     "image": "https://opengraph.githubassets.com/766a3c6b9f3cc02a5f03ec83b34cdc660e0019247090fcf393b7f218bd2a6d53/BitterSecurity/Decepticon"
   },
@@ -5146,7 +5482,7 @@
     ],
     "published_at": "2026-12-21T19:52:37+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 18.61,
+    "rank_score": 17.63,
     "signal_score": 2
   },
   {
@@ -5186,7 +5522,7 @@
     ],
     "published_at": "2026-12-18T04:19:18.438141+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 18.41,
+    "rank_score": 17.43,
     "signal_score": 2,
     "image": "https://repository-images.githubusercontent.com/39464018/58649580-eca4-11ea-844d-c2ddca24b226"
   },
@@ -5229,7 +5565,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 18.04,
+    "rank_score": 17.06,
     "signal_score": 2
   },
   {
@@ -5271,7 +5607,7 @@
     ],
     "published_at": "2026-12-22T00:00:00-05:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 17.89,
+    "rank_score": 16.91,
     "signal_score": 2
   },
   {
@@ -5311,7 +5647,7 @@
     ],
     "published_at": "2026-12-16T18:43:51+00:00",
     "updated_at": "2026-12-18T04:21:02.610703+00:00",
-    "rank_score": 17.7,
+    "rank_score": 16.72,
     "signal_score": 2,
     "image": "https://tldr.takara.ai/api/og?id=2612.27170"
   },
@@ -5353,7 +5689,7 @@
     ],
     "published_at": "2026-12-17T00:00:00+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 17.5,
+    "rank_score": 16.52,
     "signal_score": 2,
     "image": "https://opengraph.githubassets.com/5822f1e2741404f5f56aa4970a43865cd1e676860b09c703914f9e3baf8bab9e/anthropics/rattle"
   },
@@ -5396,7 +5732,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 17.5,
+    "rank_score": 16.52,
     "signal_score": 2
   },
   {
@@ -5438,7 +5774,7 @@
     ],
     "published_at": "2026-12-20T00:00:00+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 17.22,
+    "rank_score": 16.24,
     "signal_score": 2
   },
   {
@@ -5480,7 +5816,7 @@
     ],
     "published_at": "2026-12-22T00:00:00+00:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 17.22,
+    "rank_score": 16.24,
     "signal_score": 2
   },
   {
@@ -5522,7 +5858,7 @@
     ],
     "published_at": "2026-12-22T00:57:15+00:00",
     "updated_at": "2026-12-24T06:37:23.310956+00:00",
-    "rank_score": 17.12,
+    "rank_score": 16.14,
     "signal_score": 2
   },
   {
@@ -5564,7 +5900,7 @@
     ],
     "published_at": "2026-12-21T16:59:39+00:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 17.1,
+    "rank_score": 16.12,
     "signal_score": 2
   },
   {
@@ -5604,7 +5940,7 @@
     ],
     "published_at": "2026-12-16T05:07:30+00:00",
     "updated_at": "2026-12-18T04:21:02.610703+00:00",
-    "rank_score": 16.81,
+    "rank_score": 15.83,
     "signal_score": 2,
     "image": "https://tldr.takara.ai/api/og?id=2612.25899"
   },
@@ -5646,7 +5982,7 @@
     ],
     "published_at": "2026-12-17T07:33:35+00:00",
     "updated_at": "2026-12-19T06:54:19.088955+00:00",
-    "rank_score": 16.56,
+    "rank_score": 15.58,
     "signal_score": 2,
     "image": "https://tldr.takara.ai/api/og?id=2612.28098"
   },
@@ -5687,7 +6023,7 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 16.48,
+    "rank_score": 15.5,
     "signal_score": 2,
     "image": null
   },
@@ -5730,7 +6066,7 @@
     ],
     "published_at": "2026-12-20T00:00:00+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 16.43,
+    "rank_score": 15.45,
     "signal_score": 2
   },
   {
@@ -5772,7 +6108,49 @@
     ],
     "published_at": "2026-12-24T00:00:00-05:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 16.4,
+    "rank_score": 15.42,
+    "signal_score": 2
+  },
+  {
+    "id": "afb5de3acfc7",
+    "title": "Sam Altman proposes a new federal agency, says AI safety 'requires the attention of the federal government' | TechCrunch",
+    "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+    "site": "techcrunch.com",
+    "author": "Amanda Silberling",
+    "word_count": 237,
+    "summary": "OpenAI CEO Sam Altman has called for a new U.S. federal agency to oversee AI safety, arguing that models are now smarter than people in some ways and require government oversight. The agency would focus on the most capable AI labs and enforce limits and safety case requirements to prevent catastrophic harm. Altman’s proposal has not yet received responses from other AI leaders.",
+    "nlp_summary": "OpenAI co-founder and CEO Sam Altman is calling on the U.S. government to start a new federal agency tasked with protecting the public from AI harms while also ensuring that people benefit from the technology. \"This is an urgent moment for AI,\" Altman wrote on X. \"Models are now smarter than people in some important ways, and this is a qualitative shift that requires the attention of the federal government.\" Altman and his peers, including Anthropic CEO Dario Amodei and SpaceXAI CEO Elon Musk, have agreed that it is necessary to slow the pace of AI advancement. But according to Amodei's \"pacing the frontier\" essay, doing so will require coordination among frontier labs and global governments. Altman said the agency he is proposing should only focus on the most capable AI labs, and \"only on systems reasonably capable of causing catastrophic harm.\" These systems would have to abide by \"common capability limits\" and meet \"safety case requirements\" to advance beyond them. \"Eventually, we believe this agency will have to place limits on how smart AI can be relative to people to ensure that people stay in control of the future (these limits can go up over time as human capability increases),\" Altman wrote. Other AI leaders have yet to respond to Altman's proposition, but opinions will likely vary as to how involved the government should be in AI regulation, and how that regulation would affect international labs.",
+    "final_summary": "OpenAI CEO Sam Altman has called for a new U.S. federal agency to oversee AI safety, arguing that models are now smarter than people in some ways and require government oversight. The agency would focus on the most capable AI labs and enforce limits and safety case requirements to prevent catastrophic harm. Altman’s proposal has not yet received responses from other AI leaders.",
+    "summary_source": "groq",
+    "image": null,
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "altman",
+      "federal",
+      "government",
+      "wrote",
+      "agency",
+      "people",
+      "labs",
+      "moment",
+      "urgent",
+      "limits",
+      "frontier",
+      "ceo"
+    ],
+    "relevance_score": 33.25,
+    "impact_score": 0.0,
+    "content_type": "news_article",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "TLDR AI",
+        "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+      }
+    ],
+    "published_at": "2026-12-23T00:00:00+00:00",
+    "updated_at": "2026-12-25T06:49:54.757781+00:00",
+    "rank_score": 15.38,
     "signal_score": 2
   },
   {
@@ -5814,8 +6192,8 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 15.73,
-    "signal_score": 2
+    "rank_score": 14.74,
+    "signal_score": 1
   },
   {
     "id": "450ff3a4c8b6",
@@ -5856,8 +6234,8 @@
     ],
     "published_at": "2026-12-16T09:12:18+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 15.4,
-    "signal_score": 2
+    "rank_score": 14.42,
+    "signal_score": 1
   },
   {
     "id": "c38f326ed670",
@@ -5898,8 +6276,50 @@
     ],
     "published_at": "2026-12-12T00:00:00+00:00",
     "updated_at": "2026-12-24T06:37:23.310956+00:00",
-    "rank_score": 15.31,
-    "signal_score": 2
+    "rank_score": 14.33,
+    "signal_score": 1
+  },
+  {
+    "id": "bb9b2eaf041b",
+    "title": "My favorite software in 2026",
+    "url": "https://luke.hsiao.dev/blog/favorite-software-2026/",
+    "site": "luke.hsiao.dev",
+    "author": "Luke Hsiao",
+    "word_count": 882,
+    "summary": "The author prefers the herdr terminal multiplexer, which shows agent states and coordinates local and remote sessions. For code review, they use hunk’s TUI and agent skills, and they favor jj, a git‑compatible VCS, over traditional git. Omarchy, an agent‑friendly OS, is highlighted for its ability to resume agent sessions after reboot and grant temporary passwordless sudo.",
+    "nlp_summary": "I used to use actionlint or zizmor, but this is just a superset of lints faster, better, simpler. Just use this instead. herdr is an agent-native terminal multiplexer and runtime built for managing persistent local and remote sessions. I used to just use the CLI but am warming up to the Ghostty-based app as well. It's just a good terminal multiplexer, with the simple feature of being able to easily see the state of the agents you have running, and making it easy to coordinate these across local and remote machines. If I ever want to iterate on a big changeset in a more line-by-line way with an agent, I use hunk, which has a nice TUI, as well as agent skills for getting threads. It makes it easy to have more in-context back and forth with an agent when coding. And it works great with both jj and git. I still use delta and difftastic depending on what I'm looking at. jj is a git-compatible version-control system that is both simple and powerful. Or, you can just use an agent. Omarchy was my favorite find in 2025, and in 2026 it has only gotten better as a genuinely malleable, agent-friendly OS. For example, natively arming an agent session to resume after a reboot (omarchy agent resume) or granting temporary passwordless sudo make it easy to let coding agents configure, extend, and debug the system itself. Since it's just Linux, it's also easy to layer customizations on top in my chezmoi dotfiles repo. For instance, I have small tweaks like a DDC/CI brightness wrapper so brightness keys react fast on my external monitor. omp (oh-my-pi) is an open-source terminal coding agent with IDE-style tooling wired straight in. I haven't used it extensively yet, but it seems like a good way to help agents write more consistently in a repository, similar to mattpocock-style GLOSSARY.md. zellij is out this year.",
+    "final_summary": "The author prefers the herdr terminal multiplexer, which shows agent states and coordinates local and remote sessions. For code review, they use hunk’s TUI and agent skills, and they favor jj, a git‑compatible VCS, over traditional git. Omarchy, an agent‑friendly OS, is highlighted for its ability to resume agent sessions after reboot and grant temporary passwordless sudo.",
+    "summary_source": "groq",
+    "image": null,
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "just",
+      "agent",
+      "git",
+      "great",
+      "tools",
+      "herdr",
+      "skills",
+      "terminal",
+      "favorite",
+      "easy",
+      "built",
+      "quality"
+    ],
+    "relevance_score": 23.32,
+    "impact_score": 12.0,
+    "content_type": "engineering_blog",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "TLDR AI",
+        "url": "https://luke.hsiao.dev/blog/favorite-software-2026/"
+      }
+    ],
+    "published_at": "2026-12-23T00:00:00+00:00",
+    "updated_at": "2026-12-25T06:49:54.757781+00:00",
+    "rank_score": 14.22,
+    "signal_score": 1
   },
   {
     "id": "0ba190b97bef",
@@ -5938,8 +6358,8 @@
     ],
     "published_at": "2026-12-15T00:00:00+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 15.19,
-    "signal_score": 2,
+    "rank_score": 14.21,
+    "signal_score": 1,
     "image": "https://i0.wp.com/stratechery.com/wp-content/uploads/2026/12/ai-computer-2-2.png?fit=1200%2C900&ssl=1"
   },
   {
@@ -5981,8 +6401,8 @@
     ],
     "published_at": "2026-12-22T00:00:00-05:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 15.14,
-    "signal_score": 2
+    "rank_score": 14.16,
+    "signal_score": 1
   },
   {
     "id": "be23179984c7",
@@ -6021,7 +6441,7 @@
     ],
     "published_at": "2026-12-18T04:19:18.435175+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 14.54,
+    "rank_score": 13.56,
     "signal_score": 1,
     "image": "https://repository-images.githubusercontent.com/74627617/c844cfba-1158-4aa9-9b48-ee3700fb5177"
   },
@@ -6064,7 +6484,7 @@
     ],
     "published_at": "2026-12-20T00:00:00+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 14.43,
+    "rank_score": 13.45,
     "signal_score": 1
   },
   {
@@ -6105,7 +6525,7 @@
     ],
     "published_at": "2026-12-17T01:25:01+00:00",
     "updated_at": "2026-12-19T06:54:19.088955+00:00",
-    "rank_score": 13.87,
+    "rank_score": 12.89,
     "signal_score": 1,
     "image": "https://tldr.takara.ai/api/og?id=2612.27728"
   },
@@ -6148,7 +6568,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 13.82,
+    "rank_score": 12.84,
     "signal_score": 1
   },
   {
@@ -6188,7 +6608,7 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 13.62,
+    "rank_score": 12.64,
     "signal_score": 1,
     "image": null
   },
@@ -6231,7 +6651,49 @@
     ],
     "published_at": "2026-12-24T00:00:00-05:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 13.36,
+    "rank_score": 12.38,
+    "signal_score": 1
+  },
+  {
+    "id": "c230a99091d7",
+    "title": "The future of frontend will be malleable software | alexop.dev",
+    "url": "https://alexop.dev/posts/the-future-of-frontends/",
+    "site": "alexop.dev",
+    "author": "Alexander Opalic",
+    "word_count": 1935,
+    "summary": "The demo shows a Vue app that lets a support agent click a price in a shop, ask Claude Code to modify the corresponding ProductCard.vue file, and preview the change. Claude Code checks out the shop’s GitHub repo, runs TypeScript checks, and opens a pull request, while customers still see the original shop.",
+    "nlp_summary": "I could open the code and change them. They already have the shop open. The person in support could click on a price and describe the change. If Claude had used the old price, the card would say €18.65 per litre. It's a Vue app that lets me point at something in the shop, ask Claude Code to change it and try the result. How does Claude get from a click on €1.89 to ProductCard.vue? Customers still see the original shop. For this demo I ran Shop Studio locally with my own Claude Code subscription. You switch to edit mode, click on €1.89 and ask the shop to show the price per litre. Inside it, Claude Code would check out a copy of the shop's GitHub repository and use the company's AWS account to call Claude through Bedrock. Customers would still see the original shop. The other shows how Claude Code checks out a repository, runs tests and opens a pull request. Here's what happens in Shop Studio before I can send a change to a developer. - While Claude edits the shop, it can inspect the preview and run the TypeScript checker itself. It can't edit the checks that decide whether the change passes. - Shop Studio checks the commit independently. For the webshop we still need to agree on which price to show because every customer will see it. Let's say I can now implement the price per litre in five minutes. By the time the ticket gets to me it might say \"Show the price per litre.\" But imagine the customer asked \"Do I have to buy six bottles to get that price?\" The person who took that call knows why the customer was confused. The person in support shouldn't need to know which tests to run or how to get a private preview.",
+    "final_summary": "The demo shows a Vue app that lets a support agent click a price in a shop, ask Claude Code to modify the corresponding ProductCard.vue file, and preview the change. Claude Code checks out the shop’s GitHub repo, runs TypeScript checks, and opens a pull request, while customers still see the original shop.",
+    "summary_source": "groq",
+    "image": "https://alexop.dev/images/blog/the-future-of-frontends/og.png",
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "shop",
+      "change",
+      "price",
+      "claude",
+      "preview",
+      "litre",
+      "app",
+      "customer",
+      "open",
+      "time",
+      "checks",
+      "vue"
+    ],
+    "relevance_score": 24.16,
+    "impact_score": 6.0,
+    "content_type": "engineering_blog",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "TLDR AI",
+        "url": "https://alexop.dev/posts/the-future-of-frontends/"
+      }
+    ],
+    "published_at": "2026-12-23T00:00:00+00:00",
+    "updated_at": "2026-12-25T06:49:54.757781+00:00",
+    "rank_score": 12.33,
     "signal_score": 1
   },
   {
@@ -6273,7 +6735,7 @@
     ],
     "published_at": "2026-12-22T00:00:00-05:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 13.21,
+    "rank_score": 12.23,
     "signal_score": 1
   },
   {
@@ -6315,7 +6777,7 @@
     ],
     "published_at": "2026-12-20T15:45:13.288875+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 12.64,
+    "rank_score": 11.66,
     "signal_score": 1
   },
   {
@@ -6355,7 +6817,7 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 12.61,
+    "rank_score": 11.63,
     "signal_score": 1,
     "image": null
   },
@@ -6398,7 +6860,7 @@
     ],
     "published_at": "2026-12-23T00:00:00-05:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 12.6,
+    "rank_score": 11.62,
     "signal_score": 1
   },
   {
@@ -6440,7 +6902,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 12.57,
+    "rank_score": 11.59,
     "signal_score": 1
   },
   {
@@ -6482,7 +6944,7 @@
     ],
     "published_at": "2026-12-22T00:00:00+00:00",
     "updated_at": "2026-12-24T06:37:23.310956+00:00",
-    "rank_score": 12.34,
+    "rank_score": 11.36,
     "signal_score": 1
   },
   {
@@ -6524,7 +6986,7 @@
     ],
     "published_at": "2026-12-23T00:00:00-05:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 12.3,
+    "rank_score": 11.32,
     "signal_score": 1
   },
   {
@@ -6566,7 +7028,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 12.11,
+    "rank_score": 11.13,
     "signal_score": 1
   },
   {
@@ -6608,7 +7070,7 @@
     ],
     "published_at": "2026-12-21T13:49:04+00:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 11.69,
+    "rank_score": 10.71,
     "signal_score": 1
   },
   {
@@ -6650,7 +7112,7 @@
     ],
     "published_at": "2026-12-22T12:33:35+00:00",
     "updated_at": "2026-12-24T06:37:23.310956+00:00",
-    "rank_score": 11.3,
+    "rank_score": 10.32,
     "signal_score": 1
   },
   {
@@ -6692,7 +7154,7 @@
     ],
     "published_at": "2026-12-23T00:00:00+00:00",
     "updated_at": "2026-12-24T06:37:23.310956+00:00",
-    "rank_score": 11.08,
+    "rank_score": 10.09,
     "signal_score": 1
   },
   {
@@ -6734,7 +7196,7 @@
     ],
     "published_at": "2026-12-22T08:21:57+00:00",
     "updated_at": "2026-12-24T06:37:23.310956+00:00",
-    "rank_score": 10.37,
+    "rank_score": 9.39,
     "signal_score": 1
   },
   {
@@ -6776,7 +7238,7 @@
     ],
     "published_at": "2026-12-16T14:30:06+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 10.28,
+    "rank_score": 9.3,
     "signal_score": 1
   },
   {
@@ -6818,7 +7280,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 9.96,
+    "rank_score": 8.97,
     "signal_score": 1
   },
   {
@@ -6858,7 +7320,7 @@
     ],
     "published_at": "2026-12-16T13:13:52+00:00",
     "updated_at": "2026-12-18T04:21:02.610703+00:00",
-    "rank_score": 9.8,
+    "rank_score": 8.82,
     "signal_score": 1,
     "image": "https://tldr.takara.ai/api/og?id=2612.26537"
   },
@@ -6901,7 +7363,7 @@
     ],
     "published_at": "2026-12-15T03:31:37+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 9.77,
+    "rank_score": 8.78,
     "signal_score": 1
   },
   {
@@ -6942,7 +7404,7 @@
     ],
     "published_at": "2026-12-18T00:00:00-05:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 9.74,
+    "rank_score": 8.76,
     "signal_score": 1,
     "image": null
   },
@@ -6983,7 +7445,7 @@
     ],
     "published_at": "2026-12-16T05:38:34+00:00",
     "updated_at": "2026-12-18T04:21:02.610703+00:00",
-    "rank_score": 9.4,
+    "rank_score": 8.41,
     "signal_score": 1,
     "image": "https://tldr.takara.ai/api/og?id=2612.25938"
   },
@@ -7025,7 +7487,7 @@
     ],
     "published_at": "2026-12-17T00:00:00+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 8.66,
+    "rank_score": 7.68,
     "signal_score": 1,
     "image": "https://images.ctfassets.net/vb2n37v5ldjn/13UgQaJTGOMpL31GvwC1KD/df7dcb9d63176869080c346ba1965cbd/liquid-software-opengraph.jpg?w=1200&h=630&fit=fill&f=center&fm=jpg&q=85"
   },
@@ -7067,7 +7529,7 @@
     ],
     "published_at": "2026-12-18T00:00:00-05:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 8.54,
+    "rank_score": 7.56,
     "signal_score": 1,
     "image": null
   },
@@ -7110,7 +7572,7 @@
     ],
     "published_at": "2026-12-17T08:28:27+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 8.54,
+    "rank_score": 7.55,
     "signal_score": 1
   },
   {
@@ -7150,7 +7612,7 @@
     ],
     "published_at": "2026-12-17T00:00:00+00:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 7.99,
+    "rank_score": 7.0,
     "signal_score": 1,
     "image": "https://assets.claude.com/cf14c0d1a64956bd9e98ebce5e1789946ed4b72b.jpg"
   },
@@ -7193,49 +7655,8 @@
     ],
     "published_at": "2026-12-16T15:15:50+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 7.59,
+    "rank_score": 6.6,
     "signal_score": 1
-  },
-  {
-    "id": "34019ad79910",
-    "title": "Easing Power Grid Congestion with CANOS-PST & CANOS-Switch",
-    "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-    "site": "deepmind.google",
-    "author": "The Energy Grids Team",
-    "word_count": 895,
-    "summary": "Today, we introduce two new machine learning models, CANOS-PST and CANOS-Switch, that could help grid operators relieve power congestion in a fraction of the time traditional tools take. As demand for electricity grows, power grids face a problem: even when they have enough power to meet demand, they often lack the transmission capacity to route that power where it needs to go. With CANOS-PST and CANOS-Switch, we address this tradeoff: in simulations based on realistic networks, our models find routing options in milliseconds—orders of magnitude faster than conventional methods and without relying on costly generation changes. Grid operators can move power onto those uncongested lines using two strategies: power flow control, which steers how much power travels along each transmission line, and topology optimization, which changes how the power grid is connected. CANOS-PST and CANOS-Switch are physics-constrained models that can solve these optimization problems fast enough for real-world grid scales. They then predict physically valid grid control settings — PST settings for CANOS-PST, and open or closed substation switches for CANOS-Switch — by pairing a graph neural network and an embedded differentiable power flow solver, which means they can accurately model and predict how power flows across a network. On a synthetic network with over a thousand substations, thousands of lines, and 29 PSTs, CANOS-PST cut total line overloads by 31%, matching a traditional optimizer but 2–3 orders of magnitude faster. These results show that our models could help grid operators by studying thousands of possible scenarios for optimizing PST settings and network topologies, which traditional optimizers are too slow to analyze. CANOS-PST and CANOS-Switch are part of our growing family of machine learning tools for power grids and build on our CANOS model, which optimizes generator dispatch to lower costs. While traditional methods are too slow for this screening process, CANOS-PST and CANOS-Switch can help uncover that untapped capacity.",
-    "nlp_summary": "Today, we introduce two new machine learning models, CANOS-PST and CANOS-Switch, that could help grid operators relieve power congestion in a fraction of the time traditional tools take. As demand for electricity grows, power grids face a problem: even when they have enough power to meet demand, they often lack the transmission capacity to route that power where it needs to go. With CANOS-PST and CANOS-Switch, we address this tradeoff: in simulations based on realistic networks, our models find routing options in milliseconds—orders of magnitude faster than conventional methods and without relying on costly generation changes. Grid operators can move power onto those uncongested lines using two strategies: power flow control, which steers how much power travels along each transmission line, and topology optimization, which changes how the power grid is connected. CANOS-PST and CANOS-Switch are physics-constrained models that can solve these optimization problems fast enough for real-world grid scales. They then predict physically valid grid control settings — PST settings for CANOS-PST, and open or closed substation switches for CANOS-Switch — by pairing a graph neural network and an embedded differentiable power flow solver, which means they can accurately model and predict how power flows across a network. On a synthetic network with over a thousand substations, thousands of lines, and 29 PSTs, CANOS-PST cut total line overloads by 31%, matching a traditional optimizer but 2–3 orders of magnitude faster. These results show that our models could help grid operators by studying thousands of possible scenarios for optimizing PST settings and network topologies, which traditional optimizers are too slow to analyze. CANOS-PST and CANOS-Switch are part of our growing family of machine learning tools for power grids and build on our CANOS model, which optimizes generator dispatch to lower costs. While traditional methods are too slow for this screening process, CANOS-PST and CANOS-Switch can help uncover that untapped capacity.",
-    "final_summary": null,
-    "category": "AI / Machine Learning",
-    "keywords": [
-      "power",
-      "canos",
-      "grid",
-      "pst",
-      "congestion",
-      "switch",
-      "models",
-      "operators",
-      "control",
-      "lines",
-      "slow",
-      "traditional"
-    ],
-    "relevance_score": 24.79,
-    "impact_score": 50.0,
-    "content_type": "engineering_blog",
-    "text_source": "article",
-    "sources": [
-      {
-        "name": "Google DeepMind",
-        "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/"
-      }
-    ],
-    "published_at": "2026-12-11T00:00:00+00:00",
-    "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 7.29,
-    "signal_score": 1,
-    "image": "https://lh3.googleusercontent.com/l4xAyNdFqTvf7Gq0-vFFb9rOxZsT83EKtwMwrEHPJZ6lWW6tN64FrGiY75EouIScIGGzc34TLs6oUc65zE5BBb4uKSbocqsRCK16hE8mypUIeQlK2w=w1200-h630-n-nu-rw"
   },
   {
     "id": "e2433dbe8280",
@@ -7274,7 +7695,7 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 7.03,
+    "rank_score": 6.05,
     "signal_score": 1,
     "image": null
   },
@@ -7315,7 +7736,7 @@
     ],
     "published_at": "2026-12-14T00:00:00+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 6.99,
+    "rank_score": 6.01,
     "signal_score": 1,
     "image": "https://substackcdn.com/image/fetch/$s_!LQz3!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff8f6e781-12ad-4f9f-8677-2a4bc0d27148_1456x816.png"
   },
@@ -7356,7 +7777,7 @@
     ],
     "published_at": "2026-12-16T07:20:28+00:00",
     "updated_at": "2026-12-18T04:21:02.610703+00:00",
-    "rank_score": 6.85,
+    "rank_score": 5.87,
     "signal_score": 1,
     "image": "https://tldr.takara.ai/api/og?id=2612.26037"
   },
@@ -7398,7 +7819,7 @@
     ],
     "published_at": "2026-12-17T13:59:19+00:00",
     "updated_at": "2026-12-19T06:54:19.088955+00:00",
-    "rank_score": 6.65,
+    "rank_score": 5.67,
     "signal_score": 1,
     "image": "https://tldr.takara.ai/api/og?id=2612.28717"
   },
@@ -7439,7 +7860,7 @@
     ],
     "published_at": "2026-12-16T16:20:31+00:00",
     "updated_at": "2026-12-18T04:21:02.610703+00:00",
-    "rank_score": 5.37,
+    "rank_score": 4.39,
     "signal_score": 1,
     "image": "https://tldr.takara.ai/api/og?id=2612.26885"
   },
@@ -7481,7 +7902,7 @@
     ],
     "published_at": "2026-12-19T06:25:11.519572+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 5.06,
+    "rank_score": 4.08,
     "signal_score": 1,
     "image": "https://opengraph.githubassets.com/905e3919e7f05fca5224ac65d694f015a71c73d73ce652c3ae83ef700a5b164e/HKUDS/Vibe-Trading"
   },
@@ -7523,7 +7944,7 @@
     ],
     "published_at": "2026-12-19T06:25:11.520609+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 4.39,
+    "rank_score": 3.41,
     "signal_score": 1,
     "image": "https://opengraph.githubassets.com/f26d19eb82ca46499ae23143d2ad52a306a283bf9e77cef0b4e2a9376b553795/mbillow/localthings"
   },
@@ -7566,7 +7987,7 @@
     ],
     "published_at": "2026-12-16T04:47:31+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 4.33,
+    "rank_score": 3.35,
     "signal_score": 1
   },
   {
@@ -7606,7 +8027,7 @@
     ],
     "published_at": "2026-12-15T00:00:00+00:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 4.22,
+    "rank_score": 3.24,
     "signal_score": 1,
     "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/lyria_blog_social-share_16-9.width-1300.png"
   },
@@ -7648,7 +8069,7 @@
     ],
     "published_at": "2026-12-19T06:25:11.520609+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 3.95,
+    "rank_score": 2.97,
     "signal_score": 1,
     "image": "https://opengraph.githubassets.com/5fad94308df15b6a1125d96add62e5db33394d899871abed3f8db2f536934952/timschneeb/awesome-shizuku"
   },
@@ -7691,7 +8112,7 @@
     ],
     "published_at": "2026-12-16T15:52:09+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 3.79,
+    "rank_score": 2.81,
     "signal_score": 1
   },
   {
@@ -7732,7 +8153,7 @@
     ],
     "published_at": "2026-12-18T00:00:00-05:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 3.69,
+    "rank_score": 2.71,
     "signal_score": 1,
     "image": null
   },
@@ -7773,7 +8194,7 @@
     ],
     "published_at": "2026-12-16T00:04:52+00:00",
     "updated_at": "2026-12-18T04:21:02.610703+00:00",
-    "rank_score": 3.42,
+    "rank_score": 2.44,
     "signal_score": 1,
     "image": "https://tldr.takara.ai/api/og?id=2612.25656"
   },
@@ -7816,7 +8237,7 @@
     ],
     "published_at": "2026-12-17T14:37:38+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 2.61,
+    "rank_score": 1.63,
     "signal_score": 1
   },
   {
@@ -7858,7 +8279,7 @@
     ],
     "published_at": "2026-12-16T10:16:22+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 2.13,
+    "rank_score": 1.14,
     "signal_score": 1
   },
   {
@@ -7900,7 +8321,49 @@
     ],
     "published_at": "2026-12-17T11:28:33+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 2.06,
+    "rank_score": 1.07,
+    "signal_score": 1
+  },
+  {
+    "id": "16190b01d769",
+    "title": "GitHub - dmtrKovalenko/fframes: programmatic video rendering framework that is actually fast",
+    "url": "https://github.com/dmtrKovalenko/fframes",
+    "site": "github.com",
+    "author": null,
+    "word_count": 2113,
+    "summary": "fframes is a programmatic video rendering framework that claims to be over 30× faster than Remotion. It renders each frame as an SVG tree produced by a Rust function and offers a native player with preview and export commands. The repository includes example projects such as a 128‑second launch video and a 24‑second motion study.",
+    "nlp_summary": "Video vibe coding framework that is actually fast. fframes is a framework for rendering videos from code. Assuming you are not going to write the thousands lines of code for a video yourself our goal is quick and efficient iteration speed for your AI agent, great and useful real time preview for you, and fastest in industry rendering speed (we are over 30x faster than remotion). Start with a skill and ask your favorite AI agent to make something you want. Every frame is an SVG tree returned by a Rust function, written with the svgr! macro. From of text prints the current frame. fframes::Duration::Seconds(30.) , and . to step one frame at a time. See the native player and its controls. Select a poster to watch the video or a project name to browse the source. From the repository root, use just preview podcast for the native player or just render podcast to export. For projects with an editor/editor-bridge directory, just run podcast opens the web editor. Replace podcast with a project name below. The 128-second launch video syncs the animation to the beat of the soundtrack. A 24-second motion study with animated product UI, charts and a technical explainer. A 20-second adaptation of a reference film with pixel art, a perspective carousel, thermal shaders and vector ink. Our beta announcement video combines multiple scenes. Our 2021 announcement video with audio visualization. SVG clips a Shadertoy raymarcher into a card over an SkSL background.",
+    "final_summary": "fframes is a programmatic video rendering framework that claims to be over 30× faster than Remotion. It renders each frame as an SVG tree produced by a Rust function and offers a native player with preview and export commands. The repository includes example projects such as a 128‑second launch video and a 24‑second motion study.",
+    "summary_source": "groq",
+    "image": "https://opengraph.githubassets.com/76bb1f567a13a85be2779d70efd5f26763a746b593455171ca279ba2d7172291/dmtrKovalenko/fframes",
+    "category": "Software Engineering",
+    "keywords": [
+      "video",
+      "podcast",
+      "project",
+      "native",
+      "player",
+      "announcement",
+      "framework",
+      "fframes",
+      "second",
+      "frame",
+      "just",
+      "rendering"
+    ],
+    "relevance_score": 42.0,
+    "impact_score": 14.0,
+    "content_type": "github_repository",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "TLDR AI",
+        "url": "https://github.com/dmtrKovalenko/fframes"
+      }
+    ],
+    "published_at": "2021-11-22T00:00:00+00:00",
+    "updated_at": "2026-12-25T06:49:54.757781+00:00",
+    "rank_score": 0.8,
     "signal_score": 1
   },
   {
@@ -7940,7 +8403,7 @@
     ],
     "published_at": "2026-12-18T00:00:00+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 0.82,
+    "rank_score": 0,
     "signal_score": 1,
     "image": null
   },
@@ -8026,5 +8489,47 @@
     "rank_score": 0,
     "signal_score": 1,
     "image": "https://opengraph.githubassets.com/ad6e7067b56360def42724cb140f6e6ec119e179894cc372c63669d08814ca22/longbridge/gpui-kit/releases/tag/v1.0.0"
+  },
+  {
+    "id": "2a0e9d115a98",
+    "title": "The strange death of intellectual life",
+    "url": "https://www.aporiamagazine.com/p/the-strange-death-of-intellectual",
+    "site": "aporiamagazine.com",
+    "author": "Aporia",
+    "word_count": 2233,
+    "summary": "AI is increasingly outperforming humans in coding and mathematics, leading experts to question whether humans will retain a role in these fields.  Scott Aaronson and Timothy Gowers have expressed uncertainty about future human contributions to mathematical research, noting that AI may soon dominate the discipline.  The trend is also affecting other domains, such as literary and political science research.",
+    "nlp_summary": "Another effect AI will have is to deplete and then eventually destroy human intellectual life. AI capabilities have advanced most rapidly in coding and mathematics—and in these fields, the destruction of human intellectual life is well underway. \"Will humans forever be able to contribute something that an AI just could not have contributed?\" computer scientist Scott Aaronson asked on a recent podcast. \"Anyone who is confident of that … I don't know where their confidence comes from.\" According to Fields Medallist Timothy Gowers, it's not clear whether \"there will be any role for humans at all in maths research\" besides \"making sense of the outputs of AI\". \"AI is better than me at everything,\" he says. All the hard-to-verify domains, you will be told, are safe from the AI juggernaut. Humphries ordered a copy, and sure enough, it proved Astra right.6 Meanwhile in the literary world, AI is wreaking havoc. By far the strangest aspect of the destruction of human intellectual life is that some prominent intellectuals seem to be on the pro-destruction side. To begin with, it highlights yet another domain of human obsolescence: AI isn't only a better researcher; it's also a better teacher. One reason the models have quickly become superhuman at coding and mathematics is that these domains are crucial in AI research itself, and the companies aim to automate that before they automate everything else. In another recent study, Andy Hall and Andy Myers had PhD students blindly compare research designs suggested by various AI models to those used by James Snyder in his own research. (Snyder is a Harvard political scientist with almost 30,000 citations). What's more, some models proposed research questions that were rated as better than Synder's. AI's impact on intellectual life will be like that only the effect will be permanent and apply to everyone. (I suppose future generations of humans, who never knew a world without AI, might be exempt.)",
+    "final_summary": "AI is increasingly outperforming humans in coding and mathematics, leading experts to question whether humans will retain a role in these fields.  Scott Aaronson and Timothy Gowers have expressed uncertainty about future human contributions to mathematical research, noting that AI may soon dominate the discipline.  The trend is also affecting other domains, such as literary and political science research.",
+    "summary_source": "groq",
+    "image": "https://substackcdn.com/image/fetch/$s_!oALk!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5f1e03ce-6a98-44bf-920c-9d7da6f39b80_1344x896.png",
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "human",
+      "life",
+      "intellectual",
+      "models",
+      "just",
+      "mathematics",
+      "humans",
+      "far",
+      "research",
+      "world",
+      "people",
+      "conti"
+    ],
+    "relevance_score": 22.43,
+    "impact_score": 32.0,
+    "content_type": "news_article",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "TLDR AI",
+        "url": "https://www.aporiamagazine.com/p/the-strange-death-of-intellectual"
+      }
+    ],
+    "published_at": "2026-12-06T00:00:00+00:00",
+    "updated_at": "2026-12-25T06:49:54.757781+00:00",
+    "rank_score": 0,
+    "signal_score": 1
   }
 ]
