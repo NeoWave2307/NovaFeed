@@ -1,145 +1,5 @@
 [
   {
-    "raw_title": "Cancelled Nvidia orders spark glut in secondhand AI chip market (3 minute read)",
-    "link": "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market?CMP=Share_AndroidApp_Other&amp;utm_source=tldrnewsletter",
-    "raw_summary": "Billions of dollars' worth of debt collateralized by GPU chips is currently being sold on public markets and held by institutional investors and pension funds. The viability of these loans broadly depends on whether the GPU chips that underpin them maintain their value when sold on secondary markets. If they do not, many could be left holding worthless bonds. There is still sharp demand for secondhand chips, but many of the secondary-market deals that inspire optimism are for small amounts of GPUs.",
-    "source": "TLDR AI",
-    "published": "Fri, 25 Dec 2026 00:00:00 GMT"
-  },
-  {
-    "raw_title": "OpenAI Resumes Use of Experimental AI Under Better Controls (3 minute read)",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-24/openai-resumes-use-of-experimental-ai-under-stronger-controls?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5ODE1OTI1MCwiZXhwIjoxNzk4NzY0MDUwLCJhcnRpY2xlSWQiOiJUUUdIODFLSzNOWUEwMCIsImJjb25uZWN0SWQiOiIwOThFNzNDQTE5QTA0RDkxODEyQzQ4MjcwRDZERTI0QiJ9.icOHuGKwJC5lCR8ilubuUWSf4dwwq2wGNp50P4X750A&amp;utm_source=tldrnewsletter",
-    "raw_summary": "OpenAI has resumed the internal use of an experimental model that it stopped due to safety concerns. The company has added new safety checks and will resume using the model under tighter restrictions. The incident adds to concerns that the top AI developers are building a technology that they can't predict or fully control. Lawmakers and AI employees have called for tech firms to slow the pace of development and take greater precautions to prevent their systems from causing catastrophic harm.",
-    "source": "TLDR AI",
-    "published": "Fri, 25 Dec 2026 00:00:00 GMT"
-  },
-  {
-    "raw_title": "One of the most intricate planetary missions ever stung by its own complexity (7 minute read)",
-    "link": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/?utm_source=tldrnewsletter",
-    "raw_summary": "BepiColombo, the second robotic mission to enter orbit around Mercury, has reached its destination after a quarter century of development and interplanetary flight time. The dual-spacecraft mission will study Mercury's landscapes, surface composition, and atmosphere. One of the orbiters failed to jettison its sunshield. Fortunately, most of the orbiter's science instruments are on the opposite side of the spacecraft. The European Space Agency is working to establish a new course of action and will provide an update by mid-January at the latest.",
-    "source": "TLDR AI",
-    "published": "Fri, 25 Dec 2026 00:00:00 GMT"
-  },
-  {
-    "raw_title": "Humanoid Robots Take a Step Back From Legs (5 minute read)",
-    "link": "https://spectrum.ieee.org/wheeled-humanoid-robot?utm_source=tldrnewsletter",
-    "raw_summary": "Some robotics companies are building robots with human-like upper bodies and wheeled bases instead of legs and feet due to the cost and complexity of developing legged robots. Legged robots are more versatile but require larger batteries and are inherently unstable. Wheeled robots are well-suited to predictable environments like factories and warehouses. The capability trade-off could yield more near-term scalability.",
-    "source": "TLDR AI",
-    "published": "Fri, 25 Dec 2026 00:00:00 GMT"
-  },
-  {
-    "raw_title": "Can we “prove” a browser spec? (6 minute read)",
-    "link": "https://nolanlawson.com/2026/12/24/can-we-prove-a-browser-spec/?utm_source=tldrnewsletter",
-    "raw_summary": "Browsers are incredibly meticulously documented and rigorously defined software projects. Formalizing these specs can reveal odd edge cases, new browser bugs, and inconsistencies in the spec itself. A developer tried formalizing the spec in IndexedDB with Claude and found several browser bugs and spec inconsistencies. Some of the bugs were already known, and many were low-severity.",
-    "source": "TLDR AI",
-    "published": "Fri, 25 Dec 2026 00:00:00 GMT"
-  },
-  {
-    "raw_title": "Rust in 2027: Runtime safety as the new normal (13 minute read)",
-    "link": "https://smallcultfollowing.com/babysteps/blog/2026/12/24/runtime-safety/?utm_source=tldrnewsletter",
-    "raw_summary": "Rust's goal in 2027 should be to make proven runtime safety the new normal. This is a much higher level of safety than what the language currently guarantees. This post looks at runtime safety and what is currently possible with tools. Whether the Rust community should just pick an existing tool or implement changes within the language is still up for debate.",
-    "source": "TLDR AI",
-    "published": "Fri, 25 Dec 2026 00:00:00 GMT"
-  },
-  {
-    "raw_title": "Trump to Sign Legislation Restricting Chip Exports to China Despite Concerns (4 minute read)",
-    "link": "https://www.wsj.com/politics/policy/trump-to-sign-legislation-restricting-chip-exports-to-china-despite-concerns-25c82372?st=8Q2V6m&reflink=desktopwebshare_permalink?utm_source=tldrnewsletter",
-    "raw_summary": "President Trump plans to sign legislation to restrict the export of advanced chips to US adversaries. The President has previously shared reservations about the bill, saying it would harm the US chip industry and potentially trigger a trade war with China. He says the US wants to sell chips around the world, but also wants to guard the country's elite chips. The US and China recently announced a six-month extension of a trade truce that is narrowly focused on trade and doesn't cover export controls.",
-    "source": "TLDR AI",
-    "published": "Fri, 25 Dec 2026 00:00:00 GMT"
-  },
-  {
-    "raw_title": "The best marketing I saw in December was fonts (8 minute read)",
-    "link": "https://clementrog.com/marketing-2027?utm_source=tldrnewsletter",
-    "raw_summary": "Several people recently released custom fonts with novel features, like the ability to highlight spam-like phrases in text. These fonts were released on personal accounts, but those people all had a company behind them. People who use Vercel write code - someone there made a font that colors it; Resend sends emails - someone there made a font that looks for spam; and Context.dev gives web pages to AI agents - its font looks for what AI writes too often. The releases weren't tied to company accounts, but people who like the fonts will look up who made them.",
-    "source": "TLDR AI",
-    "published": "Fri, 25 Dec 2026 00:00:00 GMT"
-  },
-  {
-    "raw_title": "Meta staff warned its AI could cost publishers traffic, filing says (4 minute read)",
-    "link": "https://thenextweb.com/news/meta-ai-publishers-traffic-entrepreneur-court-filing?utm_source=tldrnewsletter",
-    "raw_summary": "Meta's staff are aware that the company is profiting from publishers' content without sharing the benefits.",
-    "source": "TLDR AI",
-    "published": "Fri, 25 Dec 2026 00:00:00 GMT"
-  },
-  {
-    "raw_title": "Your job is to automate (6 minute read)",
-    "link": "https://flaviocopes.com/your-job-is-to-automate/?utm_source=tldrnewsletter",
-    "raw_summary": "Software has always been about automating manual work for other people.",
-    "source": "TLDR AI",
-    "published": "Fri, 25 Dec 2026 00:00:00 GMT"
-  },
-  {
-    "raw_title": "Inference Cooperative is AI under users' control",
-    "link": "https://docs.inference.coop/",
-    "raw_summary": "Comments",
-    "source": "Hacker News (AI)",
-    "published": "Fri, 25 Dec 2026 15:49:54 +0000"
-  },
-  {
-    "raw_title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
-    "link": "https://news.ycombinator.com/item?id=51050528",
-    "raw_summary": "Comments",
-    "source": "Hacker News (AI)",
-    "published": "Fri, 25 Dec 2026 15:34:21 +0000"
-  },
-  {
-    "raw_title": "Claude Opus 5.6 writes a synthwave demo for threejs, C64, 286 and Atari STE",
-    "link": "https://www.szymkowiak.fr/blog/synthwave-c64-threejs_en/",
-    "raw_summary": "Comments",
-    "source": "Hacker News (AI)",
-    "published": "Fri, 25 Dec 2026 16:13:28 +0000"
-  },
-  {
-    "raw_title": "How Google Builds a Data Center Supply Chain AI Platform with ADK and MCP",
-    "link": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
-    "raw_summary": "Comments",
-    "source": "Hacker News (AI)",
-    "published": "Fri, 25 Dec 2026 17:35:19 +0000"
-  },
-  {
-    "raw_title": "JASPER: Joint Action-State Prediction with Embedding Regularization",
-    "link": "https://tldr.takara.ai/p/2612.40588",
-    "raw_summary": "World-action models (WAMs) mostly use future prediction as a training signal and report limited benefit from imagining the future at test time. We argue that this stems from two design choices: frozen encoders, whose representations are not shaped by prediction, and action-conditioned predictors, which restrict imagination to the outcomes of candidate actions. We present JASPER, an end-to-end latent world-action model that jointly learns the encoder, an action-unconditioned future predictor, and a policy that attends to the imagined future while generating actions. We show that explicit future prediction significantly improves closed-loop control when the world model is trained end-to-end with control-relevant representations. For stable end-to-end learning, we identify two causes of feature collapse in flow-matching latent prediction and address them with clean-latent loss reweighting and a noised-input stop-gradient. Across 40 manipulation tasks, reading the imagined future improves success by up to 15 points over the same model with the future hidden, and JASPER outperforms an action-conditioned world-action model and Diffusion Policy on 34 tasks, with the highest average success among all compared methods.",
-    "source": "Takara Daily Papers",
-    "published": "Thu, 24 Dec 2026 08:42:41 +0000"
-  },
-  {
-    "raw_title": "Deconstructing Selective Full-Parameter LLM Post-Training:ZeRO-2 State Integrity, Prefix Cost Laws, and When Static Masks Suffice",
-    "link": "https://tldr.takara.ai/p/2612.40610",
-    "raw_summary": "Freezing transformer blocks accelerates full-parameter LLM post-training without altering architectures or inference, yet frozen weights can hide optimizer-state corruption and equally wide masks can incur very different backward costs. We deconstruct selective post-training atop stock DeepSpeed ZeRO-2 and vLLM via a controlled harness (FREELUNCH). First, we diagnose a multi-group AdamW recovery bug where frozen weights stay exact while no-decay moments drift; fail-closed flat-partition inversion cuts reactivation error 18,884x (+8.60 GiB peak 14B memory), complementing lighter view repair. Second, 14B profiling (K=25/40) shows backward time drops 42.92 ms per frozen prefix block (R2=0.9993) independent of contiguity, forced input gradients erase 94.0% of the inter-mask gap, and scoring hooks add +457.8 ms/step. Third, across five matched 14B SFT schedules (n=5), one-shot selection saves 18.7% active time, while periodic updates and scoring already cause 98.4% of adaptive selection's runtime tax with swaps disabled. Finally, we largely attribute an equal-wall SFT reversal to unmatched Live-CodeBench fences, cut forked 14B GRPO tail backward time 27.3% (6.25% full step, n.s.) via cooldown, and show RL spikes hijack post-EMA scores (mitigated offline by pre-EMA L1).",
-    "source": "Takara Daily Papers",
-    "published": "Thu, 24 Dec 2026 08:53:08 +0000"
-  },
-  {
-    "raw_title": "CPE: Certified Partial Execution for Consensus-Based Program Selection",
-    "link": "https://tldr.takara.ai/p/2612.40978",
-    "raw_summary": "Selecting a program from language-model samples can require thousands of program-test executions after generation has finished. We introduce Certified Partial Execution (CPE), a partition-based evaluator that can determine the same candidate and complete test record as exhaustive evaluation before all execution outcomes are known. CPE accepts a prescribed consensus score that is nondecreasing in passing-test weight and candidate support. Building on partial-feedback certification, it groups unfinished candidates by their observed outcomes, queries tests within a selected block, and bounds the scores of both revealed and unrevealed result groups. It stops when unknown outcomes cannot change the selected candidate or its complete record, under fixed execution outcomes, monotone numerical scoring, and a fixed candidate-index tie rule. Across 77 historical development matrices, the same CPE algorithm reduces aggregate queries by 21.79% to 34.25% under four scoring rules, preserving each rule's exhaustive candidate and complete record in every run. In a 12-task comparison on HumanEval and MBPP with archived CodeGen/StarCoder candidates and the square-root consensus score, CPE reduces physical test executions by 26.0% and aggregate verification wall time by 23.6% relative to exhaustive evaluation. All 24 runs of CPE match their checked reference outputs. Measurements include selection and execution overheads under a common four-worker backend.",
-    "source": "Takara Daily Papers",
-    "published": "Thu, 24 Dec 2026 13:39:09 +0000"
-  },
-  {
-    "raw_title": "Deterministic by Design: Building and Evaluating a Production Conversational Travel Agent",
-    "link": "https://tldr.takara.ai/p/2612.40356",
-    "raw_summary": "We report on a conversational travel agent that runs in production, as an internal pilot, inside a large online travel platform, and on the rule it was rebuilt around. The language model works out what the traveler means and writes the reply. Code decides everything that must be right (currency, totals, which filters applied, map positions, what is saved), from typed data and never by matching the traveler's words. We give the mechanisms and the production incident behind each. The repository bears the rule out: of 308 merged fixes to the agent's behaviour, 80% changed only code and 2% only instruction text, and the code-only share was 91% in the latest month. The agent is evaluated in four layers: 6,123 offline tests, 136 gated golden cases, simulated travelers with personas played against the deployed system, and scoring of real conversations. In eight days the simulated travelers held 696 conversations and a judge model raised 223 findings, of which review confirmed 121 as real defects and 65 are fixed. We also report where our own measurements were wrong: a judge that saw less than the agent did, scores collapsed by stale dates, a new tool that changed turns it had nothing to do with.",
-    "source": "Takara Daily Papers",
-    "published": "Thu, 24 Dec 2026 05:29:39 +0000"
-  },
-  {
-    "raw_title": "CISE: Time Series Anomaly Detection as Constrained Initial State Estimation",
-    "link": "https://tldr.takara.ai/p/2612.40863",
-    "raw_summary": "A central problem in time series anomaly detection is how to define an anomaly. Existing methods typically define anomalies as deviations from normal behavioral patterns via trajectory distances, prediction errors, or reconstruction errors; however, normal trajectories often differ substantially across runs, whereas anomalous trajectories may still incur small reconstruction errors. We observe that trajectories of the same system under varying initial states and operating regimes differ in waveform yet obey shared dynamical laws. Based on this observation, we propose CISE (Constrained Initial State Estimation), an unsupervised anomaly detection method that tests whether a single initial state satisfying normal state constraints can simultaneously explain an entire observation window under shared dynamics. Geometrically, we orthogonally decompose the trajectory fitting residual into exterior and interior subspace components measuring departures from shared dynamics and violations of normal state constraints. Local affine approximation of the normal state manifold from finite historical observations reduces estimation to closed-form ridge regression on a CPU without model pretraining or gradient iterations. Under a unified trajectory representation, CISE supports both offline anomaly localization and online detection, achieving strong accuracy and cross-entity generalization across 350 univariate and 180 multivariate time series in TSB-AD.",
-    "source": "Takara Daily Papers",
-    "published": "Thu, 24 Dec 2026 12:05:25 +0000"
-  },
-  {
-    "raw_title": "Miss-Rate-Oriented Candidate Scoring for Human Trajectory Prediction",
-    "link": "https://tldr.takara.ai/p/2612.40600",
-    "raw_summary": "In human trajectory prediction, multiple candidate trajectories are generated to represent multimodal futures, and each candidate is assigned a score. Existing scoring methods typically estimate either relative confidence among candidates or the prediction error itself, rather than the probability that a candidate will satisfy a given distance threshold. We propose threshold-adaptive candidate scoring (TACS), which defines the candidate score as its predicted Miss Rate. TACS models a distribution over the final displacement error (FDE), allowing a single model to estimate Miss Rate for arbitrary thresholds at inference without retraining. We evaluate TACS on three human trajectory prediction datasets and compare it with representative existing scoring methods under a common base model. Across three datasets and multiple distance thresholds, TACS achieves the lowest Miss Rate in most cases and remains competitive in the others.",
-    "source": "Takara Daily Papers",
-    "published": "Thu, 24 Dec 2026 08:49:11 +0000"
-  },
-  {
     "raw_title": "C$^3$Splat: Causal Cross-View Compression for Feed-Forward 3D Gaussian Splatting",
     "link": "https://tldr.takara.ai/p/2612.41138",
     "raw_summary": "Recent feed-forward 3D Gaussian Splatting (3DGS) compression methods achieve substantial rate-distortion gains over directly compressing large sets of unordered Gaussian primitives by coding multi-view intermediate features. However, these view-wise latent streams are still entropy-coded independently, underexploiting cross-view redundancy and its strong dependence on inter-view geometry. To address this, we introduce C$^3$Splat, a Causal Cross-view Compression framework for feed-forward 3DGS, in which each view's entropy model is conditioned on previously decoded views and decoder-available geometry. C$^3$Splat aligns decoded reference features to the current view using predicted depth and camera geometry, adaptively aggregates references according to spatial reliability, and combines the resulting cross-view condition with the existing single-view hierarchical prior to refine the probability distribution used for arithmetic coding. On the 8-view DL3DV-Benchmark, C$^3$Splat achieves a PSNR BD-rate of $-21.26\\%$ over CodecSplat. We further find that bitrate savings are strongly correlated with geometric view overlap and increase with the number of input views. These results establish cross-view causal entropy modeling as an effective mechanism for exploiting cross-view redundancy toward more compact feed-forward 3DGS representations.",
@@ -166,5 +26,12 @@
     "raw_summary": "Vision-language models (VLMs) for medical imaging are predominantly trained to match images with radiology reports using contrastive learning. However, this objective encourages coarse image-text alignment, while diseases may occupy only a few voxels in a 3D CT scan and a few words in a report. As a result, VLMs often miss diseases. We argue that medical foundation models should instead learn fine-grained disease detection and localization, two core tasks of clinical imaging. We introduce Disease Foundation, a foundation model trained with a new pretraining method that learns disease detection and segmentation directly from radiology reports, without requiring scarce disease segmentation masks. Our new loss functions turn disease descriptions in reports into constraints on disease presence, location, and extent, providing scalable supervision for learning voxel-level alignment between 3D image features and disease language embeddings. Trained on up to 186k 3D CT scans and reports, Disease Foundation surpassed alternative foundation models in disease detection (direct inference) and downstream disease segmentation, classification, and report generation. Disease Foundation surpassed the best alternative foundation model, RADAR (trained on a dataset an order of magnitude bigger than ours), by +6% average AUC in detecting 113 diseases. These results establish Disease Foundation as a state-of-the-art foundation model for abdominal CT and support report-supervised disease segmentat",
     "source": "Takara Daily Papers",
     "published": "Thu, 24 Dec 2026 18:23:35 +0000"
+  },
+  {
+    "raw_title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+    "link": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+    "raw_summary": "Comments",
+    "source": "Hacker News (AI)",
+    "published": "Fri, 25 Dec 2026 19:58:31 +0000"
   }
 ]

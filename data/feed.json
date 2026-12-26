@@ -38,7 +38,7 @@
     ],
     "published_at": "2026-12-24T06:36:36.627601+00:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 62.97,
+    "rank_score": 62.01,
     "signal_score": 6
   },
   {
@@ -80,7 +80,7 @@
     ],
     "published_at": "2026-12-25T00:00:00-05:00",
     "updated_at": "2026-12-25T18:55:12.223340+00:00",
-    "rank_score": 60.84,
+    "rank_score": 59.87,
     "signal_score": 6
   },
   {
@@ -122,8 +122,8 @@
     ],
     "published_at": "2026-12-24T06:36:36.626557+00:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 55.77,
-    "signal_score": 6
+    "rank_score": 54.81,
+    "signal_score": 5
   },
   {
     "id": "bb9c75c3b070",
@@ -164,7 +164,7 @@
     ],
     "published_at": "2026-12-24T00:00:00-05:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 54.66,
+    "rank_score": 53.69,
     "signal_score": 5
   },
   {
@@ -206,7 +206,7 @@
     ],
     "published_at": "2026-12-23T17:59:36+00:00",
     "updated_at": "2026-12-25T06:49:54.757781+00:00",
-    "rank_score": 54.32,
+    "rank_score": 53.36,
     "signal_score": 5
   },
   {
@@ -248,7 +248,7 @@
     ],
     "published_at": "2026-12-25T18:54:15.153919+00:00",
     "updated_at": "2026-12-25T18:55:12.223340+00:00",
-    "rank_score": 51.0,
+    "rank_score": 50.03,
     "signal_score": 5
   },
   {
@@ -290,7 +290,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 49.62,
+    "rank_score": 48.66,
     "signal_score": 5
   },
   {
@@ -331,7 +331,7 @@
     ],
     "published_at": "2026-12-18T00:00:00-05:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 48.44,
+    "rank_score": 47.47,
     "signal_score": 5,
     "image": null
   },
@@ -372,7 +372,7 @@
     ],
     "published_at": "2026-12-16T00:00:00+00:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 48.02,
+    "rank_score": 47.06,
     "signal_score": 5,
     "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16-9.width-1300.png"
   },
@@ -415,7 +415,7 @@
     ],
     "published_at": "2026-12-24T06:36:36.627747+00:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 47.97,
+    "rank_score": 47.01,
     "signal_score": 5
   },
   {
@@ -457,7 +457,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 47.8,
+    "rank_score": 46.83,
     "signal_score": 5
   },
   {
@@ -499,7 +499,7 @@
     ],
     "published_at": "2026-12-22T00:00:00+00:00",
     "updated_at": "2026-12-24T06:37:23.310956+00:00",
-    "rank_score": 47.45,
+    "rank_score": 46.49,
     "signal_score": 5
   },
   {
@@ -540,7 +540,7 @@
     ],
     "published_at": "2026-12-18T00:00:00+00:00",
     "updated_at": "2026-12-19T06:54:19.088955+00:00",
-    "rank_score": 45.99,
+    "rank_score": 45.03,
     "signal_score": 5,
     "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-helium__blog-cover.width-1300.png"
   },
@@ -583,8 +583,8 @@
     ],
     "published_at": "2026-12-23T00:00:00-05:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 45.78,
-    "signal_score": 5
+    "rank_score": 44.81,
+    "signal_score": 4
   },
   {
     "id": "05865f2fd7b5",
@@ -623,7 +623,7 @@
     ],
     "published_at": "2026-12-16T00:00:00+00:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 44.82,
+    "rank_score": 43.86,
     "signal_score": 4,
     "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini-live-1-bundle.width-1300_xoCI79j.png"
   },
@@ -666,7 +666,7 @@
     ],
     "published_at": "2026-12-25T00:00:00-05:00",
     "updated_at": "2026-12-25T18:55:12.223340+00:00",
-    "rank_score": 43.64,
+    "rank_score": 42.67,
     "signal_score": 4
   },
   {
@@ -708,7 +708,7 @@
     ],
     "published_at": "2026-12-23T00:00:00-05:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 43.57,
+    "rank_score": 42.6,
     "signal_score": 4
   },
   {
@@ -750,7 +750,7 @@
     ],
     "published_at": "2026-12-22T00:00:00+00:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 43.42,
+    "rank_score": 42.46,
     "signal_score": 4
   },
   {
@@ -792,7 +792,7 @@
     ],
     "published_at": "2026-12-23T14:55:23+00:00",
     "updated_at": "2026-12-25T18:55:12.223340+00:00",
-    "rank_score": 43.35,
+    "rank_score": 42.39,
     "signal_score": 4
   },
   {
@@ -834,7 +834,7 @@
     ],
     "published_at": "2026-12-24T19:02:42.017311+00:00",
     "updated_at": "2026-12-25T06:49:54.757781+00:00",
-    "rank_score": 42.91,
+    "rank_score": 41.94,
     "signal_score": 4
   },
   {
@@ -874,7 +874,7 @@
     ],
     "published_at": "2026-12-18T04:46:23.765622+00:00",
     "updated_at": "2026-12-18T04:46:36.923229+00:00",
-    "rank_score": 42.82,
+    "rank_score": 41.85,
     "signal_score": 4,
     "image": "https://opengraph.githubassets.com/d09eb40a6c024c179b69e3bc721c5f4f8725a7324bf2102c5f70b0e410301edc/google-gemini/gemini-skills"
   },
@@ -917,7 +917,7 @@
     ],
     "published_at": "2026-12-21T21:12:59.807113+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 42.79,
+    "rank_score": 41.82,
     "signal_score": 4
   },
   {
@@ -959,7 +959,7 @@
     ],
     "published_at": "2026-12-24T00:00:00-05:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 42.56,
+    "rank_score": 41.59,
     "signal_score": 4
   },
   {
@@ -1001,7 +1001,7 @@
     ],
     "published_at": "2026-12-20T00:00:00+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 42.16,
+    "rank_score": 41.19,
     "signal_score": 4
   },
   {
@@ -1043,7 +1043,7 @@
     ],
     "published_at": "2026-12-25T00:00:00-05:00",
     "updated_at": "2026-12-25T18:55:12.223340+00:00",
-    "rank_score": 42.06,
+    "rank_score": 41.1,
     "signal_score": 4
   },
   {
@@ -1085,7 +1085,7 @@
     ],
     "published_at": "2026-12-24T00:00:00-05:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 41.25,
+    "rank_score": 40.28,
     "signal_score": 4
   },
   {
@@ -1127,7 +1127,7 @@
     ],
     "published_at": "2026-12-20T15:45:13.289152+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 41.08,
+    "rank_score": 40.12,
     "signal_score": 4
   },
   {
@@ -1168,7 +1168,7 @@
     ],
     "published_at": "2026-12-19T06:25:11.519572+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 40.96,
+    "rank_score": 39.99,
     "signal_score": 4,
     "image": "https://opengraph.githubassets.com/7bbf20ff9c88b3ef133b589d6d4a62638c3400713f92167eec98c7ff77873ce4/BerriAI/litellm"
   },
@@ -1211,7 +1211,7 @@
     ],
     "published_at": "2026-12-20T00:00:00+00:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 40.81,
+    "rank_score": 39.84,
     "signal_score": 4
   },
   {
@@ -1253,7 +1253,7 @@
     ],
     "published_at": "2026-12-24T06:36:36.626978+00:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 39.98,
+    "rank_score": 39.01,
     "signal_score": 4
   },
   {
@@ -1295,7 +1295,7 @@
     ],
     "published_at": "2026-12-21T00:00:00-05:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 39.92,
+    "rank_score": 38.95,
     "signal_score": 4
   },
   {
@@ -1336,7 +1336,7 @@
     ],
     "published_at": "2026-12-18T00:00:00-05:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 39.64,
+    "rank_score": 38.67,
     "signal_score": 4,
     "image": null
   },
@@ -1379,7 +1379,7 @@
     ],
     "published_at": "2026-12-24T06:36:36.626792+00:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 39.6,
+    "rank_score": 38.64,
     "signal_score": 4
   },
   {
@@ -1421,7 +1421,7 @@
     ],
     "published_at": "2026-12-21T06:19:29+00:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 39.35,
+    "rank_score": 38.38,
     "signal_score": 4
   },
   {
@@ -1463,7 +1463,7 @@
     ],
     "published_at": "2026-12-20T15:45:13.288759+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 38.94,
+    "rank_score": 37.97,
     "signal_score": 4
   },
   {
@@ -1505,7 +1505,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 38.72,
+    "rank_score": 37.75,
     "signal_score": 4
   },
   {
@@ -1547,7 +1547,7 @@
     ],
     "published_at": "2026-12-23T00:00:00-05:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 38.44,
+    "rank_score": 37.47,
     "signal_score": 4
   },
   {
@@ -1589,7 +1589,7 @@
     ],
     "published_at": "2026-12-24T19:02:42.017042+00:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 37.58,
+    "rank_score": 36.61,
     "signal_score": 4
   },
   {
@@ -1631,7 +1631,7 @@
     ],
     "published_at": "2026-12-25T00:00:00-05:00",
     "updated_at": "2026-12-25T18:55:12.223340+00:00",
-    "rank_score": 37.45,
+    "rank_score": 36.48,
     "signal_score": 4
   },
   {
@@ -1673,7 +1673,7 @@
     ],
     "published_at": "2026-12-21T21:12:59.807547+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 37.37,
+    "rank_score": 36.4,
     "signal_score": 4
   },
   {
@@ -1713,7 +1713,7 @@
     ],
     "published_at": "2026-12-18T04:19:18.437176+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 37.3,
+    "rank_score": 36.33,
     "signal_score": 4,
     "image": "https://opengraph.githubassets.com/6d43696edd3904c30d0b13866d524d8e677baad489be181cf75ba43d423450ad/Wan-Video/Wan2.1"
   },
@@ -1756,7 +1756,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 37.21,
+    "rank_score": 36.24,
     "signal_score": 4
   },
   {
@@ -1798,7 +1798,7 @@
     ],
     "published_at": "2026-12-22T03:49:20+00:00",
     "updated_at": "2026-12-24T06:37:23.310956+00:00",
-    "rank_score": 37.14,
+    "rank_score": 36.17,
     "signal_score": 4
   },
   {
@@ -1840,7 +1840,7 @@
     ],
     "published_at": "2026-12-25T00:00:00-05:00",
     "updated_at": "2026-12-25T18:55:12.223340+00:00",
-    "rank_score": 37.04,
+    "rank_score": 36.07,
     "signal_score": 4
   },
   {
@@ -1882,7 +1882,7 @@
     ],
     "published_at": "2026-12-20T15:45:13.289057+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 37.02,
+    "rank_score": 36.05,
     "signal_score": 4
   },
   {
@@ -1924,7 +1924,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 36.62,
+    "rank_score": 35.66,
     "signal_score": 4
   },
   {
@@ -1965,7 +1965,7 @@
     ],
     "published_at": "2026-12-19T06:25:11.519572+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 36.16,
+    "rank_score": 35.19,
     "signal_score": 4,
     "image": "https://opengraph.githubassets.com/8c5186ac87665a02cf0032ad70ec897d70d6eb5fcccd5373d20c226e4e1e5836/0x4m4/hexstrike-ai"
   },
@@ -2008,7 +2008,7 @@
     ],
     "published_at": "2026-12-20T00:00:00+00:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 36.0,
+    "rank_score": 35.03,
     "signal_score": 4
   },
   {
@@ -2050,8 +2050,8 @@
     ],
     "published_at": "2026-12-22T00:00:00-05:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 35.94,
-    "signal_score": 4
+    "rank_score": 34.97,
+    "signal_score": 3
   },
   {
     "id": "5325968aaefd",
@@ -2091,8 +2091,8 @@
     ],
     "published_at": "2026-12-18T00:00:00-05:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 35.64,
-    "signal_score": 4,
+    "rank_score": 34.67,
+    "signal_score": 3,
     "image": null
   },
   {
@@ -2134,8 +2134,8 @@
     ],
     "published_at": "2026-12-20T15:45:13.288521+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 35.6,
-    "signal_score": 4
+    "rank_score": 34.63,
+    "signal_score": 3
   },
   {
     "id": "1f03c87007f1",
@@ -2176,8 +2176,8 @@
     ],
     "published_at": "2026-12-21T21:12:59.806992+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 35.48,
-    "signal_score": 4
+    "rank_score": 34.51,
+    "signal_score": 3
   },
   {
     "id": "caa4b0f5df49",
@@ -2216,9 +2216,51 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 35.44,
-    "signal_score": 4,
+    "rank_score": 34.47,
+    "signal_score": 3,
     "image": null
+  },
+  {
+    "id": "3f9d64685543",
+    "title": "Deconstructing Selective Full-Parameter LLM Post-Training:ZeRO-2 State Integrity, Prefix Cost Laws, and When Static Masks Suffice",
+    "url": "https://tldr.takara.ai/p/2612.40610",
+    "site": "tldr.takara.ai",
+    "author": "Hao Wang; Jiayi Ding",
+    "word_count": 179,
+    "summary": "Freezing transformer blocks speeds full‑parameter LLM post‑training on DeepSpeed ZeRO‑2 and vLLM without changing architecture or inference. The study found a multi‑group AdamW bug where frozen weights remain exact while no‑decay moments drift, and that frozen prefix blocks reduce backward time by about 43 ms per block. One‑shot selective updates cut active time by 18.7 % in 14B SFT runs.",
+    "nlp_summary": "Freezing transformer blocks accelerates full-parameter LLM post-training without altering architectures or inference, yet frozen weights can hide optimizer-state corruption and equally wide masks can incur very different backward costs. We deconstruct selective post-training atop stock DeepSpeed ZeRO-2 and vLLM via a controlled harness (FREELUNCH). First, we diagnose a multi-group AdamW recovery bug where frozen weights stay exact while no-decay moments drift; fail-closed flat-partition inversion cuts reactivation error 18,884x (+8.60 GiB peak 14B memory), complementing lighter view repair. Second, 14B profiling (K=25/40) shows backward time drops 42.92 ms per frozen prefix block (R2=0.9993) independent of contiguity, forced input gradients erase 94.0% of the inter-mask gap, and scoring hooks add +457.8 ms/step. Third, across five matched 14B SFT schedules (n=5), one-shot selection saves 18.7% active time, while periodic updates and scoring already cause 98.4% of adaptive selection's runtime tax with swaps disabled. Finally, we largely attribute an equal-wall SFT reversal to unmatched Live-CodeBench fences, cut forked 14B GRPO tail backward time 27.3% (6.25% full step, n.s.) via cooldown, and show RL spikes hijack post-EMA scores (mitigated offline by pre-EMA L1).",
+    "final_summary": "Freezing transformer blocks speeds full‑parameter LLM post‑training on DeepSpeed ZeRO‑2 and vLLM without changing architecture or inference. The study found a multi‑group AdamW bug where frozen weights remain exact while no‑decay moments drift, and that frozen prefix blocks reduce backward time by about 43 ms per block. One‑shot selective updates cut active time by 18.7 % in 14B SFT runs.",
+    "summary_source": "groq",
+    "image": "https://tldr.takara.ai/api/og?id=2612.40610",
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "post",
+      "training",
+      "selective",
+      "zero",
+      "14b",
+      "llm",
+      "masks",
+      "parameter",
+      "state",
+      "time",
+      "frozen",
+      "backward"
+    ],
+    "relevance_score": 40.85,
+    "impact_score": 34.0,
+    "content_type": "news_article",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "Takara Daily Papers",
+        "url": "https://tldr.takara.ai/p/2612.40610"
+      }
+    ],
+    "published_at": "2026-12-24T08:53:08+00:00",
+    "updated_at": "2026-12-26T06:31:34.976398+00:00",
+    "rank_score": 34.31,
+    "signal_score": 3
   },
   {
     "id": "3203b1a7de55",
@@ -2259,8 +2301,50 @@
     ],
     "published_at": "2026-12-20T15:45:13.288368+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 35.16,
-    "signal_score": 4
+    "rank_score": 34.19,
+    "signal_score": 3
+  },
+  {
+    "id": "b6e88a239882",
+    "title": "Inference Cooperative docs¶",
+    "url": "https://docs.inference.coop/",
+    "site": "docs.inference.coop",
+    "author": null,
+    "word_count": 275,
+    "summary": "The Inference Cooperative is a member‑governed project that offers ethical AI inference. Members pay sliding‑scale dues and receive chat and API access through shared infrastructure. The cooperative is fiscally sponsored by Metagov and funded via its Open Collective.",
+    "nlp_summary": "The Inference Cooperative is a member-governed project providing more ethical AI inference. Members pay dues on a sliding scale and, in return, get AI chat and API access through shared, cooperatively governed infrastructure. We are fiscally sponsored by Metagov, a nonprofit, and funded through our Open Collective. - New here? → Getting started — join, use the chat, and get involved in governance. - Why does this exist? → Background — a one-page summary of the mission and history. - Which models can I use? → Models — the full catalog of providers and models. - What happens to my data? → What happens with your data — what the gateway, the chat server and each provider keep. - Want API access? → API access — use our models programmatically. - What does it cost? → Pricing — dues, the monthly allowance, credit packs and what happens if dues stop. - Want community chat? → Getting started · Matrix — our federated Matrix server, including how to connect from any client and how to use an existing Matrix account. - Curious how it works? → Infrastructure — a map of the stack and the codebase. - Need help or have an idea? → Support & feature requests — open an issue. - Charter — values, membership, and governance.",
+    "final_summary": "The Inference Cooperative is a member‑governed project that offers ethical AI inference. Members pay sliding‑scale dues and receive chat and API access through shared infrastructure. The cooperative is fiscally sponsored by Metagov and funded via its Open Collective.",
+    "summary_source": "groq",
+    "image": null,
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "inference",
+      "cooperative",
+      "docs",
+      "governed",
+      "chat",
+      "access",
+      "api",
+      "dues",
+      "ethical",
+      "member",
+      "project",
+      "providing"
+    ],
+    "relevance_score": 59.01,
+    "impact_score": 0.0,
+    "content_type": "news_article",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "Hacker News (AI)",
+        "url": "https://docs.inference.coop/"
+      }
+    ],
+    "published_at": "2026-12-25T15:49:54+00:00",
+    "updated_at": "2026-12-26T06:31:34.976398+00:00",
+    "rank_score": 34.18,
+    "signal_score": 3
   },
   {
     "id": "44a6b20459c8",
@@ -2301,8 +2385,8 @@
     ],
     "published_at": "2026-12-22T00:00:00-05:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 35.1,
-    "signal_score": 4
+    "rank_score": 34.14,
+    "signal_score": 3
   },
   {
     "id": "79155542d04e",
@@ -2341,7 +2425,7 @@
     ],
     "published_at": "2026-12-15T00:00:00+00:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 34.98,
+    "rank_score": 34.01,
     "signal_score": 3,
     "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-decision-2__key-artlockup__light.width-1300.png"
   },
@@ -2384,7 +2468,7 @@
     ],
     "published_at": "2026-12-23T00:00:00-05:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 34.89,
+    "rank_score": 33.92,
     "signal_score": 3
   },
   {
@@ -2426,7 +2510,7 @@
     ],
     "published_at": "2026-12-22T00:00:00-05:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 34.84,
+    "rank_score": 33.87,
     "signal_score": 3
   },
   {
@@ -2468,7 +2552,7 @@
     ],
     "published_at": "2026-12-23T11:46:17+00:00",
     "updated_at": "2026-12-25T06:49:54.757781+00:00",
-    "rank_score": 34.38,
+    "rank_score": 33.41,
     "signal_score": 3
   },
   {
@@ -2509,7 +2593,7 @@
     ],
     "published_at": "2026-12-18T00:00:00+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 34.05,
+    "rank_score": 33.08,
     "signal_score": 3,
     "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop"
   },
@@ -2552,7 +2636,7 @@
     ],
     "published_at": "2026-12-20T00:00:00+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 33.92,
+    "rank_score": 32.95,
     "signal_score": 3
   },
   {
@@ -2593,7 +2677,7 @@
     ],
     "published_at": "2026-12-18T00:00:00-05:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 33.78,
+    "rank_score": 32.81,
     "signal_score": 3,
     "image": null
   },
@@ -2636,7 +2720,7 @@
     ],
     "published_at": "2026-12-25T00:00:00-05:00",
     "updated_at": "2026-12-25T18:55:12.223340+00:00",
-    "rank_score": 33.64,
+    "rank_score": 32.67,
     "signal_score": 3
   },
   {
@@ -2678,7 +2762,7 @@
     ],
     "published_at": "2026-12-23T00:00:00-05:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 33.47,
+    "rank_score": 32.5,
     "signal_score": 3
   },
   {
@@ -2720,7 +2804,7 @@
     ],
     "published_at": "2026-12-23T00:00:00+00:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 33.42,
+    "rank_score": 32.46,
     "signal_score": 3
   },
   {
@@ -2762,7 +2846,7 @@
     ],
     "published_at": "2026-12-24T00:00:00-05:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 33.14,
+    "rank_score": 32.17,
     "signal_score": 3
   },
   {
@@ -2804,7 +2888,7 @@
     ],
     "published_at": "2026-12-15T00:00:00+00:00",
     "updated_at": "2026-12-20T14:45:31.446472+00:00",
-    "rank_score": 32.28,
+    "rank_score": 31.31,
     "signal_score": 3
   },
   {
@@ -2846,7 +2930,7 @@
     ],
     "published_at": "2026-12-22T19:32:14.893676+00:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 32.19,
+    "rank_score": 31.23,
     "signal_score": 3
   },
   {
@@ -2886,7 +2970,7 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 32.04,
+    "rank_score": 31.07,
     "signal_score": 3,
     "image": null
   },
@@ -2929,7 +3013,7 @@
     ],
     "published_at": "2026-12-25T18:54:15.154090+00:00",
     "updated_at": "2026-12-25T18:55:12.223340+00:00",
-    "rank_score": 31.91,
+    "rank_score": 30.95,
     "signal_score": 3
   },
   {
@@ -2971,7 +3055,7 @@
     ],
     "published_at": "2026-12-22T00:00:00-05:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 31.85,
+    "rank_score": 30.88,
     "signal_score": 3
   },
   {
@@ -3013,7 +3097,7 @@
     ],
     "published_at": "2026-12-23T00:00:00-05:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 31.66,
+    "rank_score": 30.69,
     "signal_score": 3
   },
   {
@@ -3054,9 +3138,51 @@
     ],
     "published_at": "2026-12-17T10:49:02+00:00",
     "updated_at": "2026-12-19T06:54:19.088955+00:00",
-    "rank_score": 30.62,
+    "rank_score": 29.66,
     "signal_score": 3,
     "image": "https://tldr.takara.ai/api/og?id=2612.28378"
+  },
+  {
+    "id": "2fa254d84a45",
+    "title": "Deterministic by Design: Building and Evaluating a Production Conversational Travel Agent",
+    "url": "https://tldr.takara.ai/p/2612.40356",
+    "site": "tldr.takara.ai",
+    "author": "Anantharaman Janakiraman",
+    "word_count": 204,
+    "summary": "A conversational travel agent was deployed in production on a large online travel platform. The system uses a language model to interpret user intent and code to enforce correctness for currency, totals, filters, map positions, and data storage. Over 308 fixes, 80% were code changes; the agent was evaluated with 6,123 offline tests, 136 golden cases, 696 simulated conversations, and real‑world scoring.",
+    "nlp_summary": "We report on a conversational travel agent that runs in production, as an internal pilot, inside a large online travel platform, and on the rule it was rebuilt around. The language model works out what the traveler means and writes the reply. Code decides everything that must be right (currency, totals, which filters applied, map positions, what is saved), from typed data and never by matching the traveler's words. We give the mechanisms and the production incident behind each. The repository bears the rule out: of 308 merged fixes to the agent's behaviour, 80% changed only code and 2% only instruction text, and the code-only share was 91% in the latest month. The agent is evaluated in four layers: 6,123 offline tests, 136 gated golden cases, simulated travelers with personas played against the deployed system, and scoring of real conversations. In eight days the simulated travelers held 696 conversations and a judge model raised 223 findings, of which review confirmed 121 as real defects and 65 are fixed. We also report where our own measurements were wrong: a judge that saw less than the agent did, scores collapsed by stale dates, a new tool that changed turns it had nothing to do with.",
+    "final_summary": "A conversational travel agent was deployed in production on a large online travel platform. The system uses a language model to interpret user intent and code to enforce correctness for currency, totals, filters, map positions, and data storage. Over 308 fixes, 80% were code changes; the agent was evaluated with 6,123 offline tests, 136 golden cases, 696 simulated conversations, and real‑world scoring.",
+    "summary_source": "groq",
+    "image": "https://tldr.takara.ai/api/og?id=2612.40356",
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "production",
+      "agent",
+      "travel",
+      "incident",
+      "mechanisms",
+      "traveler",
+      "model",
+      "code",
+      "conversational",
+      "report",
+      "judge",
+      "changed"
+    ],
+    "relevance_score": 41.69,
+    "impact_score": 21.0,
+    "content_type": "news_article",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "Takara Daily Papers",
+        "url": "https://tldr.takara.ai/p/2612.40356"
+      }
+    ],
+    "published_at": "2026-12-24T05:29:39+00:00",
+    "updated_at": "2026-12-26T06:31:34.976398+00:00",
+    "rank_score": 29.33,
+    "signal_score": 3
   },
   {
     "id": "618e8fb74c6c",
@@ -3095,7 +3221,7 @@
     ],
     "published_at": "2026-12-18T04:19:18.436169+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 29.48,
+    "rank_score": 28.52,
     "signal_score": 3,
     "image": "https://opengraph.githubassets.com/07942941db9844028e46c0d41dcdcf786ff8250b08e9301fdc7f75f93bdb2321/anthropics/knowledge-work-plugins"
   },
@@ -3138,7 +3264,7 @@
     ],
     "published_at": "2026-12-22T00:00:00-05:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 29.44,
+    "rank_score": 28.47,
     "signal_score": 3
   },
   {
@@ -3180,7 +3306,7 @@
     ],
     "published_at": "2026-12-23T00:00:00-05:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 29.43,
+    "rank_score": 28.47,
     "signal_score": 3
   },
   {
@@ -3222,7 +3348,7 @@
     ],
     "published_at": "2026-12-22T00:00:00+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 29.41,
+    "rank_score": 28.44,
     "signal_score": 3
   },
   {
@@ -3264,7 +3390,7 @@
     ],
     "published_at": "2026-12-21T21:12:59.807455+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 29.34,
+    "rank_score": 28.38,
     "signal_score": 3
   },
   {
@@ -3306,7 +3432,7 @@
     ],
     "published_at": "2026-12-25T18:54:15.153849+00:00",
     "updated_at": "2026-12-25T18:55:12.223340+00:00",
-    "rank_score": 29.19,
+    "rank_score": 28.22,
     "signal_score": 3
   },
   {
@@ -3348,7 +3474,7 @@
     ],
     "published_at": "2026-12-17T04:44:37+00:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 28.82,
+    "rank_score": 27.85,
     "signal_score": 3
   },
   {
@@ -3390,7 +3516,7 @@
     ],
     "published_at": "2026-12-22T06:49:29+00:00",
     "updated_at": "2026-12-24T06:37:23.310956+00:00",
-    "rank_score": 28.55,
+    "rank_score": 27.58,
     "signal_score": 3
   },
   {
@@ -3431,7 +3557,7 @@
     ],
     "published_at": "2026-12-19T06:25:11.519572+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 28.51,
+    "rank_score": 27.55,
     "signal_score": 3,
     "image": "https://opengraph.githubassets.com/a54cd2db1ad0379fedef56aaa82b16083309b7bcd2f77e2355c607605c911e38/anthropics/claude-plugins-official"
   },
@@ -3474,7 +3600,7 @@
     ],
     "published_at": "2026-12-15T00:00:00+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 27.8,
+    "rank_score": 26.84,
     "signal_score": 3
   },
   {
@@ -3516,7 +3642,7 @@
     ],
     "published_at": "2026-12-22T00:00:00-05:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 27.77,
+    "rank_score": 26.8,
     "signal_score": 3
   },
   {
@@ -3558,7 +3684,7 @@
     ],
     "published_at": "2026-12-24T00:00:00-05:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 27.22,
+    "rank_score": 26.25,
     "signal_score": 3
   },
   {
@@ -3600,7 +3726,7 @@
     ],
     "published_at": "2026-12-23T15:42:03+00:00",
     "updated_at": "2026-12-25T18:55:12.223340+00:00",
-    "rank_score": 27.02,
+    "rank_score": 26.06,
     "signal_score": 3
   },
   {
@@ -3642,7 +3768,7 @@
     ],
     "published_at": "2026-12-21T00:00:00-05:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 26.81,
+    "rank_score": 25.84,
     "signal_score": 3
   },
   {
@@ -3682,7 +3808,7 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 26.64,
+    "rank_score": 25.67,
     "signal_score": 3,
     "image": null
   },
@@ -3725,7 +3851,7 @@
     ],
     "published_at": "2026-12-20T15:45:13.288640+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 26.63,
+    "rank_score": 25.66,
     "signal_score": 3
   },
   {
@@ -3767,7 +3893,7 @@
     ],
     "published_at": "2026-12-25T18:54:15.153701+00:00",
     "updated_at": "2026-12-25T18:55:12.223340+00:00",
-    "rank_score": 26.48,
+    "rank_score": 25.51,
     "signal_score": 3
   },
   {
@@ -3807,7 +3933,7 @@
     ],
     "published_at": "2026-12-18T04:19:18.437176+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 25.97,
+    "rank_score": 25.01,
     "signal_score": 3,
     "image": "https://opengraph.githubassets.com/5554353b3e73f95318f15ddd9f243a90988674719e7ac1ff467d7230d040f121/jamwithai/production-agentic-rag-course"
   },
@@ -3850,8 +3976,92 @@
     ],
     "published_at": "2026-12-21T21:12:59.806881+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 25.86,
-    "signal_score": 3
+    "rank_score": 24.9,
+    "signal_score": 2
+  },
+  {
+    "id": "d039856467a8",
+    "title": "OpenAI Resumes Use of Experimental AI Under Better Controls",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-24/openai-resumes-use-of-experimental-ai-under-stronger-controls",
+    "site": "bloomberg.com",
+    "author": null,
+    "word_count": 0,
+    "summary": "OpenAI has restarted internal use of an experimental model it had previously halted for safety concerns. The company added new safety checks and will operate the model under tighter restrictions. The move has raised concerns among lawmakers and AI employees about the ability of top developers to predict and control advanced AI systems.",
+    "nlp_summary": "OpenAI has resumed the internal use of an experimental model that it stopped due to safety concerns. The company has added new safety checks and will resume using the model under tighter restrictions. The incident adds to concerns that the top AI developers are building a technology that they can't predict or fully control. Lawmakers and AI employees have called for tech firms to slow the pace of development and take greater precautions to prevent their systems from causing catastrophic harm.",
+    "final_summary": "OpenAI has restarted internal use of an experimental model it had previously halted for safety concerns. The company added new safety checks and will operate the model under tighter restrictions. The move has raised concerns among lawmakers and AI employees about the ability of top developers to predict and control advanced AI systems.",
+    "summary_source": "groq",
+    "image": null,
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "experimental",
+      "openai",
+      "model",
+      "safety",
+      "concerns",
+      "ai controls",
+      "resumes",
+      "internal",
+      "resumed",
+      "stopped",
+      "added",
+      "checks"
+    ],
+    "relevance_score": 45.63,
+    "impact_score": 0.0,
+    "content_type": null,
+    "text_source": "feed_summary",
+    "sources": [
+      {
+        "name": "TLDR AI",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-24/openai-resumes-use-of-experimental-ai-under-stronger-controls"
+      }
+    ],
+    "published_at": "2026-12-25T00:00:00+00:00",
+    "updated_at": "2026-12-26T06:31:34.976398+00:00",
+    "rank_score": 24.83,
+    "signal_score": 2
+  },
+  {
+    "id": "52fa28a560e8",
+    "title": "How Google Builds a Data Center Supply Chain AI Platform with ADK and MCP",
+    "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+    "site": "developers.googleblog.com",
+    "author": "Nick Roan; Nestor Trejo Gimenez",
+    "word_count": 805,
+    "summary": "Google built an internal supply‑chain AI platform on Google Cloud using ADK, Gemini 4 Hydrogen, BigQuery, Spanner, and Model Context Protocol. The platform unified data from 100+ sources, detected a multi‑unit chiller shortfall before a campus build, and let engineers deploy tools via a governed Remote MCP layer in weeks instead of months. It also enabled a live BOM‑centric pricing engine and rapid dashboard development.",
+    "nlp_summary": "Planning and tracking these assets spans 100+ data sources across more than a dozen operational, planning, and commercial systems, creating two parallel bottlenecks: To solve both bottlenecks, we built an internal supply chain AI platform on Google Cloud using Agent Development Kit (ADK), Gemini 4 Hydrogen, BigQuery, Spanner, agent search in Gemini, and Model Context Protocol (MCP). Within weeks of launch, the platform caught an unflagged, multi-unit chiller shortfall ahead of a major campus build and gave engineers a governed Remote MCP layer to ship internal tools significantly faster than traditional cycles. Enterprise supply chain truth spans both structured ledgers and unstructured contracts, so ADK orchestrates two complementary paths: We exposed the exact same ADK semantic router, schema catalog, and guarded SQL tools over a hosted Remote MCP server and agent plugin behind corporate SSO and two-tier IAM: One governed boundary serves two audiences at once. Meanwhile, engineers and analysts building custom dashboards, alerts, or pipelines inside AI-assisted IDEs connect directly to the Remote MCP server: their coding agents automatically discover authoritative tables, inspect exact column grain and business guardrails, and test queries under the developer's IAM tier, turning weeks of manual schema discovery into minutes. Using the ADK agent, a Supply Chain Manager and Supply Planner reconciled ERP purchase orders, live supplier receipts, delivery issue tickets, and planning records in a single pass. Exposing that exact same ADK semantic catalog over Remote MCP also accelerated internal tooling development. Instead of manually flattening multi-level engineering Bills of Materials and reconciling vendor lump-sum quotes against contract price lists, category business teams built a live BOM-centric pricing engine on the governed data layer. To build production multi-agent systems with deterministic control and governed enterprise grounding, explore the Agent Development Kit (ADK) documentation and the ADK Python GitHub repository, along with BigQuery meets Google ADK & MCP.",
+    "final_summary": "Google built an internal supply‑chain AI platform on Google Cloud using ADK, Gemini 4 Hydrogen, BigQuery, Spanner, and Model Context Protocol. The platform unified data from 100+ sources, detected a multi‑unit chiller shortfall before a campus build, and let engineers deploy tools via a governed Remote MCP layer in weeks instead of months. It also enabled a live BOM‑centric pricing engine and rapid dashboard development.",
+    "summary_source": "groq",
+    "image": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/meta_hydrogen_1200x630.2e16d0ba.fill-1200x600.jpg",
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "adk",
+      "data",
+      "mcp",
+      "supply",
+      "governed",
+      "agent",
+      "platform",
+      "semantic",
+      "layer",
+      "teams",
+      "chain",
+      "planning"
+    ],
+    "relevance_score": 46.87,
+    "impact_score": 12.0,
+    "content_type": "news_article",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "Hacker News (AI)",
+        "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/"
+      }
+    ],
+    "published_at": "2026-12-22T00:00:00+00:00",
+    "updated_at": "2026-12-26T06:31:34.976398+00:00",
+    "rank_score": 24.38,
+    "signal_score": 2
   },
   {
     "id": "f59eb510c626",
@@ -3892,8 +4102,8 @@
     ],
     "published_at": "2026-12-21T05:08:48+00:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 25.05,
-    "signal_score": 3
+    "rank_score": 24.08,
+    "signal_score": 2
   },
   {
     "id": "79a1e89b9da7",
@@ -3932,8 +4142,8 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 25.04,
-    "signal_score": 3,
+    "rank_score": 24.07,
+    "signal_score": 2,
     "image": null
   },
   {
@@ -3974,7 +4184,7 @@
     ],
     "published_at": "2026-12-17T00:00:00+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 24.8,
+    "rank_score": 23.84,
     "signal_score": 2,
     "image": "https://storage.ghost.io/c/39/f8/39f85cc7-8637-40fc-a57c-f45754453717/content/images/2023/05/Big-Tech---startups---from-the-inside.png"
   },
@@ -4017,7 +4227,7 @@
     ],
     "published_at": "2026-12-17T00:00:00+00:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 24.77,
+    "rank_score": 23.8,
     "signal_score": 2
   },
   {
@@ -4059,7 +4269,7 @@
     ],
     "published_at": "2026-12-21T00:00:00-05:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 24.72,
+    "rank_score": 23.75,
     "signal_score": 2
   },
   {
@@ -4101,7 +4311,7 @@
     ],
     "published_at": "2026-12-21T00:00:00-05:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 24.39,
+    "rank_score": 23.42,
     "signal_score": 2
   },
   {
@@ -4143,7 +4353,49 @@
     ],
     "published_at": "2026-12-15T11:35:58+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 24.19,
+    "rank_score": 23.22,
+    "signal_score": 2
+  },
+  {
+    "id": "4d0fbdcdae40",
+    "title": "JASPER: Joint Action-State Prediction with Embedding Regularization",
+    "url": "https://tldr.takara.ai/p/2612.40588",
+    "site": "tldr.takara.ai",
+    "author": "Akash Karnatak; Abhishek Parmar; Anurag Maurya",
+    "word_count": 173,
+    "summary": "JASPER is an end‑to‑end latent world‑action model that jointly trains an encoder, an action‑unconditioned future predictor, and a policy that attends to the imagined future. By learning control‑relevant representations, explicit future prediction improves closed‑loop control, raising success by up to 15 points on 40 manipulation tasks and outperforming Diffusion Policy on 34 tasks.",
+    "nlp_summary": "World-action models (WAMs) mostly use future prediction as a training signal and report limited benefit from imagining the future at test time. We argue that this stems from two design choices: frozen encoders, whose representations are not shaped by prediction, and action-conditioned predictors, which restrict imagination to the outcomes of candidate actions. We present JASPER, an end-to-end latent world-action model that jointly learns the encoder, an action-unconditioned future predictor, and a policy that attends to the imagined future while generating actions. We show that explicit future prediction significantly improves closed-loop control when the world model is trained end-to-end with control-relevant representations. For stable end-to-end learning, we identify two causes of feature collapse in flow-matching latent prediction and address them with clean-latent loss reweighting and a noised-input stop-gradient. Across 40 manipulation tasks, reading the imagined future improves success by up to 15 points over the same model with the future hidden, and JASPER outperforms an action-conditioned world-action model and Diffusion Policy on 34 tasks, with the highest average success among all compared methods.",
+    "final_summary": "JASPER is an end‑to‑end latent world‑action model that jointly trains an encoder, an action‑unconditioned future predictor, and a policy that attends to the imagined future. By learning control‑relevant representations, explicit future prediction improves closed‑loop control, raising success by up to 15 points on 40 manipulation tasks and outperforming Diffusion Policy on 34 tasks.",
+    "summary_source": "groq",
+    "image": "https://tldr.takara.ai/api/og?id=2612.40588",
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "action",
+      "future",
+      "end",
+      "prediction",
+      "jasper",
+      "world",
+      "model",
+      "latent",
+      "control",
+      "representations",
+      "embedding",
+      "joint"
+    ],
+    "relevance_score": 36.93,
+    "impact_score": 12.0,
+    "content_type": "news_article",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "Takara Daily Papers",
+        "url": "https://tldr.takara.ai/p/2612.40588"
+      }
+    ],
+    "published_at": "2026-12-24T08:42:41+00:00",
+    "updated_at": "2026-12-26T06:31:34.976398+00:00",
+    "rank_score": 23.14,
     "signal_score": 2
   },
   {
@@ -4185,7 +4437,7 @@
     ],
     "published_at": "2026-12-22T00:00:00+00:00",
     "updated_at": "2026-12-25T06:49:54.757781+00:00",
-    "rank_score": 23.87,
+    "rank_score": 22.9,
     "signal_score": 2
   },
   {
@@ -4227,7 +4479,7 @@
     ],
     "published_at": "2026-12-25T18:54:15.153771+00:00",
     "updated_at": "2026-12-25T18:55:12.223340+00:00",
-    "rank_score": 23.85,
+    "rank_score": 22.88,
     "signal_score": 2
   },
   {
@@ -4269,7 +4521,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 23.83,
+    "rank_score": 22.86,
     "signal_score": 2
   },
   {
@@ -4310,7 +4562,7 @@
     ],
     "published_at": "2026-12-19T06:25:11.518609+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 23.73,
+    "rank_score": 22.77,
     "signal_score": 2,
     "image": "https://opengraph.githubassets.com/e72142162364235291d635822db0ec66e94598bbf293e92752b2f39799e3e1cf/NVIDIA/physicsnemo"
   },
@@ -4352,7 +4604,7 @@
     ],
     "published_at": "2026-12-17T06:34:28+00:00",
     "updated_at": "2026-12-19T06:54:19.088955+00:00",
-    "rank_score": 23.54,
+    "rank_score": 22.58,
     "signal_score": 2,
     "image": "https://tldr.takara.ai/api/og?id=2612.28017"
   },
@@ -4394,7 +4646,7 @@
     ],
     "published_at": "2026-12-18T00:00:00+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 23.5,
+    "rank_score": 22.54,
     "signal_score": 2,
     "image": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&h=900&fit=fill"
   },
@@ -4437,7 +4689,7 @@
     ],
     "published_at": "2026-12-21T00:00:00-05:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 23.49,
+    "rank_score": 22.52,
     "signal_score": 2
   },
   {
@@ -4479,7 +4731,7 @@
     ],
     "published_at": "2026-12-20T15:45:13.289336+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 23.34,
+    "rank_score": 22.37,
     "signal_score": 2
   },
   {
@@ -4521,7 +4773,7 @@
     ],
     "published_at": "2026-12-22T00:00:00+00:00",
     "updated_at": "2026-12-24T06:37:23.310956+00:00",
-    "rank_score": 22.86,
+    "rank_score": 21.9,
     "signal_score": 2
   },
   {
@@ -4563,7 +4815,49 @@
     ],
     "published_at": "2026-12-21T15:38:50+00:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 22.79,
+    "rank_score": 21.83,
+    "signal_score": 2
+  },
+  {
+    "id": "3d47c2339fb4",
+    "title": "Wheels Over Legs: How Humanoid Robots Are Finally Getting to Work",
+    "url": "https://spectrum.ieee.org/wheeled-humanoid-robot",
+    "site": "spectrum.ieee.org",
+    "author": "Evan Ackerman",
+    "word_count": 1371,
+    "summary": "Wheeled humanoid robots are gaining traction because factories already have safety cases for mobile robots with wheels, unlike legged robots. Apptronik’s Apollo 2 can run on legs or a wheeled base, and most customers prefer the wheeled version for higher performance in safe environments. Other companies, such as Agility Robotics, are also exploring wheeled alternatives.",
+    "nlp_summary": "An Emerging Market for Wheeled Humanoids? \"The biggest advantage for a humanoid robot with wheels is that factories already have safety cases built around autonomous mobile robots with wheels. Legged robots cannot.\" Nick Paine, CTO of the Austin, Texas–based robotics company Apptronik, agrees. It's possible, but there's nondeterministic work involved to get there.\" While Apptronik offers a legged version of its Apollo robot, the wheeled option offers many advantages where legs aren't necessary.Apptronik Apptronik, a spin-off of the Human Centered Robotics Lab at the University of Texas at Austin, has been developing legged humanoid robots since 2016 but is now also pursuing wheeled robots. The company's most recent humanoid robot, Apollo 2, can use either legs or a wheeled base. Paine says that, for now, most of the company's customers aren't looking for legs. \"In the environments where you can safely deploy these robots, we're hearing from the market that a wheeled base is a more desirable and higher performing product than we could field today with a legged platform.\" Walden and Apptronik aren't the only companies commercializing wheeled humanoids. Even Agility Robotics, which deployed the first commercial bipedal humanoid robot in 2024, is starting to consider alternatives to legs, showing an artistic concept of a wheeled base as part of its September 2026 announcement of Digit 5. Still, there are many contexts in which legs are better than wheels. \"But even small obstructions become barriers that a wheeled robot might struggle with, and where a walking robot might not.\" AGIBOT G2 wheeled humanoids work on a consumer electronics assembly line. Mobility keeps the robots flexible, but legs are unnecessary in these kinds of environments.AGIBOT Legged robots are also more adaptable in the way they handle loads. \"I still do believe that legs are the ultimate version of humanoids that have practical benefit,\" Paine says.",
+    "final_summary": "Wheeled humanoid robots are gaining traction because factories already have safety cases for mobile robots with wheels, unlike legged robots. Apptronik’s Apollo 2 can run on legs or a wheeled base, and most customers prefer the wheeled version for higher performance in safe environments. Other companies, such as Agility Robotics, are also exploring wheeled alternatives.",
+    "summary_source": "groq",
+    "image": "https://spectrum.ieee.org/media-library/image.jpg?id=68933859&width=1200&height=600&coordinates=0%2C255%2C0%2C256",
+    "category": "Robotics / Hardware",
+    "keywords": [
+      "legs",
+      "robots",
+      "wheeled",
+      "robot",
+      "wheels",
+      "humanoid",
+      "legged",
+      "humanoids",
+      "fast",
+      "safety",
+      "says",
+      "tedrake"
+    ],
+    "relevance_score": 39.87,
+    "impact_score": 6.0,
+    "content_type": "news_article",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "TLDR AI",
+        "url": "https://spectrum.ieee.org/wheeled-humanoid-robot"
+      }
+    ],
+    "published_at": "2026-12-24T00:00:00+00:00",
+    "updated_at": "2026-12-26T06:31:34.976398+00:00",
+    "rank_score": 21.78,
     "signal_score": 2
   },
   {
@@ -4605,7 +4899,7 @@
     ],
     "published_at": "2026-12-23T00:00:00-05:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 22.53,
+    "rank_score": 21.56,
     "signal_score": 2
   },
   {
@@ -4646,7 +4940,7 @@
     ],
     "published_at": "2026-12-17T06:23:00+00:00",
     "updated_at": "2026-12-19T06:54:19.088955+00:00",
-    "rank_score": 21.86,
+    "rank_score": 20.89,
     "signal_score": 2,
     "image": "https://tldr.takara.ai/api/og?id=2612.28008"
   },
@@ -4689,7 +4983,49 @@
     ],
     "published_at": "2026-12-22T00:00:00+00:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 21.73,
+    "rank_score": 20.76,
+    "signal_score": 2
+  },
+  {
+    "id": "b0d78a197b4e",
+    "title": "Cancelled Nvidia orders spark glut in secondhand AI chip market",
+    "url": "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market?CMP=Share_AndroidApp_Other",
+    "site": "theguardian.com",
+    "author": null,
+    "word_count": 0,
+    "summary": "Billions of dollars’ worth of debt collateralized by Nvidia GPU chips are being sold on public markets and held by institutional investors and pension funds. The loans depend on the chips retaining value when sold on secondary markets; if they do not, many holders could end up with worthless bonds. Demand for secondhand chips remains high, but most secondary‑market deals involve small amounts of GPUs.",
+    "nlp_summary": "Billions of dollars' worth of debt collateralized by GPU chips is currently being sold on public markets and held by institutional investors and pension funds. The viability of these loans broadly depends on whether the GPU chips that underpin them maintain their value when sold on secondary markets. If they do not, many could be left holding worthless bonds. There is still sharp demand for secondhand chips, but many of the secondary-market deals that inspire optimism are for small amounts of GPUs.",
+    "final_summary": "Billions of dollars’ worth of debt collateralized by Nvidia GPU chips are being sold on public markets and held by institutional investors and pension funds. The loans depend on the chips retaining value when sold on secondary markets; if they do not, many holders could end up with worthless bonds. Demand for secondhand chips remains high, but most secondary‑market deals involve small amounts of GPUs.",
+    "summary_source": "groq",
+    "image": null,
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "chips",
+      "bonds",
+      "holding",
+      "left",
+      "worthless",
+      "market",
+      "secondhand",
+      "secondary",
+      "gpu",
+      "markets",
+      "sold",
+      "ai chip"
+    ],
+    "relevance_score": 37.95,
+    "impact_score": 0.0,
+    "content_type": null,
+    "text_source": "feed_summary",
+    "sources": [
+      {
+        "name": "TLDR AI",
+        "url": "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market?CMP=Share_AndroidApp_Other"
+      }
+    ],
+    "published_at": "2026-12-25T00:00:00+00:00",
+    "updated_at": "2026-12-26T06:31:34.976398+00:00",
+    "rank_score": 20.23,
     "signal_score": 2
   },
   {
@@ -4731,7 +5067,7 @@
     ],
     "published_at": "2026-12-22T17:39:02+00:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 20.95,
+    "rank_score": 19.99,
     "signal_score": 2
   },
   {
@@ -4773,7 +5109,7 @@
     ],
     "published_at": "2026-12-24T00:00:00-05:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 20.84,
+    "rank_score": 19.87,
     "signal_score": 2
   },
   {
@@ -4815,7 +5151,7 @@
     ],
     "published_at": "2026-12-16T09:42:06+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 20.83,
+    "rank_score": 19.86,
     "signal_score": 2
   },
   {
@@ -4857,7 +5193,7 @@
     ],
     "published_at": "2026-12-22T00:00:00+00:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 20.72,
+    "rank_score": 19.75,
     "signal_score": 2
   },
   {
@@ -4899,7 +5235,7 @@
     ],
     "published_at": "2026-12-22T19:32:14.894699+00:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 20.57,
+    "rank_score": 19.6,
     "signal_score": 2
   },
   {
@@ -4940,7 +5276,7 @@
     ],
     "published_at": "2026-12-18T00:00:00+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 20.5,
+    "rank_score": 19.53,
     "signal_score": 2,
     "image": null
   },
@@ -4983,7 +5319,7 @@
     ],
     "published_at": "2026-12-25T00:00:00-05:00",
     "updated_at": "2026-12-25T18:55:12.223340+00:00",
-    "rank_score": 20.44,
+    "rank_score": 19.47,
     "signal_score": 2
   },
   {
@@ -5025,7 +5361,7 @@
     ],
     "published_at": "2026-12-23T00:00:00+00:00",
     "updated_at": "2026-12-24T06:37:23.310956+00:00",
-    "rank_score": 20.18,
+    "rank_score": 19.22,
     "signal_score": 2
   },
   {
@@ -5065,7 +5401,7 @@
     ],
     "published_at": "2026-12-15T00:00:00+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 19.82,
+    "rank_score": 18.86,
     "signal_score": 2,
     "image": null
   },
@@ -5108,7 +5444,7 @@
     ],
     "published_at": "2026-12-20T00:00:00+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 19.73,
+    "rank_score": 18.76,
     "signal_score": 2
   },
   {
@@ -5150,7 +5486,7 @@
     ],
     "published_at": "2026-12-23T00:00:00+00:00",
     "updated_at": "2026-12-25T06:49:54.757781+00:00",
-    "rank_score": 19.68,
+    "rank_score": 18.72,
     "signal_score": 2
   },
   {
@@ -5190,7 +5526,7 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 19.44,
+    "rank_score": 18.47,
     "signal_score": 2,
     "image": null
   },
@@ -5233,49 +5569,8 @@
     ],
     "published_at": "2026-12-23T00:00:00+00:00",
     "updated_at": "2026-12-25T06:49:54.757781+00:00",
-    "rank_score": 19.4,
+    "rank_score": 18.43,
     "signal_score": 2
-  },
-  {
-    "id": "0c42f57d5906",
-    "title": "GitHub - MemPalace/mempalace: The best-benchmarked open-source AI memory system. And it's free.",
-    "url": "https://github.com/MemPalace/mempalace",
-    "site": "github.com",
-    "author": null,
-    "word_count": 2272,
-    "summary": "Verbatim storage, pluggable backend, 96.6% R@5 raw on LongMemEval — zero API calls. MemPalace has no other official websites. The only official sources are this GitHub repository, the PyPI package, and the docs at mempalaceofficial.com. Any other domain (including .tech, .net, or other .com variants) is an impostor and may distribute malware. Use the Claude Code retention setup checklist. MemPalace stores your conversation history as verbatim text and retrieves it with semantic search. It does not summarize, extract, or paraphrase. The index is structured — people and projects become wings, topics become rooms, and original content lives in drawers — so searches can be scoped rather than run against a flat corpus. the system. Nothing leaves your machine unless you opt in. Architecture, concepts, and mining flows: mempalaceofficial.com/concepts/the-palace. Install the MemPalace skills first, then ask your coding agent to set up MemPalace.",
-    "nlp_summary": "Verbatim storage, pluggable backend, 96.6% R@5 raw on LongMemEval — zero API calls. MemPalace has no other official websites. The only official sources are this GitHub repository, the PyPI package, and the docs at mempalaceofficial.com. Any other domain (including .tech, .net, or other .com variants) is an impostor and may distribute malware. Use the Claude Code retention setup checklist. MemPalace stores your conversation history as verbatim text and retrieves it with semantic search. It does not summarize, extract, or paraphrase. The index is structured — people and projects become wings, topics become rooms, and original content lives in drawers — so searches can be scoped rather than run against a flat corpus. the system. Nothing leaves your machine unless you opt in. Architecture, concepts, and mining flows: mempalaceofficial.com/concepts/the-palace. Install the MemPalace skills first, then ask your coding agent to set up MemPalace.",
-    "final_summary": null,
-    "category": "Software Engineering",
-    "keywords": [
-      "mempalace",
-      "official",
-      "com",
-      "websites",
-      "mempalaceofficial",
-      "concepts",
-      "github",
-      "verbatim",
-      "does",
-      "extract",
-      "leaves",
-      "machine"
-    ],
-    "relevance_score": 50.0,
-    "impact_score": 11.0,
-    "content_type": "github_repository",
-    "text_source": "article",
-    "sources": [
-      {
-        "name": "GitHub Trending",
-        "url": "https://github.com/MemPalace/mempalace"
-      }
-    ],
-    "published_at": "2026-12-18T04:46:23.768623+00:00",
-    "updated_at": "2026-12-18T04:46:36.923229+00:00",
-    "rank_score": 19.22,
-    "signal_score": 2,
-    "image": "https://opengraph.githubassets.com/6e32493fff7009a1501805a717572c85b0b4f9fd43c10e2f07445fd2cd7c14ce/MemPalace/mempalace"
   },
   {
     "id": "46cdc0a27f89",
@@ -5316,8 +5611,49 @@
     ],
     "published_at": "2026-12-21T18:48:11+00:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 19.22,
+    "rank_score": 18.26,
     "signal_score": 2
+  },
+  {
+    "id": "0c42f57d5906",
+    "title": "GitHub - MemPalace/mempalace: The best-benchmarked open-source AI memory system. And it's free.",
+    "url": "https://github.com/MemPalace/mempalace",
+    "site": "github.com",
+    "author": null,
+    "word_count": 2272,
+    "summary": "Verbatim storage, pluggable backend, 96.6% R@5 raw on LongMemEval — zero API calls. MemPalace has no other official websites. The only official sources are this GitHub repository, the PyPI package, and the docs at mempalaceofficial.com. Any other domain (including .tech, .net, or other .com variants) is an impostor and may distribute malware. Use the Claude Code retention setup checklist. MemPalace stores your conversation history as verbatim text and retrieves it with semantic search. It does not summarize, extract, or paraphrase. The index is structured — people and projects become wings, topics become rooms, and original content lives in drawers — so searches can be scoped rather than run against a flat corpus. the system. Nothing leaves your machine unless you opt in. Architecture, concepts, and mining flows: mempalaceofficial.com/concepts/the-palace. Install the MemPalace skills first, then ask your coding agent to set up MemPalace.",
+    "nlp_summary": "Verbatim storage, pluggable backend, 96.6% R@5 raw on LongMemEval — zero API calls. MemPalace has no other official websites. The only official sources are this GitHub repository, the PyPI package, and the docs at mempalaceofficial.com. Any other domain (including .tech, .net, or other .com variants) is an impostor and may distribute malware. Use the Claude Code retention setup checklist. MemPalace stores your conversation history as verbatim text and retrieves it with semantic search. It does not summarize, extract, or paraphrase. The index is structured — people and projects become wings, topics become rooms, and original content lives in drawers — so searches can be scoped rather than run against a flat corpus. the system. Nothing leaves your machine unless you opt in. Architecture, concepts, and mining flows: mempalaceofficial.com/concepts/the-palace. Install the MemPalace skills first, then ask your coding agent to set up MemPalace.",
+    "final_summary": null,
+    "category": "Software Engineering",
+    "keywords": [
+      "mempalace",
+      "official",
+      "com",
+      "websites",
+      "mempalaceofficial",
+      "concepts",
+      "github",
+      "verbatim",
+      "does",
+      "extract",
+      "leaves",
+      "machine"
+    ],
+    "relevance_score": 50.0,
+    "impact_score": 11.0,
+    "content_type": "github_repository",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "GitHub Trending",
+        "url": "https://github.com/MemPalace/mempalace"
+      }
+    ],
+    "published_at": "2026-12-18T04:46:23.768623+00:00",
+    "updated_at": "2026-12-18T04:46:36.923229+00:00",
+    "rank_score": 18.25,
+    "signal_score": 2,
+    "image": "https://opengraph.githubassets.com/6e32493fff7009a1501805a717572c85b0b4f9fd43c10e2f07445fd2cd7c14ce/MemPalace/mempalace"
   },
   {
     "id": "93499cf08ecc",
@@ -5358,7 +5694,7 @@
     ],
     "published_at": "2026-12-21T04:07:13+00:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 19.11,
+    "rank_score": 18.15,
     "signal_score": 2
   },
   {
@@ -5398,7 +5734,7 @@
     ],
     "published_at": "2026-12-14T00:00:00+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 19.06,
+    "rank_score": 18.09,
     "signal_score": 2,
     "image": "https://res.cloudinary.com/dzawgnnlr/image/upload/c_fill,g_auto,w_1200,h_630/analysis/ai-software-cycle/diagram-cycle-v2-35f8fd96bb51.png"
   },
@@ -5440,7 +5776,7 @@
     ],
     "published_at": "2026-12-17T00:00:00+00:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 18.85,
+    "rank_score": 17.89,
     "signal_score": 2,
     "image": "https://repository-images.githubusercontent.com/1500150563/21c6120e-1a23-463b-9e92-79cdfab78f07"
   },
@@ -5483,7 +5819,7 @@
     ],
     "published_at": "2026-12-21T00:00:00-05:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 18.6,
+    "rank_score": 17.63,
     "signal_score": 2
   },
   {
@@ -5525,7 +5861,7 @@
     ],
     "published_at": "2026-12-21T00:00:00-05:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 18.52,
+    "rank_score": 17.55,
     "signal_score": 2
   },
   {
@@ -5566,7 +5902,7 @@
     ],
     "published_at": "2026-12-17T02:11:29+00:00",
     "updated_at": "2026-12-19T06:54:19.088955+00:00",
-    "rank_score": 18.49,
+    "rank_score": 17.52,
     "signal_score": 2,
     "image": "https://tldr.takara.ai/api/og?id=2612.27759"
   },
@@ -5609,7 +5945,7 @@
     ],
     "published_at": "2026-12-23T00:00:00+00:00",
     "updated_at": "2026-12-24T06:37:23.310956+00:00",
-    "rank_score": 18.37,
+    "rank_score": 17.4,
     "signal_score": 2
   },
   {
@@ -5651,7 +5987,7 @@
     ],
     "published_at": "2026-12-24T00:00:00-05:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 18.29,
+    "rank_score": 17.32,
     "signal_score": 2
   },
   {
@@ -5692,7 +6028,7 @@
     ],
     "published_at": "2026-12-18T00:00:00-05:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 18.27,
+    "rank_score": 17.31,
     "signal_score": 2,
     "image": null
   },
@@ -5735,7 +6071,7 @@
     ],
     "published_at": "2026-12-17T09:55:12+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 18.19,
+    "rank_score": 17.22,
     "signal_score": 2
   },
   {
@@ -5777,7 +6113,7 @@
     ],
     "published_at": "2026-12-22T19:32:14.894156+00:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 17.99,
+    "rank_score": 17.02,
     "signal_score": 2
   },
   {
@@ -5819,7 +6155,7 @@
     ],
     "published_at": "2026-12-22T19:32:14.894989+00:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 17.92,
+    "rank_score": 16.95,
     "signal_score": 2
   },
   {
@@ -5861,7 +6197,7 @@
     ],
     "published_at": "2026-12-23T00:00:00+00:00",
     "updated_at": "2026-12-25T06:49:54.757781+00:00",
-    "rank_score": 17.66,
+    "rank_score": 16.7,
     "signal_score": 2
   },
   {
@@ -5903,7 +6239,7 @@
     ],
     "published_at": "2026-12-22T07:15:58+00:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 17.63,
+    "rank_score": 16.66,
     "signal_score": 2
   },
   {
@@ -5945,7 +6281,7 @@
     ],
     "published_at": "2026-12-17T06:14:29+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 17.52,
+    "rank_score": 16.55,
     "signal_score": 2
   },
   {
@@ -5987,7 +6323,7 @@
     ],
     "published_at": "2026-12-24T19:02:42.017127+00:00",
     "updated_at": "2026-12-25T06:49:54.757781+00:00",
-    "rank_score": 17.49,
+    "rank_score": 16.53,
     "signal_score": 2
   },
   {
@@ -6027,7 +6363,7 @@
     ],
     "published_at": "2026-12-18T04:19:18.435175+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 17.0,
+    "rank_score": 16.03,
     "signal_score": 2,
     "image": "https://opengraph.githubassets.com/766a3c6b9f3cc02a5f03ec83b34cdc660e0019247090fcf393b7f218bd2a6d53/BitterSecurity/Decepticon"
   },
@@ -6070,7 +6406,7 @@
     ],
     "published_at": "2026-12-21T19:52:37+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 16.63,
+    "rank_score": 15.66,
     "signal_score": 2
   },
   {
@@ -6112,7 +6448,7 @@
     ],
     "published_at": "2026-12-25T00:00:00-05:00",
     "updated_at": "2026-12-25T18:55:12.223340+00:00",
-    "rank_score": 16.5,
+    "rank_score": 15.54,
     "signal_score": 2
   },
   {
@@ -6152,7 +6488,7 @@
     ],
     "published_at": "2026-12-18T04:19:18.438141+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 16.42,
+    "rank_score": 15.45,
     "signal_score": 2,
     "image": "https://repository-images.githubusercontent.com/39464018/58649580-eca4-11ea-844d-c2ddca24b226"
   },
@@ -6195,7 +6531,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 16.05,
+    "rank_score": 15.08,
     "signal_score": 2
   },
   {
@@ -6237,8 +6573,8 @@
     ],
     "published_at": "2026-12-22T00:00:00-05:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 15.91,
-    "signal_score": 2
+    "rank_score": 14.94,
+    "signal_score": 1
   },
   {
     "id": "f3697a813726",
@@ -6279,8 +6615,8 @@
     ],
     "published_at": "2026-12-23T18:15:10+00:00",
     "updated_at": "2026-12-25T18:55:12.223340+00:00",
-    "rank_score": 15.88,
-    "signal_score": 2
+    "rank_score": 14.91,
+    "signal_score": 1
   },
   {
     "id": "f61fe8ce1dc7",
@@ -6319,8 +6655,8 @@
     ],
     "published_at": "2026-12-16T18:43:51+00:00",
     "updated_at": "2026-12-18T04:21:02.610703+00:00",
-    "rank_score": 15.71,
-    "signal_score": 2,
+    "rank_score": 14.75,
+    "signal_score": 1,
     "image": "https://tldr.takara.ai/api/og?id=2612.27170"
   },
   {
@@ -6361,8 +6697,8 @@
     ],
     "published_at": "2026-12-17T00:00:00+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 15.52,
-    "signal_score": 2,
+    "rank_score": 14.55,
+    "signal_score": 1,
     "image": "https://opengraph.githubassets.com/5822f1e2741404f5f56aa4970a43865cd1e676860b09c703914f9e3baf8bab9e/anthropics/rattle"
   },
   {
@@ -6404,8 +6740,8 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 15.52,
-    "signal_score": 2
+    "rank_score": 14.55,
+    "signal_score": 1
   },
   {
     "id": "234678a62386",
@@ -6446,8 +6782,8 @@
     ],
     "published_at": "2026-12-22T00:00:00+00:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 15.24,
-    "signal_score": 2
+    "rank_score": 14.27,
+    "signal_score": 1
   },
   {
     "id": "e62028d36c40",
@@ -6488,8 +6824,8 @@
     ],
     "published_at": "2026-12-20T00:00:00+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 15.23,
-    "signal_score": 2
+    "rank_score": 14.26,
+    "signal_score": 1
   },
   {
     "id": "74ab684e386f",
@@ -6530,8 +6866,8 @@
     ],
     "published_at": "2026-12-22T00:57:15+00:00",
     "updated_at": "2026-12-24T06:37:23.310956+00:00",
-    "rank_score": 15.13,
-    "signal_score": 2
+    "rank_score": 14.17,
+    "signal_score": 1
   },
   {
     "id": "cb1aa7b1a562",
@@ -6572,8 +6908,8 @@
     ],
     "published_at": "2026-12-21T16:59:39+00:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 15.11,
-    "signal_score": 2
+    "rank_score": 14.14,
+    "signal_score": 1
   },
   {
     "id": "c34d92a84233",
@@ -6612,7 +6948,7 @@
     ],
     "published_at": "2026-12-16T05:07:30+00:00",
     "updated_at": "2026-12-18T04:21:02.610703+00:00",
-    "rank_score": 14.82,
+    "rank_score": 13.86,
     "signal_score": 1,
     "image": "https://tldr.takara.ai/api/og?id=2612.25899"
   },
@@ -6654,7 +6990,7 @@
     ],
     "published_at": "2026-12-17T07:33:35+00:00",
     "updated_at": "2026-12-19T06:54:19.088955+00:00",
-    "rank_score": 14.57,
+    "rank_score": 13.6,
     "signal_score": 1,
     "image": "https://tldr.takara.ai/api/og?id=2612.28098"
   },
@@ -6695,7 +7031,7 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 14.49,
+    "rank_score": 13.52,
     "signal_score": 1,
     "image": null
   },
@@ -6738,7 +7074,7 @@
     ],
     "published_at": "2026-12-20T00:00:00+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 14.44,
+    "rank_score": 13.47,
     "signal_score": 1
   },
   {
@@ -6780,7 +7116,7 @@
     ],
     "published_at": "2026-12-24T00:00:00-05:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 14.42,
+    "rank_score": 13.45,
     "signal_score": 1
   },
   {
@@ -6822,7 +7158,7 @@
     ],
     "published_at": "2026-12-23T00:00:00+00:00",
     "updated_at": "2026-12-25T06:49:54.757781+00:00",
-    "rank_score": 14.37,
+    "rank_score": 13.41,
     "signal_score": 1
   },
   {
@@ -6864,7 +7200,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 13.74,
+    "rank_score": 12.77,
     "signal_score": 1
   },
   {
@@ -6906,49 +7242,49 @@
     ],
     "published_at": "2026-12-16T09:12:18+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 13.41,
+    "rank_score": 12.45,
     "signal_score": 1
   },
   {
-    "id": "c38f326ed670",
-    "title": "GitHub - anomalyco/blood: A stupidly fast language for building anything.",
-    "url": "https://github.com/anomalyco/blood",
-    "site": "github.com",
-    "author": null,
-    "word_count": 1139,
-    "summary": "Blood is a systems programming language that compiles to native code and WebAssembly. It offers incremental checks, compile‑time ownership verification, and structured concurrency, but its cryptography and TLS are unaudited and it is not yet production ready. The repository includes libraries for UI, SQL, HTTP, and small WebAssembly binaries.",
-    "nlp_summary": "Blood is early pre-alpha and will change a lot, with no backward compatibility before 1.0. The ownership checker has known gaps. The cryptography and TLS are unaudited. Do not use them in production. Blood is a systems programming language. It compiles to native code and WebAssembly. - Incremental checks. blood check reuses earlier results, and blood test skips tests whose results can't have changed. In Blood's own 3.6 million lines, checking a one-line change to a compiler function took about 0.2 seconds. - Easy to test. Functions list the services they use, such as the file system or the clock, so tests can replace them. The compiler resolves service calls at compile time. - Property-based testing runs a test with generated input and shrinks failures to small examples. - Model checking tests a condition in every reachable state of a finite model, using the verify library. - Memory safety. Blood checks ownership at compile time, with no garbage collector and no lifetime parameters. - Structured concurrency. Tasks can race, run in parallel or have a time limit. A scope waits for all of its tasks before it returns. - Compile-time code generation. @derive generates JSON, command-line and HTTP code. - Batteries included. The repository includes libraries for native UI, SQL, HTTP and more. - Small WebAssembly. Our benchmark module is 25% to 27% smaller than the Rust version after gzip compression.",
-    "final_summary": "Blood is a systems programming language that compiles to native code and WebAssembly. It offers incremental checks, compile‑time ownership verification, and structured concurrency, but its cryptography and TLS are unaudited and it is not yet production ready. The repository includes libraries for UI, SQL, HTTP, and small WebAssembly binaries.",
+    "id": "d6fee5417e80",
+    "title": "Meta AI could take traffic from publishers, its own staff warned",
+    "url": "https://thenextweb.com/news/meta-ai-publishers-traffic-entrepreneur-court-filing",
+    "site": "thenextweb.com",
+    "author": "Ana-Maria Stanciuc",
+    "word_count": 593,
+    "summary": "Meta staff warned that its AI assistant could divert readers from publishers, citing a risk of driving traffic away from original sites. The filing notes that Meta used about 715,000 publisher web pages to train Llama 4 and that only 0.24% of its answers linked to external sources. Meta denies wrongdoing and claims any copying was fair use.",
+    "nlp_summary": "Meta staff listed taking readers away from publishers as a risk of its AI assistant, according to a court filing made public on Wednesday. The filing comes from Entrepreneur Media, which publishes Entrepreneur magazine. Meta denies breaking the law and says that any copying was fair use. An earlier version, filed last week, hid most of the evidence. The remark about benefits comes from a discussion on whether Meta AI should use publishers' posts. Staff listed it as a risk, next to the danger of driving traffic away from publishers' links. One person summed it up: \"Value to users is in opposition to value to publishers.\" A participant in the Meta discussion, quoted in the filing In another document, staff wrote that \"we are disintermediating websites\". In other words, people get the answer from Meta AI and never visit the site it came from. Meta also had a business reason to keep people inside its apps. In one internal test, only 0.24% of Meta AI's answers linked to any outside source. Entrepreneur says that Meta trained its Llama models on its how-to business books, then offered the same advice for free. Meta admits that it used about 715,000 web page records from the publisher's sites to train Llama 4. Meta has never studied whether its AI reduces book sales or visits to publishers' sites, the filing says. Meta's news deals cost it more than $100m a year, its head of licensing testified. Meta paid another $4.39m a year to train its AI on the archive. Entrepreneur says that Meta never approached it. Publishers in Europe are fighting Meta over similar questions. He sided with Meta in an earlier case because the authors had no evidence of lost sales. Entrepreneur wants him to rule against Meta before trial, and a hearing is set for 25 February.",
+    "final_summary": "Meta staff warned that its AI assistant could divert readers from publishers, citing a risk of driving traffic away from original sites. The filing notes that Meta used about 715,000 publisher web pages to train Llama 4 and that only 0.24% of its answers linked to external sources. Meta denies wrongdoing and claims any copying was fair use.",
     "summary_source": "groq",
-    "image": "https://opengraph.githubassets.com/00fb1783e39488c5d1b5a73eb467636dce658a660a8674a1064d08f707831c41/anomalyco/blood",
-    "category": "Software Engineering",
+    "image": null,
+    "category": "AI / Machine Learning",
     "keywords": [
-      "blood",
-      "production",
-      "time",
-      "language",
-      "ownership",
-      "tests",
-      "cryptography",
-      "tls",
-      "unaudited",
-      "tasks",
-      "compile",
-      "change"
+      "meta",
+      "publishers",
+      "entrepreneur",
+      "filing",
+      "says",
+      "evidence",
+      "books",
+      "week",
+      "staff",
+      "trial",
+      "llama",
+      "compared"
     ],
-    "relevance_score": 48.17,
-    "impact_score": 30.0,
-    "content_type": "github_repository",
+    "relevance_score": 21.54,
+    "impact_score": 10.0,
+    "content_type": "news_article",
     "text_source": "article",
     "sources": [
       {
         "name": "TLDR AI",
-        "url": "https://github.com/anomalyco/blood"
+        "url": "https://thenextweb.com/news/meta-ai-publishers-traffic-entrepreneur-court-filing"
       }
     ],
-    "published_at": "2026-12-12T00:00:00+00:00",
-    "updated_at": "2026-12-24T06:37:23.310956+00:00",
-    "rank_score": 13.33,
+    "published_at": "2026-12-24T00:00:00+00:00",
+    "updated_at": "2026-12-26T06:31:34.976398+00:00",
+    "rank_score": 12.38,
     "signal_score": 1
   },
   {
@@ -6990,7 +7326,7 @@
     ],
     "published_at": "2026-12-23T00:00:00+00:00",
     "updated_at": "2026-12-25T06:49:54.757781+00:00",
-    "rank_score": 13.22,
+    "rank_score": 12.25,
     "signal_score": 1
   },
   {
@@ -7030,7 +7366,7 @@
     ],
     "published_at": "2026-12-15T00:00:00+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 13.2,
+    "rank_score": 12.23,
     "signal_score": 1,
     "image": "https://i0.wp.com/stratechery.com/wp-content/uploads/2026/12/ai-computer-2-2.png?fit=1200%2C900&ssl=1"
   },
@@ -7073,7 +7409,7 @@
     ],
     "published_at": "2026-12-22T00:00:00-05:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 13.15,
+    "rank_score": 12.18,
     "signal_score": 1
   },
   {
@@ -7113,7 +7449,7 @@
     ],
     "published_at": "2026-12-18T04:19:18.435175+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 12.55,
+    "rank_score": 11.58,
     "signal_score": 1,
     "image": "https://repository-images.githubusercontent.com/74627617/c844cfba-1158-4aa9-9b48-ee3700fb5177"
   },
@@ -7156,7 +7492,49 @@
     ],
     "published_at": "2026-12-20T00:00:00+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 12.44,
+    "rank_score": 11.47,
+    "signal_score": 1
+  },
+  {
+    "id": "6b682cef98c6",
+    "title": "baby steps",
+    "url": "https://smallcultfollowing.com/babysteps/blog/2026/12/24/runtime-safety/",
+    "site": "smallcultfollowing.com",
+    "author": null,
+    "word_count": 2452,
+    "summary": "The article discusses extending Rust to prove runtime safety for both unsafe and safe code, using the Verus tool. It shows that Verus can verify common safety properties such as integer overflows, out‑of‑bounds indices, and failed assertions. The goal is to integrate these proofs into stable Rust libraries so they can be checked in continuous integration.",
+    "nlp_summary": "I wrote in my earlier post on Rust in 2027 that Rust's goal should be to make proven runtime safety the new normal. The \"proven\" part means that we would prove that all of your unsafe code is sound. The \"runtime safety\" part means we'd also prove that your safe code avoids errors like integer overflows, out-of-bounds indices, and failed assertions that can make it panic. We show what is possible today with Verus – which is quite a lot! – and then look at what it would take to make this feel like a fully integrated part of Rust. Anyway, if you like Rust, you've probably heard of memory safety. The first is that the Rust compiler assumes that unsafe code is sound. As a starting goal, we want to have every widely used Rust library proven to be runtime safe. Agents seem able to work with common tools, so that helps. - The tooling must work on stable so that libraries can integrate it into their CI. - We need to extend the language with more kinds of annotations, like contracts, so that function signatures can carry richer information. - Consumers that aren't trying to use verification should be able to ignore these contracts. One nice thing, though, is that you only have to use that stable toolchain to do verification: you can have a library that can be consumed by any stable release so long as you use the correct pinned toolchain in your CI when you do checks. However, modular checking does mean you need to be able to put more information into the signature than Rust has today. When Verus checks read_temperature, it gets to assume the requires clause. In Verus today, we can wrap the reading in a Rust newtype and give it a type invariant. The proof line lets Verus use that bound on prev, and Verus checks it again when we construct the next reading.",
+    "final_summary": "The article discusses extending Rust to prove runtime safety for both unsafe and safe code, using the Verus tool. It shows that Verus can verify common safety properties such as integer overflows, out‑of‑bounds indices, and failed assertions. The goal is to integrate these proofs into stable Rust libraries so they can be checked in continuous integration.",
+    "summary_source": "groq",
+    "image": null,
+    "category": "Software Engineering",
+    "keywords": [
+      "rust",
+      "verus",
+      "checks",
+      "reading",
+      "runtime",
+      "safety",
+      "code",
+      "safe",
+      "prove",
+      "caller",
+      "things",
+      "contract"
+    ],
+    "relevance_score": 22.46,
+    "impact_score": 6.0,
+    "content_type": "engineering_blog",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "TLDR AI",
+        "url": "https://smallcultfollowing.com/babysteps/blog/2026/12/24/runtime-safety/"
+      }
+    ],
+    "published_at": "2026-12-24T00:00:00+00:00",
+    "updated_at": "2026-12-26T06:31:34.976398+00:00",
+    "rank_score": 11.33,
     "signal_score": 1
   },
   {
@@ -7197,7 +7575,7 @@
     ],
     "published_at": "2026-12-17T01:25:01+00:00",
     "updated_at": "2026-12-19T06:54:19.088955+00:00",
-    "rank_score": 11.88,
+    "rank_score": 10.91,
     "signal_score": 1,
     "image": "https://tldr.takara.ai/api/og?id=2612.27728"
   },
@@ -7240,7 +7618,49 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 11.83,
+    "rank_score": 10.86,
+    "signal_score": 1
+  },
+  {
+    "id": "aee581f8a6ca",
+    "title": "Can we “prove” a browser spec?",
+    "url": "https://nolanlawson.com/2026/12/24/can-we-prove-a-browser-spec/",
+    "site": "nolanlawson.com",
+    "author": null,
+    "word_count": 1026,
+    "summary": "A researcher used Opus 5.5 to formally prove the IndexedDB spec in Lean, aiming to uncover browser bugs. The effort produced nine new bugs—three each in Chromium, Firefox, and WebKit—after manual verification and reproduction. The work showed that the Lean approach offered little advantage over traditional fuzzing techniques.",
+    "nlp_summary": "In particular, could we discover odd edge cases, find new browser bugs, or reveal inconsistencies in the spec itself? My process was essentially to ask Opus 5.5 to \"prove\" the spec in Lean, with an eye towards discovering new browser bugs or bugs in the spec itself. But in the end I did file 9 bugs on browsers: 3 on Chromium, 3 on Firefox, and 3 on WebKit (in a pleasing bit of symmetry). I didn't want to just dump a pile of LLM slop on the maintainers (they get plenty of that already), so for each of these bugs, I did the tedious human toil of checking for duplicates, refining the repro, and reproducing it myself. (I filed plenty of bugs on browsers in the pre-AI era, so this is not my first rodeo.) What's perhaps most interesting, however, is what using Lean did not teach us. In other words, if I had just told Claude \"find bugs in IndexedDB,\" it probably would have done largely the same thing. And largely its methodology would have involved similar techniques to fuzzers: in fact most of the browser bugs were found by just generating thousands of programs based on the model and then testing them against Chromium, Firefox, and WebKit. The Lean model might have helped a bit, but arguably a model in any language would have served just as well. (I did not run this experiment myself though, and the bugs are now found and reported, so it's hard to say.) That said, overall I think the results are impressive, although it's hard to be newly impressed by LLMs when they're already proving hundred-year-old math conjectures. Today I'm unsurprised that Claude built two largely spec-compliant IndexedDB implementations as a side effect of trying to formally prove the entire spec and find bugs in browsers.",
+    "final_summary": "A researcher used Opus 5.5 to formally prove the IndexedDB spec in Lean, aiming to uncover browser bugs. The effort produced nine new bugs—three each in Chromium, Firefox, and WebKit—after manual verification and reproduction. The work showed that the Lean approach offered little advantage over traditional fuzzing techniques.",
+    "summary_source": "groq",
+    "image": "https://nolanlawson.com/_astro/profile_17.lgRyMxhl_Z12XHH.jpeg",
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "spec",
+      "bugs",
+      "browser",
+      "claude",
+      "lean",
+      "prove",
+      "browsers",
+      "formal",
+      "did",
+      "indexeddb",
+      "just",
+      "largely"
+    ],
+    "relevance_score": 25.37,
+    "impact_score": 0.0,
+    "content_type": "news_article",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "TLDR AI",
+        "url": "https://nolanlawson.com/2026/12/24/can-we-prove-a-browser-spec/"
+      }
+    ],
+    "published_at": "2026-12-24T00:00:00+00:00",
+    "updated_at": "2026-12-26T06:31:34.976398+00:00",
+    "rank_score": 10.68,
     "signal_score": 1
   },
   {
@@ -7280,7 +7700,7 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 11.63,
+    "rank_score": 10.67,
     "signal_score": 1,
     "image": null
   },
@@ -7323,7 +7743,7 @@
     ],
     "published_at": "2026-12-24T00:00:00-05:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 11.37,
+    "rank_score": 10.4,
     "signal_score": 1
   },
   {
@@ -7365,7 +7785,7 @@
     ],
     "published_at": "2026-12-23T00:00:00+00:00",
     "updated_at": "2026-12-25T06:49:54.757781+00:00",
-    "rank_score": 11.32,
+    "rank_score": 10.35,
     "signal_score": 1
   },
   {
@@ -7407,7 +7827,49 @@
     ],
     "published_at": "2026-12-22T00:00:00-05:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 11.22,
+    "rank_score": 10.25,
+    "signal_score": 1
+  },
+  {
+    "id": "a7cdc52a0a5a",
+    "title": "Miss-Rate-Oriented Candidate Scoring for Human Trajectory Prediction",
+    "url": "https://tldr.takara.ai/p/2612.40600",
+    "site": "tldr.takara.ai",
+    "author": "Suguru Takeno; Kenta Imaizumi; Riku Inoue; Kazuhiko Murasaki; Takashi Sano",
+    "word_count": 134,
+    "summary": "Miss-Rate-Oriented Candidate Scoring (TACS) defines a candidate’s score as its predicted Miss Rate, modeling a distribution over final displacement error. TACS can estimate Miss Rate for any distance threshold at inference without retraining. Evaluated on three human trajectory datasets, TACS achieves the lowest Miss Rate in most cases and remains competitive in others.",
+    "nlp_summary": "In human trajectory prediction, multiple candidate trajectories are generated to represent multimodal futures, and each candidate is assigned a score. Existing scoring methods typically estimate either relative confidence among candidates or the prediction error itself, rather than the probability that a candidate will satisfy a given distance threshold. We propose threshold-adaptive candidate scoring (TACS), which defines the candidate score as its predicted Miss Rate. TACS models a distribution over the final displacement error (FDE), allowing a single model to estimate Miss Rate for arbitrary thresholds at inference without retraining. We evaluate TACS on three human trajectory prediction datasets and compare it with representative existing scoring methods under a common base model. Across three datasets and multiple distance thresholds, TACS achieves the lowest Miss Rate in most cases and remains competitive in the others.",
+    "final_summary": "Miss-Rate-Oriented Candidate Scoring (TACS) defines a candidate’s score as its predicted Miss Rate, modeling a distribution over final displacement error. TACS can estimate Miss Rate for any distance threshold at inference without retraining. Evaluated on three human trajectory datasets, TACS achieves the lowest Miss Rate in most cases and remains competitive in others.",
+    "summary_source": "groq",
+    "image": "https://tldr.takara.ai/api/og?id=2612.40600",
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "candidate",
+      "miss",
+      "rate",
+      "scoring",
+      "prediction",
+      "human",
+      "trajectory",
+      "tacs",
+      "score",
+      "multiple",
+      "datasets",
+      "threshold"
+    ],
+    "relevance_score": 22.56,
+    "impact_score": 0.0,
+    "content_type": "news_article",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "Takara Daily Papers",
+        "url": "https://tldr.takara.ai/p/2612.40600"
+      }
+    ],
+    "published_at": "2026-12-24T08:49:11+00:00",
+    "updated_at": "2026-12-26T06:31:34.976398+00:00",
+    "rank_score": 9.73,
     "signal_score": 1
   },
   {
@@ -7449,7 +7911,7 @@
     ],
     "published_at": "2026-12-20T15:45:13.288875+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 10.65,
+    "rank_score": 9.68,
     "signal_score": 1
   },
   {
@@ -7489,7 +7951,7 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 10.62,
+    "rank_score": 9.65,
     "signal_score": 1,
     "image": null
   },
@@ -7532,7 +7994,7 @@
     ],
     "published_at": "2026-12-23T00:00:00-05:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 10.61,
+    "rank_score": 9.65,
     "signal_score": 1
   },
   {
@@ -7574,7 +8036,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 10.58,
+    "rank_score": 9.62,
     "signal_score": 1
   },
   {
@@ -7616,7 +8078,7 @@
     ],
     "published_at": "2026-12-22T00:00:00+00:00",
     "updated_at": "2026-12-24T06:37:23.310956+00:00",
-    "rank_score": 10.35,
+    "rank_score": 9.38,
     "signal_score": 1
   },
   {
@@ -7658,7 +8120,7 @@
     ],
     "published_at": "2026-12-23T00:00:00-05:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 10.31,
+    "rank_score": 9.35,
     "signal_score": 1
   },
   {
@@ -7700,7 +8162,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 10.12,
+    "rank_score": 9.15,
     "signal_score": 1
   },
   {
@@ -7742,7 +8204,7 @@
     ],
     "published_at": "2026-12-21T13:49:04+00:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 9.71,
+    "rank_score": 8.74,
     "signal_score": 1
   },
   {
@@ -7784,7 +8246,7 @@
     ],
     "published_at": "2026-12-22T12:33:35+00:00",
     "updated_at": "2026-12-24T06:37:23.310956+00:00",
-    "rank_score": 9.32,
+    "rank_score": 8.35,
     "signal_score": 1
   },
   {
@@ -7826,7 +8288,7 @@
     ],
     "published_at": "2026-12-23T00:00:00+00:00",
     "updated_at": "2026-12-24T06:37:23.310956+00:00",
-    "rank_score": 9.09,
+    "rank_score": 8.12,
     "signal_score": 1
   },
   {
@@ -7868,7 +8330,7 @@
     ],
     "published_at": "2026-12-22T08:21:57+00:00",
     "updated_at": "2026-12-24T06:37:23.310956+00:00",
-    "rank_score": 8.38,
+    "rank_score": 7.41,
     "signal_score": 1
   },
   {
@@ -7910,7 +8372,7 @@
     ],
     "published_at": "2026-12-16T14:30:06+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 8.29,
+    "rank_score": 7.32,
     "signal_score": 1
   },
   {
@@ -7952,7 +8414,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 7.97,
+    "rank_score": 7.0,
     "signal_score": 1
   },
   {
@@ -7992,7 +8454,7 @@
     ],
     "published_at": "2026-12-16T13:13:52+00:00",
     "updated_at": "2026-12-18T04:21:02.610703+00:00",
-    "rank_score": 7.82,
+    "rank_score": 6.85,
     "signal_score": 1,
     "image": "https://tldr.takara.ai/api/og?id=2612.26537"
   },
@@ -8035,7 +8497,7 @@
     ],
     "published_at": "2026-12-15T03:31:37+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 7.78,
+    "rank_score": 6.81,
     "signal_score": 1
   },
   {
@@ -8076,7 +8538,7 @@
     ],
     "published_at": "2026-12-18T00:00:00-05:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 7.76,
+    "rank_score": 6.79,
     "signal_score": 1,
     "image": null
   },
@@ -8117,7 +8579,7 @@
     ],
     "published_at": "2026-12-16T05:38:34+00:00",
     "updated_at": "2026-12-18T04:21:02.610703+00:00",
-    "rank_score": 7.41,
+    "rank_score": 6.44,
     "signal_score": 1,
     "image": "https://tldr.takara.ai/api/og?id=2612.25938"
   },
@@ -8159,7 +8621,7 @@
     ],
     "published_at": "2026-12-17T00:00:00+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 6.68,
+    "rank_score": 5.71,
     "signal_score": 1,
     "image": "https://images.ctfassets.net/vb2n37v5ldjn/13UgQaJTGOMpL31GvwC1KD/df7dcb9d63176869080c346ba1965cbd/liquid-software-opengraph.jpg?w=1200&h=630&fit=fill&f=center&fm=jpg&q=85"
   },
@@ -8201,7 +8663,7 @@
     ],
     "published_at": "2026-12-18T00:00:00-05:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 6.55,
+    "rank_score": 5.58,
     "signal_score": 1,
     "image": null
   },
@@ -8244,7 +8706,7 @@
     ],
     "published_at": "2026-12-17T08:28:27+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 6.55,
+    "rank_score": 5.58,
     "signal_score": 1
   },
   {
@@ -8284,7 +8746,7 @@
     ],
     "published_at": "2026-12-17T00:00:00+00:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 6.0,
+    "rank_score": 5.03,
     "signal_score": 1,
     "image": "https://assets.claude.com/cf14c0d1a64956bd9e98ebce5e1789946ed4b72b.jpg"
   },
@@ -8327,7 +8789,7 @@
     ],
     "published_at": "2026-12-16T15:15:50+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 5.6,
+    "rank_score": 4.63,
     "signal_score": 1
   },
   {
@@ -8367,7 +8829,7 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 5.04,
+    "rank_score": 4.07,
     "signal_score": 1,
     "image": null
   },
@@ -8408,7 +8870,7 @@
     ],
     "published_at": "2026-12-14T00:00:00+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 5.01,
+    "rank_score": 4.04,
     "signal_score": 1,
     "image": "https://substackcdn.com/image/fetch/$s_!LQz3!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff8f6e781-12ad-4f9f-8677-2a4bc0d27148_1456x816.png"
   },
@@ -8449,7 +8911,7 @@
     ],
     "published_at": "2026-12-16T07:20:28+00:00",
     "updated_at": "2026-12-18T04:21:02.610703+00:00",
-    "rank_score": 4.87,
+    "rank_score": 3.9,
     "signal_score": 1,
     "image": "https://tldr.takara.ai/api/og?id=2612.26037"
   },
@@ -8491,7 +8953,7 @@
     ],
     "published_at": "2026-12-17T13:59:19+00:00",
     "updated_at": "2026-12-19T06:54:19.088955+00:00",
-    "rank_score": 4.66,
+    "rank_score": 3.69,
     "signal_score": 1,
     "image": "https://tldr.takara.ai/api/og?id=2612.28717"
   },
@@ -8532,7 +8994,7 @@
     ],
     "published_at": "2026-12-16T16:20:31+00:00",
     "updated_at": "2026-12-18T04:21:02.610703+00:00",
-    "rank_score": 3.39,
+    "rank_score": 2.42,
     "signal_score": 1,
     "image": "https://tldr.takara.ai/api/og?id=2612.26885"
   },
@@ -8574,7 +9036,7 @@
     ],
     "published_at": "2026-12-19T06:25:11.519572+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 3.08,
+    "rank_score": 2.11,
     "signal_score": 1,
     "image": "https://opengraph.githubassets.com/905e3919e7f05fca5224ac65d694f015a71c73d73ce652c3ae83ef700a5b164e/HKUDS/Vibe-Trading"
   },
@@ -8616,7 +9078,7 @@
     ],
     "published_at": "2026-12-19T06:25:11.520609+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 2.4,
+    "rank_score": 1.44,
     "signal_score": 1,
     "image": "https://opengraph.githubassets.com/f26d19eb82ca46499ae23143d2ad52a306a283bf9e77cef0b4e2a9376b553795/mbillow/localthings"
   },
@@ -8659,7 +9121,7 @@
     ],
     "published_at": "2026-12-16T04:47:31+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 2.34,
+    "rank_score": 1.38,
     "signal_score": 1
   },
   {
@@ -8699,7 +9161,7 @@
     ],
     "published_at": "2026-12-15T00:00:00+00:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 2.23,
+    "rank_score": 1.27,
     "signal_score": 1,
     "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/lyria_blog_social-share_16-9.width-1300.png"
   },
@@ -8741,7 +9203,7 @@
     ],
     "published_at": "2026-12-19T06:25:11.520609+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 1.96,
+    "rank_score": 0.99,
     "signal_score": 1,
     "image": "https://opengraph.githubassets.com/5fad94308df15b6a1125d96add62e5db33394d899871abed3f8db2f536934952/timschneeb/awesome-shizuku"
   },
@@ -8784,7 +9246,7 @@
     ],
     "published_at": "2026-12-16T15:52:09+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 1.8,
+    "rank_score": 0.84,
     "signal_score": 1
   },
   {
@@ -8825,7 +9287,7 @@
     ],
     "published_at": "2026-12-18T00:00:00-05:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 1.7,
+    "rank_score": 0.73,
     "signal_score": 1,
     "image": null
   },
@@ -8866,7 +9328,7 @@
     ],
     "published_at": "2026-12-16T00:04:52+00:00",
     "updated_at": "2026-12-18T04:21:02.610703+00:00",
-    "rank_score": 1.43,
+    "rank_score": 0.46,
     "signal_score": 1,
     "image": "https://tldr.takara.ai/api/og?id=2612.25656"
   },
@@ -8909,7 +9371,7 @@
     ],
     "published_at": "2026-12-17T14:37:38+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 0.62,
+    "rank_score": 0,
     "signal_score": 1
   },
   {
@@ -8951,7 +9413,7 @@
     ],
     "published_at": "2026-12-16T10:16:22+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 0.14,
+    "rank_score": 0,
     "signal_score": 1
   },
   {
@@ -8993,7 +9455,7 @@
     ],
     "published_at": "2026-12-17T11:28:33+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 0.07,
+    "rank_score": 0,
     "signal_score": 1
   },
   {
