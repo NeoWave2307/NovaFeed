@@ -38,7 +38,7 @@
     ],
     "published_at": "2026-12-24T06:36:36.627601+00:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 61.07,
+    "rank_score": 60.02,
     "signal_score": 6
   },
   {
@@ -80,7 +80,7 @@
     ],
     "published_at": "2026-12-25T00:00:00-05:00",
     "updated_at": "2026-12-25T18:55:12.223340+00:00",
-    "rank_score": 58.93,
+    "rank_score": 57.89,
     "signal_score": 6
   },
   {
@@ -122,7 +122,7 @@
     ],
     "published_at": "2026-12-26T17:47:00.211397+00:00",
     "updated_at": "2026-12-26T17:47:50.346342+00:00",
-    "rank_score": 54.0,
+    "rank_score": 52.95,
     "signal_score": 5
   },
   {
@@ -164,7 +164,7 @@
     ],
     "published_at": "2026-12-24T06:36:36.626557+00:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 53.87,
+    "rank_score": 52.82,
     "signal_score": 5
   },
   {
@@ -206,7 +206,7 @@
     ],
     "published_at": "2026-12-24T00:00:00-05:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 52.75,
+    "rank_score": 51.7,
     "signal_score": 5
   },
   {
@@ -248,7 +248,7 @@
     ],
     "published_at": "2026-12-23T17:59:36+00:00",
     "updated_at": "2026-12-25T06:49:54.757781+00:00",
-    "rank_score": 52.42,
+    "rank_score": 51.37,
     "signal_score": 5
   },
   {
@@ -290,7 +290,7 @@
     ],
     "published_at": "2026-12-25T18:54:15.153919+00:00",
     "updated_at": "2026-12-25T18:55:12.223340+00:00",
-    "rank_score": 49.09,
+    "rank_score": 48.05,
     "signal_score": 5
   },
   {
@@ -332,7 +332,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 47.72,
+    "rank_score": 46.67,
     "signal_score": 5
   },
   {
@@ -373,7 +373,7 @@
     ],
     "published_at": "2026-12-18T00:00:00-05:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 46.53,
+    "rank_score": 45.49,
     "signal_score": 5,
     "image": null
   },
@@ -414,7 +414,7 @@
     ],
     "published_at": "2026-12-16T00:00:00+00:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 46.12,
+    "rank_score": 45.07,
     "signal_score": 5,
     "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16-9.width-1300.png"
   },
@@ -457,7 +457,7 @@
     ],
     "published_at": "2026-12-24T06:36:36.627747+00:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 46.07,
+    "rank_score": 45.02,
     "signal_score": 5
   },
   {
@@ -499,8 +499,8 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 45.89,
-    "signal_score": 5
+    "rank_score": 44.84,
+    "signal_score": 4
   },
   {
     "id": "2b56bbb76b0c",
@@ -541,8 +541,8 @@
     ],
     "published_at": "2026-12-22T00:00:00+00:00",
     "updated_at": "2026-12-24T06:37:23.310956+00:00",
-    "rank_score": 45.55,
-    "signal_score": 5
+    "rank_score": 44.5,
+    "signal_score": 4
   },
   {
     "id": "22f0f872fd6d",
@@ -583,7 +583,7 @@
     ],
     "published_at": "2026-12-26T17:47:00.211768+00:00",
     "updated_at": "2026-12-26T17:47:50.346342+00:00",
-    "rank_score": 44.34,
+    "rank_score": 43.3,
     "signal_score": 4
   },
   {
@@ -624,7 +624,7 @@
     ],
     "published_at": "2026-12-18T00:00:00+00:00",
     "updated_at": "2026-12-19T06:54:19.088955+00:00",
-    "rank_score": 44.09,
+    "rank_score": 43.04,
     "signal_score": 4,
     "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-helium__blog-cover.width-1300.png"
   },
@@ -667,7 +667,7 @@
     ],
     "published_at": "2026-12-26T17:47:00.211587+00:00",
     "updated_at": "2026-12-26T17:47:50.346342+00:00",
-    "rank_score": 44.06,
+    "rank_score": 43.01,
     "signal_score": 4
   },
   {
@@ -709,7 +709,7 @@
     ],
     "published_at": "2026-12-23T00:00:00-05:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 43.87,
+    "rank_score": 42.83,
     "signal_score": 4
   },
   {
@@ -749,7 +749,7 @@
     ],
     "published_at": "2026-12-16T00:00:00+00:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 42.92,
+    "rank_score": 41.87,
     "signal_score": 4,
     "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini-live-1-bundle.width-1300_xoCI79j.png"
   },
@@ -792,7 +792,7 @@
     ],
     "published_at": "2026-12-25T00:00:00-05:00",
     "updated_at": "2026-12-25T18:55:12.223340+00:00",
-    "rank_score": 41.73,
+    "rank_score": 40.68,
     "signal_score": 4
   },
   {
@@ -834,7 +834,7 @@
     ],
     "published_at": "2026-12-23T00:00:00-05:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 41.66,
+    "rank_score": 40.61,
     "signal_score": 4
   },
   {
@@ -876,49 +876,7 @@
     ],
     "published_at": "2026-12-22T00:00:00+00:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 41.52,
-    "signal_score": 4
-  },
-  {
-    "id": "b145407067d3",
-    "title": "Evaluating Domain-Specific Language Models for Medical Report-Trial Linkage on a Large Expert-Curated Dataset: A Case Study on Schizophrenia Trials",
-    "url": "https://tldr.takara.ai/p/2612.39258",
-    "site": "tldr.takara.ai",
-    "author": "Joshua Oehms; Juraj Vladika; Alexandre Mercier; Irene Bighelli; Stefan Leucht; Alessandro Rodolico; Johannes Schneider-Thoma; Farhad Shokraneh; Florian Matthes",
-    "word_count": 139,
-    "summary": "A new benchmark was created from 23,696 reports and 16,125 schizophrenia trials to study linking reports to trials. Contrastive fine‑tuning of a 7‑billion‑parameter model raised recall@1 from 78.8 % to 84.8 %, outperforming OpenAI’s larger general‑purpose embedding. Training on human‑annotated medical concepts further improved concept extraction but had limited impact on linkage.",
-    "nlp_summary": "In evidence-based medicine, published reports on clinical trials are often never linked to their corresponding trial, a gap that undermines the systematic reviews and meta-analyses built on this evidence. Because no suitable benchmark existed to study this problem, we constructed one from a Cochrane-originating schizophrenia study-based register, spanning 23,696 reports and 16,125 trials, and use it to evaluate state-of-the-art general-purpose and biomedical embedding models under a realistic, noisy, partially multilingual retrieval setting. Additionally, we show that contrastive fine-tuning alone already substantially improves report-trial linkage performance, raising R@1 from 78.8 for the largest domain-specific model evaluated (7B parameters) to 84.8 with a model 60 times smaller. This fine-tuned model also outperforms OpenAI's much larger general-purpose text-embedding-3-large model. Training on human-annotated medical concepts further improves the model's ability to extract those concepts, with limited benefit for the linkage task itself.",
-    "final_summary": "A new benchmark was created from 23,696 reports and 16,125 schizophrenia trials to study linking reports to trials. Contrastive fine‑tuning of a 7‑billion‑parameter model raised recall@1 from 78.8 % to 84.8 %, outperforming OpenAI’s larger general‑purpose embedding. Training on human‑annotated medical concepts further improved concept extraction but had limited impact on linkage.",
-    "summary_source": "groq",
-    "image": "https://tldr.takara.ai/api/og?id=2612.39258",
-    "category": "AI / Machine Learning",
-    "keywords": [
-      "model",
-      "linkage",
-      "trial",
-      "trials",
-      "large",
-      "study",
-      "concepts",
-      "medical",
-      "fine",
-      "evidence",
-      "embedding",
-      "general"
-    ],
-    "relevance_score": 67.48,
-    "impact_score": 18.0,
-    "content_type": "news_article",
-    "text_source": "article",
-    "sources": [
-      {
-        "name": "Takara Daily Papers",
-        "url": "https://tldr.takara.ai/p/2612.39258"
-      }
-    ],
-    "published_at": "2026-12-23T14:55:23+00:00",
-    "updated_at": "2026-12-25T18:55:12.223340+00:00",
-    "rank_score": 41.45,
+    "rank_score": 40.47,
     "signal_score": 4
   },
   {
@@ -960,7 +918,49 @@
     ],
     "published_at": "2026-12-22T00:00:00+00:00",
     "updated_at": "2026-12-26T17:47:50.346342+00:00",
-    "rank_score": 41.45,
+    "rank_score": 40.41,
+    "signal_score": 4
+  },
+  {
+    "id": "b145407067d3",
+    "title": "Evaluating Domain-Specific Language Models for Medical Report-Trial Linkage on a Large Expert-Curated Dataset: A Case Study on Schizophrenia Trials",
+    "url": "https://tldr.takara.ai/p/2612.39258",
+    "site": "tldr.takara.ai",
+    "author": "Joshua Oehms; Juraj Vladika; Alexandre Mercier; Irene Bighelli; Stefan Leucht; Alessandro Rodolico; Johannes Schneider-Thoma; Farhad Shokraneh; Florian Matthes",
+    "word_count": 139,
+    "summary": "A new benchmark was created from 23,696 reports and 16,125 schizophrenia trials to study linking reports to trials. Contrastive fine‑tuning of a 7‑billion‑parameter model raised recall@1 from 78.8 % to 84.8 %, outperforming OpenAI’s larger general‑purpose embedding. Training on human‑annotated medical concepts further improved concept extraction but had limited impact on linkage.",
+    "nlp_summary": "In evidence-based medicine, published reports on clinical trials are often never linked to their corresponding trial, a gap that undermines the systematic reviews and meta-analyses built on this evidence. Because no suitable benchmark existed to study this problem, we constructed one from a Cochrane-originating schizophrenia study-based register, spanning 23,696 reports and 16,125 trials, and use it to evaluate state-of-the-art general-purpose and biomedical embedding models under a realistic, noisy, partially multilingual retrieval setting. Additionally, we show that contrastive fine-tuning alone already substantially improves report-trial linkage performance, raising R@1 from 78.8 for the largest domain-specific model evaluated (7B parameters) to 84.8 with a model 60 times smaller. This fine-tuned model also outperforms OpenAI's much larger general-purpose text-embedding-3-large model. Training on human-annotated medical concepts further improves the model's ability to extract those concepts, with limited benefit for the linkage task itself.",
+    "final_summary": "A new benchmark was created from 23,696 reports and 16,125 schizophrenia trials to study linking reports to trials. Contrastive fine‑tuning of a 7‑billion‑parameter model raised recall@1 from 78.8 % to 84.8 %, outperforming OpenAI’s larger general‑purpose embedding. Training on human‑annotated medical concepts further improved concept extraction but had limited impact on linkage.",
+    "summary_source": "groq",
+    "image": "https://tldr.takara.ai/api/og?id=2612.39258",
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "model",
+      "linkage",
+      "trial",
+      "trials",
+      "large",
+      "study",
+      "concepts",
+      "medical",
+      "fine",
+      "evidence",
+      "embedding",
+      "general"
+    ],
+    "relevance_score": 67.48,
+    "impact_score": 18.0,
+    "content_type": "news_article",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "Takara Daily Papers",
+        "url": "https://tldr.takara.ai/p/2612.39258"
+      }
+    ],
+    "published_at": "2026-12-23T14:55:23+00:00",
+    "updated_at": "2026-12-25T18:55:12.223340+00:00",
+    "rank_score": 40.4,
     "signal_score": 4
   },
   {
@@ -1002,7 +1002,7 @@
     ],
     "published_at": "2026-12-24T19:02:42.017311+00:00",
     "updated_at": "2026-12-25T06:49:54.757781+00:00",
-    "rank_score": 41.0,
+    "rank_score": 39.96,
     "signal_score": 4
   },
   {
@@ -1042,7 +1042,7 @@
     ],
     "published_at": "2026-12-18T04:46:23.765622+00:00",
     "updated_at": "2026-12-18T04:46:36.923229+00:00",
-    "rank_score": 40.91,
+    "rank_score": 39.87,
     "signal_score": 4,
     "image": "https://opengraph.githubassets.com/d09eb40a6c024c179b69e3bc721c5f4f8725a7324bf2102c5f70b0e410301edc/google-gemini/gemini-skills"
   },
@@ -1085,7 +1085,7 @@
     ],
     "published_at": "2026-12-21T21:12:59.807113+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 40.88,
+    "rank_score": 39.84,
     "signal_score": 4
   },
   {
@@ -1127,7 +1127,7 @@
     ],
     "published_at": "2026-12-24T00:00:00-05:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 40.66,
+    "rank_score": 39.61,
     "signal_score": 4
   },
   {
@@ -1169,7 +1169,7 @@
     ],
     "published_at": "2026-12-20T00:00:00+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 40.25,
+    "rank_score": 39.2,
     "signal_score": 4
   },
   {
@@ -1211,7 +1211,7 @@
     ],
     "published_at": "2026-12-25T00:00:00-05:00",
     "updated_at": "2026-12-25T18:55:12.223340+00:00",
-    "rank_score": 40.16,
+    "rank_score": 39.11,
     "signal_score": 4
   },
   {
@@ -1253,7 +1253,7 @@
     ],
     "published_at": "2026-12-24T00:00:00-05:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 39.34,
+    "rank_score": 38.29,
     "signal_score": 4
   },
   {
@@ -1295,7 +1295,7 @@
     ],
     "published_at": "2026-12-20T15:45:13.289152+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 39.18,
+    "rank_score": 38.13,
     "signal_score": 4
   },
   {
@@ -1336,7 +1336,7 @@
     ],
     "published_at": "2026-12-19T06:25:11.519572+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 39.05,
+    "rank_score": 38.01,
     "signal_score": 4,
     "image": "https://opengraph.githubassets.com/7bbf20ff9c88b3ef133b589d6d4a62638c3400713f92167eec98c7ff77873ce4/BerriAI/litellm"
   },
@@ -1379,7 +1379,7 @@
     ],
     "published_at": "2026-12-20T00:00:00+00:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 38.9,
+    "rank_score": 37.86,
     "signal_score": 4
   },
   {
@@ -1421,7 +1421,7 @@
     ],
     "published_at": "2026-12-24T06:36:36.626978+00:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 38.07,
+    "rank_score": 37.02,
     "signal_score": 4
   },
   {
@@ -1463,7 +1463,7 @@
     ],
     "published_at": "2026-12-21T00:00:00-05:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 38.02,
+    "rank_score": 36.97,
     "signal_score": 4
   },
   {
@@ -1504,7 +1504,7 @@
     ],
     "published_at": "2026-12-18T00:00:00-05:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 37.73,
+    "rank_score": 36.69,
     "signal_score": 4,
     "image": null
   },
@@ -1547,7 +1547,7 @@
     ],
     "published_at": "2026-12-24T06:36:36.626792+00:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 37.7,
+    "rank_score": 36.65,
     "signal_score": 4
   },
   {
@@ -1589,7 +1589,7 @@
     ],
     "published_at": "2026-12-21T06:19:29+00:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 37.44,
+    "rank_score": 36.4,
     "signal_score": 4
   },
   {
@@ -1631,7 +1631,7 @@
     ],
     "published_at": "2026-12-20T15:45:13.288759+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 37.03,
+    "rank_score": 35.98,
     "signal_score": 4
   },
   {
@@ -1673,7 +1673,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 36.81,
+    "rank_score": 35.77,
     "signal_score": 4
   },
   {
@@ -1715,7 +1715,7 @@
     ],
     "published_at": "2026-12-23T00:00:00-05:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 36.53,
+    "rank_score": 35.49,
     "signal_score": 4
   },
   {
@@ -1757,8 +1757,8 @@
     ],
     "published_at": "2026-12-24T19:02:42.017042+00:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 35.67,
-    "signal_score": 4
+    "rank_score": 34.63,
+    "signal_score": 3
   },
   {
     "id": "8fa6db100dfd",
@@ -1799,8 +1799,8 @@
     ],
     "published_at": "2026-12-25T00:00:00-05:00",
     "updated_at": "2026-12-25T18:55:12.223340+00:00",
-    "rank_score": 35.55,
-    "signal_score": 4
+    "rank_score": 34.5,
+    "signal_score": 3
   },
   {
     "id": "154fbef78131",
@@ -1841,8 +1841,8 @@
     ],
     "published_at": "2026-12-21T21:12:59.807547+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 35.46,
-    "signal_score": 4
+    "rank_score": 34.41,
+    "signal_score": 3
   },
   {
     "id": "a0bc532972d7",
@@ -1881,8 +1881,8 @@
     ],
     "published_at": "2026-12-18T04:19:18.437176+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 35.39,
-    "signal_score": 4,
+    "rank_score": 34.34,
+    "signal_score": 3,
     "image": "https://opengraph.githubassets.com/6d43696edd3904c30d0b13866d524d8e677baad489be181cf75ba43d423450ad/Wan-Video/Wan2.1"
   },
   {
@@ -1924,8 +1924,8 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 35.3,
-    "signal_score": 4
+    "rank_score": 34.26,
+    "signal_score": 3
   },
   {
     "id": "fb82faff098d",
@@ -1966,8 +1966,8 @@
     ],
     "published_at": "2026-12-22T03:49:20+00:00",
     "updated_at": "2026-12-24T06:37:23.310956+00:00",
-    "rank_score": 35.24,
-    "signal_score": 4
+    "rank_score": 34.19,
+    "signal_score": 3
   },
   {
     "id": "b702c3e6c206",
@@ -2008,8 +2008,8 @@
     ],
     "published_at": "2026-12-25T00:00:00-05:00",
     "updated_at": "2026-12-25T18:55:12.223340+00:00",
-    "rank_score": 35.13,
-    "signal_score": 4
+    "rank_score": 34.09,
+    "signal_score": 3
   },
   {
     "id": "46def5ec6933",
@@ -2050,8 +2050,8 @@
     ],
     "published_at": "2026-12-20T15:45:13.289057+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 35.11,
-    "signal_score": 4
+    "rank_score": 34.06,
+    "signal_score": 3
   },
   {
     "id": "360965035faf",
@@ -2092,7 +2092,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 34.72,
+    "rank_score": 33.67,
     "signal_score": 3
   },
   {
@@ -2133,7 +2133,7 @@
     ],
     "published_at": "2026-12-19T06:25:11.519572+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 34.25,
+    "rank_score": 33.21,
     "signal_score": 3,
     "image": "https://opengraph.githubassets.com/8c5186ac87665a02cf0032ad70ec897d70d6eb5fcccd5373d20c226e4e1e5836/0x4m4/hexstrike-ai"
   },
@@ -2176,7 +2176,7 @@
     ],
     "published_at": "2026-12-20T00:00:00+00:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 34.09,
+    "rank_score": 33.04,
     "signal_score": 3
   },
   {
@@ -2218,7 +2218,49 @@
     ],
     "published_at": "2026-12-22T00:00:00-05:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 34.04,
+    "rank_score": 32.99,
+    "signal_score": 3
+  },
+  {
+    "id": "647a2f655129",
+    "title": "GitHub - mattprusak/autoresearch-genealogy: Structured prompts, vault templates, and archive guides for AI-assisted genealogy research. Built for Claude Code.",
+    "url": "https://github.com/mattprusak/autoresearch-genealogy",
+    "site": "github.com",
+    "author": null,
+    "word_count": 1391,
+    "summary": "A free toolkit on GitHub helps users build family trees with AI while keeping data offline. It includes structured prompts, vault templates, archive guides, and step‑by‑step instructions. The toolkit warns that AI helpers may send data to their service, so living individuals should be removed first.",
+    "nlp_summary": "A free toolkit for finding your ancestors with AI, and for knowing which of them you can trust. You open this folder in an AI tool such as Claude Code and say \"Help me start my family tree\". It contains the research instructions, the checks, the archive guides and the templates. The three offline tools below keep your data on your computer. An AI helper sends what it reads to the company that runs it, so take out living people first. This is a toolkit, not a research service. Every step | How To Run This explains each way step by step. START_HERE.md shows where to begin with names, documents, DNA results, or a tree you already have. An ancestor can have perfect papers and still not be yours.",
+    "final_summary": "A free toolkit on GitHub helps users build family trees with AI while keeping data offline. It includes structured prompts, vault templates, archive guides, and step‑by‑step instructions. The toolkit warns that AI helpers may send data to their service, so living individuals should be removed first.",
+    "summary_source": "groq",
+    "image": "https://opengraph.githubassets.com/2450082c38a70d776b63b0ad1fb187002a533c001699449deea3ee870abf8d7f/mattprusak/autoresearch-genealogy",
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "research",
+      "toolkit",
+      "step",
+      "service",
+      "ancestor",
+      "papers",
+      "perfect",
+      "tree",
+      "archive",
+      "guides",
+      "templates",
+      "computer"
+    ],
+    "relevance_score": 54.64,
+    "impact_score": 0.0,
+    "content_type": "github_repository",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "GitHub Trending",
+        "url": "https://github.com/mattprusak/autoresearch-genealogy"
+      }
+    ],
+    "published_at": "2026-12-27T06:21:22.074716+00:00",
+    "updated_at": "2026-12-27T06:21:27.744301+00:00",
+    "rank_score": 32.78,
     "signal_score": 3
   },
   {
@@ -2259,7 +2301,7 @@
     ],
     "published_at": "2026-12-18T00:00:00-05:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 33.73,
+    "rank_score": 32.69,
     "signal_score": 3,
     "image": null
   },
@@ -2302,7 +2344,7 @@
     ],
     "published_at": "2026-12-20T15:45:13.288521+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 33.69,
+    "rank_score": 32.65,
     "signal_score": 3
   },
   {
@@ -2344,7 +2386,7 @@
     ],
     "published_at": "2026-12-21T21:12:59.806992+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 33.57,
+    "rank_score": 32.53,
     "signal_score": 3
   },
   {
@@ -2384,7 +2426,7 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 33.53,
+    "rank_score": 32.49,
     "signal_score": 3,
     "image": null
   },
@@ -2427,7 +2469,7 @@
     ],
     "published_at": "2026-12-24T08:53:08+00:00",
     "updated_at": "2026-12-26T06:31:34.976398+00:00",
-    "rank_score": 33.37,
+    "rank_score": 32.32,
     "signal_score": 3
   },
   {
@@ -2469,7 +2511,7 @@
     ],
     "published_at": "2026-12-20T15:45:13.288368+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 33.26,
+    "rank_score": 32.21,
     "signal_score": 3
   },
   {
@@ -2511,7 +2553,7 @@
     ],
     "published_at": "2026-12-25T15:49:54+00:00",
     "updated_at": "2026-12-26T06:31:34.976398+00:00",
-    "rank_score": 33.24,
+    "rank_score": 32.2,
     "signal_score": 3
   },
   {
@@ -2553,7 +2595,7 @@
     ],
     "published_at": "2026-12-22T00:00:00-05:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 33.2,
+    "rank_score": 32.15,
     "signal_score": 3
   },
   {
@@ -2593,7 +2635,7 @@
     ],
     "published_at": "2026-12-15T00:00:00+00:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 33.07,
+    "rank_score": 32.02,
     "signal_score": 3,
     "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-decision-2__key-artlockup__light.width-1300.png"
   },
@@ -2636,7 +2678,7 @@
     ],
     "published_at": "2026-12-23T00:00:00-05:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 32.98,
+    "rank_score": 31.93,
     "signal_score": 3
   },
   {
@@ -2678,7 +2720,7 @@
     ],
     "published_at": "2026-12-22T00:00:00-05:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 32.93,
+    "rank_score": 31.89,
     "signal_score": 3
   },
   {
@@ -2720,7 +2762,7 @@
     ],
     "published_at": "2026-12-24T08:32:45+00:00",
     "updated_at": "2026-12-26T17:47:50.346342+00:00",
-    "rank_score": 32.51,
+    "rank_score": 31.46,
     "signal_score": 3
   },
   {
@@ -2762,7 +2804,7 @@
     ],
     "published_at": "2026-12-23T11:46:17+00:00",
     "updated_at": "2026-12-25T06:49:54.757781+00:00",
-    "rank_score": 32.47,
+    "rank_score": 31.42,
     "signal_score": 3
   },
   {
@@ -2803,7 +2845,7 @@
     ],
     "published_at": "2026-12-18T00:00:00+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 32.14,
+    "rank_score": 31.1,
     "signal_score": 3,
     "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop"
   },
@@ -2846,7 +2888,7 @@
     ],
     "published_at": "2026-12-20T00:00:00+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 32.01,
+    "rank_score": 30.96,
     "signal_score": 3
   },
   {
@@ -2887,7 +2929,7 @@
     ],
     "published_at": "2026-12-18T00:00:00-05:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 31.88,
+    "rank_score": 30.83,
     "signal_score": 3,
     "image": null
   },
@@ -2930,7 +2972,7 @@
     ],
     "published_at": "2026-12-25T00:00:00-05:00",
     "updated_at": "2026-12-25T18:55:12.223340+00:00",
-    "rank_score": 31.73,
+    "rank_score": 30.69,
     "signal_score": 3
   },
   {
@@ -2972,7 +3014,7 @@
     ],
     "published_at": "2026-12-23T00:00:00-05:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 31.56,
+    "rank_score": 30.51,
     "signal_score": 3
   },
   {
@@ -3014,7 +3056,7 @@
     ],
     "published_at": "2026-12-23T00:00:00+00:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 31.52,
+    "rank_score": 30.47,
     "signal_score": 3
   },
   {
@@ -3056,7 +3098,7 @@
     ],
     "published_at": "2026-12-24T00:00:00-05:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 31.23,
+    "rank_score": 30.19,
     "signal_score": 3
   },
   {
@@ -3098,7 +3140,7 @@
     ],
     "published_at": "2026-12-15T00:00:00+00:00",
     "updated_at": "2026-12-20T14:45:31.446472+00:00",
-    "rank_score": 30.37,
+    "rank_score": 29.32,
     "signal_score": 3
   },
   {
@@ -3140,7 +3182,7 @@
     ],
     "published_at": "2026-12-22T19:32:14.893676+00:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 30.29,
+    "rank_score": 29.24,
     "signal_score": 3
   },
   {
@@ -3180,7 +3222,7 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 30.13,
+    "rank_score": 29.09,
     "signal_score": 3,
     "image": null
   },
@@ -3223,7 +3265,7 @@
     ],
     "published_at": "2026-12-25T18:54:15.154090+00:00",
     "updated_at": "2026-12-25T18:55:12.223340+00:00",
-    "rank_score": 30.01,
+    "rank_score": 28.96,
     "signal_score": 3
   },
   {
@@ -3265,7 +3307,7 @@
     ],
     "published_at": "2026-12-21T10:40:25+00:00",
     "updated_at": "2026-12-26T17:47:50.346342+00:00",
-    "rank_score": 30.01,
+    "rank_score": 28.96,
     "signal_score": 3
   },
   {
@@ -3307,7 +3349,7 @@
     ],
     "published_at": "2026-12-22T00:00:00-05:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 29.94,
+    "rank_score": 28.9,
     "signal_score": 3
   },
   {
@@ -3349,7 +3391,7 @@
     ],
     "published_at": "2026-12-23T00:00:00-05:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 29.75,
+    "rank_score": 28.7,
     "signal_score": 3
   },
   {
@@ -3391,7 +3433,7 @@
     ],
     "published_at": "2026-12-21T14:01:06+00:00",
     "updated_at": "2026-12-26T17:47:50.346342+00:00",
-    "rank_score": 28.89,
+    "rank_score": 27.84,
     "signal_score": 3
   },
   {
@@ -3432,7 +3474,7 @@
     ],
     "published_at": "2026-12-17T10:49:02+00:00",
     "updated_at": "2026-12-19T06:54:19.088955+00:00",
-    "rank_score": 28.72,
+    "rank_score": 27.67,
     "signal_score": 3,
     "image": "https://tldr.takara.ai/api/og?id=2612.28378"
   },
@@ -3475,7 +3517,7 @@
     ],
     "published_at": "2026-12-24T05:29:39+00:00",
     "updated_at": "2026-12-26T06:31:34.976398+00:00",
-    "rank_score": 28.39,
+    "rank_score": 27.34,
     "signal_score": 3
   },
   {
@@ -3517,7 +3559,7 @@
     ],
     "published_at": "2026-12-24T02:16:31+00:00",
     "updated_at": "2026-12-26T17:47:50.346342+00:00",
-    "rank_score": 27.78,
+    "rank_score": 26.74,
     "signal_score": 3
   },
   {
@@ -3557,7 +3599,7 @@
     ],
     "published_at": "2026-12-18T04:19:18.436169+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 27.58,
+    "rank_score": 26.53,
     "signal_score": 3,
     "image": "https://opengraph.githubassets.com/07942941db9844028e46c0d41dcdcf786ff8250b08e9301fdc7f75f93bdb2321/anthropics/knowledge-work-plugins"
   },
@@ -3600,7 +3642,7 @@
     ],
     "published_at": "2026-12-26T17:47:00.211680+00:00",
     "updated_at": "2026-12-26T17:47:50.346342+00:00",
-    "rank_score": 27.56,
+    "rank_score": 26.52,
     "signal_score": 3
   },
   {
@@ -3642,7 +3684,7 @@
     ],
     "published_at": "2026-12-22T00:00:00-05:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 27.53,
+    "rank_score": 26.49,
     "signal_score": 3
   },
   {
@@ -3684,7 +3726,7 @@
     ],
     "published_at": "2026-12-23T00:00:00-05:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 27.53,
+    "rank_score": 26.48,
     "signal_score": 3
   },
   {
@@ -3726,7 +3768,7 @@
     ],
     "published_at": "2026-12-22T00:00:00+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 27.5,
+    "rank_score": 26.45,
     "signal_score": 3
   },
   {
@@ -3768,7 +3810,7 @@
     ],
     "published_at": "2026-12-21T21:12:59.807455+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 27.44,
+    "rank_score": 26.39,
     "signal_score": 3
   },
   {
@@ -3810,7 +3852,7 @@
     ],
     "published_at": "2026-12-25T18:54:15.153849+00:00",
     "updated_at": "2026-12-25T18:55:12.223340+00:00",
-    "rank_score": 27.28,
+    "rank_score": 26.24,
     "signal_score": 3
   },
   {
@@ -3852,7 +3894,7 @@
     ],
     "published_at": "2026-12-17T04:44:37+00:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 26.91,
+    "rank_score": 25.87,
     "signal_score": 3
   },
   {
@@ -3894,7 +3936,7 @@
     ],
     "published_at": "2026-12-22T06:49:29+00:00",
     "updated_at": "2026-12-24T06:37:23.310956+00:00",
-    "rank_score": 26.64,
+    "rank_score": 25.6,
     "signal_score": 3
   },
   {
@@ -3935,7 +3977,7 @@
     ],
     "published_at": "2026-12-19T06:25:11.519572+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 26.61,
+    "rank_score": 25.56,
     "signal_score": 3,
     "image": "https://opengraph.githubassets.com/a54cd2db1ad0379fedef56aaa82b16083309b7bcd2f77e2355c607605c911e38/anthropics/claude-plugins-official"
   },
@@ -3978,8 +4020,8 @@
     ],
     "published_at": "2026-12-15T00:00:00+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 25.9,
-    "signal_score": 3
+    "rank_score": 24.85,
+    "signal_score": 2
   },
   {
     "id": "37fd21d374dd",
@@ -4020,8 +4062,8 @@
     ],
     "published_at": "2026-12-22T00:00:00-05:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 25.86,
-    "signal_score": 3
+    "rank_score": 24.82,
+    "signal_score": 2
   },
   {
     "id": "b22f0f4dfc6c",
@@ -4062,8 +4104,8 @@
     ],
     "published_at": "2026-12-24T00:00:00+00:00",
     "updated_at": "2026-12-26T17:47:50.346342+00:00",
-    "rank_score": 25.42,
-    "signal_score": 3
+    "rank_score": 24.38,
+    "signal_score": 2
   },
   {
     "id": "2ee786b44430",
@@ -4104,8 +4146,8 @@
     ],
     "published_at": "2026-12-24T00:00:00-05:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 25.31,
-    "signal_score": 3
+    "rank_score": 24.27,
+    "signal_score": 2
   },
   {
     "id": "977beba82cdb",
@@ -4146,8 +4188,8 @@
     ],
     "published_at": "2026-12-23T15:42:03+00:00",
     "updated_at": "2026-12-25T18:55:12.223340+00:00",
-    "rank_score": 25.12,
-    "signal_score": 3
+    "rank_score": 24.07,
+    "signal_score": 2
   },
   {
     "id": "a9469c245d76",
@@ -4188,7 +4230,7 @@
     ],
     "published_at": "2026-12-21T00:00:00-05:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 24.9,
+    "rank_score": 23.86,
     "signal_score": 2
   },
   {
@@ -4228,7 +4270,7 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 24.73,
+    "rank_score": 23.69,
     "signal_score": 2,
     "image": null
   },
@@ -4271,7 +4313,7 @@
     ],
     "published_at": "2026-12-20T15:45:13.288640+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 24.72,
+    "rank_score": 23.67,
     "signal_score": 2
   },
   {
@@ -4313,7 +4355,7 @@
     ],
     "published_at": "2026-12-26T17:47:00.211489+00:00",
     "updated_at": "2026-12-26T17:47:50.346342+00:00",
-    "rank_score": 24.6,
+    "rank_score": 23.55,
     "signal_score": 2
   },
   {
@@ -4355,7 +4397,7 @@
     ],
     "published_at": "2026-12-25T18:54:15.153701+00:00",
     "updated_at": "2026-12-25T18:55:12.223340+00:00",
-    "rank_score": 24.57,
+    "rank_score": 23.52,
     "signal_score": 2
   },
   {
@@ -4397,7 +4439,7 @@
     ],
     "published_at": "2026-12-24T18:23:35+00:00",
     "updated_at": "2026-12-26T17:47:50.346342+00:00",
-    "rank_score": 24.54,
+    "rank_score": 23.49,
     "signal_score": 2
   },
   {
@@ -4437,7 +4479,7 @@
     ],
     "published_at": "2026-12-18T04:19:18.437176+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 24.07,
+    "rank_score": 23.02,
     "signal_score": 2,
     "image": "https://opengraph.githubassets.com/5554353b3e73f95318f15ddd9f243a90988674719e7ac1ff467d7230d040f121/jamwithai/production-agentic-rag-course"
   },
@@ -4480,7 +4522,7 @@
     ],
     "published_at": "2026-12-21T21:12:59.806881+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 23.96,
+    "rank_score": 22.91,
     "signal_score": 2
   },
   {
@@ -4522,7 +4564,7 @@
     ],
     "published_at": "2026-12-25T00:00:00+00:00",
     "updated_at": "2026-12-26T06:31:34.976398+00:00",
-    "rank_score": 23.89,
+    "rank_score": 22.85,
     "signal_score": 2
   },
   {
@@ -4564,7 +4606,7 @@
     ],
     "published_at": "2026-12-22T00:00:00+00:00",
     "updated_at": "2026-12-26T06:31:34.976398+00:00",
-    "rank_score": 23.44,
+    "rank_score": 22.39,
     "signal_score": 2
   },
   {
@@ -4606,7 +4648,7 @@
     ],
     "published_at": "2026-12-23T08:30:55+00:00",
     "updated_at": "2026-12-26T17:47:50.346342+00:00",
-    "rank_score": 23.33,
+    "rank_score": 22.28,
     "signal_score": 2
   },
   {
@@ -4648,7 +4690,7 @@
     ],
     "published_at": "2026-12-21T05:08:48+00:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 23.14,
+    "rank_score": 22.1,
     "signal_score": 2
   },
   {
@@ -4688,7 +4730,7 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 23.13,
+    "rank_score": 22.08,
     "signal_score": 2,
     "image": null
   },
@@ -4730,7 +4772,7 @@
     ],
     "published_at": "2026-12-17T00:00:00+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 22.9,
+    "rank_score": 21.85,
     "signal_score": 2,
     "image": "https://storage.ghost.io/c/39/f8/39f85cc7-8637-40fc-a57c-f45754453717/content/images/2023/05/Big-Tech---startups---from-the-inside.png"
   },
@@ -4773,7 +4815,7 @@
     ],
     "published_at": "2026-12-17T00:00:00+00:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 22.86,
+    "rank_score": 21.81,
     "signal_score": 2
   },
   {
@@ -4815,7 +4857,7 @@
     ],
     "published_at": "2026-12-21T00:00:00-05:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 22.82,
+    "rank_score": 21.77,
     "signal_score": 2
   },
   {
@@ -4857,7 +4899,7 @@
     ],
     "published_at": "2026-12-21T00:00:00-05:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 22.48,
+    "rank_score": 21.43,
     "signal_score": 2
   },
   {
@@ -4899,7 +4941,7 @@
     ],
     "published_at": "2026-12-15T11:35:58+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 22.28,
+    "rank_score": 21.23,
     "signal_score": 2
   },
   {
@@ -4941,7 +4983,7 @@
     ],
     "published_at": "2026-12-24T08:42:41+00:00",
     "updated_at": "2026-12-26T06:31:34.976398+00:00",
-    "rank_score": 22.2,
+    "rank_score": 21.15,
     "signal_score": 2
   },
   {
@@ -4983,7 +5025,7 @@
     ],
     "published_at": "2026-12-22T00:00:00+00:00",
     "updated_at": "2026-12-25T06:49:54.757781+00:00",
-    "rank_score": 21.96,
+    "rank_score": 20.92,
     "signal_score": 2
   },
   {
@@ -5025,7 +5067,7 @@
     ],
     "published_at": "2026-12-25T18:54:15.153771+00:00",
     "updated_at": "2026-12-25T18:55:12.223340+00:00",
-    "rank_score": 21.94,
+    "rank_score": 20.9,
     "signal_score": 2
   },
   {
@@ -5067,7 +5109,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 21.92,
+    "rank_score": 20.87,
     "signal_score": 2
   },
   {
@@ -5108,7 +5150,7 @@
     ],
     "published_at": "2026-12-19T06:25:11.518609+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 21.83,
+    "rank_score": 20.78,
     "signal_score": 2,
     "image": "https://opengraph.githubassets.com/e72142162364235291d635822db0ec66e94598bbf293e92752b2f39799e3e1cf/NVIDIA/physicsnemo"
   },
@@ -5150,7 +5192,7 @@
     ],
     "published_at": "2026-12-17T06:34:28+00:00",
     "updated_at": "2026-12-19T06:54:19.088955+00:00",
-    "rank_score": 21.64,
+    "rank_score": 20.59,
     "signal_score": 2,
     "image": "https://tldr.takara.ai/api/og?id=2612.28017"
   },
@@ -5192,7 +5234,7 @@
     ],
     "published_at": "2026-12-18T00:00:00+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 21.6,
+    "rank_score": 20.55,
     "signal_score": 2,
     "image": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&h=900&fit=fill"
   },
@@ -5235,7 +5277,7 @@
     ],
     "published_at": "2026-12-21T00:00:00-05:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 21.58,
+    "rank_score": 20.53,
     "signal_score": 2
   },
   {
@@ -5277,7 +5319,7 @@
     ],
     "published_at": "2026-12-20T15:45:13.289336+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 21.43,
+    "rank_score": 20.38,
     "signal_score": 2
   },
   {
@@ -5319,7 +5361,7 @@
     ],
     "published_at": "2026-12-22T00:00:00+00:00",
     "updated_at": "2026-12-24T06:37:23.310956+00:00",
-    "rank_score": 20.96,
+    "rank_score": 19.91,
     "signal_score": 2
   },
   {
@@ -5361,7 +5403,7 @@
     ],
     "published_at": "2026-12-21T15:38:50+00:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 20.89,
+    "rank_score": 19.84,
     "signal_score": 2
   },
   {
@@ -5403,7 +5445,7 @@
     ],
     "published_at": "2026-12-24T00:00:00+00:00",
     "updated_at": "2026-12-26T06:31:34.976398+00:00",
-    "rank_score": 20.84,
+    "rank_score": 19.79,
     "signal_score": 2
   },
   {
@@ -5445,7 +5487,7 @@
     ],
     "published_at": "2026-12-23T00:00:00-05:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 20.63,
+    "rank_score": 19.58,
     "signal_score": 2
   },
   {
@@ -5486,7 +5528,7 @@
     ],
     "published_at": "2026-12-17T06:23:00+00:00",
     "updated_at": "2026-12-19T06:54:19.088955+00:00",
-    "rank_score": 19.95,
+    "rank_score": 18.91,
     "signal_score": 2,
     "image": "https://tldr.takara.ai/api/og?id=2612.28008"
   },
@@ -5529,7 +5571,7 @@
     ],
     "published_at": "2026-12-22T00:00:00+00:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 19.82,
+    "rank_score": 18.77,
     "signal_score": 2
   },
   {
@@ -5571,7 +5613,7 @@
     ],
     "published_at": "2026-12-25T00:00:00+00:00",
     "updated_at": "2026-12-26T06:31:34.976398+00:00",
-    "rank_score": 19.29,
+    "rank_score": 18.24,
     "signal_score": 2
   },
   {
@@ -5613,7 +5655,7 @@
     ],
     "published_at": "2026-12-22T17:39:02+00:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 19.05,
+    "rank_score": 18.0,
     "signal_score": 2
   },
   {
@@ -5655,7 +5697,7 @@
     ],
     "published_at": "2026-12-24T00:00:00-05:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 18.93,
+    "rank_score": 17.89,
     "signal_score": 2
   },
   {
@@ -5697,7 +5739,7 @@
     ],
     "published_at": "2026-12-16T09:42:06+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 18.93,
+    "rank_score": 17.88,
     "signal_score": 2
   },
   {
@@ -5739,7 +5781,7 @@
     ],
     "published_at": "2026-12-22T00:00:00+00:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 18.81,
+    "rank_score": 17.77,
     "signal_score": 2
   },
   {
@@ -5781,7 +5823,49 @@
     ],
     "published_at": "2026-12-22T19:32:14.894699+00:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 18.67,
+    "rank_score": 17.62,
+    "signal_score": 2
+  },
+  {
+    "id": "8e2d97eef704",
+    "title": "MedTrace: Step-Verifiable Data and Reinforcement Learning for Medical Image Reasoning",
+    "url": "https://tldr.takara.ai/p/2612.36561",
+    "site": "tldr.takara.ai",
+    "author": "Imran Razzak; Yifan Lu; Ziyun Zou; Xiwei Liu; Jianxu Chen; Abhijit Das; Haolin Yang; Adinath Madhavrao Dukre; Yulong Li; Youssef Mohamed; Huifa Li",
+    "word_count": 220,
+    "summary": "MedTrace introduces step‑verifiable reinforcement learning for medical vision‑language models, decomposing answers into reading steps and rewarding only the verified step. The authors built MedTrace‑Data to unify heterogeneous annotations into step‑level references and created multi‑image, multi‑slice queries. MedTrace‑9B achieves 62.6 % on MedFrameQA, and MedTrace‑9B‑Next tops six benchmarks, outperforming five answer‑level and two step‑level RL baselines by 1.0–3.1 percentage points.",
+    "nlp_summary": "Reinforcement learning with verifiable rewards (RLVR) has advanced medical vision-language models (Med-VLMs), yet outcome-only supervision leaves intermediate visual reasoning unverified. Reliable diagnosis demands a rigorous clinical trajectory before reaching a conclusion; collapsing this multi-step process into a single scalar reward allows correct answers to mask severe visual hallucinations while leaving errors untraceable. In this work, we introduce MedTrace, a family of Med-VLMs built upon Qwen3.5 and trained via step-grounded reinforcement learning. Specifically, we decompose each response into reading steps, from the examination and the findings in each image to the conclusion, verify each step against existing image annotations, and credit the resulting reward only to the step that earned it, turning ordinary annotations into process supervision without reference reasoning traces. Existing annotations, however, are scattered across heterogeneous formats and rarely cover multi-image questions. We therefore construct MedTrace-Data, which unifies them into step-level references and composes multi-image, multi-slice, and knowledge-intensive queries whose references are known by construction. Scaled to 4B and 9B and extended via MedTrace-Next (reasoning-oriented curation and second-stage RL), our models excel across single- and multi-image regimes: MedTrace-9B reaches 62.6% on MedFrameQA, while MedTrace-9B-Next achieves the highest average across six benchmarks. Under the same Stage~1 data and training budget, MedTrace leads five answer-level and two step-level RL baselines by 1.00 to 3.14 percentage points on the six-benchmark average.",
+    "final_summary": "MedTrace introduces step‑verifiable reinforcement learning for medical vision‑language models, decomposing answers into reading steps and rewarding only the verified step. The authors built MedTrace‑Data to unify heterogeneous annotations into step‑level references and created multi‑image, multi‑slice queries. MedTrace‑9B achieves 62.6 % on MedFrameQA, and MedTrace‑9B‑Next tops six benchmarks, outperforming five answer‑level and two step‑level RL baselines by 1.0–3.1 percentage points.",
+    "summary_source": "groq",
+    "image": "https://tldr.takara.ai/api/og?id=2612.36561",
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "medtrace",
+      "step",
+      "image",
+      "multi",
+      "learning",
+      "reinforcement",
+      "reasoning",
+      "data",
+      "annotations",
+      "level",
+      "medical",
+      "verifiable"
+    ],
+    "relevance_score": 34.92,
+    "impact_score": 16.0,
+    "content_type": "news_article",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "Takara Daily Papers",
+        "url": "https://tldr.takara.ai/p/2612.36561"
+      }
+    ],
+    "published_at": "2026-12-22T08:48:18+00:00",
+    "updated_at": "2026-12-27T06:21:27.744301+00:00",
+    "rank_score": 17.56,
     "signal_score": 2
   },
   {
@@ -5822,7 +5906,7 @@
     ],
     "published_at": "2026-12-18T00:00:00+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 18.59,
+    "rank_score": 17.54,
     "signal_score": 2,
     "image": null
   },
@@ -5865,7 +5949,7 @@
     ],
     "published_at": "2026-12-25T00:00:00-05:00",
     "updated_at": "2026-12-25T18:55:12.223340+00:00",
-    "rank_score": 18.53,
+    "rank_score": 17.49,
     "signal_score": 2
   },
   {
@@ -5907,7 +5991,7 @@
     ],
     "published_at": "2026-12-23T00:00:00+00:00",
     "updated_at": "2026-12-24T06:37:23.310956+00:00",
-    "rank_score": 18.28,
+    "rank_score": 17.23,
     "signal_score": 2
   },
   {
@@ -5947,7 +6031,7 @@
     ],
     "published_at": "2026-12-15T00:00:00+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 17.92,
+    "rank_score": 16.87,
     "signal_score": 2,
     "image": null
   },
@@ -5990,7 +6074,7 @@
     ],
     "published_at": "2026-12-20T00:00:00+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 17.82,
+    "rank_score": 16.77,
     "signal_score": 2
   },
   {
@@ -6032,7 +6116,7 @@
     ],
     "published_at": "2026-12-23T00:00:00+00:00",
     "updated_at": "2026-12-25T06:49:54.757781+00:00",
-    "rank_score": 17.78,
+    "rank_score": 16.73,
     "signal_score": 2
   },
   {
@@ -6072,7 +6156,7 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 17.53,
+    "rank_score": 16.49,
     "signal_score": 2,
     "image": null
   },
@@ -6115,7 +6199,7 @@
     ],
     "published_at": "2026-12-23T00:00:00+00:00",
     "updated_at": "2026-12-25T06:49:54.757781+00:00",
-    "rank_score": 17.49,
+    "rank_score": 16.44,
     "signal_score": 2
   },
   {
@@ -6157,7 +6241,7 @@
     ],
     "published_at": "2026-12-21T18:48:11+00:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 17.32,
+    "rank_score": 16.27,
     "signal_score": 2
   },
   {
@@ -6197,7 +6281,7 @@
     ],
     "published_at": "2026-12-18T04:46:23.768623+00:00",
     "updated_at": "2026-12-18T04:46:36.923229+00:00",
-    "rank_score": 17.31,
+    "rank_score": 16.27,
     "signal_score": 2,
     "image": "https://opengraph.githubassets.com/6e32493fff7009a1501805a717572c85b0b4f9fd43c10e2f07445fd2cd7c14ce/MemPalace/mempalace"
   },
@@ -6240,7 +6324,7 @@
     ],
     "published_at": "2026-12-21T04:07:13+00:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 17.21,
+    "rank_score": 16.16,
     "signal_score": 2
   },
   {
@@ -6280,7 +6364,7 @@
     ],
     "published_at": "2026-12-14T00:00:00+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 17.15,
+    "rank_score": 16.11,
     "signal_score": 2,
     "image": "https://res.cloudinary.com/dzawgnnlr/image/upload/c_fill,g_auto,w_1200,h_630/analysis/ai-software-cycle/diagram-cycle-v2-35f8fd96bb51.png"
   },
@@ -6322,7 +6406,7 @@
     ],
     "published_at": "2026-12-17T00:00:00+00:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 16.95,
+    "rank_score": 15.9,
     "signal_score": 2,
     "image": "https://repository-images.githubusercontent.com/1500150563/21c6120e-1a23-463b-9e92-79cdfab78f07"
   },
@@ -6365,7 +6449,7 @@
     ],
     "published_at": "2026-12-21T00:00:00-05:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 16.7,
+    "rank_score": 15.65,
     "signal_score": 2
   },
   {
@@ -6407,7 +6491,7 @@
     ],
     "published_at": "2026-12-21T00:00:00-05:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 16.62,
+    "rank_score": 15.57,
     "signal_score": 2
   },
   {
@@ -6448,7 +6532,7 @@
     ],
     "published_at": "2026-12-17T02:11:29+00:00",
     "updated_at": "2026-12-19T06:54:19.088955+00:00",
-    "rank_score": 16.58,
+    "rank_score": 15.54,
     "signal_score": 2,
     "image": "https://tldr.takara.ai/api/og?id=2612.27759"
   },
@@ -6491,7 +6575,7 @@
     ],
     "published_at": "2026-12-23T00:00:00+00:00",
     "updated_at": "2026-12-24T06:37:23.310956+00:00",
-    "rank_score": 16.46,
+    "rank_score": 15.42,
     "signal_score": 2
   },
   {
@@ -6533,7 +6617,7 @@
     ],
     "published_at": "2026-12-24T00:00:00-05:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 16.38,
+    "rank_score": 15.34,
     "signal_score": 2
   },
   {
@@ -6574,7 +6658,7 @@
     ],
     "published_at": "2026-12-18T00:00:00-05:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 16.37,
+    "rank_score": 15.32,
     "signal_score": 2,
     "image": null
   },
@@ -6617,7 +6701,7 @@
     ],
     "published_at": "2026-12-17T09:55:12+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 16.28,
+    "rank_score": 15.23,
     "signal_score": 2
   },
   {
@@ -6659,7 +6743,7 @@
     ],
     "published_at": "2026-12-22T19:32:14.894156+00:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 16.08,
+    "rank_score": 15.03,
     "signal_score": 2
   },
   {
@@ -6701,8 +6785,8 @@
     ],
     "published_at": "2026-12-22T19:32:14.894989+00:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 16.01,
-    "signal_score": 2
+    "rank_score": 14.97,
+    "signal_score": 1
   },
   {
     "id": "118b9d8e280c",
@@ -6743,8 +6827,8 @@
     ],
     "published_at": "2026-12-23T00:00:00+00:00",
     "updated_at": "2026-12-25T06:49:54.757781+00:00",
-    "rank_score": 15.76,
-    "signal_score": 2
+    "rank_score": 14.71,
+    "signal_score": 1
   },
   {
     "id": "a48eb13cf559",
@@ -6785,8 +6869,8 @@
     ],
     "published_at": "2026-12-22T07:15:58+00:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 15.72,
-    "signal_score": 2
+    "rank_score": 14.68,
+    "signal_score": 1
   },
   {
     "id": "2d23bb41abeb",
@@ -6827,8 +6911,8 @@
     ],
     "published_at": "2026-12-17T06:14:29+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 15.61,
-    "signal_score": 2
+    "rank_score": 14.56,
+    "signal_score": 1
   },
   {
     "id": "9490666391e9",
@@ -6869,8 +6953,8 @@
     ],
     "published_at": "2026-12-24T19:02:42.017127+00:00",
     "updated_at": "2026-12-25T06:49:54.757781+00:00",
-    "rank_score": 15.59,
-    "signal_score": 2
+    "rank_score": 14.54,
+    "signal_score": 1
   },
   {
     "id": "48e2323d9000",
@@ -6909,8 +6993,8 @@
     ],
     "published_at": "2026-12-18T04:19:18.435175+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 15.09,
-    "signal_score": 2,
+    "rank_score": 14.04,
+    "signal_score": 1,
     "image": "https://opengraph.githubassets.com/766a3c6b9f3cc02a5f03ec83b34cdc660e0019247090fcf393b7f218bd2a6d53/BitterSecurity/Decepticon"
   },
   {
@@ -6952,7 +7036,7 @@
     ],
     "published_at": "2026-12-21T19:52:37+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 14.72,
+    "rank_score": 13.67,
     "signal_score": 1
   },
   {
@@ -6994,7 +7078,7 @@
     ],
     "published_at": "2026-12-25T00:00:00-05:00",
     "updated_at": "2026-12-25T18:55:12.223340+00:00",
-    "rank_score": 14.6,
+    "rank_score": 13.55,
     "signal_score": 1
   },
   {
@@ -7034,9 +7118,51 @@
     ],
     "published_at": "2026-12-18T04:19:18.438141+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 14.52,
+    "rank_score": 13.47,
     "signal_score": 1,
     "image": "https://repository-images.githubusercontent.com/39464018/58649580-eca4-11ea-844d-c2ddca24b226"
+  },
+  {
+    "id": "319ab42324ca",
+    "title": "OSAI Defense: AI You Control, Not AI That Controls You.",
+    "url": "https://osaidefense.org/",
+    "site": "osaidefense.org",
+    "author": "Cody Marx Bailey",
+    "word_count": 429,
+    "summary": "OSAI Defense argues that only open‑source AI models can prevent a few companies from controlling the technology, setting prices and rules. The forum invites developers, researchers, small‑business owners, and students to discuss policy, safety, and competition. It promotes an Open Source AI Bill of Rights and practical guides for running and fine‑tuning models on personal hardware.",
+    "nlp_summary": "Only open source can prevent this. - 1 AI is becoming basic infrastructure, like electricity or the internet. - 2 If a few companies control it, they set the prices and the rules. - 3 Open models keep the door open, because anyone can download and build on them. Join the debate over open models. Talk through AI policy with builders, small business owners and neighbors. - Toward an Open Source AI Bill of RightsThis is draft 1, posted for comment. If the phrase \"rationalist discourse conventions\" means anything to you, apply them… - Memetic Warfare Image BoardGreetings programs. Towards the end of helping out our efforts on the memetic warfare front I have stood up an image gallery (booru) site. Most people who hear about this will not hear it… - About this forumThe OSAI Defense forum is where people work through AI policy together: developers, researchers, small-business owners, students and anyone who wants a say in who controls AI. OSAI Defense… - Building with Open Source ModelsPractical posts: running a model on your own hardware, fine-tuning for a job, hosting, costs, and stories from businesses and developers… - CommunityAbout this forum and OSAI Defense: introductions, meta-discussion, events, calls to action and announcements. - Competition & MarketsPrices, market power, lock-in and antitrust in AI. How open source models act as a competitive floor, who controls the layers from chips to… - Legislation & PolicyBills, executive actions and regulations that affect open source models, in Congress and the states. Read the text, cite the official… - Open Source ModelsWhat open-weight and open-source AI models are, how they are built and released, and how licenses differ. Posts about the technology… - Safety & SecurityThe real risks of AI and the policies that answer them: evaluations, audits, incident reporting, misuse and model security. AI bills in Congress and the states, straight from official records. AI is too important to be controlled by the few.",
+    "final_summary": "OSAI Defense argues that only open‑source AI models can prevent a few companies from controlling the technology, setting prices and rules. The forum invites developers, researchers, small‑business owners, and students to discuss policy, safety, and competition. It promotes an Open Source AI Bill of Rights and practical guides for running and fine‑tuning models on personal hardware.",
+    "summary_source": "groq",
+    "image": "https://osaidefense.org/og/home.png",
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "open",
+      "models",
+      "source",
+      "defense",
+      "osai",
+      "safety",
+      "rules",
+      "controls",
+      "ai important",
+      "controlled",
+      "writing",
+      "control"
+    ],
+    "relevance_score": 61.68,
+    "impact_score": 12.0,
+    "content_type": "news_article",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "Hacker News (AI)",
+        "url": "https://osaidefense.org/"
+      }
+    ],
+    "published_at": "2026-12-13T00:00:00+00:00",
+    "updated_at": "2026-12-27T06:21:27.744301+00:00",
+    "rank_score": 13.28,
+    "signal_score": 1
   },
   {
     "id": "3497d17adf44",
@@ -7077,7 +7203,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 14.14,
+    "rank_score": 13.1,
     "signal_score": 1
   },
   {
@@ -7119,7 +7245,7 @@
     ],
     "published_at": "2026-12-22T00:00:00-05:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 14.0,
+    "rank_score": 12.95,
     "signal_score": 1
   },
   {
@@ -7161,7 +7287,7 @@
     ],
     "published_at": "2026-12-23T18:15:10+00:00",
     "updated_at": "2026-12-25T18:55:12.223340+00:00",
-    "rank_score": 13.97,
+    "rank_score": 12.92,
     "signal_score": 1
   },
   {
@@ -7201,7 +7327,7 @@
     ],
     "published_at": "2026-12-16T18:43:51+00:00",
     "updated_at": "2026-12-18T04:21:02.610703+00:00",
-    "rank_score": 13.81,
+    "rank_score": 12.76,
     "signal_score": 1,
     "image": "https://tldr.takara.ai/api/og?id=2612.27170"
   },
@@ -7243,7 +7369,7 @@
     ],
     "published_at": "2026-12-17T00:00:00+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 13.61,
+    "rank_score": 12.56,
     "signal_score": 1,
     "image": "https://opengraph.githubassets.com/5822f1e2741404f5f56aa4970a43865cd1e676860b09c703914f9e3baf8bab9e/anthropics/rattle"
   },
@@ -7286,7 +7412,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 13.61,
+    "rank_score": 12.56,
     "signal_score": 1
   },
   {
@@ -7328,7 +7454,7 @@
     ],
     "published_at": "2026-12-22T00:00:00+00:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 13.33,
+    "rank_score": 12.28,
     "signal_score": 1
   },
   {
@@ -7370,7 +7496,7 @@
     ],
     "published_at": "2026-12-20T00:00:00+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 13.32,
+    "rank_score": 12.28,
     "signal_score": 1
   },
   {
@@ -7412,7 +7538,7 @@
     ],
     "published_at": "2026-12-22T00:57:15+00:00",
     "updated_at": "2026-12-24T06:37:23.310956+00:00",
-    "rank_score": 13.23,
+    "rank_score": 12.18,
     "signal_score": 1
   },
   {
@@ -7454,7 +7580,7 @@
     ],
     "published_at": "2026-12-21T16:59:39+00:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 13.21,
+    "rank_score": 12.16,
     "signal_score": 1
   },
   {
@@ -7496,7 +7622,7 @@
     ],
     "published_at": "2026-12-23T17:46:12+00:00",
     "updated_at": "2026-12-26T17:47:50.346342+00:00",
-    "rank_score": 13.18,
+    "rank_score": 12.13,
     "signal_score": 1
   },
   {
@@ -7536,7 +7662,7 @@
     ],
     "published_at": "2026-12-16T05:07:30+00:00",
     "updated_at": "2026-12-18T04:21:02.610703+00:00",
-    "rank_score": 12.92,
+    "rank_score": 11.87,
     "signal_score": 1,
     "image": "https://tldr.takara.ai/api/og?id=2612.25899"
   },
@@ -7578,7 +7704,7 @@
     ],
     "published_at": "2026-12-17T07:33:35+00:00",
     "updated_at": "2026-12-19T06:54:19.088955+00:00",
-    "rank_score": 12.66,
+    "rank_score": 11.62,
     "signal_score": 1,
     "image": "https://tldr.takara.ai/api/og?id=2612.28098"
   },
@@ -7619,7 +7745,7 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 12.58,
+    "rank_score": 11.53,
     "signal_score": 1,
     "image": null
   },
@@ -7662,7 +7788,7 @@
     ],
     "published_at": "2026-12-20T00:00:00+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 12.53,
+    "rank_score": 11.49,
     "signal_score": 1
   },
   {
@@ -7704,7 +7830,7 @@
     ],
     "published_at": "2026-12-24T00:00:00-05:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 12.51,
+    "rank_score": 11.46,
     "signal_score": 1
   },
   {
@@ -7746,7 +7872,7 @@
     ],
     "published_at": "2026-12-23T00:00:00+00:00",
     "updated_at": "2026-12-25T06:49:54.757781+00:00",
-    "rank_score": 12.47,
+    "rank_score": 11.42,
     "signal_score": 1
   },
   {
@@ -7788,7 +7914,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 11.83,
+    "rank_score": 10.78,
     "signal_score": 1
   },
   {
@@ -7830,7 +7956,7 @@
     ],
     "published_at": "2026-12-16T09:12:18+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 11.51,
+    "rank_score": 10.46,
     "signal_score": 1
   },
   {
@@ -7872,7 +7998,7 @@
     ],
     "published_at": "2026-12-24T00:00:00+00:00",
     "updated_at": "2026-12-26T06:31:34.976398+00:00",
-    "rank_score": 11.44,
+    "rank_score": 10.39,
     "signal_score": 1
   },
   {
@@ -7914,7 +8040,7 @@
     ],
     "published_at": "2026-12-23T00:00:00+00:00",
     "updated_at": "2026-12-25T06:49:54.757781+00:00",
-    "rank_score": 11.31,
+    "rank_score": 10.26,
     "signal_score": 1
   },
   {
@@ -7954,7 +8080,7 @@
     ],
     "published_at": "2026-12-15T00:00:00+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 11.29,
+    "rank_score": 10.25,
     "signal_score": 1,
     "image": "https://i0.wp.com/stratechery.com/wp-content/uploads/2026/12/ai-computer-2-2.png?fit=1200%2C900&ssl=1"
   },
@@ -7997,7 +8123,7 @@
     ],
     "published_at": "2026-12-22T00:00:00-05:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 11.24,
+    "rank_score": 10.2,
     "signal_score": 1
   },
   {
@@ -8037,7 +8163,7 @@
     ],
     "published_at": "2026-12-18T04:19:18.435175+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 10.65,
+    "rank_score": 9.6,
     "signal_score": 1,
     "image": "https://repository-images.githubusercontent.com/74627617/c844cfba-1158-4aa9-9b48-ee3700fb5177"
   },
@@ -8080,7 +8206,7 @@
     ],
     "published_at": "2026-12-20T00:00:00+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 10.53,
+    "rank_score": 9.49,
     "signal_score": 1
   },
   {
@@ -8122,7 +8248,7 @@
     ],
     "published_at": "2026-12-24T00:00:00+00:00",
     "updated_at": "2026-12-26T06:31:34.976398+00:00",
-    "rank_score": 10.39,
+    "rank_score": 9.35,
     "signal_score": 1
   },
   {
@@ -8163,7 +8289,7 @@
     ],
     "published_at": "2026-12-17T01:25:01+00:00",
     "updated_at": "2026-12-19T06:54:19.088955+00:00",
-    "rank_score": 9.97,
+    "rank_score": 8.93,
     "signal_score": 1,
     "image": "https://tldr.takara.ai/api/og?id=2612.27728"
   },
@@ -8206,7 +8332,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 9.92,
+    "rank_score": 8.88,
     "signal_score": 1
   },
   {
@@ -8248,7 +8374,7 @@
     ],
     "published_at": "2026-12-24T00:00:00+00:00",
     "updated_at": "2026-12-26T06:31:34.976398+00:00",
-    "rank_score": 9.74,
+    "rank_score": 8.69,
     "signal_score": 1
   },
   {
@@ -8288,7 +8414,7 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 9.73,
+    "rank_score": 8.68,
     "signal_score": 1,
     "image": null
   },
@@ -8331,7 +8457,7 @@
     ],
     "published_at": "2026-12-24T00:00:00-05:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 9.47,
+    "rank_score": 8.42,
     "signal_score": 1
   },
   {
@@ -8373,7 +8499,7 @@
     ],
     "published_at": "2026-12-23T00:00:00+00:00",
     "updated_at": "2026-12-25T06:49:54.757781+00:00",
-    "rank_score": 9.41,
+    "rank_score": 8.37,
     "signal_score": 1
   },
   {
@@ -8415,7 +8541,7 @@
     ],
     "published_at": "2026-12-22T00:00:00-05:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 9.31,
+    "rank_score": 8.26,
     "signal_score": 1
   },
   {
@@ -8457,7 +8583,7 @@
     ],
     "published_at": "2026-12-24T08:49:11+00:00",
     "updated_at": "2026-12-26T06:31:34.976398+00:00",
-    "rank_score": 8.79,
+    "rank_score": 7.74,
     "signal_score": 1
   },
   {
@@ -8499,7 +8625,7 @@
     ],
     "published_at": "2026-12-20T15:45:13.288875+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 8.75,
+    "rank_score": 7.7,
     "signal_score": 1
   },
   {
@@ -8539,7 +8665,7 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 8.71,
+    "rank_score": 7.67,
     "signal_score": 1,
     "image": null
   },
@@ -8582,7 +8708,7 @@
     ],
     "published_at": "2026-12-23T00:00:00-05:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 8.71,
+    "rank_score": 7.66,
     "signal_score": 1
   },
   {
@@ -8624,7 +8750,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 8.68,
+    "rank_score": 7.63,
     "signal_score": 1
   },
   {
@@ -8666,7 +8792,7 @@
     ],
     "published_at": "2026-12-22T00:00:00+00:00",
     "updated_at": "2026-12-24T06:37:23.310956+00:00",
-    "rank_score": 8.44,
+    "rank_score": 7.4,
     "signal_score": 1
   },
   {
@@ -8708,7 +8834,7 @@
     ],
     "published_at": "2026-12-23T00:00:00-05:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 8.41,
+    "rank_score": 7.36,
     "signal_score": 1
   },
   {
@@ -8750,7 +8876,7 @@
     ],
     "published_at": "2026-12-22T10:35:16+00:00",
     "updated_at": "2026-12-26T17:47:50.346342+00:00",
-    "rank_score": 8.27,
+    "rank_score": 7.22,
     "signal_score": 1
   },
   {
@@ -8792,7 +8918,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 8.21,
+    "rank_score": 7.17,
     "signal_score": 1
   },
   {
@@ -8834,7 +8960,7 @@
     ],
     "published_at": "2026-12-21T13:49:04+00:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 7.8,
+    "rank_score": 6.75,
     "signal_score": 1
   },
   {
@@ -8876,7 +9002,7 @@
     ],
     "published_at": "2026-12-22T12:33:35+00:00",
     "updated_at": "2026-12-24T06:37:23.310956+00:00",
-    "rank_score": 7.41,
+    "rank_score": 6.36,
     "signal_score": 1
   },
   {
@@ -8918,7 +9044,7 @@
     ],
     "published_at": "2026-12-23T00:00:00+00:00",
     "updated_at": "2026-12-24T06:37:23.310956+00:00",
-    "rank_score": 7.18,
+    "rank_score": 6.13,
     "signal_score": 1
   },
   {
@@ -8960,7 +9086,7 @@
     ],
     "published_at": "2026-12-22T08:21:57+00:00",
     "updated_at": "2026-12-24T06:37:23.310956+00:00",
-    "rank_score": 6.47,
+    "rank_score": 5.43,
     "signal_score": 1
   },
   {
@@ -9002,7 +9128,7 @@
     ],
     "published_at": "2026-12-16T14:30:06+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 6.38,
+    "rank_score": 5.34,
     "signal_score": 1
   },
   {
@@ -9044,7 +9170,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 6.06,
+    "rank_score": 5.01,
     "signal_score": 1
   },
   {
@@ -9084,7 +9210,7 @@
     ],
     "published_at": "2026-12-16T13:13:52+00:00",
     "updated_at": "2026-12-18T04:21:02.610703+00:00",
-    "rank_score": 5.91,
+    "rank_score": 4.86,
     "signal_score": 1,
     "image": "https://tldr.takara.ai/api/og?id=2612.26537"
   },
@@ -9127,7 +9253,7 @@
     ],
     "published_at": "2026-12-15T03:31:37+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 5.87,
+    "rank_score": 4.82,
     "signal_score": 1
   },
   {
@@ -9168,7 +9294,7 @@
     ],
     "published_at": "2026-12-18T00:00:00-05:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 5.85,
+    "rank_score": 4.8,
     "signal_score": 1,
     "image": null
   },
@@ -9209,7 +9335,7 @@
     ],
     "published_at": "2026-12-16T05:38:34+00:00",
     "updated_at": "2026-12-18T04:21:02.610703+00:00",
-    "rank_score": 5.5,
+    "rank_score": 4.45,
     "signal_score": 1,
     "image": "https://tldr.takara.ai/api/og?id=2612.25938"
   },
@@ -9251,7 +9377,7 @@
     ],
     "published_at": "2026-12-17T00:00:00+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 4.77,
+    "rank_score": 3.72,
     "signal_score": 1,
     "image": "https://images.ctfassets.net/vb2n37v5ldjn/13UgQaJTGOMpL31GvwC1KD/df7dcb9d63176869080c346ba1965cbd/liquid-software-opengraph.jpg?w=1200&h=630&fit=fill&f=center&fm=jpg&q=85"
   },
@@ -9293,7 +9419,7 @@
     ],
     "published_at": "2026-12-18T00:00:00-05:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 4.64,
+    "rank_score": 3.6,
     "signal_score": 1,
     "image": null
   },
@@ -9336,7 +9462,7 @@
     ],
     "published_at": "2026-12-17T08:28:27+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 4.64,
+    "rank_score": 3.59,
     "signal_score": 1
   },
   {
@@ -9376,7 +9502,7 @@
     ],
     "published_at": "2026-12-17T00:00:00+00:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 4.09,
+    "rank_score": 3.04,
     "signal_score": 1,
     "image": "https://assets.claude.com/cf14c0d1a64956bd9e98ebce5e1789946ed4b72b.jpg"
   },
@@ -9419,7 +9545,7 @@
     ],
     "published_at": "2026-12-16T15:15:50+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 3.69,
+    "rank_score": 2.64,
     "signal_score": 1
   },
   {
@@ -9459,7 +9585,7 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 3.13,
+    "rank_score": 2.09,
     "signal_score": 1,
     "image": null
   },
@@ -9500,7 +9626,7 @@
     ],
     "published_at": "2026-12-14T00:00:00+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 3.1,
+    "rank_score": 2.05,
     "signal_score": 1,
     "image": "https://substackcdn.com/image/fetch/$s_!LQz3!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff8f6e781-12ad-4f9f-8677-2a4bc0d27148_1456x816.png"
   },
@@ -9541,7 +9667,7 @@
     ],
     "published_at": "2026-12-16T07:20:28+00:00",
     "updated_at": "2026-12-18T04:21:02.610703+00:00",
-    "rank_score": 2.96,
+    "rank_score": 1.91,
     "signal_score": 1,
     "image": "https://tldr.takara.ai/api/og?id=2612.26037"
   },
@@ -9583,7 +9709,7 @@
     ],
     "published_at": "2026-12-17T13:59:19+00:00",
     "updated_at": "2026-12-19T06:54:19.088955+00:00",
-    "rank_score": 2.75,
+    "rank_score": 1.71,
     "signal_score": 1,
     "image": "https://tldr.takara.ai/api/og?id=2612.28717"
   },
@@ -9624,7 +9750,7 @@
     ],
     "published_at": "2026-12-16T16:20:31+00:00",
     "updated_at": "2026-12-18T04:21:02.610703+00:00",
-    "rank_score": 1.48,
+    "rank_score": 0.43,
     "signal_score": 1,
     "image": "https://tldr.takara.ai/api/og?id=2612.26885"
   },
@@ -9666,7 +9792,7 @@
     ],
     "published_at": "2026-12-19T06:25:11.519572+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 1.17,
+    "rank_score": 0.12,
     "signal_score": 1,
     "image": "https://opengraph.githubassets.com/905e3919e7f05fca5224ac65d694f015a71c73d73ce652c3ae83ef700a5b164e/HKUDS/Vibe-Trading"
   },
@@ -9708,7 +9834,7 @@
     ],
     "published_at": "2026-12-19T06:25:11.520609+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 0.5,
+    "rank_score": 0,
     "signal_score": 1,
     "image": "https://opengraph.githubassets.com/f26d19eb82ca46499ae23143d2ad52a306a283bf9e77cef0b4e2a9376b553795/mbillow/localthings"
   },
@@ -9751,7 +9877,7 @@
     ],
     "published_at": "2026-12-16T04:47:31+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 0.44,
+    "rank_score": 0,
     "signal_score": 1
   },
   {
@@ -9791,7 +9917,7 @@
     ],
     "published_at": "2026-12-15T00:00:00+00:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 0.33,
+    "rank_score": 0,
     "signal_score": 1,
     "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/lyria_blog_social-share_16-9.width-1300.png"
   },
@@ -9833,7 +9959,7 @@
     ],
     "published_at": "2026-12-19T06:25:11.520609+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 0.05,
+    "rank_score": 0,
     "signal_score": 1,
     "image": "https://opengraph.githubassets.com/5fad94308df15b6a1125d96add62e5db33394d899871abed3f8db2f536934952/timschneeb/awesome-shizuku"
   },
