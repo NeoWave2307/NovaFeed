@@ -6,7 +6,7 @@ import requests
 
 FEED_FILE = os.path.join("data", "feed.json")
 ALERTED_FILE = os.path.join("data", "alerted.json")
-MIN_RANK = 50      # tune with the command below
+MIN_RANK = 40      # tune with the command below
 MAX_PER_RUN = 5
 
 
