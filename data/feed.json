@@ -38,7 +38,7 @@
     ],
     "published_at": "2026-12-24T06:36:36.627601+00:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 59.04,
+    "rank_score": 57.95,
     "signal_score": 6
   },
   {
@@ -80,7 +80,7 @@
     ],
     "published_at": "2026-12-25T00:00:00-05:00",
     "updated_at": "2026-12-25T18:55:12.223340+00:00",
-    "rank_score": 56.9,
+    "rank_score": 55.81,
     "signal_score": 6
   },
   {
@@ -122,7 +122,7 @@
     ],
     "published_at": "2026-12-26T17:47:00.211397+00:00",
     "updated_at": "2026-12-26T17:47:50.346342+00:00",
-    "rank_score": 51.97,
+    "rank_score": 50.88,
     "signal_score": 5
   },
   {
@@ -164,7 +164,7 @@
     ],
     "published_at": "2026-12-27T18:10:20.414210+00:00",
     "updated_at": "2026-12-27T18:11:20.547584+00:00",
-    "rank_score": 51.93,
+    "rank_score": 50.85,
     "signal_score": 5
   },
   {
@@ -206,7 +206,7 @@
     ],
     "published_at": "2026-12-24T06:36:36.626557+00:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 51.84,
+    "rank_score": 50.75,
     "signal_score": 5
   },
   {
@@ -248,7 +248,7 @@
     ],
     "published_at": "2026-12-24T00:00:00-05:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 50.72,
+    "rank_score": 49.63,
     "signal_score": 5
   },
   {
@@ -290,7 +290,7 @@
     ],
     "published_at": "2026-12-23T17:59:36+00:00",
     "updated_at": "2026-12-25T06:49:54.757781+00:00",
-    "rank_score": 50.38,
+    "rank_score": 49.29,
     "signal_score": 5
   },
   {
@@ -332,7 +332,7 @@
     ],
     "published_at": "2026-12-27T18:10:20.413627+00:00",
     "updated_at": "2026-12-27T18:11:20.547584+00:00",
-    "rank_score": 48.6,
+    "rank_score": 47.51,
     "signal_score": 5
   },
   {
@@ -374,7 +374,7 @@
     ],
     "published_at": "2026-12-25T18:54:15.153919+00:00",
     "updated_at": "2026-12-25T18:55:12.223340+00:00",
-    "rank_score": 47.06,
+    "rank_score": 45.97,
     "signal_score": 5
   },
   {
@@ -416,8 +416,8 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 45.68,
-    "signal_score": 5
+    "rank_score": 44.59,
+    "signal_score": 4
   },
   {
     "id": "7ae5d5093d75",
@@ -458,8 +458,8 @@
     ],
     "published_at": "2026-12-27T00:00:00+00:00",
     "updated_at": "2026-12-27T18:11:20.547584+00:00",
-    "rank_score": 45.28,
-    "signal_score": 5
+    "rank_score": 44.19,
+    "signal_score": 4
   },
   {
     "id": "164c1d5c01d2",
@@ -499,7 +499,7 @@
     ],
     "published_at": "2026-12-18T00:00:00-05:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 44.5,
+    "rank_score": 43.41,
     "signal_score": 4,
     "image": null
   },
@@ -540,7 +540,7 @@
     ],
     "published_at": "2026-12-16T00:00:00+00:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 44.08,
+    "rank_score": 42.99,
     "signal_score": 4,
     "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16-9.width-1300.png"
   },
@@ -583,7 +583,7 @@
     ],
     "published_at": "2026-12-24T06:36:36.627747+00:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 44.04,
+    "rank_score": 42.95,
     "signal_score": 4
   },
   {
@@ -625,7 +625,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 43.86,
+    "rank_score": 42.77,
     "signal_score": 4
   },
   {
@@ -667,7 +667,7 @@
     ],
     "published_at": "2026-12-22T00:00:00+00:00",
     "updated_at": "2026-12-24T06:37:23.310956+00:00",
-    "rank_score": 43.51,
+    "rank_score": 42.42,
     "signal_score": 4
   },
   {
@@ -709,7 +709,7 @@
     ],
     "published_at": "2026-12-26T17:47:00.211768+00:00",
     "updated_at": "2026-12-26T17:47:50.346342+00:00",
-    "rank_score": 42.31,
+    "rank_score": 41.22,
     "signal_score": 4
   },
   {
@@ -750,7 +750,7 @@
     ],
     "published_at": "2026-12-18T00:00:00+00:00",
     "updated_at": "2026-12-19T06:54:19.088955+00:00",
-    "rank_score": 42.05,
+    "rank_score": 40.96,
     "signal_score": 4,
     "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-helium__blog-cover.width-1300.png"
   },
@@ -793,7 +793,7 @@
     ],
     "published_at": "2026-12-26T17:47:00.211587+00:00",
     "updated_at": "2026-12-26T17:47:50.346342+00:00",
-    "rank_score": 42.02,
+    "rank_score": 40.93,
     "signal_score": 4
   },
   {
@@ -835,7 +835,7 @@
     ],
     "published_at": "2026-12-23T00:00:00-05:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 41.84,
+    "rank_score": 40.75,
     "signal_score": 4
   },
   {
@@ -875,7 +875,7 @@
     ],
     "published_at": "2026-12-16T00:00:00+00:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 40.88,
+    "rank_score": 39.79,
     "signal_score": 4,
     "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini-live-1-bundle.width-1300_xoCI79j.png"
   },
@@ -918,7 +918,7 @@
     ],
     "published_at": "2026-12-25T00:00:00-05:00",
     "updated_at": "2026-12-25T18:55:12.223340+00:00",
-    "rank_score": 39.7,
+    "rank_score": 38.61,
     "signal_score": 4
   },
   {
@@ -960,7 +960,7 @@
     ],
     "published_at": "2026-12-23T00:00:00-05:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 39.63,
+    "rank_score": 38.54,
     "signal_score": 4
   },
   {
@@ -1002,7 +1002,7 @@
     ],
     "published_at": "2026-12-22T00:00:00+00:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 39.48,
+    "rank_score": 38.39,
     "signal_score": 4
   },
   {
@@ -1044,7 +1044,7 @@
     ],
     "published_at": "2026-12-22T00:00:00+00:00",
     "updated_at": "2026-12-26T17:47:50.346342+00:00",
-    "rank_score": 39.42,
+    "rank_score": 38.33,
     "signal_score": 4
   },
   {
@@ -1086,7 +1086,7 @@
     ],
     "published_at": "2026-12-23T14:55:23+00:00",
     "updated_at": "2026-12-25T18:55:12.223340+00:00",
-    "rank_score": 39.42,
+    "rank_score": 38.33,
     "signal_score": 4
   },
   {
@@ -1128,7 +1128,7 @@
     ],
     "published_at": "2026-12-24T19:02:42.017311+00:00",
     "updated_at": "2026-12-25T06:49:54.757781+00:00",
-    "rank_score": 38.97,
+    "rank_score": 37.88,
     "signal_score": 4
   },
   {
@@ -1168,7 +1168,7 @@
     ],
     "published_at": "2026-12-18T04:46:23.765622+00:00",
     "updated_at": "2026-12-18T04:46:36.923229+00:00",
-    "rank_score": 38.88,
+    "rank_score": 37.79,
     "signal_score": 4,
     "image": "https://opengraph.githubassets.com/d09eb40a6c024c179b69e3bc721c5f4f8725a7324bf2102c5f70b0e410301edc/google-gemini/gemini-skills"
   },
@@ -1211,7 +1211,7 @@
     ],
     "published_at": "2026-12-21T21:12:59.807113+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 38.85,
+    "rank_score": 37.76,
     "signal_score": 4
   },
   {
@@ -1253,7 +1253,7 @@
     ],
     "published_at": "2026-12-24T00:00:00-05:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 38.62,
+    "rank_score": 37.53,
     "signal_score": 4
   },
   {
@@ -1295,7 +1295,7 @@
     ],
     "published_at": "2026-12-20T00:00:00+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 38.22,
+    "rank_score": 37.13,
     "signal_score": 4
   },
   {
@@ -1337,49 +1337,7 @@
     ],
     "published_at": "2026-12-25T00:00:00-05:00",
     "updated_at": "2026-12-25T18:55:12.223340+00:00",
-    "rank_score": 38.12,
-    "signal_score": 4
-  },
-  {
-    "id": "e63e52fb5a40",
-    "title": "(Why) Are AI Models Dishonest?",
-    "url": "https://arxiv.org/abs/2612.37768",
-    "site": "arxiv.org",
-    "author": "Cai, Jingyuan; Padmanabhan, Balaji",
-    "word_count": 278,
-    "summary": "Large language models can produce claims that contradict their internal beliefs when prompted to do so. A study on Llama‑3.1‑8B‑Instruct found that dishonesty is linked to how much attention the model gives to the prompt, not to its uncertainty. Reducing prompt attention slightly increased honesty, and different commercial models showed widely varying lying rates.",
-    "nlp_summary": "Large language models may generate \"dishonest\" claims that contradict their internal beliefs when pressured to do so. Prior work attributes model dishonesty to training that rewards agreeable responses, but leaves open which contextual features lead a model to lie. We treat a model's statement as the outcome of its internal belief, the information and pressure in its context, and the weight it assigns to each, and test this framework with Llama-3.1-8B-Instruct on the MASK benchmark. We measure the model's uncertainty, code each pressure prompt into 13 categories of span by communicative function, measure the attention the model's response gives each category, and manipulate the model's reliance on the prompt by biasing its attention during generation. We find that dishonesty is not explained by uncertainty. Prompts with more explicit threats are less likely to produce lies. Lying is associated with higher attention to the support proof of a false proposition, while honest responses attend more to true statements and to the explicit instructions. The more the model attends to the prompt, the more likely it is to lie, and reducing that attention modestly raises honesty. Testing three closed commercial models, we further find that rates of lying differ widely despite similar accuracy. These findings locate the source of model dishonesty in how a model weighs its context against its prior, and imply that preventing it requires accountability from those who shape the model's context, not only from those who train it. They also suggest that persuasion drives much of this behavior rather than coercion. If so, models may not be dishonest in the way humans are: rather than knowingly stating falsehoods, they update their beliefs based on given contexts.",
-    "final_summary": "Large language models can produce claims that contradict their internal beliefs when prompted to do so. A study on Llama‑3.1‑8B‑Instruct found that dishonesty is linked to how much attention the model gives to the prompt, not to its uncertainty. Reducing prompt attention slightly increased honesty, and different commercial models showed widely varying lying rates.",
-    "summary_source": "groq",
-    "image": null,
-    "category": "AI / Machine Learning",
-    "keywords": [
-      "model",
-      "models",
-      "dishonest",
-      "dishonesty",
-      "uncertainty",
-      "attention",
-      "explained",
-      "likely",
-      "explicit",
-      "prompt",
-      "beliefs",
-      "context"
-    ],
-    "relevance_score": 70.01,
-    "impact_score": 6.0,
-    "content_type": "research_paper",
-    "text_source": "article",
-    "sources": [
-      {
-        "name": "arXiv cs.AI",
-        "url": "https://arxiv.org/abs/2612.37768"
-      }
-    ],
-    "published_at": "2026-12-24T00:00:00-05:00",
-    "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 37.31,
+    "rank_score": 37.04,
     "signal_score": 4
   },
   {
@@ -1421,7 +1379,49 @@
     ],
     "published_at": "2026-12-27T18:10:20.414100+00:00",
     "updated_at": "2026-12-27T18:11:20.547584+00:00",
-    "rank_score": 37.31,
+    "rank_score": 36.23,
+    "signal_score": 4
+  },
+  {
+    "id": "e63e52fb5a40",
+    "title": "(Why) Are AI Models Dishonest?",
+    "url": "https://arxiv.org/abs/2612.37768",
+    "site": "arxiv.org",
+    "author": "Cai, Jingyuan; Padmanabhan, Balaji",
+    "word_count": 278,
+    "summary": "Large language models can produce claims that contradict their internal beliefs when prompted to do so. A study on Llama‑3.1‑8B‑Instruct found that dishonesty is linked to how much attention the model gives to the prompt, not to its uncertainty. Reducing prompt attention slightly increased honesty, and different commercial models showed widely varying lying rates.",
+    "nlp_summary": "Large language models may generate \"dishonest\" claims that contradict their internal beliefs when pressured to do so. Prior work attributes model dishonesty to training that rewards agreeable responses, but leaves open which contextual features lead a model to lie. We treat a model's statement as the outcome of its internal belief, the information and pressure in its context, and the weight it assigns to each, and test this framework with Llama-3.1-8B-Instruct on the MASK benchmark. We measure the model's uncertainty, code each pressure prompt into 13 categories of span by communicative function, measure the attention the model's response gives each category, and manipulate the model's reliance on the prompt by biasing its attention during generation. We find that dishonesty is not explained by uncertainty. Prompts with more explicit threats are less likely to produce lies. Lying is associated with higher attention to the support proof of a false proposition, while honest responses attend more to true statements and to the explicit instructions. The more the model attends to the prompt, the more likely it is to lie, and reducing that attention modestly raises honesty. Testing three closed commercial models, we further find that rates of lying differ widely despite similar accuracy. These findings locate the source of model dishonesty in how a model weighs its context against its prior, and imply that preventing it requires accountability from those who shape the model's context, not only from those who train it. They also suggest that persuasion drives much of this behavior rather than coercion. If so, models may not be dishonest in the way humans are: rather than knowingly stating falsehoods, they update their beliefs based on given contexts.",
+    "final_summary": "Large language models can produce claims that contradict their internal beliefs when prompted to do so. A study on Llama‑3.1‑8B‑Instruct found that dishonesty is linked to how much attention the model gives to the prompt, not to its uncertainty. Reducing prompt attention slightly increased honesty, and different commercial models showed widely varying lying rates.",
+    "summary_source": "groq",
+    "image": null,
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "model",
+      "models",
+      "dishonest",
+      "dishonesty",
+      "uncertainty",
+      "attention",
+      "explained",
+      "likely",
+      "explicit",
+      "prompt",
+      "beliefs",
+      "context"
+    ],
+    "relevance_score": 70.01,
+    "impact_score": 6.0,
+    "content_type": "research_paper",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "arXiv cs.AI",
+        "url": "https://arxiv.org/abs/2612.37768"
+      }
+    ],
+    "published_at": "2026-12-24T00:00:00-05:00",
+    "updated_at": "2026-12-24T19:03:52.135799+00:00",
+    "rank_score": 36.22,
     "signal_score": 4
   },
   {
@@ -1463,7 +1463,7 @@
     ],
     "published_at": "2026-12-20T15:45:13.289152+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 37.15,
+    "rank_score": 36.06,
     "signal_score": 4
   },
   {
@@ -1504,7 +1504,7 @@
     ],
     "published_at": "2026-12-19T06:25:11.519572+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 37.02,
+    "rank_score": 35.93,
     "signal_score": 4,
     "image": "https://opengraph.githubassets.com/7bbf20ff9c88b3ef133b589d6d4a62638c3400713f92167eec98c7ff77873ce4/BerriAI/litellm"
   },
@@ -1547,7 +1547,7 @@
     ],
     "published_at": "2026-12-20T00:00:00+00:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 36.87,
+    "rank_score": 35.78,
     "signal_score": 4
   },
   {
@@ -1589,8 +1589,8 @@
     ],
     "published_at": "2026-12-24T06:36:36.626978+00:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 36.04,
-    "signal_score": 4
+    "rank_score": 34.95,
+    "signal_score": 3
   },
   {
     "id": "b8cbc89d036b",
@@ -1631,8 +1631,8 @@
     ],
     "published_at": "2026-12-21T00:00:00-05:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 35.98,
-    "signal_score": 4
+    "rank_score": 34.89,
+    "signal_score": 3
   },
   {
     "id": "e9ab975cabb2",
@@ -1672,8 +1672,8 @@
     ],
     "published_at": "2026-12-18T00:00:00-05:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 35.7,
-    "signal_score": 4,
+    "rank_score": 34.61,
+    "signal_score": 3,
     "image": null
   },
   {
@@ -1715,8 +1715,8 @@
     ],
     "published_at": "2026-12-24T06:36:36.626792+00:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 35.67,
-    "signal_score": 4
+    "rank_score": 34.58,
+    "signal_score": 3
   },
   {
     "id": "c584592f8577",
@@ -1757,8 +1757,8 @@
     ],
     "published_at": "2026-12-21T06:19:29+00:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 35.41,
-    "signal_score": 4
+    "rank_score": 34.32,
+    "signal_score": 3
   },
   {
     "id": "373588abdfec",
@@ -1799,8 +1799,8 @@
     ],
     "published_at": "2026-12-21T14:41:35+00:00",
     "updated_at": "2026-12-27T18:11:20.547584+00:00",
-    "rank_score": 35.35,
-    "signal_score": 4
+    "rank_score": 34.26,
+    "signal_score": 3
   },
   {
     "id": "983f23e99302",
@@ -1841,8 +1841,8 @@
     ],
     "published_at": "2026-12-20T15:45:13.288759+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 35.0,
-    "signal_score": 4
+    "rank_score": 33.91,
+    "signal_score": 3
   },
   {
     "id": "8afd950883a7",
@@ -1883,7 +1883,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 34.78,
+    "rank_score": 33.69,
     "signal_score": 3
   },
   {
@@ -1925,7 +1925,7 @@
     ],
     "published_at": "2026-12-23T00:00:00-05:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 34.5,
+    "rank_score": 33.41,
     "signal_score": 3
   },
   {
@@ -1967,7 +1967,7 @@
     ],
     "published_at": "2026-12-24T19:02:42.017042+00:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 33.64,
+    "rank_score": 32.55,
     "signal_score": 3
   },
   {
@@ -2009,7 +2009,7 @@
     ],
     "published_at": "2026-12-25T00:00:00-05:00",
     "updated_at": "2026-12-25T18:55:12.223340+00:00",
-    "rank_score": 33.51,
+    "rank_score": 32.42,
     "signal_score": 3
   },
   {
@@ -2051,7 +2051,7 @@
     ],
     "published_at": "2026-12-21T21:12:59.807547+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 33.43,
+    "rank_score": 32.34,
     "signal_score": 3
   },
   {
@@ -2091,7 +2091,7 @@
     ],
     "published_at": "2026-12-18T04:19:18.437176+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 33.36,
+    "rank_score": 32.27,
     "signal_score": 3,
     "image": "https://opengraph.githubassets.com/6d43696edd3904c30d0b13866d524d8e677baad489be181cf75ba43d423450ad/Wan-Video/Wan2.1"
   },
@@ -2134,7 +2134,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 33.27,
+    "rank_score": 32.18,
     "signal_score": 3
   },
   {
@@ -2176,7 +2176,7 @@
     ],
     "published_at": "2026-12-22T03:49:20+00:00",
     "updated_at": "2026-12-24T06:37:23.310956+00:00",
-    "rank_score": 33.2,
+    "rank_score": 32.11,
     "signal_score": 3
   },
   {
@@ -2218,7 +2218,7 @@
     ],
     "published_at": "2026-12-25T00:00:00-05:00",
     "updated_at": "2026-12-25T18:55:12.223340+00:00",
-    "rank_score": 33.1,
+    "rank_score": 32.01,
     "signal_score": 3
   },
   {
@@ -2260,7 +2260,7 @@
     ],
     "published_at": "2026-12-20T15:45:13.289057+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 33.08,
+    "rank_score": 31.99,
     "signal_score": 3
   },
   {
@@ -2302,7 +2302,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 32.68,
+    "rank_score": 31.59,
     "signal_score": 3
   },
   {
@@ -2343,7 +2343,7 @@
     ],
     "published_at": "2026-12-19T06:25:11.519572+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 32.22,
+    "rank_score": 31.13,
     "signal_score": 3,
     "image": "https://opengraph.githubassets.com/8c5186ac87665a02cf0032ad70ec897d70d6eb5fcccd5373d20c226e4e1e5836/0x4m4/hexstrike-ai"
   },
@@ -2386,7 +2386,7 @@
     ],
     "published_at": "2026-12-20T00:00:00+00:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 32.06,
+    "rank_score": 30.97,
     "signal_score": 3
   },
   {
@@ -2428,7 +2428,7 @@
     ],
     "published_at": "2026-12-22T00:00:00-05:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 32.0,
+    "rank_score": 30.91,
     "signal_score": 3
   },
   {
@@ -2470,7 +2470,7 @@
     ],
     "published_at": "2026-12-23T18:37:52+00:00",
     "updated_at": "2026-12-27T18:11:20.547584+00:00",
-    "rank_score": 31.98,
+    "rank_score": 30.89,
     "signal_score": 3
   },
   {
@@ -2512,7 +2512,7 @@
     ],
     "published_at": "2026-12-27T06:21:22.074716+00:00",
     "updated_at": "2026-12-27T06:21:27.744301+00:00",
-    "rank_score": 31.8,
+    "rank_score": 30.71,
     "signal_score": 3
   },
   {
@@ -2553,7 +2553,7 @@
     ],
     "published_at": "2026-12-18T00:00:00-05:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 31.7,
+    "rank_score": 30.61,
     "signal_score": 3,
     "image": null
   },
@@ -2596,7 +2596,7 @@
     ],
     "published_at": "2026-12-20T15:45:13.288521+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 31.66,
+    "rank_score": 30.57,
     "signal_score": 3
   },
   {
@@ -2638,7 +2638,7 @@
     ],
     "published_at": "2026-12-21T21:12:59.806992+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 31.54,
+    "rank_score": 30.45,
     "signal_score": 3
   },
   {
@@ -2678,7 +2678,7 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 31.5,
+    "rank_score": 30.41,
     "signal_score": 3,
     "image": null
   },
@@ -2721,7 +2721,7 @@
     ],
     "published_at": "2026-12-24T08:53:08+00:00",
     "updated_at": "2026-12-26T06:31:34.976398+00:00",
-    "rank_score": 31.33,
+    "rank_score": 30.25,
     "signal_score": 3
   },
   {
@@ -2763,7 +2763,7 @@
     ],
     "published_at": "2026-12-20T15:45:13.288368+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 31.22,
+    "rank_score": 30.13,
     "signal_score": 3
   },
   {
@@ -2805,7 +2805,7 @@
     ],
     "published_at": "2026-12-25T15:49:54+00:00",
     "updated_at": "2026-12-26T06:31:34.976398+00:00",
-    "rank_score": 31.21,
+    "rank_score": 30.12,
     "signal_score": 3
   },
   {
@@ -2847,7 +2847,7 @@
     ],
     "published_at": "2026-12-22T00:00:00-05:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 31.16,
+    "rank_score": 30.08,
     "signal_score": 3
   },
   {
@@ -2887,7 +2887,7 @@
     ],
     "published_at": "2026-12-15T00:00:00+00:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 31.04,
+    "rank_score": 29.95,
     "signal_score": 3,
     "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-decision-2__key-artlockup__light.width-1300.png"
   },
@@ -2930,7 +2930,7 @@
     ],
     "published_at": "2026-12-23T00:00:00-05:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 30.95,
+    "rank_score": 29.86,
     "signal_score": 3
   },
   {
@@ -2972,7 +2972,7 @@
     ],
     "published_at": "2026-12-22T00:00:00-05:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 30.9,
+    "rank_score": 29.81,
     "signal_score": 3
   },
   {
@@ -3014,7 +3014,7 @@
     ],
     "published_at": "2026-12-27T18:10:20.413989+00:00",
     "updated_at": "2026-12-27T18:11:20.547584+00:00",
-    "rank_score": 30.68,
+    "rank_score": 29.59,
     "signal_score": 3
   },
   {
@@ -3056,7 +3056,7 @@
     ],
     "published_at": "2026-12-24T08:32:45+00:00",
     "updated_at": "2026-12-26T17:47:50.346342+00:00",
-    "rank_score": 30.48,
+    "rank_score": 29.39,
     "signal_score": 3
   },
   {
@@ -3098,7 +3098,7 @@
     ],
     "published_at": "2026-12-23T11:46:17+00:00",
     "updated_at": "2026-12-25T06:49:54.757781+00:00",
-    "rank_score": 30.44,
+    "rank_score": 29.35,
     "signal_score": 3
   },
   {
@@ -3140,7 +3140,7 @@
     ],
     "published_at": "2026-12-24T18:21:59+00:00",
     "updated_at": "2026-12-27T18:11:20.547584+00:00",
-    "rank_score": 30.24,
+    "rank_score": 29.15,
     "signal_score": 3
   },
   {
@@ -3181,7 +3181,7 @@
     ],
     "published_at": "2026-12-18T00:00:00+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 30.11,
+    "rank_score": 29.02,
     "signal_score": 3,
     "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop"
   },
@@ -3224,7 +3224,7 @@
     ],
     "published_at": "2026-12-20T00:00:00+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 29.98,
+    "rank_score": 28.89,
     "signal_score": 3
   },
   {
@@ -3265,7 +3265,7 @@
     ],
     "published_at": "2026-12-18T00:00:00-05:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 29.84,
+    "rank_score": 28.75,
     "signal_score": 3,
     "image": null
   },
@@ -3308,7 +3308,7 @@
     ],
     "published_at": "2026-12-25T00:00:00-05:00",
     "updated_at": "2026-12-25T18:55:12.223340+00:00",
-    "rank_score": 29.7,
+    "rank_score": 28.61,
     "signal_score": 3
   },
   {
@@ -3350,7 +3350,7 @@
     ],
     "published_at": "2026-12-23T00:00:00-05:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 29.53,
+    "rank_score": 28.44,
     "signal_score": 3
   },
   {
@@ -3392,7 +3392,7 @@
     ],
     "published_at": "2026-12-23T00:00:00+00:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 29.48,
+    "rank_score": 28.39,
     "signal_score": 3
   },
   {
@@ -3434,7 +3434,7 @@
     ],
     "published_at": "2026-12-24T00:00:00-05:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 29.2,
+    "rank_score": 28.11,
     "signal_score": 3
   },
   {
@@ -3476,7 +3476,7 @@
     ],
     "published_at": "2026-12-15T00:00:00+00:00",
     "updated_at": "2026-12-20T14:45:31.446472+00:00",
-    "rank_score": 28.34,
+    "rank_score": 27.25,
     "signal_score": 3
   },
   {
@@ -3518,7 +3518,7 @@
     ],
     "published_at": "2026-12-22T19:32:14.893676+00:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 28.25,
+    "rank_score": 27.16,
     "signal_score": 3
   },
   {
@@ -3558,7 +3558,7 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 28.1,
+    "rank_score": 27.01,
     "signal_score": 3,
     "image": null
   },
@@ -3601,7 +3601,7 @@
     ],
     "published_at": "2026-12-25T18:54:15.154090+00:00",
     "updated_at": "2026-12-25T18:55:12.223340+00:00",
-    "rank_score": 27.97,
+    "rank_score": 26.88,
     "signal_score": 3
   },
   {
@@ -3643,7 +3643,7 @@
     ],
     "published_at": "2026-12-21T10:40:25+00:00",
     "updated_at": "2026-12-26T17:47:50.346342+00:00",
-    "rank_score": 27.97,
+    "rank_score": 26.88,
     "signal_score": 3
   },
   {
@@ -3685,7 +3685,7 @@
     ],
     "published_at": "2026-12-22T00:00:00-05:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 27.91,
+    "rank_score": 26.82,
     "signal_score": 3
   },
   {
@@ -3727,7 +3727,7 @@
     ],
     "published_at": "2026-12-23T00:00:00-05:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 27.72,
+    "rank_score": 26.63,
     "signal_score": 3
   },
   {
@@ -3769,7 +3769,7 @@
     ],
     "published_at": "2026-12-21T14:01:06+00:00",
     "updated_at": "2026-12-26T17:47:50.346342+00:00",
-    "rank_score": 26.85,
+    "rank_score": 25.76,
     "signal_score": 3
   },
   {
@@ -3810,7 +3810,7 @@
     ],
     "published_at": "2026-12-17T10:49:02+00:00",
     "updated_at": "2026-12-19T06:54:19.088955+00:00",
-    "rank_score": 26.69,
+    "rank_score": 25.6,
     "signal_score": 3,
     "image": "https://tldr.takara.ai/api/og?id=2612.28378"
   },
@@ -3853,7 +3853,7 @@
     ],
     "published_at": "2026-12-24T05:29:39+00:00",
     "updated_at": "2026-12-26T06:31:34.976398+00:00",
-    "rank_score": 26.36,
+    "rank_score": 25.27,
     "signal_score": 3
   },
   {
@@ -3895,8 +3895,8 @@
     ],
     "published_at": "2026-12-24T02:16:31+00:00",
     "updated_at": "2026-12-26T17:47:50.346342+00:00",
-    "rank_score": 25.75,
-    "signal_score": 3
+    "rank_score": 24.66,
+    "signal_score": 2
   },
   {
     "id": "618e8fb74c6c",
@@ -3935,8 +3935,8 @@
     ],
     "published_at": "2026-12-18T04:19:18.436169+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 25.54,
-    "signal_score": 3,
+    "rank_score": 24.45,
+    "signal_score": 2,
     "image": "https://opengraph.githubassets.com/07942941db9844028e46c0d41dcdcf786ff8250b08e9301fdc7f75f93bdb2321/anthropics/knowledge-work-plugins"
   },
   {
@@ -3978,8 +3978,8 @@
     ],
     "published_at": "2026-12-26T17:47:00.211680+00:00",
     "updated_at": "2026-12-26T17:47:50.346342+00:00",
-    "rank_score": 25.53,
-    "signal_score": 3
+    "rank_score": 24.44,
+    "signal_score": 2
   },
   {
     "id": "ab94c1a216f0",
@@ -4020,8 +4020,8 @@
     ],
     "published_at": "2026-12-22T00:00:00-05:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 25.5,
-    "signal_score": 3
+    "rank_score": 24.41,
+    "signal_score": 2
   },
   {
     "id": "aa80b017a73e",
@@ -4062,8 +4062,8 @@
     ],
     "published_at": "2026-12-23T00:00:00-05:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 25.49,
-    "signal_score": 3
+    "rank_score": 24.41,
+    "signal_score": 2
   },
   {
     "id": "fd53a814b1e8",
@@ -4104,8 +4104,8 @@
     ],
     "published_at": "2026-12-22T00:00:00+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 25.47,
-    "signal_score": 3
+    "rank_score": 24.38,
+    "signal_score": 2
   },
   {
     "id": "a34a8b549763",
@@ -4146,8 +4146,8 @@
     ],
     "published_at": "2026-12-21T21:12:59.807455+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 25.4,
-    "signal_score": 3
+    "rank_score": 24.31,
+    "signal_score": 2
   },
   {
     "id": "9271105cefe1",
@@ -4188,8 +4188,8 @@
     ],
     "published_at": "2026-12-25T18:54:15.153849+00:00",
     "updated_at": "2026-12-25T18:55:12.223340+00:00",
-    "rank_score": 25.25,
-    "signal_score": 3
+    "rank_score": 24.16,
+    "signal_score": 2
   },
   {
     "id": "483d25d1ef9b",
@@ -4230,7 +4230,7 @@
     ],
     "published_at": "2026-12-17T04:44:37+00:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 24.88,
+    "rank_score": 23.79,
     "signal_score": 2
   },
   {
@@ -4272,7 +4272,7 @@
     ],
     "published_at": "2026-12-22T06:49:29+00:00",
     "updated_at": "2026-12-24T06:37:23.310956+00:00",
-    "rank_score": 24.61,
+    "rank_score": 23.52,
     "signal_score": 2
   },
   {
@@ -4313,7 +4313,7 @@
     ],
     "published_at": "2026-12-19T06:25:11.519572+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 24.58,
+    "rank_score": 23.49,
     "signal_score": 2,
     "image": "https://opengraph.githubassets.com/a54cd2db1ad0379fedef56aaa82b16083309b7bcd2f77e2355c607605c911e38/anthropics/claude-plugins-official"
   },
@@ -4356,7 +4356,7 @@
     ],
     "published_at": "2026-12-15T00:00:00+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 23.86,
+    "rank_score": 22.77,
     "signal_score": 2
   },
   {
@@ -4398,7 +4398,7 @@
     ],
     "published_at": "2026-12-22T00:00:00-05:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 23.83,
+    "rank_score": 22.74,
     "signal_score": 2
   },
   {
@@ -4440,7 +4440,7 @@
     ],
     "published_at": "2026-12-24T00:00:00+00:00",
     "updated_at": "2026-12-26T17:47:50.346342+00:00",
-    "rank_score": 23.39,
+    "rank_score": 22.3,
     "signal_score": 2
   },
   {
@@ -4482,7 +4482,7 @@
     ],
     "published_at": "2026-12-24T00:00:00-05:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 23.28,
+    "rank_score": 22.19,
     "signal_score": 2
   },
   {
@@ -4524,7 +4524,7 @@
     ],
     "published_at": "2026-12-23T15:42:03+00:00",
     "updated_at": "2026-12-25T18:55:12.223340+00:00",
-    "rank_score": 23.08,
+    "rank_score": 22.0,
     "signal_score": 2
   },
   {
@@ -4566,7 +4566,7 @@
     ],
     "published_at": "2026-12-21T00:00:00-05:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 22.87,
+    "rank_score": 21.78,
     "signal_score": 2
   },
   {
@@ -4606,7 +4606,7 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 22.7,
+    "rank_score": 21.61,
     "signal_score": 2,
     "image": null
   },
@@ -4649,7 +4649,7 @@
     ],
     "published_at": "2026-12-20T15:45:13.288640+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 22.69,
+    "rank_score": 21.6,
     "signal_score": 2
   },
   {
@@ -4691,7 +4691,7 @@
     ],
     "published_at": "2026-12-26T17:47:00.211489+00:00",
     "updated_at": "2026-12-26T17:47:50.346342+00:00",
-    "rank_score": 22.57,
+    "rank_score": 21.48,
     "signal_score": 2
   },
   {
@@ -4733,7 +4733,7 @@
     ],
     "published_at": "2026-12-25T18:54:15.153701+00:00",
     "updated_at": "2026-12-25T18:55:12.223340+00:00",
-    "rank_score": 22.54,
+    "rank_score": 21.45,
     "signal_score": 2
   },
   {
@@ -4775,7 +4775,7 @@
     ],
     "published_at": "2026-12-24T18:23:35+00:00",
     "updated_at": "2026-12-26T17:47:50.346342+00:00",
-    "rank_score": 22.51,
+    "rank_score": 21.42,
     "signal_score": 2
   },
   {
@@ -4815,7 +4815,7 @@
     ],
     "published_at": "2026-12-18T04:19:18.437176+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 22.03,
+    "rank_score": 20.94,
     "signal_score": 2,
     "image": "https://opengraph.githubassets.com/5554353b3e73f95318f15ddd9f243a90988674719e7ac1ff467d7230d040f121/jamwithai/production-agentic-rag-course"
   },
@@ -4858,7 +4858,7 @@
     ],
     "published_at": "2026-12-21T21:12:59.806881+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 21.92,
+    "rank_score": 20.83,
     "signal_score": 2
   },
   {
@@ -4900,7 +4900,7 @@
     ],
     "published_at": "2026-12-25T00:00:00+00:00",
     "updated_at": "2026-12-26T06:31:34.976398+00:00",
-    "rank_score": 21.86,
+    "rank_score": 20.77,
     "signal_score": 2
   },
   {
@@ -4942,7 +4942,7 @@
     ],
     "published_at": "2026-12-22T00:00:00+00:00",
     "updated_at": "2026-12-26T06:31:34.976398+00:00",
-    "rank_score": 21.41,
+    "rank_score": 20.32,
     "signal_score": 2
   },
   {
@@ -4984,7 +4984,7 @@
     ],
     "published_at": "2026-12-23T08:30:55+00:00",
     "updated_at": "2026-12-26T17:47:50.346342+00:00",
-    "rank_score": 21.29,
+    "rank_score": 20.2,
     "signal_score": 2
   },
   {
@@ -5026,7 +5026,7 @@
     ],
     "published_at": "2026-12-21T05:08:48+00:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 21.11,
+    "rank_score": 20.02,
     "signal_score": 2
   },
   {
@@ -5066,7 +5066,7 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 21.1,
+    "rank_score": 20.01,
     "signal_score": 2,
     "image": null
   },
@@ -5108,7 +5108,7 @@
     ],
     "published_at": "2026-12-17T00:00:00+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 20.86,
+    "rank_score": 19.77,
     "signal_score": 2,
     "image": "https://storage.ghost.io/c/39/f8/39f85cc7-8637-40fc-a57c-f45754453717/content/images/2023/05/Big-Tech---startups---from-the-inside.png"
   },
@@ -5151,7 +5151,7 @@
     ],
     "published_at": "2026-12-17T00:00:00+00:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 20.83,
+    "rank_score": 19.74,
     "signal_score": 2
   },
   {
@@ -5193,7 +5193,7 @@
     ],
     "published_at": "2026-12-21T00:00:00-05:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 20.78,
+    "rank_score": 19.69,
     "signal_score": 2
   },
   {
@@ -5235,7 +5235,7 @@
     ],
     "published_at": "2026-12-21T00:00:00-05:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 20.45,
+    "rank_score": 19.36,
     "signal_score": 2
   },
   {
@@ -5277,7 +5277,7 @@
     ],
     "published_at": "2026-12-23T15:02:56+00:00",
     "updated_at": "2026-12-27T18:11:20.547584+00:00",
-    "rank_score": 20.26,
+    "rank_score": 19.17,
     "signal_score": 2
   },
   {
@@ -5319,7 +5319,7 @@
     ],
     "published_at": "2026-12-15T11:35:58+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 20.25,
+    "rank_score": 19.16,
     "signal_score": 2
   },
   {
@@ -5361,7 +5361,7 @@
     ],
     "published_at": "2026-12-24T08:42:41+00:00",
     "updated_at": "2026-12-26T06:31:34.976398+00:00",
-    "rank_score": 20.17,
+    "rank_score": 19.08,
     "signal_score": 2
   },
   {
@@ -5403,7 +5403,7 @@
     ],
     "published_at": "2026-12-22T00:00:00+00:00",
     "updated_at": "2026-12-25T06:49:54.757781+00:00",
-    "rank_score": 19.93,
+    "rank_score": 18.84,
     "signal_score": 2
   },
   {
@@ -5445,7 +5445,7 @@
     ],
     "published_at": "2026-12-25T18:54:15.153771+00:00",
     "updated_at": "2026-12-25T18:55:12.223340+00:00",
-    "rank_score": 19.91,
+    "rank_score": 18.82,
     "signal_score": 2
   },
   {
@@ -5487,7 +5487,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 19.89,
+    "rank_score": 18.8,
     "signal_score": 2
   },
   {
@@ -5528,7 +5528,7 @@
     ],
     "published_at": "2026-12-19T06:25:11.518609+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 19.79,
+    "rank_score": 18.7,
     "signal_score": 2,
     "image": "https://opengraph.githubassets.com/e72142162364235291d635822db0ec66e94598bbf293e92752b2f39799e3e1cf/NVIDIA/physicsnemo"
   },
@@ -5570,7 +5570,7 @@
     ],
     "published_at": "2026-12-17T06:34:28+00:00",
     "updated_at": "2026-12-19T06:54:19.088955+00:00",
-    "rank_score": 19.6,
+    "rank_score": 18.51,
     "signal_score": 2,
     "image": "https://tldr.takara.ai/api/og?id=2612.28017"
   },
@@ -5612,7 +5612,7 @@
     ],
     "published_at": "2026-12-18T00:00:00+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 19.56,
+    "rank_score": 18.47,
     "signal_score": 2,
     "image": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&h=900&fit=fill"
   },
@@ -5655,7 +5655,7 @@
     ],
     "published_at": "2026-12-21T00:00:00-05:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 19.55,
+    "rank_score": 18.46,
     "signal_score": 2
   },
   {
@@ -5697,7 +5697,7 @@
     ],
     "published_at": "2026-12-20T15:45:13.289336+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 19.4,
+    "rank_score": 18.31,
     "signal_score": 2
   },
   {
@@ -5739,7 +5739,7 @@
     ],
     "published_at": "2026-12-22T00:00:00+00:00",
     "updated_at": "2026-12-27T18:11:20.547584+00:00",
-    "rank_score": 18.94,
+    "rank_score": 17.85,
     "signal_score": 2
   },
   {
@@ -5781,7 +5781,7 @@
     ],
     "published_at": "2026-12-22T00:00:00+00:00",
     "updated_at": "2026-12-24T06:37:23.310956+00:00",
-    "rank_score": 18.92,
+    "rank_score": 17.83,
     "signal_score": 2
   },
   {
@@ -5823,7 +5823,7 @@
     ],
     "published_at": "2026-12-21T15:38:50+00:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 18.85,
+    "rank_score": 17.76,
     "signal_score": 2
   },
   {
@@ -5865,7 +5865,7 @@
     ],
     "published_at": "2026-12-24T00:00:00+00:00",
     "updated_at": "2026-12-26T06:31:34.976398+00:00",
-    "rank_score": 18.81,
+    "rank_score": 17.72,
     "signal_score": 2
   },
   {
@@ -5907,7 +5907,7 @@
     ],
     "published_at": "2026-12-23T00:00:00-05:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 18.59,
+    "rank_score": 17.5,
     "signal_score": 2
   },
   {
@@ -5949,7 +5949,7 @@
     ],
     "published_at": "2026-12-22T11:30:26+00:00",
     "updated_at": "2026-12-27T18:11:20.547584+00:00",
-    "rank_score": 18.37,
+    "rank_score": 17.28,
     "signal_score": 2
   },
   {
@@ -5990,7 +5990,7 @@
     ],
     "published_at": "2026-12-17T06:23:00+00:00",
     "updated_at": "2026-12-19T06:54:19.088955+00:00",
-    "rank_score": 17.92,
+    "rank_score": 16.83,
     "signal_score": 2,
     "image": "https://tldr.takara.ai/api/og?id=2612.28008"
   },
@@ -6033,7 +6033,7 @@
     ],
     "published_at": "2026-12-22T00:00:00+00:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 17.79,
+    "rank_score": 16.7,
     "signal_score": 2
   },
   {
@@ -6075,7 +6075,7 @@
     ],
     "published_at": "2026-12-25T00:00:00+00:00",
     "updated_at": "2026-12-26T06:31:34.976398+00:00",
-    "rank_score": 17.25,
+    "rank_score": 16.16,
     "signal_score": 2
   },
   {
@@ -6117,7 +6117,7 @@
     ],
     "published_at": "2026-12-22T17:39:02+00:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 17.02,
+    "rank_score": 15.93,
     "signal_score": 2
   },
   {
@@ -6159,7 +6159,7 @@
     ],
     "published_at": "2026-12-24T00:00:00-05:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 16.9,
+    "rank_score": 15.81,
     "signal_score": 2
   },
   {
@@ -6201,7 +6201,7 @@
     ],
     "published_at": "2026-12-16T09:42:06+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 16.89,
+    "rank_score": 15.8,
     "signal_score": 2
   },
   {
@@ -6243,7 +6243,7 @@
     ],
     "published_at": "2026-12-22T00:00:00+00:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 16.78,
+    "rank_score": 15.69,
     "signal_score": 2
   },
   {
@@ -6285,7 +6285,7 @@
     ],
     "published_at": "2026-12-22T19:32:14.894699+00:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 16.63,
+    "rank_score": 15.54,
     "signal_score": 2
   },
   {
@@ -6327,7 +6327,7 @@
     ],
     "published_at": "2026-12-22T08:48:18+00:00",
     "updated_at": "2026-12-27T06:21:27.744301+00:00",
-    "rank_score": 16.57,
+    "rank_score": 15.48,
     "signal_score": 2
   },
   {
@@ -6368,7 +6368,7 @@
     ],
     "published_at": "2026-12-18T00:00:00+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 16.56,
+    "rank_score": 15.47,
     "signal_score": 2,
     "image": null
   },
@@ -6411,7 +6411,7 @@
     ],
     "published_at": "2026-12-25T00:00:00-05:00",
     "updated_at": "2026-12-25T18:55:12.223340+00:00",
-    "rank_score": 16.5,
+    "rank_score": 15.41,
     "signal_score": 2
   },
   {
@@ -6453,7 +6453,7 @@
     ],
     "published_at": "2026-12-23T00:00:00+00:00",
     "updated_at": "2026-12-24T06:37:23.310956+00:00",
-    "rank_score": 16.24,
+    "rank_score": 15.15,
     "signal_score": 2
   },
   {
@@ -6493,8 +6493,8 @@
     ],
     "published_at": "2026-12-15T00:00:00+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 15.88,
-    "signal_score": 2,
+    "rank_score": 14.79,
+    "signal_score": 1,
     "image": null
   },
   {
@@ -6536,8 +6536,8 @@
     ],
     "published_at": "2026-12-20T00:00:00+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 15.79,
-    "signal_score": 2
+    "rank_score": 14.7,
+    "signal_score": 1
   },
   {
     "id": "d446f7293e76",
@@ -6578,8 +6578,8 @@
     ],
     "published_at": "2026-12-23T00:00:00+00:00",
     "updated_at": "2026-12-25T06:49:54.757781+00:00",
-    "rank_score": 15.74,
-    "signal_score": 2
+    "rank_score": 14.65,
+    "signal_score": 1
   },
   {
     "id": "e617365201db",
@@ -6618,8 +6618,8 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 15.5,
-    "signal_score": 2,
+    "rank_score": 14.41,
+    "signal_score": 1,
     "image": null
   },
   {
@@ -6661,8 +6661,8 @@
     ],
     "published_at": "2026-12-23T00:00:00+00:00",
     "updated_at": "2026-12-25T06:49:54.757781+00:00",
-    "rank_score": 15.46,
-    "signal_score": 2
+    "rank_score": 14.37,
+    "signal_score": 1
   },
   {
     "id": "46cdc0a27f89",
@@ -6703,8 +6703,8 @@
     ],
     "published_at": "2026-12-21T18:48:11+00:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 15.29,
-    "signal_score": 2
+    "rank_score": 14.2,
+    "signal_score": 1
   },
   {
     "id": "0c42f57d5906",
@@ -6743,8 +6743,8 @@
     ],
     "published_at": "2026-12-18T04:46:23.768623+00:00",
     "updated_at": "2026-12-18T04:46:36.923229+00:00",
-    "rank_score": 15.28,
-    "signal_score": 2,
+    "rank_score": 14.19,
+    "signal_score": 1,
     "image": "https://opengraph.githubassets.com/6e32493fff7009a1501805a717572c85b0b4f9fd43c10e2f07445fd2cd7c14ce/MemPalace/mempalace"
   },
   {
@@ -6786,49 +6786,8 @@
     ],
     "published_at": "2026-12-21T04:07:13+00:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 15.18,
-    "signal_score": 2
-  },
-  {
-    "id": "1a2e57699405",
-    "title": "Why Is It So Hard to Build a Company in the Era of AI?",
-    "url": "https://tomtunguz.com/why-is-it-so-hard-to-build-a-company-in-the-era-of-ai",
-    "site": "tomtunguz.com",
-    "author": "Tomasz Tunguz",
-    "word_count": 571,
-    "summary": "Today's software sales are more about selling trust than technology. The resultant race creates a new dynamic in software sales : no longer are software companies selling capability ; they sell trust. Security outages, data leakage, & aberrant agents are all new risks to be understood when buying software today, something last generation's sales tool, the return-on-investment calculator, simply doesn't answer. Rather than selling technology, sellers sell trust. \"In this ecosystem of upheaval every week, don't choose software, choose a partner you trust to help you navigate turbulence.\" This is the essence of the forward-deployed engineering motion.5 Because staffing FDEs compresses software gross margins unless contracts are large, AI buyer demands typically require larger ACVs, pushing startups into strategic enterprise sales faster than ever. In the world of security, selling trust isn't new. Security software is closer to insurance sales than database sales. AI software sales parallel security now, both because security is newly critical & because no one knows exactly how an AI system will perform at a company in production. The other is to sell trust in the future, instilling confidence to partner. The best teams do both : in an era where capabilities reset every 90 days, trust is the asset that closes contracts. - OpenRouter, \"State of AI 2026\", which found 84% of tokens in November 2026 went to models less than three months old. ↩︎ - METR, \"Measuring AI Ability to Complete Long Tasks\", March 2025 : Claude 3.7 Sonnet completed tasks of about 59 minutes with 50% reliability. ↩︎ - OpenAI, \"Introducing GPT-6.3 Astra\", December 11, 2026 : persistent mode \"can work independently for hours, sometimes for more than a day\". ↩︎ - Sophos, \"The Cybersecurity Trust Reality in 2026\", March 31, 2026 : only 5% of organizations fully trust their cybersecurity vendors, & 79% find it hard to judge a new vendor's trustworthiness. ↩︎",
-    "nlp_summary": "Today's software sales are more about selling trust than technology. The resultant race creates a new dynamic in software sales : no longer are software companies selling capability ; they sell trust. Security outages, data leakage, & aberrant agents are all new risks to be understood when buying software today, something last generation's sales tool, the return-on-investment calculator, simply doesn't answer. Rather than selling technology, sellers sell trust. \"In this ecosystem of upheaval every week, don't choose software, choose a partner you trust to help you navigate turbulence.\" This is the essence of the forward-deployed engineering motion.5 Because staffing FDEs compresses software gross margins unless contracts are large, AI buyer demands typically require larger ACVs, pushing startups into strategic enterprise sales faster than ever. In the world of security, selling trust isn't new. Security software is closer to insurance sales than database sales. AI software sales parallel security now, both because security is newly critical & because no one knows exactly how an AI system will perform at a company in production. The other is to sell trust in the future, instilling confidence to partner. The best teams do both : in an era where capabilities reset every 90 days, trust is the asset that closes contracts. - OpenRouter, \"State of AI 2026\", which found 84% of tokens in November 2026 went to models less than three months old. ↩︎ - METR, \"Measuring AI Ability to Complete Long Tasks\", March 2025 : Claude 3.7 Sonnet completed tasks of about 59 minutes with 50% reliability. ↩︎ - OpenAI, \"Introducing GPT-6.3 Astra\", December 11, 2026 : persistent mode \"can work independently for hours, sometimes for more than a day\". ↩︎ - Sophos, \"The Cybersecurity Trust Reality in 2026\", March 31, 2026 : only 5% of organizations fully trust their cybersecurity vendors, & 79% find it hard to judge a new vendor's trustworthiness. ↩︎",
-    "final_summary": null,
-    "category": "AI / Machine Learning",
-    "keywords": [
-      "software",
-      "trust",
-      "sales",
-      "selling",
-      "security",
-      "technology",
-      "buyer",
-      "sell",
-      "company",
-      "confidence",
-      "agents",
-      "era"
-    ],
-    "relevance_score": 49.73,
-    "impact_score": 32.0,
-    "content_type": "news_article",
-    "text_source": "article",
-    "sources": [
-      {
-        "name": "TLDR AI",
-        "url": "https://tomtunguz.com/why-is-it-so-hard-to-build-a-company-in-the-era-of-ai"
-      }
-    ],
-    "published_at": "2026-12-14T00:00:00+00:00",
-    "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 15.12,
-    "signal_score": 2,
-    "image": "https://res.cloudinary.com/dzawgnnlr/image/upload/c_fill,g_auto,w_1200,h_630/analysis/ai-software-cycle/diagram-cycle-v2-35f8fd96bb51.png"
+    "rank_score": 14.09,
+    "signal_score": 1
   },
   {
     "id": "75dcf071e3ca",
@@ -6868,7 +6827,7 @@
     ],
     "published_at": "2026-12-17T00:00:00+00:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 14.91,
+    "rank_score": 13.82,
     "signal_score": 1,
     "image": "https://repository-images.githubusercontent.com/1500150563/21c6120e-1a23-463b-9e92-79cdfab78f07"
   },
@@ -6911,7 +6870,7 @@
     ],
     "published_at": "2026-12-21T00:00:00-05:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 14.66,
+    "rank_score": 13.57,
     "signal_score": 1
   },
   {
@@ -6953,7 +6912,7 @@
     ],
     "published_at": "2026-12-21T00:00:00-05:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 14.58,
+    "rank_score": 13.49,
     "signal_score": 1
   },
   {
@@ -6994,7 +6953,7 @@
     ],
     "published_at": "2026-12-17T02:11:29+00:00",
     "updated_at": "2026-12-19T06:54:19.088955+00:00",
-    "rank_score": 14.55,
+    "rank_score": 13.46,
     "signal_score": 1,
     "image": "https://tldr.takara.ai/api/og?id=2612.27759"
   },
@@ -7037,7 +6996,7 @@
     ],
     "published_at": "2026-12-23T00:00:00+00:00",
     "updated_at": "2026-12-24T06:37:23.310956+00:00",
-    "rank_score": 14.43,
+    "rank_score": 13.34,
     "signal_score": 1
   },
   {
@@ -7079,7 +7038,7 @@
     ],
     "published_at": "2026-12-21T12:11:29+00:00",
     "updated_at": "2026-12-27T18:11:20.547584+00:00",
-    "rank_score": 14.42,
+    "rank_score": 13.33,
     "signal_score": 1
   },
   {
@@ -7121,7 +7080,7 @@
     ],
     "published_at": "2026-12-24T00:00:00-05:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 14.35,
+    "rank_score": 13.26,
     "signal_score": 1
   },
   {
@@ -7162,7 +7121,7 @@
     ],
     "published_at": "2026-12-18T00:00:00-05:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 14.33,
+    "rank_score": 13.25,
     "signal_score": 1,
     "image": null
   },
@@ -7205,7 +7164,7 @@
     ],
     "published_at": "2026-12-17T09:55:12+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 14.25,
+    "rank_score": 13.16,
     "signal_score": 1
   },
   {
@@ -7247,7 +7206,7 @@
     ],
     "published_at": "2026-12-22T04:39:07+00:00",
     "updated_at": "2026-12-27T18:11:20.547584+00:00",
-    "rank_score": 14.25,
+    "rank_score": 13.16,
     "signal_score": 1
   },
   {
@@ -7289,7 +7248,7 @@
     ],
     "published_at": "2026-12-22T19:32:14.894156+00:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 14.05,
+    "rank_score": 12.96,
     "signal_score": 1
   },
   {
@@ -7331,7 +7290,7 @@
     ],
     "published_at": "2026-12-22T19:32:14.894989+00:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 13.98,
+    "rank_score": 12.89,
     "signal_score": 1
   },
   {
@@ -7373,7 +7332,7 @@
     ],
     "published_at": "2026-12-23T00:00:00+00:00",
     "updated_at": "2026-12-25T06:49:54.757781+00:00",
-    "rank_score": 13.72,
+    "rank_score": 12.63,
     "signal_score": 1
   },
   {
@@ -7415,7 +7374,7 @@
     ],
     "published_at": "2026-12-22T07:15:58+00:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 13.69,
+    "rank_score": 12.6,
     "signal_score": 1
   },
   {
@@ -7457,7 +7416,7 @@
     ],
     "published_at": "2026-12-17T06:14:29+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 13.58,
+    "rank_score": 12.49,
     "signal_score": 1
   },
   {
@@ -7499,7 +7458,7 @@
     ],
     "published_at": "2026-12-24T19:02:42.017127+00:00",
     "updated_at": "2026-12-25T06:49:54.757781+00:00",
-    "rank_score": 13.55,
+    "rank_score": 12.46,
     "signal_score": 1
   },
   {
@@ -7541,7 +7500,7 @@
     ],
     "published_at": "2026-12-21T11:13:14+00:00",
     "updated_at": "2026-12-27T18:11:20.547584+00:00",
-    "rank_score": 13.12,
+    "rank_score": 12.03,
     "signal_score": 1
   },
   {
@@ -7581,7 +7540,7 @@
     ],
     "published_at": "2026-12-18T04:19:18.435175+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 13.06,
+    "rank_score": 11.97,
     "signal_score": 1,
     "image": "https://opengraph.githubassets.com/766a3c6b9f3cc02a5f03ec83b34cdc660e0019247090fcf393b7f218bd2a6d53/BitterSecurity/Decepticon"
   },
@@ -7624,7 +7583,7 @@
     ],
     "published_at": "2026-12-23T08:59:46+00:00",
     "updated_at": "2026-12-27T18:11:20.547584+00:00",
-    "rank_score": 12.7,
+    "rank_score": 11.61,
     "signal_score": 1
   },
   {
@@ -7666,7 +7625,7 @@
     ],
     "published_at": "2026-12-21T19:52:37+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 12.69,
+    "rank_score": 11.6,
     "signal_score": 1
   },
   {
@@ -7708,7 +7667,7 @@
     ],
     "published_at": "2026-12-25T00:00:00-05:00",
     "updated_at": "2026-12-25T18:55:12.223340+00:00",
-    "rank_score": 12.56,
+    "rank_score": 11.48,
     "signal_score": 1
   },
   {
@@ -7748,7 +7707,7 @@
     ],
     "published_at": "2026-12-18T04:19:18.438141+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 12.48,
+    "rank_score": 11.39,
     "signal_score": 1,
     "image": "https://repository-images.githubusercontent.com/39464018/58649580-eca4-11ea-844d-c2ddca24b226"
   },
@@ -7791,7 +7750,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 12.11,
+    "rank_score": 11.02,
     "signal_score": 1
   },
   {
@@ -7833,7 +7792,7 @@
     ],
     "published_at": "2026-12-22T00:00:00-05:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 11.97,
+    "rank_score": 10.88,
     "signal_score": 1
   },
   {
@@ -7875,7 +7834,7 @@
     ],
     "published_at": "2026-12-23T18:15:10+00:00",
     "updated_at": "2026-12-25T18:55:12.223340+00:00",
-    "rank_score": 11.94,
+    "rank_score": 10.85,
     "signal_score": 1
   },
   {
@@ -7915,7 +7874,7 @@
     ],
     "published_at": "2026-12-16T18:43:51+00:00",
     "updated_at": "2026-12-18T04:21:02.610703+00:00",
-    "rank_score": 11.77,
+    "rank_score": 10.68,
     "signal_score": 1,
     "image": "https://tldr.takara.ai/api/og?id=2612.27170"
   },
@@ -7957,7 +7916,7 @@
     ],
     "published_at": "2026-12-17T00:00:00+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 11.58,
+    "rank_score": 10.49,
     "signal_score": 1,
     "image": "https://opengraph.githubassets.com/5822f1e2741404f5f56aa4970a43865cd1e676860b09c703914f9e3baf8bab9e/anthropics/rattle"
   },
@@ -8000,7 +7959,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 11.58,
+    "rank_score": 10.49,
     "signal_score": 1
   },
   {
@@ -8042,7 +8001,7 @@
     ],
     "published_at": "2026-12-22T00:00:00+00:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 11.3,
+    "rank_score": 10.21,
     "signal_score": 1
   },
   {
@@ -8084,7 +8043,7 @@
     ],
     "published_at": "2026-12-20T00:00:00+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 11.29,
+    "rank_score": 10.2,
     "signal_score": 1
   },
   {
@@ -8126,7 +8085,7 @@
     ],
     "published_at": "2026-12-22T00:57:15+00:00",
     "updated_at": "2026-12-24T06:37:23.310956+00:00",
-    "rank_score": 11.2,
+    "rank_score": 10.11,
     "signal_score": 1
   },
   {
@@ -8168,7 +8127,7 @@
     ],
     "published_at": "2026-12-21T16:59:39+00:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 11.17,
+    "rank_score": 10.08,
     "signal_score": 1
   },
   {
@@ -8210,7 +8169,7 @@
     ],
     "published_at": "2026-12-23T17:46:12+00:00",
     "updated_at": "2026-12-26T17:47:50.346342+00:00",
-    "rank_score": 11.15,
+    "rank_score": 10.06,
     "signal_score": 1
   },
   {
@@ -8250,7 +8209,7 @@
     ],
     "published_at": "2026-12-16T05:07:30+00:00",
     "updated_at": "2026-12-18T04:21:02.610703+00:00",
-    "rank_score": 10.88,
+    "rank_score": 9.79,
     "signal_score": 1,
     "image": "https://tldr.takara.ai/api/og?id=2612.25899"
   },
@@ -8292,7 +8251,7 @@
     ],
     "published_at": "2026-12-17T07:33:35+00:00",
     "updated_at": "2026-12-19T06:54:19.088955+00:00",
-    "rank_score": 10.63,
+    "rank_score": 9.54,
     "signal_score": 1,
     "image": "https://tldr.takara.ai/api/og?id=2612.28098"
   },
@@ -8333,7 +8292,7 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 10.55,
+    "rank_score": 9.46,
     "signal_score": 1,
     "image": null
   },
@@ -8376,7 +8335,7 @@
     ],
     "published_at": "2026-12-20T00:00:00+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 10.5,
+    "rank_score": 9.41,
     "signal_score": 1
   },
   {
@@ -8418,7 +8377,7 @@
     ],
     "published_at": "2026-12-24T00:00:00-05:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 10.48,
+    "rank_score": 9.39,
     "signal_score": 1
   },
   {
@@ -8460,7 +8419,7 @@
     ],
     "published_at": "2026-12-23T00:00:00+00:00",
     "updated_at": "2026-12-25T06:49:54.757781+00:00",
-    "rank_score": 10.43,
+    "rank_score": 9.34,
     "signal_score": 1
   },
   {
@@ -8502,7 +8461,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 9.8,
+    "rank_score": 8.71,
     "signal_score": 1
   },
   {
@@ -8544,7 +8503,7 @@
     ],
     "published_at": "2026-12-16T09:12:18+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 9.47,
+    "rank_score": 8.38,
     "signal_score": 1
   },
   {
@@ -8586,7 +8545,7 @@
     ],
     "published_at": "2026-12-24T00:00:00+00:00",
     "updated_at": "2026-12-26T06:31:34.976398+00:00",
-    "rank_score": 9.41,
+    "rank_score": 8.32,
     "signal_score": 1
   },
   {
@@ -8628,7 +8587,7 @@
     ],
     "published_at": "2026-12-23T00:00:00+00:00",
     "updated_at": "2026-12-25T06:49:54.757781+00:00",
-    "rank_score": 9.28,
+    "rank_score": 8.19,
     "signal_score": 1
   },
   {
@@ -8668,7 +8627,7 @@
     ],
     "published_at": "2026-12-15T00:00:00+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 9.26,
+    "rank_score": 8.17,
     "signal_score": 1,
     "image": "https://i0.wp.com/stratechery.com/wp-content/uploads/2026/12/ai-computer-2-2.png?fit=1200%2C900&ssl=1"
   },
@@ -8711,7 +8670,7 @@
     ],
     "published_at": "2026-12-22T00:00:00-05:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 9.21,
+    "rank_score": 8.12,
     "signal_score": 1
   },
   {
@@ -8751,7 +8710,7 @@
     ],
     "published_at": "2026-12-18T04:19:18.435175+00:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 8.61,
+    "rank_score": 7.52,
     "signal_score": 1,
     "image": "https://repository-images.githubusercontent.com/74627617/c844cfba-1158-4aa9-9b48-ee3700fb5177"
   },
@@ -8794,7 +8753,7 @@
     ],
     "published_at": "2026-12-20T00:00:00+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 8.5,
+    "rank_score": 7.41,
     "signal_score": 1
   },
   {
@@ -8836,7 +8795,7 @@
     ],
     "published_at": "2026-12-24T00:00:00+00:00",
     "updated_at": "2026-12-26T06:31:34.976398+00:00",
-    "rank_score": 8.36,
+    "rank_score": 7.27,
     "signal_score": 1
   },
   {
@@ -8877,7 +8836,7 @@
     ],
     "published_at": "2026-12-17T01:25:01+00:00",
     "updated_at": "2026-12-19T06:54:19.088955+00:00",
-    "rank_score": 7.94,
+    "rank_score": 6.85,
     "signal_score": 1,
     "image": "https://tldr.takara.ai/api/og?id=2612.27728"
   },
@@ -8920,7 +8879,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 7.89,
+    "rank_score": 6.8,
     "signal_score": 1
   },
   {
@@ -8962,7 +8921,7 @@
     ],
     "published_at": "2026-12-24T00:00:00+00:00",
     "updated_at": "2026-12-26T06:31:34.976398+00:00",
-    "rank_score": 7.71,
+    "rank_score": 6.62,
     "signal_score": 1
   },
   {
@@ -9002,7 +8961,7 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 7.69,
+    "rank_score": 6.61,
     "signal_score": 1,
     "image": null
   },
@@ -9045,7 +9004,7 @@
     ],
     "published_at": "2026-12-24T00:00:00-05:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 7.43,
+    "rank_score": 6.34,
     "signal_score": 1
   },
   {
@@ -9087,7 +9046,7 @@
     ],
     "published_at": "2026-12-23T00:00:00+00:00",
     "updated_at": "2026-12-25T06:49:54.757781+00:00",
-    "rank_score": 7.38,
+    "rank_score": 6.29,
     "signal_score": 1
   },
   {
@@ -9129,7 +9088,7 @@
     ],
     "published_at": "2026-12-22T00:00:00-05:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 7.28,
+    "rank_score": 6.19,
     "signal_score": 1
   },
   {
@@ -9171,7 +9130,7 @@
     ],
     "published_at": "2026-12-24T08:49:11+00:00",
     "updated_at": "2026-12-26T06:31:34.976398+00:00",
-    "rank_score": 6.76,
+    "rank_score": 5.67,
     "signal_score": 1
   },
   {
@@ -9213,7 +9172,7 @@
     ],
     "published_at": "2026-12-20T15:45:13.288875+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 6.71,
+    "rank_score": 5.62,
     "signal_score": 1
   },
   {
@@ -9253,7 +9212,7 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 6.68,
+    "rank_score": 5.59,
     "signal_score": 1,
     "image": null
   },
@@ -9296,7 +9255,7 @@
     ],
     "published_at": "2026-12-23T00:00:00-05:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 6.67,
+    "rank_score": 5.59,
     "signal_score": 1
   },
   {
@@ -9338,7 +9297,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 6.64,
+    "rank_score": 5.55,
     "signal_score": 1
   },
   {
@@ -9380,7 +9339,7 @@
     ],
     "published_at": "2026-12-22T00:00:00+00:00",
     "updated_at": "2026-12-24T06:37:23.310956+00:00",
-    "rank_score": 6.41,
+    "rank_score": 5.32,
     "signal_score": 1
   },
   {
@@ -9422,7 +9381,7 @@
     ],
     "published_at": "2026-12-23T00:00:00-05:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 6.37,
+    "rank_score": 5.29,
     "signal_score": 1
   },
   {
@@ -9464,7 +9423,7 @@
     ],
     "published_at": "2026-12-22T10:35:16+00:00",
     "updated_at": "2026-12-26T17:47:50.346342+00:00",
-    "rank_score": 6.24,
+    "rank_score": 5.15,
     "signal_score": 1
   },
   {
@@ -9506,7 +9465,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 6.18,
+    "rank_score": 5.09,
     "signal_score": 1
   },
   {
@@ -9548,7 +9507,7 @@
     ],
     "published_at": "2026-12-21T13:49:04+00:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 5.77,
+    "rank_score": 4.68,
     "signal_score": 1
   },
   {
@@ -9590,7 +9549,7 @@
     ],
     "published_at": "2026-12-22T12:33:35+00:00",
     "updated_at": "2026-12-24T06:37:23.310956+00:00",
-    "rank_score": 5.38,
+    "rank_score": 4.29,
     "signal_score": 1
   },
   {
@@ -9632,7 +9591,7 @@
     ],
     "published_at": "2026-12-23T00:00:00+00:00",
     "updated_at": "2026-12-24T06:37:23.310956+00:00",
-    "rank_score": 5.15,
+    "rank_score": 4.06,
     "signal_score": 1
   },
   {
@@ -9674,7 +9633,7 @@
     ],
     "published_at": "2026-12-22T08:21:57+00:00",
     "updated_at": "2026-12-24T06:37:23.310956+00:00",
-    "rank_score": 4.44,
+    "rank_score": 3.35,
     "signal_score": 1
   },
   {
@@ -9716,7 +9675,7 @@
     ],
     "published_at": "2026-12-16T14:30:06+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 4.35,
+    "rank_score": 3.26,
     "signal_score": 1
   },
   {
@@ -9758,7 +9717,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 4.03,
+    "rank_score": 2.94,
     "signal_score": 1
   },
   {
@@ -9798,7 +9757,7 @@
     ],
     "published_at": "2026-12-16T13:13:52+00:00",
     "updated_at": "2026-12-18T04:21:02.610703+00:00",
-    "rank_score": 3.88,
+    "rank_score": 2.79,
     "signal_score": 1,
     "image": "https://tldr.takara.ai/api/og?id=2612.26537"
   },
@@ -9841,7 +9800,7 @@
     ],
     "published_at": "2026-12-15T03:31:37+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 3.84,
+    "rank_score": 2.75,
     "signal_score": 1
   },
   {
@@ -9882,7 +9841,7 @@
     ],
     "published_at": "2026-12-18T00:00:00-05:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 3.82,
+    "rank_score": 2.73,
     "signal_score": 1,
     "image": null
   },
@@ -9923,7 +9882,7 @@
     ],
     "published_at": "2026-12-16T05:38:34+00:00",
     "updated_at": "2026-12-18T04:21:02.610703+00:00",
-    "rank_score": 3.47,
+    "rank_score": 2.38,
     "signal_score": 1,
     "image": "https://tldr.takara.ai/api/og?id=2612.25938"
   },
@@ -9965,7 +9924,7 @@
     ],
     "published_at": "2026-12-17T00:00:00+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 2.74,
+    "rank_score": 1.65,
     "signal_score": 1,
     "image": "https://images.ctfassets.net/vb2n37v5ldjn/13UgQaJTGOMpL31GvwC1KD/df7dcb9d63176869080c346ba1965cbd/liquid-software-opengraph.jpg?w=1200&h=630&fit=fill&f=center&fm=jpg&q=85"
   },
@@ -10007,7 +9966,7 @@
     ],
     "published_at": "2026-12-18T00:00:00-05:00",
     "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 2.61,
+    "rank_score": 1.52,
     "signal_score": 1,
     "image": null
   },
@@ -10050,7 +10009,7 @@
     ],
     "published_at": "2026-12-17T08:28:27+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 2.61,
+    "rank_score": 1.52,
     "signal_score": 1
   },
   {
@@ -10090,7 +10049,7 @@
     ],
     "published_at": "2026-12-17T00:00:00+00:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 2.06,
+    "rank_score": 0.97,
     "signal_score": 1,
     "image": "https://assets.claude.com/cf14c0d1a64956bd9e98ebce5e1789946ed4b72b.jpg"
   },
@@ -10133,7 +10092,7 @@
     ],
     "published_at": "2026-12-16T15:15:50+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 1.66,
+    "rank_score": 0.57,
     "signal_score": 1
   },
   {
@@ -10173,50 +10132,9 @@
     ],
     "published_at": "2026-12-17T00:00:00-05:00",
     "updated_at": "2026-12-18T04:20:43.108045+00:00",
-    "rank_score": 1.1,
+    "rank_score": 0.01,
     "signal_score": 1,
     "image": null
-  },
-  {
-    "id": "80190f535164",
-    "title": "Tokens as Commodities",
-    "url": "https://kevinkelly.substack.com/p/tokens-as-commodities",
-    "site": "kevinkelly.substack.com",
-    "author": "Kevin Kelly",
-    "word_count": 874,
-    "summary": "Starting about 20 years ago, I began predicting that AI would become a commodity like electricity, something you would get from a utility, buying as much intelligence as you needed. It has become a utility, and its tokens are treated like a commodity. But tokens are not quite a commodity yet. A finished token can be saved like any text, but the capacity to make tokens cannot be stored. And while we tend to imagine that one token of AI is the same as all tokens, increasingly there are important differences: Price: A token produced by an open-weights model might be 100X cheaper than one produced by a closed frontier model. One model may stream 1,000 tokens a second and another 50; the first feels like a conversation, the second like waiting. A token produced with a million words of context knows more than one produced with a few pages. A token from a model trained last month knows about events a two-year-old model has never heard of. For auditing, science or law, tokens you can reproduce are worth more than tokens that come out different every run. Models are retired often, so tokens from a model with a guaranteed long life are worth more to anyone building on them. As attention to these qualities begins to emerge, we'll soon see them being premiered in advertisements, like: \"Buy our tokens because they are 100 milliseconds, ISO secure, 5 nine uptime, and trained in the last 30 days.\" Because tokens vary in so many ways, there is not yet a trading market for them as a commodity. In May 2026, the Shanghai Futures Exchange was reported to be in the early stages of designing futures contracts tied to AI tokens, but right now you can't trade token futures. Here you measure what you get not by token count but by your time on the chip producing the tokens. For retail consumers, the token is more likely to remain the unit we buy, unless AI starts running for us continuously, with agents working nonstop, so that what we pay for is time rather than tokens.",
-    "nlp_summary": "Starting about 20 years ago, I began predicting that AI would become a commodity like electricity, something you would get from a utility, buying as much intelligence as you needed. It has become a utility, and its tokens are treated like a commodity. But tokens are not quite a commodity yet. A finished token can be saved like any text, but the capacity to make tokens cannot be stored. And while we tend to imagine that one token of AI is the same as all tokens, increasingly there are important differences: Price: A token produced by an open-weights model might be 100X cheaper than one produced by a closed frontier model. One model may stream 1,000 tokens a second and another 50; the first feels like a conversation, the second like waiting. A token produced with a million words of context knows more than one produced with a few pages. A token from a model trained last month knows about events a two-year-old model has never heard of. For auditing, science or law, tokens you can reproduce are worth more than tokens that come out different every run. Models are retired often, so tokens from a model with a guaranteed long life are worth more to anyone building on them. As attention to these qualities begins to emerge, we'll soon see them being premiered in advertisements, like: \"Buy our tokens because they are 100 milliseconds, ISO secure, 5 nine uptime, and trained in the last 30 days.\" Because tokens vary in so many ways, there is not yet a trading market for them as a commodity. In May 2026, the Shanghai Futures Exchange was reported to be in the early stages of designing futures contracts tied to AI tokens, but right now you can't trade token futures. Here you measure what you get not by token count but by your time on the chip producing the tokens. For retail consumers, the token is more likely to remain the unit we buy, unless AI starts running for us continuously, with agents working nonstop, so that what we pay for is time rather than tokens.",
-    "final_summary": null,
-    "category": "AI / Machine Learning",
-    "keywords": [
-      "tokens",
-      "token",
-      "model",
-      "electricity",
-      "commodity",
-      "hour",
-      "gpu",
-      "produced",
-      "long",
-      "commodities",
-      "knows",
-      "buy"
-    ],
-    "relevance_score": 34.97,
-    "impact_score": 19.0,
-    "content_type": "news_article",
-    "text_source": "article",
-    "sources": [
-      {
-        "name": "TLDR AI",
-        "url": "https://kevinkelly.substack.com/p/tokens-as-commodities"
-      }
-    ],
-    "published_at": "2026-12-14T00:00:00+00:00",
-    "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 1.07,
-    "signal_score": 1,
-    "image": "https://substackcdn.com/image/fetch/$s_!LQz3!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff8f6e781-12ad-4f9f-8677-2a4bc0d27148_1456x816.png"
   },
   {
     "id": "d2bc3b9170d1",
@@ -10255,7 +10173,7 @@
     ],
     "published_at": "2026-12-16T07:20:28+00:00",
     "updated_at": "2026-12-18T04:21:02.610703+00:00",
-    "rank_score": 0.93,
+    "rank_score": 0,
     "signal_score": 1,
     "image": "https://tldr.takara.ai/api/og?id=2612.26037"
   },
@@ -10297,7 +10215,7 @@
     ],
     "published_at": "2026-12-17T13:59:19+00:00",
     "updated_at": "2026-12-19T06:54:19.088955+00:00",
-    "rank_score": 0.72,
+    "rank_score": 0,
     "signal_score": 1,
     "image": "https://tldr.takara.ai/api/og?id=2612.28717"
   },
@@ -10886,47 +10804,6 @@
     "signal_score": 1
   },
   {
-    "id": "a482e3502e61",
-    "title": "Release v1.0.0 · longbridge/gpui-kit",
-    "url": "https://github.com/longbridge/gpui-kit/releases/tag/v1.0.0",
-    "site": "github.com",
-    "author": null,
-    "word_count": 8734,
-    "summary": "GPUI Kit 1.0.0 is the first stable release. From 1.0 on, the Kit's own public API follows semantic versioning: 1.x releases add features and fix bugs without breaking it, and GPUI upgrades, which can change the GPUI API the Kit re-exports, come only in minor releases with their changes listed in the notes. This release moves the default backend from the gpui-pre snapshots to the official standalone GPUI 0.3.0 crates (the gpui-pre feature keeps its name and now selects them), and moves the optional GPUI Fast backend to 0.1.23. It adds gpui_kit::driver to drive an application's real windows from a script or socket, a whole-word search option, TextView::on_selection_change, an error state for form fields, custom pressed styles for buttons, a bundled feature for icon data, and native loop(), frames(), spin(), drag-and-drop and size reporting to GPUI Shell scripts. Many components gain accessibility names, roles, states and keyboard support; the dock, input, Markdown renderer and right-to-left layouts get a long list of fixes; Spanish, Arabic, Ukrainian, Danish and French translations are added. GPUI Kit started as the component layer of Longbridge Pro and has grown into a full toolkit: gpui-base (unstyled primitives such as virtual lists, text input, focus and accessibility), gpui-component (the styled shadcn-style component set), gpui-kit-assets, gpui-webview, gpui-fps, the gpui-kit facade and gpui-shell for scripted hosts. 1.0 is the point where we commit to that surface: - A stable Kit API.",
-    "nlp_summary": "GPUI Kit 1.0.0 is the first stable release. From 1.0 on, the Kit's own public API follows semantic versioning: 1.x releases add features and fix bugs without breaking it, and GPUI upgrades, which can change the GPUI API the Kit re-exports, come only in minor releases with their changes listed in the notes. This release moves the default backend from the gpui-pre snapshots to the official standalone GPUI 0.3.0 crates (the gpui-pre feature keeps its name and now selects them), and moves the optional GPUI Fast backend to 0.1.23. It adds gpui_kit::driver to drive an application's real windows from a script or socket, a whole-word search option, TextView::on_selection_change, an error state for form fields, custom pressed styles for buttons, a bundled feature for icon data, and native loop(), frames(), spin(), drag-and-drop and size reporting to GPUI Shell scripts. Many components gain accessibility names, roles, states and keyboard support; the dock, input, Markdown renderer and right-to-left layouts get a long list of fixes; Spanish, Arabic, Ukrainian, Danish and French translations are added. GPUI Kit started as the component layer of Longbridge Pro and has grown into a full toolkit: gpui-base (unstyled primitives such as virtual lists, text input, focus and accessibility), gpui-component (the styled shadcn-style component set), gpui-kit-assets, gpui-webview, gpui-fps, the gpui-kit facade and gpui-shell for scripted hosts. 1.0 is the point where we commit to that surface: - A stable Kit API.",
-    "final_summary": null,
-    "category": "Software Engineering",
-    "keywords": [
-      "gpui",
-      "kit",
-      "release",
-      "stable",
-      "api",
-      "longbridge",
-      "commit",
-      "point",
-      "surface",
-      "backend",
-      "moves",
-      "pre"
-    ],
-    "relevance_score": 28.52,
-    "impact_score": 0.0,
-    "content_type": "github_repository",
-    "text_source": "article",
-    "sources": [
-      {
-        "name": "TLDR AI",
-        "url": "https://github.com/longbridge/gpui-kit/releases/tag/v1.0.0"
-      }
-    ],
-    "published_at": "2026-12-14T00:00:00+00:00",
-    "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 0,
-    "signal_score": 1,
-    "image": "https://opengraph.githubassets.com/ad6e7067b56360def42724cb140f6e6ec119e179894cc372c63669d08814ca22/longbridge/gpui-kit/releases/tag/v1.0.0"
-  },
-  {
     "id": "d796101a6526",
     "title": "Outsmarted by AI? “Gyurareru” Selected as One of Japan’s Words of 2026 | Nippon.com",
     "url": "https://www.nippon.com/en/articles/-/58275",
@@ -10965,6 +10842,48 @@
     ],
     "published_at": "2026-12-17T00:00:00+00:00",
     "updated_at": "2026-12-27T18:11:20.547584+00:00",
+    "rank_score": 0,
+    "signal_score": 1
+  },
+  {
+    "id": "bf6f5d0bfc6e",
+    "title": "AI in 2050: Three obsessions and a utopia | Royal Society",
+    "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+    "site": "royalsociety.org",
+    "author": "Authors",
+    "word_count": 881,
+    "summary": "AI companies focused first on building the best models, then on giving AI agents identities so they could be insured and taxed. Governments taxed AI as workers by measuring energy use, which helped reduce inequality and fund unemployment. The tax also drove a third industry obsession: improving AI energy efficiency.",
+    "nlp_summary": "AI companies were themselves a case in point. Like all companies, they wanted to make money, and at the frontier, that goal created the subgoal of winning the race for the best AI models. Capabilities became the AI industry's first obsession. So we gave AI agents what we give people and companies: an identity. The companies initially tried to pass it on to the human users, but this soon proved impractical: the agents became too intelligent and too fast for humans to monitor, let alone understand, their every step. A company that runs a truck must insure it, and so must companies employing AI agents. An agent with an ID can also be taxed. AI companies argued that they were already being taxed. Once AI hit the job market, governments would no longer put up with this. They taxed AI as a worker rather than as a piece of corporate property – the unions' slogan was \"equal taxation for equal work.\" Since work takes energy, they taxed the thing easiest to measure and hardest to hide: AI's energy consumption, read like a meter each time an agent renewed its passport. AI companies and some economists called the tax crude, and it was. The revenue helped close the growing gap between rich and poor and carry countries through the hard years of unemployment. As a side effect of the tax, energy efficiency became the industry's third obsession. Today, AI still consumes a great deal of energy, but by turbocharging science it has helped us save and generate far more. Looking at the world today as someone who helped build AI, I sometimes ask myself if it was all worth it. In time we learnt to live with AI, keeping for ourselves what we find meaning in, and looking after one another.",
+    "final_summary": "AI companies focused first on building the best models, then on giving AI agents identities so they could be insured and taxed. Governments taxed AI as workers by measuring energy use, which helped reduce inequality and fund unemployment. The tax also drove a third industry obsession: improving AI energy efficiency.",
+    "summary_source": "groq",
+    "image": "https://royalsociety.org/-/media/opinions/2026/12/ai-perspectives-ai-in-2050.jpg",
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "companies",
+      "taxed",
+      "countries",
+      "agents",
+      "tax",
+      "agent",
+      "industry",
+      "obsession",
+      "turned",
+      "humans",
+      "helped",
+      "safety"
+    ],
+    "relevance_score": 45.52,
+    "impact_score": 0.0,
+    "content_type": "news_article",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "Hacker News (AI)",
+        "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/"
+      }
+    ],
+    "published_at": "2026-12-02T00:00:00+00:00",
+    "updated_at": "2026-12-28T07:15:51.177610+00:00",
     "rank_score": 0,
     "signal_score": 1
   }
