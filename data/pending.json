@@ -1,1 +1,149 @@
-[]
+[
+  {
+    "raw_title": "A Tractable Circuit Zoo",
+    "link": "https://arxiv.org/abs/2612.41599",
+    "raw_summary": "arXiv:2612.41599v1 Announce Type: new \nAbstract: Representations of Boolean functions are subject to a tradeoff between their succinctness and tractability for queries and transformations. There has been much progress in our understanding in recent years with the introduction of new representation languages and powerful techniques for their analysis, but results in the area remain scattered with no unified picture of the state of things. We present an online Tractable Circuit Zoo, a website cataloging known representations and giving a systematic view of their relations in terms of succinctness and tractability. The Zoo is complete with thorough references to the literature, performs simple automated reasoning (e.g., using the transitivity of succinctness), and has an interface for open-source contributions. While building the Zoo, we found that a number of open problems may be solved using known techniques. Specifically, we prove unconditionally that (i) numerous languages do not support polynomial-time bounded conjunction, bounded disjunction, or existential quantification, (ii) fixing a vtree can lead to an exponential increase in the size of structured decomposable circuits, (iii) free binary decision diagrams (FBDDs) are not more succinct than compressed sentential decision diagrams (cSDDs), and (iv) the quasipolynomial simulation of structured circuits by ordered binary decision diagrams can be modified to guarantee that circuits respecting the same vtree are mapped to ",
+    "source": "arXiv cs.AI",
+    "published": "Tue, 29 Dec 2026 00:00:00 -0500"
+  },
+  {
+    "raw_title": "CPUTalks: Implementing Speech and Language Pipelines on CPU --- A Practitioner's Guide to On-Device Inference Without a GPU",
+    "link": "https://arxiv.org/abs/2612.41603",
+    "raw_summary": "arXiv:2612.41603v1 Announce Type: new \nAbstract: Mobile and embedded CPUs are now fast enough to run voice activity detection, speech recognition, speaker verification, and small language models in real time, without a GPU or NPU delegate. This guide collects the practical techniques that make CPU-only inference viable for an always-on, privacy-preserving speech pipeline: cascaded detection so expensive models only run on real speech; conditional, mixed-strength audio cleaning rather than full denoising; model selection scored on CPU real-time factor and RAM, not accuracy alone; quantization and thread-count tuning for the actual chip a pipeline will run on; and routing identity decisions to a cheap, purpose-built classifier instead of an LLM. Each technique is explained from first principles and supported by two kinds of evidence: published research on speech enhancement, quantization, and small-model behavior, and real measurements from an end-to-end CPU-only pipeline (CPUTalks, built for a personal memory-capture application, Hemory), most of them measured on a mid-range Android phone and one (speaker verification) on x86 server hardware pending an on-device timing pass. Where the two disagree, or where a technique's benefit is still unverified on real (not simulated) conditions, this guide says so directly.",
+    "source": "arXiv cs.AI",
+    "published": "Tue, 29 Dec 2026 00:00:00 -0500"
+  },
+  {
+    "raw_title": "Curriculum Learning for Combinatorial Optimizations over Graphs Using K-spin Ising Model",
+    "link": "https://arxiv.org/abs/2612.41617",
+    "raw_summary": "arXiv:2612.41617v1 Announce Type: new \nAbstract: Combinatorial optimization problems on graphs are frequently NP-hard, with the prevalence of numerous local optima posing a significant challenge to identifying high-quality solutions. This paper introduces a curriculum learning approach that leverages the k-spin Ising model to decompose a single, complex optimization problem into a sequence of simpler sub-problems. First, we propose a generalized K-spin Ising model and a method to minimize its Hamiltonian, thereby searching for the system's ground state. This framework is well-suited for NP-complete problems and effectively guides a policy network to converge towards superior local optima. Second, we develop general k-spin Ising formulations for this class of problems and present detailed implementations for two canonical examples: graph maxcut and tensor network contraction ordering (TNCO). The performance is further enhanced by integrating techniques such as curriculum learning, coordinate-wise optimization, and massively parallel sampling.\n  We conducted extensive evaluations that demonstrate the efficacy and efficiency of our proposed method. For the graph max-cut problem on synthetic datasets, our approach achieves performance comparable to or exceeding the state-of-the-art (SOTA) commercial solver, Gurobi, on small-scale instances (100$\\sim$3,000 nodes) while delivering speedups of several hundredfold. On large-scale instances (5,000$\\sim$10,000 nodes), our method surpas",
+    "source": "arXiv cs.AI",
+    "published": "Tue, 29 Dec 2026 00:00:00 -0500"
+  },
+  {
+    "raw_title": "PhyloBandits: Contextual Bandits with Action-Dependent Support for Evidence-Adaptive Phylogenetic Inference",
+    "link": "https://arxiv.org/abs/2612.41627",
+    "raw_summary": "arXiv:2612.41627v1 Announce Type: new \nAbstract: Many scientific systems must choose what evidence to acquire before making a prediction. Most contextual-bandit and tool-routing methods compare candidate actions through a common task-level reward, which is insufficient when an action changes what can be validly predicted. In evidence-adaptive phylogenetics, an inference route determines not only cost and accuracy, but also which evolutionary claims are scientifically supportable. We formalize this setting as contextual bandits with action-dependent support (CB-ADS) and introduce PhyloBandits, a cost-aware optimistic bandit method. PhyloBandits factorizes route value into the fraction of target claims a route can support and its accuracy on those claims. Two uncertainty-aware heads estimate these factors from observed case features and frozen language-model route priors, and an optimistic exponent-product rule selects a feasible route under cost constraints. Under explicit optimism assumptions, we prove a conditional regret bound for the same exponent-product acquisition rule used by the implementation. On a GTDB r226 benchmark, PhyloBandits achieves the best Tree F1 and triplet agreement among the compared methods in all three realized-cost strata. CB-ADS provides a general framework for adaptive evidence acquisition when decisions change what can be validly claimed.",
+    "source": "arXiv cs.AI",
+    "published": "Tue, 29 Dec 2026 00:00:00 -0500"
+  },
+  {
+    "raw_title": "Large-Scale Combinatorial Optimizations Using Reinforcement Learning: GPU-based Massively Parallel Environments and Benchmark",
+    "link": "https://arxiv.org/abs/2612.41642",
+    "raw_summary": "arXiv:2612.41642v1 Announce Type: new \nAbstract: Most large-scale combinatorial optimization (CO) problems are difficult to find high-quality solutions in the real-world. Reinforcement learning (RL) is a promising technique due to its powerful search capability; however, low sampling speed is a common bottleneck. Current benchmark works focus on instance-wise approaches and small-scale CO problems, while our work focuses on distribution-wise approaches on large-scale CO problems. To achieve this goal, we use GPU-based massively parallel environments to improve the sampling speed and obtain high-quality samples. In this paper, we build GPU-based massively parallel environments for large-scale CO problems (e.g., graph maxcut), i.e., each problem has two environments; and use them to train RL agents. We reproduce benchmark RL algorithms, targeting on distribution-wise approaches especially in large-scale CO problems, on both synthetic datasets and real-world datasets. Take the graph maxcut problem as an example. The sampling speed is improved by at least two orders over conventional implementations, and the scale (i.e., number of nodes) of trained problems is up to thousands of nodes, i.e., improved by one order. The objective value obtained by inference (100 $\\sim$ 200 seconds) in the distribution-wise scenario is almost the same as the state-of-the-art (SOTA) solver Gurobi (running for 1 hour), and better than the SOTA RL-based approach. Although the used computing resource of",
+    "source": "arXiv cs.AI",
+    "published": "Tue, 29 Dec 2026 00:00:00 -0500"
+  },
+  {
+    "raw_title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+    "link": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+    "raw_summary": "Comments",
+    "source": "Hacker News (AI)",
+    "published": "Tue, 29 Dec 2026 11:37:46 +0000"
+  },
+  {
+    "raw_title": "Anthropic: The Terrible, Horrible, No Good, Bad Company",
+    "link": "https://osano.ai/words/anthropic-is-evil",
+    "raw_summary": "Comments",
+    "source": "Hacker News (AI)",
+    "published": "Tue, 29 Dec 2026 18:35:08 +0000"
+  },
+  {
+    "raw_title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+    "link": "https://twitter.com/dennisivy11/status/2137618379943084101",
+    "raw_summary": "Comments",
+    "source": "Hacker News (AI)",
+    "published": "Tue, 29 Dec 2026 14:26:54 +0000"
+  },
+  {
+    "raw_title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+    "link": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+    "raw_summary": "Comments",
+    "source": "Hacker News (AI)",
+    "published": "Tue, 29 Dec 2026 16:35:56 +0000"
+  },
+  {
+    "raw_title": "Anthropic removes Claude feature that silently scanned your devices",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+    "raw_summary": "Comments",
+    "source": "Hacker News (AI)",
+    "published": "Tue, 29 Dec 2026 11:12:53 +0000"
+  },
+  {
+    "raw_title": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude",
+    "link": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/",
+    "raw_summary": "Comments",
+    "source": "Hacker News (AI)",
+    "published": "Tue, 29 Dec 2026 15:18:47 +0000"
+  },
+  {
+    "raw_title": "LARGE-TRE: Robot Task Planning with Behavior Trees through Large Language Model Fine-Tuning and Genetic Programming",
+    "link": "https://tldr.takara.ai/p/2612.45266",
+    "raw_summary": "Autonomous robots operating in unpredictable environments need to generate effective task plans quickly. However, automatically producing high-quality plans for complex tasks remains challenging. This paper presents LARGE-TRE, a framework that combines a large language model (LLM) and genetic programming (GP) to generate behavior tree (BT)-based robot task plans from natural-language instructions and improve planning performance through fine-tuning. The framework integrates and automates task-plan generation, evaluation, refinement, collection of high-fitness task plans, and LLM fine-tuning for subsequent tasks. LARGE-TRE is evaluated on simulated mobile manipulation tasks of increasing complexity and compared with baseline methods. The results show that LARGE-TRE generates higher-fitness task plans within seconds, whereas the baseline methods require up to several hundred seconds. Fine-tuning the LLM enables the framework to generalize to more complex, unseen scenarios and to perform reliably under various uncertain conditions. A task plan generated by LARGE-TRE is successfully executed in a physics-based simulation, completing the assigned task.",
+    "source": "Takara Daily Papers",
+    "published": "Mon, 28 Dec 2026 17:59:54 +0000"
+  },
+  {
+    "raw_title": "QRPE: Taming Quantization Errors via Quantization-guided Relative Prompt Evolution",
+    "link": "https://tldr.takara.ai/p/2612.44586",
+    "raw_summary": "Post-training quantization (PTQ) is crucial for efficient LLM deployment but often suffers from activation outliers, leading to significant accuracy degradation. Traditional calibration methods rely on static datasets, which may fail to capture the model's most quantization-sensitive features. In this work, we propose Quantization-guided Relative Prompt Evolution (QRPE), a training-free framework that synthesizes calibration data by optimizing prompts based on quantization feedback. Instead of relying on ground-truth labels, QRPE leverages a relative comparison mechanism: it generates a group of candidate outputs, evaluates their quantization robustness by using quantization loss as a reward signal, and evolves the generation prompt through natural language feedback to favor \"quantization-friendly\" patterns. Experiments across four model families demonstrate the effectiveness of QRPE. On Qwen3-8B, QRPE improves average accuracy by 1.19 points over GPTQ and 0.62 points over FAQ under INT4 quantization across five commonsense reasoning and scientific knowledge benchmarks. We further show that QRPE generalizes across quantizers with different internal objectives, and that replacing the quantization loss with a random reward underperforms QRPE in every setting we evaluate, supporting the contribution of the reward signal.",
+    "source": "Takara Daily Papers",
+    "published": "Mon, 28 Dec 2026 10:07:07 +0000"
+  },
+  {
+    "raw_title": "Universal machine learning electron density with a field-conditioned equivariant reciprocal-space neural operator",
+    "link": "https://tldr.takara.ai/p/2612.44902",
+    "raw_summary": "A universal machine learning model of the electron density, the central quantity of density functional theory, requires an accurate, fast and transferable architecture. Here we introduce FERNO, a field-conditioned equivariant reciprocal-space neural operator. FERNO refines an initial density built from the atomic structure, conditioning every layer on a continuous atom field. Because its kernel depends only on the length of the wavevector, the operator is equivariant and applies to any cell and resolution. Ablations show that each of these components contributes to its accuracy. Across extensive benchmarks of crystals and molecules, FERNO reduces errors 1.8-9.5-fold relative to state-of-the-art models and is among the fastest. On metal-organic frameworks (MOFs), it extrapolates to cells far larger than in training. Trained jointly on inorganic crystals, organic molecules and MOFs, the universal model FERNO-Uni covers 89 elements and, by few-shot fine-tuning, matches published models on unseen systems with up to 240-fold fewer training structures.",
+    "source": "Takara Daily Papers",
+    "published": "Mon, 28 Dec 2026 14:20:52 +0000"
+  },
+  {
+    "raw_title": "PATROL-VL: Dual-Rate Surveillance Video Inspection and Stateless Explicit-Window Question Answering via Drift-Free Anchored Motion Potentials",
+    "link": "https://tldr.takara.ai/p/2612.44094",
+    "raw_summary": "Inspecting continuous surveillance video streams imposes two competing demands: high-frequency temporal prioritization to surface salient moments, and on-demand visual question answering (QA) to interrogate selected intervals. Dense 1 Hz execution of billion-parameter video-language models (VLMs) incurs prohibitive latency, whereas coarse periodic polling introduces piecewise-constant score plateaus that degrade temporal ordering. We present PATROL-VL (Periodic Anomaly Triage and Replay-grounded Observation Language Model), a dual-rate surveillance inspection architecture coupling a shared Qwen3.5-4B reader across two stateless request paths with a 6,816-parameter convolutional motion potential at 1 Hz. Every 5 s (0.2 Hz), a low-rank decision head scores a trailing 4 s asymmetric visual token pyramid (222 tokens) to establish a semantic log-odds anchor $z(k)$; between refreshes, the motion student maps $8\\times 8$ log luma-difference tiles to a scalar potential $u(t)$ and emits drift-free updates $s(t) = z(k) + u(t) - u(k)$. Across three end-to-end seeds, PATROL-VL improves within-video frame ROC-AUC over 5 s score holding by +3.30 percentage points (95% paired cluster-bootstrap CI [1.30, 5.26]) on UCF-Crime and +11.54 points ([6.44, 16.71]) under zero-shot transfer to ShanghaiTech, while cutting 4B VLM calls by 79.64% and accelerating mean execution by 4.89x (0.56 ms on skipped ticks). An exact pairwise decomposition proves that ~81% of each gain stems from reversing strict ",
+    "source": "Takara Daily Papers",
+    "published": "Mon, 28 Dec 2026 01:47:31 +0000"
+  },
+  {
+    "raw_title": "CodePlot-CoT-R1: Reinforced Mathematical Visual Reasoning By Thinking with Code-Driven Images",
+    "link": "https://tldr.takara.ai/p/2612.45386",
+    "raw_summary": "Mathematical reasoning often requires visual constructions, such as auxiliary lines or function plots. Text-only reasoning cannot directly inspect these constructions, while generating images in pixel space offers limited control over geometric relationships. We present CodePlot-CoT-R1, a framework that interleaves mathematical reasoning with executable plotting code. The model observes each rendered figure before continuing its derivation. We construct Math-VR, a bilingual dataset and benchmark with 89,075 distinct problems, and develop MatplotCode to convert diagrams into plotting scripts for supervised fine-tuning. Supervised models tend to reproduce the plotting habits of their training examples, even when a diagram is unnecessary. To encourage exploration without compromising code reliability, we introduce Decoupled Group Relative Policy Optimization. It assigns separate gradient weights and regularization strengths to reasoning and code, and uses figure quality to guide code generation alongside mathematical correctness. On Math-VR, overall answer accuracy rises from 22.1% for the supervised model to 26.3% for CodePlot-CoT-R1. On the text-only subset, CodePlot-CoT-R1 outperforms the base model by 25.8 percentage points. It also improves accuracy on MathVision-mini and GSM8K while plotting less often.",
+    "source": "Takara Daily Papers",
+    "published": "Mon, 28 Dec 2026 18:59:05 +0000"
+  },
+  {
+    "raw_title": "FlashCodeReview: Efficient Agentic Code Review with Breadth-First Reasoning",
+    "link": "https://tldr.takara.ai/p/2612.45092",
+    "raw_summary": "Code review is essential for ensuring software quality, which yet usually incurs substantial token consumption and time overhead. Most code review agents follow the paradigm of depth-first reasoning commonly adopted in code generation, where code is constructed incrementally through successive generation steps. However, code review operates on fixed code changes, requiring agents to gather and examine evidence across relevant code and dependencies in a breadth-first manner. To this end, we introduce FlashCodeReview, an efficient code review system built on breadth-first reasoning. For each group of functionally related changes, FlashCodeReview brings together the changes and their relevant dependencies in a shared context before reasoning begins. The General Agent and Scenario Agent independently examine this evidence in parallel from complementary perspectives. The former checks for implementation errors, while the latter compares the old and new code under the same scenario to identify regressions. Only when the initial evidence is insufficient do agents request further evidence through parallel retrieval. PR-level synthesis verifies findings against code and merges comments about the same root cause. Across multiple code review benchmarks, FlashCodeReview achieves higher F1 scores than the evaluated state-of-the-art methods. Compared with a state-of-the-art baseline, it achieves a 7.3x speedup and uses 97.1% fewer tokens per pull request. These results show that FlashCodeR",
+    "source": "Takara Daily Papers",
+    "published": "Mon, 28 Dec 2026 16:17:43 +0000"
+  },
+  {
+    "raw_title": "TreeStack: Bounded-State Tree Verification for Language Models with Recurrent Layers",
+    "link": "https://tldr.takara.ai/p/2612.44947",
+    "raw_summary": "Tree-structured speculative decoding can improve token acceptance over linear chains by verifying branching continuations in one pass; however, in language models with recurrent layers, in-place state updates overwrite parent states needed by sibling branches, forcing snapshot-based verifiers to clone large per-node states across layers and starve KV and prefix caches. We present TreeStack, an exact recurrent tree verifier that eliminates per-node state snapshots and supports deterministic cross-request budgeting. For single-pass verification under the single-working-state model, scheduling maximum-demand branches last (Ershov-Last) achieves the tight logarithmic minimum of live auxiliary state slots; TreeStack shares this stack across all recurrent layers and pairs it with snapshot-free short convolution and fused cross-layer state commit. Under a shared batch budget, Target-Only verification makes expected token gains additive across nodes, and LexTopK selects ancestor-closed subtrees deterministically in one GPU block without host synchronization. Implemented in SGLang across four hybrid models spanning Gated DeltaNet, Kimi Delta Attention, and Mamba-2 on code, math, and long-context tasks, TreeStack cuts per-request recurrent verification memory by $28\\times$-$70\\times$, expands KV and prefix-cache capacity, consistently outperforms width-matched per-node snapshot verification across single-turn (up to $2.44\\times$) and multi-turn serving (up to $2.92\\times$ throughput), ",
+    "source": "Takara Daily Papers",
+    "published": "Mon, 28 Dec 2026 14:46:54 +0000"
+  },
+  {
+    "raw_title": "Validator Acceptance Alone Does Not Establish Behavioral Fidelity: Auditing Synthetic Benchmarks for LLM Agents",
+    "link": "https://tldr.takara.ai/p/2612.44534",
+    "raw_summary": "Synthetic benchmarks for tool-using LLM agents are usually filtered by a validator, and the share of accepted items is read as a sign of quality. We test whether accepted items reproduce the agent behavior (rate of unsafe actions) of a reference benchmark better than rejected ones. In a preregistered study, we assembled scenario pairs from 6,641 of 7,776 attempts by two generators with three prompting methods. We ran agents on all pairs and compared accepted and rejected ones with a new reference of 480 pairs (A5). For three validators, the matched differences in distance to the reference were +0.8 [-1.2, 2.7], -2.0 [-4.3, 0.4] and +0.3 [-1.3, 1.9] percentage points (pp) of RMSD: equivalent distances within the registered margin of 5 pp, not necessarily equivalent behavior. Two further agent models yielded the same verdicts. This holds for the registered weights and the matched pairs, which include only 46-68% of the rejected pairs. For the rest, larger differences are possible, and one validator loses equivalence under another weighting (exploratory). Without matching (post hoc), accepted items were about 3 pp closer under two validators; they also came more often from generator-prompt combinations closer to the reference. Explicit rules in the prompt raised acceptance by 12.6 to 26.6 pp over few-shot prompts, but changed the distance by only 1.1 pp. The results also depended on the reference (exploratory). An earlier reference with the same policies and tools lies 25.6 pp f",
+    "source": "Takara Daily Papers",
+    "published": "Mon, 28 Dec 2026 09:18:17 +0000"
+  },
+  {
+    "raw_title": "A Utility-Grounded Language Model for Mode Choice Across Heterogeneous Travel Surveys",
+    "link": "https://tldr.takara.ai/p/2612.45041",
+    "raw_summary": "We develop a utility-grounded language model (UGLM) for mode choice that learns from heterogeneous travel surveys within a single architecture while retaining survey-specific variables and explicitly accommodating missing information. A domain-specific survey language represents traveller characteristics, trip conditions and transport alternatives through a common vocabulary and grammar. The model combines two complementary learning heads through a shared decoder: an autoregressive language-modelling head that predicts successive tokens and a utility head grounded in random utility maximization theory that ensures behavioural consistency in responses to service attributes. The framework is evaluated using Swissmetro, London Passenger Mode Choice and Canadian Bridging Divides surveys, spanning nearly three decades and incorporating both stated and revealed preferences. Despite representing these distinct settings within a single model, UGLM achieves predictive performance competitive with leading survey-specific models on Swissmetro and London, reducing test cross-entropy relative to linear multinomial logit by 9.5% and 6.5%, respectively. Joint estimation further improves prediction on London relative to the same architecture estimated on London observations alone. The utility formulation supports the estimation of marginal utilities, elasticities and component-specific values of time, with a smooth extension providing continuous marginal responses. The findings establish the",
+    "source": "Takara Daily Papers",
+    "published": "Mon, 28 Dec 2026 15:48:30 +0000"
+  },
+  {
+    "raw_title": "When CTC With Shallow N-Gram Fusion Outscores TDT: A Case Study in Vietnamese Speech Recognition",
+    "link": "https://tldr.takara.ai/p/2612.45150",
+    "raw_summary": "Hybrid speech recognizers carry a transducer head and an auxiliary CTC head on one encoder. The head is often chosen by greedy accuracy. This case study shows one system where that choice changes once a language model (LM) is added. We fine-tune a 1.1B parameter Parakeet TDT-CTC model for Vietnamese and decode one checkpoint on 33,256 test clips. Greedy TDT gives 12.45% word error rate (WER) and greedy CTC gives 15.20%. With a small 5-gram LM, shallow fusion and a length bonus, CTC reaches 10.38%. The advantage over greedy TDT does not hinge on fine tuning: 10 of the 11 fused settings we tried on a 3,000-clip subset beat it. We do not claim that CTC is the better head in general. CTC had a beam search, while our TDT fusion was greedy and let the LM swap tokens but not add or remove them. It gave no useful gain. We also show why the bonus matters. Without it, WER improves while character error rate can get worse than greedy. The LM holds only Vietnamese text, so it raises English WER from 6.55% to 16.15%, as expected. We derive a simple rule for when such an LM pays off in mixed traffic. The grid used test clips, and 3.9% of the test clips share a sentence with the LM text. We bound the effect of this overlap and fix a protocol for the tests that remain.",
+    "source": "Takara Daily Papers",
+    "published": "Mon, 28 Dec 2026 16:59:53 +0000"
+  }
+]
