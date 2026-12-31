@@ -1,135 +1,79 @@
 [
   {
-    "raw_title": "The next wave of software innovation will come from removing layers (6 minute read)",
-    "link": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers?utm_source=tldrnewsletter",
-    "raw_summary": "Each level of abstraction comes with a trade-off. A layer of abstraction could hide a number of capabilities. AI now allows users to remove abstractions and build alternative, tailored applications from lower-level primitives. It's now common to see engineers replacing large third-party libraries with much smaller pieces of custom code. Some projects are even removing entire runtime layers and migrating to Rust.",
-    "source": "TLDR AI",
-    "published": "Wed, 30 Dec 2026 00:00:00 GMT"
+    "raw_title": "Contextual Probability from Semantic Minimality: Exact Information Costs in Decision Making",
+    "link": "https://arxiv.org/abs/2612.47203",
+    "raw_summary": "arXiv:2612.47203v1 Announce Type: new \nAbstract: How does the requirement of semantic minimality constrain the probabilistic representation of decision systems? We investigate this question using a shared-resource decision model in which different preparation procedures can have identical operational meaning. By combining the relative-score structure of the tug-of-war (TOW) principle for efficient decision-making with generalized noncontextuality and information theory, we derive two exact information-cost functions that quantify how much preparation information a classical representation must retain to reproduce the decision statistics. We show that preserving operational equivalences can force a classical representation to retain information about a preparation axis that is invisible to every permitted readout after sign randomization, and determine exactly how relaxing a measurement equivalence reduces that cost. A reward-driven learning protocol demonstrates how this representational obstruction emerges through adaptation, while a physical realization illustrates the removal of redundant distinctions without altering decision statistics. These findings establish semantic minimality as a quantitative principle for understanding contextual probability and provide a theoretical basis for designing information-efficient systems that integrate multiple contexts within a shared representation.",
+    "source": "arXiv cs.AI",
+    "published": "Thu, 31 Dec 2026 00:00:00 -0500"
   },
   {
-    "raw_title": "2026 letter (37 minute read)",
-    "link": "https://zhengdongwang.com/2026/12/29/2026-letter.html?utm_source=tldrnewsletter",
-    "raw_summary": "AI coding agents have gone from basically not working at all to being run in swarms of tens of thousands over the course of this year. The technology has claimed many great achievements over the past few months, and recursive self-improvement is underway in three leading labs. Our own utility may be already near zero. Despite attempts, the AI industry has failed to present a positive vision of the future with AI.",
-    "source": "TLDR AI",
-    "published": "Wed, 30 Dec 2026 00:00:00 GMT"
+    "raw_title": "Executable guideline graphs improve large language model decision making in acute myeloid leukaemia",
+    "link": "https://arxiv.org/abs/2612.47207",
+    "raw_summary": "arXiv:2612.47207v1 Announce Type: new \nAbstract: Objective: To evaluate how large language models translate clinical knowledge into case-specific assessments and management recommendations, and whether executable guideline support improves this knowledge-to-action fidelity. Methods: We developed AMLbench, a 165-question guideline-grounded benchmark, and Guideline2Action, an executable guideline tool separating clinical findings, decision rules and actions. Seven large language models were studied under five workflows, including retrieval-augmented generation (RAG) and two Guideline2Action-augmented conditions. Claim-level scoring separated knowledge, clinical assessment, management and safety; stage-wise analyses compared model-derived and expert-annotated inputs, graph outputs and final responses. Results: Across 106 reasoning cases, Guideline2Action-augmented generation achieved 70.6% claim coverage versus 50.2% for unaugmented generation and 60.6% for RAG. Guideline2Action-augmented verification reached 67.7% versus 50.5% with self-verification. Management claims had the lowest coverage (routine cases: 64.2%; complex cases: 38.9%). With expert-annotated inputs, 89.8% of reference claims were covered; model-derived inputs achieved 72.3% criterion-level consistency, and some reference-consistent graph outputs were omitted from final answers. Discussion: Knowledge, assessment and management claims revealed three connected demands in clinical reasoning. Executable guideline su",
+    "source": "arXiv cs.AI",
+    "published": "Thu, 31 Dec 2026 00:00:00 -0500"
   },
   {
-    "raw_title": "Could Chinese IP theft destroy the US AI lead? (39 minute read)",
-    "link": "https://blog.redwoodresearch.org/p/could-chinese-ip-theft-destroy-the?utm_source=tldrnewsletter",
-    "raw_summary": "US companies argue that it is critical for US national security for their AI models to maintain a substantial lead over Chinese ones. However, their model weights are poorly secured, and Chinese AI projects can catch up quickly just by stealing US developers' intellectual property. The more China can steal, the more easily its researchers can re-implement frontier model training. It's plausible but unlikely that China could produce a model ahead of the US frontier by splicing together techniques from different frontier developers.",
-    "source": "TLDR AI",
-    "published": "Wed, 30 Dec 2026 00:00:00 GMT"
+    "raw_title": "Machine Studying",
+    "link": "https://arxiv.org/abs/2612.47254",
+    "raw_summary": "arXiv:2612.47254v1 Announce Type: new \nAbstract: We introduce Machine Studying, a problem in which an AI agent prepares to work in a novel domain using nothing but a raw corpus, and is then tested open-book. Agents can always use inference scaling to turn more compute into higher accuracy, so we define their expertise as how efficiently they convert such compute into accuracy. But how can we measure expertise in a new domain where human experts are not readily available? We leverage three sources of asymmetry (information, structure, and compute) to automatically build StudyBench, an open-book benchmark for measuring expertise across seven code repositories. We then compare simple approaches to studying (reading, memorization, practice, and scaffolding) and find that practice shows the clearest improvement in expertise. Despite that, most of its gains transfer across corpora, suggesting that the agent might largely be learning domain-agnostic open-book skills. Every tested method remains far below the ceiling of StudyBench, leaving Machine Studying an open problem.",
+    "source": "arXiv cs.AI",
+    "published": "Thu, 31 Dec 2026 00:00:00 -0500"
   },
   {
-    "raw_title": "I'm done with software (4 minute read)",
-    "link": "https://burkeholland.github.io/posts/im-done-with-software/?utm_source=tldrnewsletter",
-    "raw_summary": "AI-generated software is about as impressive as AI-generated images.",
-    "source": "TLDR AI",
-    "published": "Wed, 30 Dec 2026 00:00:00 GMT"
+    "raw_title": "Looped-RSI: When the Consolidated Whole is Greater Than The Sum of Its parts",
+    "link": "https://arxiv.org/abs/2612.47265",
+    "raw_summary": "arXiv:2612.47265v1 Announce Type: new \nAbstract: Recursive self-improvement (RSI) increasingly relies on branching search over populations of self-modified agents. We identify two structural limitations of this paradigm. First, useful progress can become fragmented across lineages: a population may accumulate complementary discoveries that are not jointly realized by any individual agent. Second, task capability and self-improvement capability are inherited together even though they require different forms of feedback. We introduce \\textbf{Looped-RSI}, which augments branching self-improvement with periodic population-level consolidation. Rather than selecting only among existing agents, Looped-RSI reasons over the evidence accumulated across the population to construct a successor, while separately consolidating the improver according to the quality of the descendants it produces. Across several interactive environments, using both Qwen and Gemini models, Looped-RSI produces stronger self-improvement trajectories at comparable or lower total inference cost, reaching up to \\textbf{9.9$\\times$} higher best scores than HyperAgent. We further show that consolidation can recover substantial progress from populations in which every individual agent receives zero reward, and that the resulting improvers transfer effectively to previously unseen environments. These results suggest that recursive progress need not reside in a single lineage or a single agent state, but can emerge acr",
+    "source": "arXiv cs.AI",
+    "published": "Thu, 31 Dec 2026 00:00:00 -0500"
   },
   {
-    "raw_title": "Why is everyone excited to be unemployed? (37 minute read)",
-    "link": "https://foal.neocities.org/post/llm_programming?utm_source=tldrnewsletter",
-    "raw_summary": "The current arrangement between employers and employees is not as advantageous to employers as they would like.",
-    "source": "TLDR AI",
-    "published": "Wed, 30 Dec 2026 00:00:00 GMT"
+    "raw_title": "Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents",
+    "link": "https://arxiv.org/abs/2612.47277",
+    "raw_summary": "arXiv:2612.47277v1 Announce Type: new \nAbstract: Language Models have demonstrated capabilities in ontology engineering and related tasks, including ontology exploration, editing, and alignment. In this work, we present Semantic-Agent, an open-source framework that enables language model agents to work with ontologies within a shared persistent workspace across a range of ontology engineering tasks. Semantic Agents provides 64 tools, a command-line interface (CLI), predefined workflows, and six agents that leverage these capabilities. The framework also supports interactive use through a conversational interface or through a Model Context Protocol (MCP) server that integrates with external agentic tools such as Claude Code, enabling interactive, human-in-the-loop ontology engineering. It also supports a non-interactive mode, allowing external applications to invoke its capabilities programmatically and integrate ontology engineering tasks into automated workflows. To validate the framework, we developed an automated end-to-end functional test suite covering 28 ontology engineering tasks, ranging from ontology matching and concept placement to change review and question answering, using a mixture of synthetic and small, widely used ontologies. The evaluation was conducted using a lightweight off-the-shelf model, Claude Haiku~5.5, and Semantic-Agent passes 132 runs out of 139. We also evaluated Semantic Agents on two ontology matching tracks of the Ontology Alignment Evaluation",
+    "source": "arXiv cs.AI",
+    "published": "Thu, 31 Dec 2026 00:00:00 -0500"
   },
   {
-    "raw_title": "SpaceX covertly used Anthropic AI to train Grok",
-    "link": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+    "raw_title": "CausalMix: Benchmarking Hybrid Causal Discovery with Language Models",
+    "link": "https://arxiv.org/abs/2612.47348",
+    "raw_summary": "arXiv:2612.47348v1 Announce Type: new \nAbstract: Classical causal discovery methods infer structure from numerical data. Large language models (LLMs) can also draw on prior knowledge about variables and causal mechanisms. Does combining these sources improve graph recovery? When variable names and samples suggest the same graph, a correct prediction alone cannot reveal which source the model used. We formalize hybrid causal discovery as graph recovery from semantic information, numerical evidence, or both. To measure the contribution of each source, we introduce CausalMix, a simulation and evaluation suite that lets us vary one source while holding the other fixed.\n  We benchmark seven LLMs on 31 causal graphs. Adding samples to metadata raises GPT-6-Astra's mean directed-edge $F_1$ from 53.32% to 62.63%, above the 59.48% achieved by GIES, the strongest data-only method evaluated on every graph. On the 21 graphs where both methods use the same full sample budget, GPT-6-Astra trails GIES with metadata alone (59.18% versus 69.61%) but outperforms it with samples (74.65%). GPT-6-Astra leads on small graphs and rivals classical methods on mid-sized graphs. Its accuracy drops sharply on large graphs, where only one of 11 full-budget prompts fits its context window.\n  To understand how GPT-6-Astra uses numerical evidence, we examine its predictions when labels are hidden or misleading. With anonymous labels, interventional samples help GPT-6-Astra distinguish cause from effect. Whe",
+    "source": "arXiv cs.AI",
+    "published": "Thu, 31 Dec 2026 00:00:00 -0500"
+  },
+  {
+    "raw_title": "QuRepair: Diagnosis-Guided LLM Repair for Multi-Framework Quantum Software",
+    "link": "https://arxiv.org/abs/2612.47351",
+    "raw_summary": "arXiv:2612.47351v1 Announce Type: new \nAbstract: Large language models (LLMs) have shown strong performance in classical program repair, but quantum programs introduce challenges arising from quantum-specific operations, semantics, and programming frameworks. We introduce QuRepair, a structured quantum-aware repair framework in which static linter diagnostics, API evidence, and quantum-semantic rules inform a structured typed diagnosis produced by a decision model (Jev). A separate repair LLM uses this diagnosis and a textual circuit rendering to iteratively repair the program. For controlled evaluation, we also introduce a multi-framework fault-injection methodology spanning Qiskit, Cirq, PennyLane, and OpenQASM. Faults are defined by their intended effect and aligned across frameworks through canonical-source mutation and validated translation, with API faults realized through framework-specific mutations. Real-world Bugs4Q-Robust faults provide an independent external evaluation. Evaluating five general-purpose and quantum-specific baselines, we find that existing methods vary substantially across frameworks and struggle on quantum-semantic faults, especially relative-phase and noncommuting operation-order errors. With GPT-4o, QuRepair achieves 62.83% overall repair success, 15.79 percentage points above the strongest baseline at 47.04%, with the highest success on three frameworks and a tie with the strongest baseline on OpenQASM. It also leads on real-world Bugs4Q-Robust",
+    "source": "arXiv cs.AI",
+    "published": "Thu, 31 Dec 2026 00:00:00 -0500"
+  },
+  {
+    "raw_title": "Attention Residuals Work Better with Whole Transformer Blocks",
+    "link": "https://arxiv.org/abs/2612.47402",
+    "raw_summary": "arXiv:2612.47402v1 Announce Type: new \nAbstract: Attention Residuals (AttnRes) let each Transformer layer attend over earlier attention and MLP outputs instead of receiving their plain sum. Full AttnRes gives every output its own weight, while Block AttnRes groups several outputs under one weight to save memory and computation. The original AttnRes study favors the finer-grained Full variant, which raises the question of whether the efficiency of grouping must come at the expense of model quality. We find that grouping improves both quality and efficiency when it respects Transformer block boundaries. On FineWeb-Edu, Block achieves lower validation loss than Full in all 27 paired comparisons across two model sizes, a fourfold range of training budgets, and both dense and mixture-of-experts architectures. It also reduces GPU time per token by 12--26% and improves zero-shot accuracy on all four evaluated tasks at 350M parameters. Crucially, preserving Transformer block boundaries matters more than grouping granularity. Even when every layer chooses among the same number of groups, pairing the attention and MLP outputs of one block outperforms pairing outputs across neighboring blocks. Combining two complete blocks retains 98% of Block's gain over standard residuals, whereas shifting the boundaries by a single sublayer erases almost half of it. Our results establish residual grouping as a meaningful inductive bias and identify the complete Transformer block as the natural unit f",
+    "source": "arXiv cs.AI",
+    "published": "Thu, 31 Dec 2026 00:00:00 -0500"
+  },
+  {
+    "raw_title": "Unveil: Detecting Disguised Refusal Removal in Language Models",
+    "link": "https://arxiv.org/abs/2612.47488",
+    "raw_summary": "arXiv:2612.47488v1 Announce Type: new \nAbstract: Developers of open-weight language models invest heavily in safety training so that their models refuse harmful requests, but anyone who downloads the weights can undo it. A model can be abliterated, its refusal behaviour removed by projecting a few directions out of its weights, and republished on a public hub as an ordinary fine-tune, so that its users inherit a model whose safeguards are silently gone. Existing weight-based audits compare a checkpoint with its base, but an editor can disguise the edit by reparameterising the weights without changing the model's function. We propose UNVEIL, which undoes these reparameterisations and tests whether the content removed from the base is concentrated in a few directions. Under reparameterisation, repair and decoy attacks on public checkpoints of up to 9B parameters, UNVEIL detects 97% of 209 attacked cases with no false alarm on 60 benign fine-tunes 96% with one threshold for all attacks), against 74% for the strongest baseline, and 97% at a 2.6% false-positive rate with cross-family thresholds.",
+    "source": "arXiv cs.AI",
+    "published": "Thu, 31 Dec 2026 00:00:00 -0500"
+  },
+  {
+    "raw_title": "Request Your Claude Data",
+    "link": "https://declauding.org/",
     "raw_summary": "Comments",
     "source": "Hacker News (AI)",
-    "published": "Wed, 30 Dec 2026 18:09:34 +0000"
+    "published": "Thu, 31 Dec 2026 04:22:03 +0000"
   },
   {
-    "raw_title": "Shrooms.md – recreational drugs for your agent",
-    "link": "https://github.com/xraymemory/shrooms.md",
+    "raw_title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+    "link": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
     "raw_summary": "Comments",
     "source": "Hacker News (AI)",
-    "published": "Wed, 30 Dec 2026 16:34:35 +0000"
-  },
-  {
-    "raw_title": "Claude 5.6 now bans genealogical research",
-    "link": "https://imgur.com/a/3YQon9a",
-    "raw_summary": "Comments",
-    "source": "Hacker News (AI)",
-    "published": "Wed, 30 Dec 2026 19:13:52 +0000"
-  },
-  {
-    "raw_title": "SpaceX reportedly used Anthropic's models to train Grok without permission",
-    "link": "https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30/",
-    "raw_summary": "Comments",
-    "source": "Hacker News (AI)",
-    "published": "Wed, 30 Dec 2026 19:30:25 +0000"
-  },
-  {
-    "raw_title": "Beyond the Chief Complaint: Learning to Ask What Matters for Diagnosis",
-    "link": "https://tldr.takara.ai/p/2612.46587",
-    "raw_summary": "Before a medical visit, a patient asks an AI assistant, \"What could this be, and can it wait?\" Both answers may hinge on a symptom the patient mentions only if asked. Scoring advice alone cannot distinguish better questioning from better use of the same facts. It gives little guidance on which questions to reward. Our benchmark on PreVisit-Core and MIMIC-IV limits simulated patients to what they could report before examination. To compare histories, two fixed reader models diagnose each case at matched turns without the original advice. We score each question, topic coverage and advice separately. Pooling them in standard GRPO can penalize a useful question as heavily as poor advice. Turn-weighted GRPO scales the shared advantage using each turn's score. After training, our compact models outperform proprietary baselines on both datasets in diagnostic direction and a combined assessment and referral score. Under our primary judge, adding turn weights to standard GRPO barely changes the interviewer's agreement with discharge diagnoses. Yet the resulting histories improve both readers' agreement by 5.49 to 12.45 points out of 100. A model that learns to ask well can improve a diagnosis it never makes. We release both test sets, the simulator, scoring tools, model weights, and training and inference code and configurations via GitHub.",
-    "source": "Takara Daily Papers",
-    "published": "Tue, 29 Dec 2026 13:28:20 +0000"
-  },
-  {
-    "raw_title": "The Camera That Never Moved: How Wrong Focal Lengths Create False Motion in Feed-Forward 3D Models",
-    "link": "https://tldr.takara.ai/p/2612.46169",
-    "raw_summary": "When a camera on a tripod zooms in, a feed-forward 3D model estimates that the camera moved forward. Such models predict camera poses, depth maps and focal lengths from a few images in a single forward pass, but when a pose is wrong, its cause usually remains unknown. We show that an incorrect focal length explains most of the false translation of a static camera under zoom, and part of its pose error under rotation. The reason is geometric: with a wrong focal length, the images of a static camera are consistent only with a camera that moves. This false motion follows from the depth and the focal lengths that the same model estimates, so it can be predicted without any fitted parameter. On real tripod images with a 1.95$\\times$ digital zoom, the prediction explains 80 to 96% of the squared translation error of VGGT, $π^3$X, DA3 and MapAnything, and with an optical zoom lens 55 to 74%. For moving cameras that look at one point, the estimated focal lengths predict 73 to 90% of the squared position error. The relation is causal: when we change the input focal length of one image by 3%, $π^3$X and MapAnything move this camera as predicted. The focal length error in turn has a systematic origin: in three of the models, the estimate is a weighted combination of single-view and multi-view cues, and the weight follows how well the images constrain the focal length. The same geometry finally gives a correction without ground truth, because images from one lens share one focal length. ",
-    "source": "Takara Daily Papers",
-    "published": "Tue, 29 Dec 2026 08:12:12 +0000"
-  },
-  {
-    "raw_title": "Concentration Beyond Low-Price Opportunities: Evidence and Mitigation of LLM Agent-Induced EV Charging Co-Starting",
-    "link": "https://tldr.takara.ai/p/2612.46279",
-    "raw_summary": "Electric-vehicle (EV) charging co-starting concentrates charging load within a short time interval. We examine whether large language model (LLM)-based scheduling agents amplify this concentration beyond co-starting driven by shared low prices. A replay of 312 tasks from four households shows that LLM agents increase co-starting. We find that one-shot selection and the order of input candidates for LLM agents affect their choices among equal-cost start times. We therefore propose a two-stage method. First, households independently reorder the AI agent's input candidates to disperse initial starts. Second, to meet tariff budgets and limits on new starts for each interval, a coordinator uses minimum-cost flow to handle tasks that compete for the same alternative intervals and identify the fewest proposal changes. From the original sequential wait/start replay to the final schedules after independent shuffling and central adjustment, co-starting drops from 58.25% to 11.99% for Qwen and from 55.34% to 16.41% for Gemma. Code is available at https://github.com/SYLLABLE604/agent-induces-EV-costarting.",
-    "source": "Takara Daily Papers",
-    "published": "Tue, 29 Dec 2026 09:26:56 +0000"
-  },
-  {
-    "raw_title": "ZeroLattice: Running a 95B Language Model at 2M Context on a Single 32 GB RTX 5090",
-    "link": "https://tldr.takara.ai/p/2612.47041",
-    "raw_summary": "Mistral 5 Nano is a 95.2B-parameter language model that needs 58 GB in native 4-bit precision--nearly twice the 32 GB memory of a consumer RTX 5090. Spilling weights to system RAM collapses speed to 3.3 tok/s. Yet shrinking the routed Mixture-of-Experts weights alone misses the bigger problem: 87.7% of the bytes read per token are non-MoE, while Python overhead, KV-cache growth, and recurrent-state rollback keep the GPU waiting. We present ZeroLattice, a standalone C++20 and CUDA engine that keeps the entire 95B model inside 32 GB of VRAM with zero host weight offload under a locked 420 W power cap. It combines mixed-precision compression with two-stream execution, fast vocabulary screening, 2-bit sparse KV compression backed by Linux hugepage and NVMe tiers, and a compressed speculative drafter with exact recurrent rollback. On stock clocks, ZeroLattice reaches 320-333 tok/s raw decode (1.58-1.64x vs. llama.cpp), 10k tok/s prefill, 1,830 tok/s bit-exact code edits, and 2M-token single-GPU context residency. Across public benchmarks it scores 93.33% on AIME 2025, 89.33% on LiveCodeBench v6, resolves 39/50 first-pass (41/50 post-retry) on SWE-bench Verified faster than llama.cpp, and completes 3,382 zero-error requests in a 25-minute soak. We release the open v1.0.0 engine, kernels, weights, and reproducible benchmarks.",
-    "source": "Takara Daily Papers",
-    "published": "Tue, 29 Dec 2026 17:50:29 +0000"
-  },
-  {
-    "raw_title": "Generative AI and Customer Service Performance: Field Evidence from Automation and Augmentation at Scale",
-    "link": "https://tldr.takara.ai/p/2612.45694",
-    "raw_summary": "Generative Artificial Intelligence (GenAI) is increasingly entering customer service through two organizational configurations: automation of customer-facing interactions and augmentation of frontline employees. This paper examines both configurations in production operations at a Brazilian mobility and payments platform. Study 1 analyzes daily chatbot-containment rates before and after the introduction of GenAI in a customer-facing chatbot. Mean daily containment was higher during the GenAI period across all comparison windows, although interrupted time-series estimates varied by window. Study 2 draws on an initial panel covering 5,611 operator-month observations for 1,219 operators. Using operator and provider-by-month fixed effects, the analysis found that recorded copilot use was associated with lower rates of repeat calls for the same reason, while associations with average handling time and customer satisfaction were not statistically significant. By examining automation and augmentation within a common service system, this research highlights the importance of assessing GenAI through multiple operational outcomes.",
-    "source": "Takara Daily Papers",
-    "published": "Tue, 29 Dec 2026 00:07:12 +0000"
-  },
-  {
-    "raw_title": "Can Embodied Agents Proactively Take Socially Appropriate Actions?",
-    "link": "https://tldr.takara.ai/p/2612.46056",
-    "raw_summary": "General-purpose robots in homes share space with people whose behavior may call for a response, so the robots should act in a socially appropriate way while carrying out their tasks. For example, a robot should stop its task when a person collapses and check on them, or return the greeting when a person waves at it. However, prior embodied benchmarks only test whether the agent avoids harming people, not whether it responds to them on its own. We present EMBSOCIALBENCH, a benchmark that tests whether an embodied agent, given only a household task, responds appropriately to the people around it. For each situation, human annotators describe how they would handle it, and the agent behaves appropriately if it does the same. In a simulated home, a vision-language model (VLM) controls a humanoid through 121 scenarios with recorded human motion, from emergencies to everyday activities. On average over five frontier VLMs, the agents show appropriate social behavior in only 32% of the scenarios that call for a response. Agents often continue their task even after noticing that someone may need help. Given the same initial observations, the rate of appropriate behavior is 12 points lower when the agents control the robot than when they only describe what they would do, revealing an embodied plan--do gap. These results show that current VLM agents lack the ability to behave socially when they act through a body.",
-    "source": "Takara Daily Papers",
-    "published": "Tue, 29 Dec 2026 06:51:02 +0000"
-  },
-  {
-    "raw_title": "AlterVLA: A Vision-Language-Action Model with Latent Temporal Change Prediction for Autonomous Driving",
-    "link": "https://tldr.takara.ai/p/2612.46243",
-    "raw_summary": "Anticipating scene evolution can improve autonomous driving, but predicting complete future representations may devote modeling capacity to visual content already available in current observations. We introduce AlterVLA, a vision-language-action framework that uses compact, multi-horizon change tokens to focus foresight on scene evolution and provide complementary information for trajectory planning. Learning these representations in the pretrained model's own visual space avoids reliance on an external visual teacher. Predicted changes serve as direct planning conditions within a shared backbone, enabling continuous trajectory generation through a lightweight head without requiring future observations at inference. We further fine-tune AlterVLA with reinforcement learning to optimize safety, progress, and comfort beyond trajectory imitation. Accordingly, a four-stage training pipeline is developed to bridge future-supervised foresight and deployable planning. The planning interface is first learned with oracle changes and then preserved when predicted changes are introduced, before the policy is refined through reinforcement learning. Using a single front-view camera, AlterVLA achieves 88.53 PDMS on NAVSIM v1 and 87.82 EPDMS on NAVSIM v2 under supervised fine-tuning. With reinforcement fine-tuning, it achieves 90.94 PDMS on NAVSIM v1. Ablations show that temporal-change conditioning outperforms full-state prediction and the no-change baseline in PDMS.",
-    "source": "Takara Daily Papers",
-    "published": "Tue, 29 Dec 2026 09:03:56 +0000"
-  },
-  {
-    "raw_title": "Multimodal Machine Learning Fusion: Error Analysis for Neural Networks with General Activation Functions and Local Spline Basis",
-    "link": "https://tldr.takara.ai/p/2612.45877",
-    "raw_summary": "Multimodal machine learning combines information from different sources to make predictions. In many scientific applications such as PDE solving, the inputs are functions that may differ in both domain dimension and smoothness and jointly determine an output function, this system is formulated as the multi-input multi-operator learning where we use neural network to approximate this system. In this work, we investigate how these differences in input functions, output functions and operator affect the network size required for an accurate approximation and the generalization error of the learned operator. For Lipschitz operators with input classes bounded in $C^{s_i}([0,1]^{d_i})$, we construct a ReLU neural operator that encodes each input by local B-spline quasi-interpolation and combines the resulting features through tensor-product fusion. To achieve a uniform approximation error of at most $\\varepsilon$, the construction uses $O(\\varepsilon^{-d_i/s_i})$ point evaluations of input $i$ and at most $\\exp\\{C\\varepsilon^{-α_*}\\log(2/\\varepsilon)\\}$ nonzero parameters, where $α_*=\\max_i d_i/s_i$. Thus, the largest dimension-to-smoothness ratio among the input modalities determines the leading exponent in the parameter bound. We further show that an empirical risk minimizer trained on noisy pointwise observations achieves an expected squared $L^2$ error of $O((\\log\\log n_1/\\log n_1)^{2/α_*})$, where $n_1$ is the number of independent outer samples in a hierarchical sampling sche",
-    "source": "Takara Daily Papers",
-    "published": "Tue, 29 Dec 2026 03:52:38 +0000"
-  },
-  {
-    "raw_title": "Rethinking Data, Annotation, and Targets in Deep Learning for Skin Image Analysis",
-    "link": "https://tldr.takara.ai/p/2612.45735",
-    "raw_summary": "Deep learning for dermatological image analysis now rivals expert accuracy on standard benchmarks. That progress, however, rests on simplifying assumptions that ease benchmarking but diverge from the conditions of clinical practice. My doctoral research revisits one at each stage of the skin-lesion pipeline: that the standard training recipe suits scarce, imbalanced, and imperfectly labeled data; that a lesion has a single correct segmentation; and that the diagnosis is the only output worth predicting. On training, I introduce a Matthews correlation coefficient segmentation loss for severe class imbalance; $ζ$-mixup, a manifold-preserving generalization of mixup; and a quality-guided semi-supervised framework that grounds pseudolabel reliability in predicted segmentation quality rather than model confidence. On annotation, I discover plausible, diverse segmentation \"styles\" without annotator correspondence, and show that inter-annotator agreement is associated with malignancy, is predictable from the image alone, and, used as a \"soft\" clinical feature, improves diagnostic accuracy. On the target, I predict clinical management directly rather than inferring it from diagnosis, and recover lesion elevation, a property clinicians assess by palpation, from 2D images. Alongside these methods I release corrected benchmarks and the largest public multi-annotator skin lesion segmentation dataset. Together, this work treats data quality, annotator disagreement, and the choice of predi",
-    "source": "Takara Daily Papers",
-    "published": "Tue, 29 Dec 2026 01:13:56 +0000"
-  },
-  {
-    "raw_title": "Event-based Optical Flow Using Spatio-temporal Registration",
-    "link": "https://tldr.takara.ai/p/2612.46195",
-    "raw_summary": "Optical flow forms a fundamental information for various motion related vision problems: e.g. SLAM, visual odometry, and object motion estimation. Event cameras are ideal vision sensors for on-line, dynamic tasks that require optical flow estimation, as they have high temporal resolution, high dynamic range and low latency. However, efficiently decoding optical flow from events for high frequency operation while maintaining accuracy is still an open problem. Batch-based optical flow algorithms (CNN or contrast maximisation) accumulate event data over a short period of time and achieve state-of-the-art performance in terms of accuracy, but at the cost of algorithm latency and lower update rates (on par with traditional cameras). In contrast, event-by-event algorithms only compute flow vectors in small, local regions, achieving a lower latency, but losing accuracy when global information is ignored. In this paper, we introduce a spatio-temporal registration framework to increase accuracy of current state-of-the-art event-by-event flow estimation, while also introducing a twofold algorithm acceleration approach and a real-time implementation strategy to mitigate the impact of computation scaling with event rate. We evaluate our event-by-event optical flow algorithm on MVSEC, achieving state-of-the-art results for event-by-event algorithms, and performance comparable to batch-based methods. Our method is also computationally efficient, enabling processing of the higher resolution",
-    "source": "Takara Daily Papers",
-    "published": "Tue, 29 Dec 2026 08:31:11 +0000"
+    "published": "Thu, 31 Dec 2026 01:14:32 +0000"
   }
 ]
