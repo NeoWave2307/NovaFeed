@@ -1,23 +1,30 @@
 [
   {
-    "raw_title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
-    "link": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
-    "raw_summary": "Comments",
-    "source": "Hacker News (AI)",
-    "published": "Thu, 31 Dec 2026 22:05:10 +0000"
+    "raw_title": "TimesFM-Picker: Seismic Phase Picking With a General-Purpose Time-Series Foundation Model",
+    "link": "https://tldr.takara.ai/p/2612.50713",
+    "raw_summary": "Deep-learning phase pickers are typically trained from scratch on large labeled seismogram archives and often lose accuracy in new regions. We test whether a general-purpose time-series foundation model, pretrained without seismic data, can serve as the basis of a phase picker instead. TimesFM-Picker keeps TimesFM 3.0 frozen and trains only a compact head, with fewer parameters than PhaseNet, to map its internal representations to P- and S-phase probabilities. Evaluated within and across two large benchmark datasets (STEAD and INSTANCE), it achieves higher F1 scores and fewer false alarms than PhaseNet trained on the same traces. The gains are largest for arrivals with a low signal-to-noise ratio and when a picker is applied to the dataset it was not trained on. With a tenth of the training data, TimesFM-Picker approaches or exceeds PhaseNet trained on all of it. Across datasets it also outperforms the pretrained PhaseNet and EQTransformer, which were trained on 16 to 22 times more traces, and it matches or outperforms a fine-tuned seismic foundation model (SeisLM). Inference, however, is more than three orders of magnitude slower than with PhaseNet. General time-series foundation models therefore merit further study in seismology, as backbones in their own right and as a starting point for seismic foundation models.",
+    "source": "Takara Daily Papers",
+    "published": "Thu, 31 Dec 2026 15:35:06 +0000"
   },
   {
-    "raw_title": "Ask HN: Good alternatives to Claude?",
-    "link": "https://news.ycombinator.com/item?id=51139409",
-    "raw_summary": "Comments",
-    "source": "Hacker News (AI)",
-    "published": "Thu, 31 Dec 2026 22:05:00 +0000"
+    "raw_title": "Smaller Classifiers, Same Decisions: When Does Compression Save Work?",
+    "link": "https://tldr.takara.ai/p/2612.50670",
+    "raw_summary": "Small classifiers often make yes-or-no decisions inside software, for example whether a comment should be reviewed. Storing their weights with fewer bits saves memory but can change some decisions. One remedy is to decide with the compressed weights and to use the exact weights only when the answer is uncertain. We ask when this really saves work for linear classifiers. We compare three methods that never change a decision: a compressed copy with an error bound, reading the exact weights bit by bit until the answer is certain, and computing the exact answer while skipping zero inputs. We test them on 1,797 images of digits, 1,280 constructed requests and 998 social media comments. With four-bit weights, 48% of the digit decisions need the exact weights, and every image has at least one such decision. Rechecking only the uncertain classifiers reads 13% less weight data than using the exact weights alone. Rechecking all ten reads 38% more. A tighter bound avoids some of the checks, but storing it costs more than it saves. In our timings on two virtual servers, skipping zero inputs with plain 32-bit weights was the fastest exact method. On the comments, reading bit by bit clearly beat packed exact weights with the same skipping only after the data had been removed from the processor cache. Keeping every decision also keeps every mistake. The exact classifier itself misses 186 of the 433 comments that annotators had labeled as hate speech. A compressed classifier should therefore",
+    "source": "Takara Daily Papers",
+    "published": "Thu, 31 Dec 2026 15:13:02 +0000"
   },
   {
-    "raw_title": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
-    "link": "https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf",
-    "raw_summary": "Comments",
-    "source": "Hacker News (AI)",
-    "published": "Thu, 31 Dec 2026 22:05:00 +0000"
+    "raw_title": "ABForge: Advancing Experimental Reasoning in LLMs from Verification Targets to Controlled Ablation Design",
+    "link": "https://tldr.takara.ai/p/2612.49973",
+    "raw_summary": "Ablation studies test which components of a method are responsible for its results. Designing one requires two decisions: what to test, and how to test it with a controlled comparison that changes only the target factor. We formulate these decisions as two tasks, Ablation Objective Identification and Ablation Experiment Synthesis, and present ABForge, a post-training framework for both. ABForge reconstructs complete ablation specifications from papers, recovering the baselines and protocols that ablation sections leave out, and synthesizes reasoning traces with an audit loop: a generator that sees only the task input drafts an answer, and an auditor that sees the full paper critiques it. We train Qwen-3-8B on these traces with SFT and then GRPO with task-specific rewards, yielding ABForge-8B. To evaluate both tasks, we introduce Ablation-Eval, a benchmark of 1,000 expert-annotated instances with target-specific rubrics. On a 200-instance evaluation subset, ABForge-8B improves objective identification from 45.8 to 59.2 and experiment synthesis from 51.8 to 67.8, outperforming all evaluated open-source models released before it, including much larger ones. It also improves over the base model on the external AbGen and AblationBench benchmarks. Removing the audit loop lowers experiment synthesis by 10.3 points. These results point to paper-grounded post-training as a path toward LLMs that design reliable experiments.",
+    "source": "Takara Daily Papers",
+    "published": "Thu, 31 Dec 2026 07:26:24 +0000"
+  },
+  {
+    "raw_title": "Allowable Heating Ratio: A Measurable Criterion for the Reentry Corridor of Reusable Spacecraft",
+    "link": "https://tldr.takara.ai/p/2612.50978",
+    "raw_summary": "A spacecraft returning from orbit must stay within a reentry corridor, and limits on heating and load set its lower boundary. The corridor is usually drawn for new tiles. A tile that has flown has spent part of its life, and its surface may have changed so that the same flow heats it more. This paper defines the allowable heating ratio, the largest factor by which the heat flux on a used tile may exceed that on a new tile before the corridor closes. One formula combines the instantaneous limit with the accumulated history of the tile, and the ratio reached in flight can be measured from the surface temperature after every flight. Heat fluxes recorded on the Space Shuttle indicate that the heating of used tiles near the nose settles at about 1.2 times its early value. Such an increase does not close the corridor if the peak temperature of a new tile stays about 80 °C below the temperature limit. Tile life then decides the number of flights, and one flight of a used tile consumes as much life as about eight flights of a new one. On four return missions of a large reusable spacecraft, one set of tiles would last about 30 to 350 flights. The number follows from two quantities that a single flight of a new tile provides, so measurements on one vehicle can inform the design of another. Holding the heating increase to 5% would multiply the number of flights by about 4.5, whereas a higher temperature limit for a single flight would not raise it. The reentry corridor of a reusable spa",
+    "source": "Takara Daily Papers",
+    "published": "Thu, 31 Dec 2026 17:41:18 +0000"
   }
 ]
