@@ -38,7 +38,7 @@
     ],
     "published_at": "2026-12-31T00:00:00-05:00",
     "updated_at": "2026-12-31T20:03:48.505519+00:00",
-    "rank_score": 59.94,
+    "rank_score": 58.99,
     "signal_score": 6
   },
   {
@@ -80,7 +80,49 @@
     ],
     "published_at": "2026-12-31T20:03:10.863918+00:00",
     "updated_at": "2026-12-31T20:03:48.505519+00:00",
-    "rank_score": 58.38,
+    "rank_score": 57.42,
+    "signal_score": 6
+  },
+  {
+    "id": "7a19a7d45a97",
+    "title": "Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices",
+    "url": "https://arxiv.org/abs/2612.49335",
+    "site": "arxiv.org",
+    "author": "Seth, Agastya; Tomar, Yash; Jain, Sehej",
+    "word_count": 216,
+    "summary": "Assayer is an agent compiler that applies passes across six layers to enable tool‑using LLM agents on edge devices. It releases builds only after a statistical gate that tests task success, prohibits unwanted writes, respects device budgets, and audits provenance. On an Apple M4 Pro, a 4B model with full reasoning achieved 81 % accuracy, while a 3B mixture‑of‑experts plan‑workflow build reached 99.7 % at 0.21× latency and a 0.8B distilled student hit 100 % at 0.10×.",
+    "nlp_summary": "Deploying a tool-using LLM agent on an edge device means lossy cuts at every layer, from control flow and prompts to weights, reasoning, model and decoder, and the losses are behavioral: an unrequested write or a wrong recipient is invisible to perplexity, throughput and often aggregate accuracy. We present Assayer, an agent compiler whose passes span six layers and whose builds ship only after a statistical release gate on fresh held-out scenarios: a non-inferiority test on task success, a zero-tolerance guardrail on prohibited writes, device budgets and a provenance audit. Across ten preregistered held-out gate runs (8,980 episodes) on an Apple M4 Pro laptop, configuration passes alone trade quality for speed, while passes that change what is computed do not: against the strongest uncompiled baseline, the same 4B model with full reasoning (81.0%), a plan-workflow build of a mixture-of-experts model with 3B active parameters scores 99.7% at 0.21x its median latency, and a distilled 0.8B student 100% at 0.10x. The gate rejected three runs that won on speed and accuracy, and we show that the per-example negative-flip criterion used for regression-free model updates cannot pass stochastic agents. It also passed a student that solved only 21% of three request types it never saw in training, so gates for specialized agents must be stratified by request type.",
+    "final_summary": "Assayer is an agent compiler that applies passes across six layers to enable tool‑using LLM agents on edge devices. It releases builds only after a statistical gate that tests task success, prohibits unwanted writes, respects device budgets, and audits provenance. On an Apple M4 Pro, a 4B model with full reasoning achieved 81 % accuracy, while a 3B mixture‑of‑experts plan‑workflow build reached 99.7 % at 0.21× latency and a 0.8B distilled student hit 100 % at 0.10×.",
+    "summary_source": "groq",
+    "image": null,
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "agents",
+      "model",
+      "request",
+      "edge",
+      "llm",
+      "tool",
+      "assayer",
+      "release",
+      "gate",
+      "accuracy",
+      "passes",
+      "student"
+    ],
+    "relevance_score": 69.11,
+    "impact_score": 40.0,
+    "content_type": "research_paper",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "arXiv cs.AI",
+        "url": "https://arxiv.org/abs/2612.49335"
+      }
+    ],
+    "published_at": "2027-01-01T00:00:00-05:00",
+    "updated_at": "2027-01-01T07:30:50.467068+00:00",
+    "rank_score": 57.26,
     "signal_score": 6
   },
   {
@@ -122,7 +164,7 @@
     ],
     "published_at": "2026-12-30T00:00:00-05:00",
     "updated_at": "2026-12-30T19:48:39.594773+00:00",
-    "rank_score": 57.54,
+    "rank_score": 56.59,
     "signal_score": 6
   },
   {
@@ -164,8 +206,8 @@
     ],
     "published_at": "2026-12-31T00:00:00-05:00",
     "updated_at": "2026-12-31T20:03:48.505519+00:00",
-    "rank_score": 55.94,
-    "signal_score": 6
+    "rank_score": 54.99,
+    "signal_score": 5
   },
   {
     "id": "a800c9458c87",
@@ -206,7 +248,49 @@
     ],
     "published_at": "2026-12-31T00:00:00-05:00",
     "updated_at": "2026-12-31T07:08:06.741589+00:00",
-    "rank_score": 54.54,
+    "rank_score": 53.59,
+    "signal_score": 5
+  },
+  {
+    "id": "ed8be17efa55",
+    "title": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
+    "url": "https://arxiv.org/abs/2612.49216",
+    "site": "arxiv.org",
+    "author": "Chiu, Shih-Hsuan; Chen, Ming-Syan",
+    "word_count": 178,
+    "summary": "SLMCoach is a context‑adaptive framework that caches and reuses rows of the vocabulary‑dependent language‑model head across dialogue turns. It reduces the LM‑head footprint by 99.2 % and peak GPU memory by 51.5 % while keeping response quality comparable to full‑head inference. At the same fidelity, it cuts LM‑head data movement 7.5× versus isolated query loading.",
+    "nlp_summary": "Small language models (SLMs) have emerged as a promising solution for privacy-preserving, low-latency artificial intelligence on edge devices. However, SLM inference remains constrained by memory footprint and data-movement overhead, with the vocabulary-dependent language modeling head (LM-head) constituting a substantial bottleneck. Existing vocabulary-reduction methods reduce these costs but typically treat queries independently, overlooking the temporal locality inherent in multi-turn interactions and missing opportunities to reuse LM-head rows across turns. To address this limitation, we formulate the cross-turn LM-head caching problem and introduce SLMCoach, a context-adaptive framework for efficient multi-turn SLM inference. By exploiting contextual continuity across dialogue turns, SLMCoach selectively retains LM-head rows with high reuse potential and incrementally updates a budget-constrained cache, reducing redundant parameter movement across consecutive queries. Empirical evaluations on a multi-turn dialogue benchmark demonstrate that SLMCoach reduces the LM-head footprint by 99.2% and peak GPU memory by 51.5% while maintaining response fidelity relative to full-head inference. At matched response fidelity, SLMCoach further reduces LM-head data movement by 7.5x compared with query-isolated loading. These results highlight the benefit of exploiting cross-turn reuse for resource-constrained SLM inference.",
+    "final_summary": "SLMCoach is a context‑adaptive framework that caches and reuses rows of the vocabulary‑dependent language‑model head across dialogue turns. It reduces the LM‑head footprint by 99.2 % and peak GPU memory by 51.5 % while keeping response quality comparable to full‑head inference. At the same fidelity, it cuts LM‑head data movement 7.5× versus isolated query loading.",
+    "summary_source": "groq",
+    "image": null,
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "head",
+      "inference",
+      "slmcoach",
+      "reuse",
+      "cross",
+      "slm",
+      "language",
+      "constrained",
+      "movement",
+      "multi",
+      "adaptive",
+      "caching"
+    ],
+    "relevance_score": 72.45,
+    "impact_score": 24.0,
+    "content_type": "research_paper",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "arXiv cs.AI",
+        "url": "https://arxiv.org/abs/2612.49216"
+      }
+    ],
+    "published_at": "2027-01-01T00:00:00-05:00",
+    "updated_at": "2027-01-01T07:30:50.467068+00:00",
+    "rank_score": 52.86,
     "signal_score": 5
   },
   {
@@ -248,7 +332,7 @@
     ],
     "published_at": "2026-12-31T00:00:00-05:00",
     "updated_at": "2026-12-31T20:03:48.505519+00:00",
-    "rank_score": 53.33,
+    "rank_score": 52.37,
     "signal_score": 5
   },
   {
@@ -290,7 +374,7 @@
     ],
     "published_at": "2026-12-29T00:00:00+00:00",
     "updated_at": "2026-12-30T19:48:39.594773+00:00",
-    "rank_score": 52.63,
+    "rank_score": 51.68,
     "signal_score": 5
   },
   {
@@ -332,7 +416,49 @@
     ],
     "published_at": "2026-12-29T00:00:00-05:00",
     "updated_at": "2026-12-29T20:16:16.995648+00:00",
-    "rank_score": 52.34,
+    "rank_score": 51.39,
+    "signal_score": 5
+  },
+  {
+    "id": "47ee9f77a39f",
+    "title": "SQLAct: SQL as the Action Space for Web Agents",
+    "url": "https://tldr.takara.ai/p/2612.47759",
+    "site": "tldr.takara.ai",
+    "author": "Renjie Liu; Jinkun Lin; Ding Ding; Zhuohan Gu; Jinyang Li; Michael Cafarella; Samuel Madden",
+    "word_count": 262,
+    "summary": "SQLAct uses SQL statements as the action space for web agents, mapping website interactions to virtual web tables. The approach automatically generates a table spec for each site, enabling the agent to execute concise SQL queries that drive UI actions. On WebArena and WebChoreArena, SQLAct achieves higher success rates, faster runtimes, and lower costs than existing baselines.",
+    "nlp_summary": "LLM-based web agents carry out user tasks on websites through UI actions, code, site-specific tools, or compiled programs. However, none of these action spaces is both expressive, i.e., able to express almost any task that a website supports, and succinct, i.e., the intent of a task easily maps onto a short sequence of actions. As a result, existing agents either yield long trajectories or fail to express unseen tasks, leading to low success rates, high latency, and high cost. Our key insight is that many websites are backed by databases, so the tasks on them are representable as SQL statements. Based on this insight, we present SQLAct, a web agent paradigm whose action space is SQL. SQLAct models a website as virtual web tables through a table spec, which binds SQL operations to the actions of the website and is generated automatically by a builder agent, once for each website. At run time, the agent works in a loop whose only action is a SQL statement, and a web SQL engine executes each statement on the live website with query optimizations such as predicate pushdown, order pushdown, and incremental replay. On all 1,344 tasks of WebArena and WebChoreArena with 5 LLMs, SQLAct forms a new Pareto frontier of success rate, cost, and latency. With each model, it achieves the highest success rate on both benchmarks. Overall, SQLAct beats the strongest baselines in success rate by up to 5.2 percentage points while running 2.5x to 3x faster at as little as 1/5 of the cost. The source code is available at",
+    "final_summary": "SQLAct uses SQL statements as the action space for web agents, mapping website interactions to virtual web tables. The approach automatically generates a table spec for each site, enabling the agent to execute concise SQL queries that drive UI actions. On WebArena and WebChoreArena, SQLAct achieves higher success rates, faster runtimes, and lower costs than existing baselines.",
+    "summary_source": "groq",
+    "image": "https://tldr.takara.ai/api/og?id=2612.47759",
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "sql",
+      "sqlact",
+      "web",
+      "code",
+      "action",
+      "success",
+      "source",
+      "tasks",
+      "agents",
+      "rate",
+      "space",
+      "website"
+    ],
+    "relevance_score": 74,
+    "impact_score": 25.0,
+    "content_type": "news_article",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "Takara Daily Papers",
+        "url": "https://tldr.takara.ai/p/2612.47759"
+      }
+    ],
+    "published_at": "2026-12-30T05:02:53+00:00",
+    "updated_at": "2027-01-01T07:30:50.467068+00:00",
+    "rank_score": 50.19,
     "signal_score": 5
   },
   {
@@ -374,7 +500,91 @@
     ],
     "published_at": "2026-12-24T06:36:36.627601+00:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 50.88,
+    "rank_score": 49.92,
+    "signal_score": 5
+  },
+  {
+    "id": "53f01f9d4d73",
+    "title": "An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR",
+    "url": "https://arxiv.org/abs/2612.49247",
+    "site": "arxiv.org",
+    "author": "Talpur, Mir Arshad Ali",
+    "word_count": 279,
+    "summary": "The paper evaluates ZizkaDB, an agent‑native compliance database, against EU AI Act, DORA, and GDPR requirements. Experiments show the server’s own check caught 7 of 17 change classes, the offline verifier caught 9, and an auditor with an export caught 15, revealing two undetectable attacks. Erasure removed personal data from all active structures, but bytes remained in database files, WAL, and backups until VACUUM FULL.",
+    "nlp_summary": "Organisations that run AI agents in regulated work must keep automatic records of what the agents did (EU AI Act Art. 12), protect them against tampering and deletion (DORA), erase personal data on request (GDPR Art. 17), keep people in control of the agents (AI Act Art. 14), and report incidents on fixed clocks. This paper evaluates every core feature of ZizkaDB, an agent-native compliance database, against those obligations, with eleven experiments on the released software. Of 17 classes of change by a database writer, the server's own check caught 7, the offline verifier 9, and the offline verifier given an export the auditor kept 15; we state the two attacks no check can catch and why. An erasure removed a person from rows, indexes, vectors, caches, logs and later exports, while their bytes stayed in the database files until VACUUM FULL, in the write-ahead log and in earlier backups; we quantify each. Causal chains and past states were rebuilt exactly in all sampled cases. A suspended agent started no further action in 50 trials and stopped within 5 ms at the median; access ended within 8 ms of an identity provider's deprovisioning call. One agent's record of ten million events was verified offline in 189 s with 58 MB of memory. The experiments found five defects, all fixed before publication, including an incident clock that was late for DORA final reports in 8.2% of cases and a verifier that could not see an event hidden as erased. Arize Phoenix and Langfuse, two widely used observability platforms, reported neither edited nor deleted traces and offer no way to check their records independently. All scripts and raw results are published.",
+    "final_summary": "The paper evaluates ZizkaDB, an agent‑native compliance database, against EU AI Act, DORA, and GDPR requirements. Experiments show the server’s own check caught 7 of 17 change classes, the offline verifier caught 9, and an auditor with an export caught 15, revealing two undetectable attacks. Erasure removed personal data from all active structures, but bytes remained in database files, WAL, and backups until VACUUM FULL.",
+    "summary_source": "groq",
+    "image": null,
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "agents",
+      "agent",
+      "art",
+      "act",
+      "database",
+      "records",
+      "dora",
+      "fixed",
+      "offline",
+      "check",
+      "verifier",
+      "cases"
+    ],
+    "relevance_score": 66.81,
+    "impact_score": 25.0,
+    "content_type": "research_paper",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "arXiv cs.AI",
+        "url": "https://arxiv.org/abs/2612.49247"
+      }
+    ],
+    "published_at": "2027-01-01T00:00:00-05:00",
+    "updated_at": "2027-01-01T07:30:50.467068+00:00",
+    "rank_score": 49.88,
+    "signal_score": 5
+  },
+  {
+    "id": "fd1ba3256c7e",
+    "title": "Model-dependent effects of scientific investigation protocols on large language model agents evaluating fungal electrical patterns",
+    "url": "https://arxiv.org/abs/2612.49295",
+    "site": "arxiv.org",
+    "author": "Kim, Jaeseok; Mishra, Anand Kumar",
+    "word_count": 212,
+    "summary": "Researchers tested how different protocols affect language model agents’ evaluation of fungal electrical patterns. In 4,140 runs, the Scientific protocol improved agreement by 14–17 percentage points for Qwen3.5 models and reduced premature stopping, while Qwen3.5‑2B saw mixed results. The study highlights that agreement, evidence sufficiency, and execution reliability must be assessed separately.",
+    "nlp_summary": "Recurrent electrical waveforms in fungal mycelia can resemble control signals or recording artifacts. We used this ambiguity to test how language model agents gather evidence before reaching a conclusion. We identified 69 source patterns across four recordings and compared each pattern with the other three recordings, yielding 207 cases. For each case, agents could request the results of six precomputed tests. We evaluated ten open-weight language models under two protocols (4,140 runs). The Ordinary protocol allowed agents to select tests and decide when to stop. The Scientific protocol also required explicit hypotheses, predictions, and updates. We measured both agreement with a predefined evidence rubric and whether the evidence acquired by the agent uniquely determined the reference level. Under the Scientific protocol, agreement rose by 14.0 percentage points for Qwen3.5-9B and 16.9 points for Qwen3.5-27B. Both models stopped prematurely less often and acquired sufficient evidence more often. For Qwen3.5-2B, observed agreement rose by 6.8 points (95% bootstrap interval, -1.0 to +14.5), while evidence sufficiency fell by 29.5 points. Some models also failed more often to return a valid decision. These differences show why agreement, evidence sufficiency, and execution reliability should be evaluated separately. The rubric measures support for a claim within the benchmark and does not establish the biological origin of a waveform.",
+    "final_summary": "Researchers tested how different protocols affect language model agents’ evaluation of fungal electrical patterns. In 4,140 runs, the Scientific protocol improved agreement by 14–17 percentage points for Qwen3.5 models and reduced premature stopping, while Qwen3.5‑2B saw mixed results. The study highlights that agreement, evidence sufficiency, and execution reliability must be assessed separately.",
+    "summary_source": "groq",
+    "image": null,
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "evidence",
+      "agents",
+      "models",
+      "agreement",
+      "protocol",
+      "points",
+      "language",
+      "scientific",
+      "model",
+      "tests",
+      "evaluated",
+      "qwen3"
+    ],
+    "relevance_score": 72.13,
+    "impact_score": 16.0,
+    "content_type": "research_paper",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "arXiv cs.AI",
+        "url": "https://arxiv.org/abs/2612.49295"
+      }
+    ],
+    "published_at": "2027-01-01T00:00:00-05:00",
+    "updated_at": "2027-01-01T07:30:50.467068+00:00",
+    "rank_score": 49.47,
     "signal_score": 5
   },
   {
@@ -416,7 +626,7 @@
     ],
     "published_at": "2026-12-25T00:00:00-05:00",
     "updated_at": "2026-12-25T18:55:12.223340+00:00",
-    "rank_score": 48.74,
+    "rank_score": 47.79,
     "signal_score": 5
   },
   {
@@ -458,7 +668,7 @@
     ],
     "published_at": "2026-12-29T20:16:00.281600+00:00",
     "updated_at": "2026-12-29T20:16:16.995648+00:00",
-    "rank_score": 47.02,
+    "rank_score": 46.06,
     "signal_score": 5
   },
   {
@@ -500,7 +710,7 @@
     ],
     "published_at": "2026-12-30T00:00:00+00:00",
     "updated_at": "2026-12-31T07:08:06.741589+00:00",
-    "rank_score": 46.11,
+    "rank_score": 45.16,
     "signal_score": 5
   },
   {
@@ -542,8 +752,8 @@
     ],
     "published_at": "2026-12-30T00:00:00-05:00",
     "updated_at": "2026-12-30T19:48:39.594773+00:00",
-    "rank_score": 45.72,
-    "signal_score": 5
+    "rank_score": 44.76,
+    "signal_score": 4
   },
   {
     "id": "117dfdf0a2e4",
@@ -584,8 +794,8 @@
     ],
     "published_at": "2026-12-29T09:26:56+00:00",
     "updated_at": "2026-12-31T07:08:06.741589+00:00",
-    "rank_score": 45.63,
-    "signal_score": 5
+    "rank_score": 44.68,
+    "signal_score": 4
   },
   {
     "id": "6b02abdb4e31",
@@ -626,8 +836,8 @@
     ],
     "published_at": "2026-12-31T00:00:00-05:00",
     "updated_at": "2026-12-31T20:03:48.505519+00:00",
-    "rank_score": 45.14,
-    "signal_score": 5
+    "rank_score": 44.18,
+    "signal_score": 4
   },
   {
     "id": "4ff2ea89060b",
@@ -668,7 +878,7 @@
     ],
     "published_at": "2026-12-26T17:47:00.211397+00:00",
     "updated_at": "2026-12-26T17:47:50.346342+00:00",
-    "rank_score": 43.81,
+    "rank_score": 42.86,
     "signal_score": 4
   },
   {
@@ -710,7 +920,7 @@
     ],
     "published_at": "2026-12-27T18:10:20.414210+00:00",
     "updated_at": "2026-12-27T18:11:20.547584+00:00",
-    "rank_score": 43.78,
+    "rank_score": 42.82,
     "signal_score": 4
   },
   {
@@ -752,7 +962,7 @@
     ],
     "published_at": "2026-12-24T06:36:36.626557+00:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 43.68,
+    "rank_score": 42.72,
     "signal_score": 4
   },
   {
@@ -794,7 +1004,7 @@
     ],
     "published_at": "2026-12-29T20:16:00.281524+00:00",
     "updated_at": "2026-12-29T20:16:16.995648+00:00",
-    "rank_score": 43.28,
+    "rank_score": 42.32,
     "signal_score": 4
   },
   {
@@ -836,7 +1046,7 @@
     ],
     "published_at": "2026-12-24T00:00:00-05:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 42.56,
+    "rank_score": 41.61,
     "signal_score": 4
   },
   {
@@ -878,7 +1088,49 @@
     ],
     "published_at": "2026-12-23T17:59:36+00:00",
     "updated_at": "2026-12-25T06:49:54.757781+00:00",
-    "rank_score": 42.23,
+    "rank_score": 41.27,
+    "signal_score": 4
+  },
+  {
+    "id": "526b6c07b69c",
+    "title": "HyPhAICC v1.0: A Hybrid Physics-AI approach for probability fields advection, application to cloud cover nowcasting",
+    "url": "https://tldr.takara.ai/p/2612.48250",
+    "site": "tldr.takara.ai",
+    "author": "Rachid El Montassir; Olivier Pannekoucke; Corentin Lapeyre",
+    "word_count": 203,
+    "summary": "HyPhAICC v1.0 combines physics and AI to improve cloud‑cover nowcasting. The HyPhAICC‑1 model uses multi‑level advection as a hard constraint on a U‑Net, outperforming standard deep learning and the EUMETSAT EXIM model while using only one‑third of the data. HyPhAICC‑2 adds a source term, yielding the highest accuracy but slightly poorer visual quality.",
+    "nlp_summary": "This work proposes a hybrid approach that combines Physics and Artificial Intelligence (AI) for cloud cover nowcasting. It addresses the limitations of traditional deep learning methods in producing realistic and physically consistent results that can generalise to unseen data. The proposed approach, named HyPhAICC, enforces a physical behaviour. In the first model, denoted HyPhAICC-1, a multi-level advection dynamics is considered as a hard constraint for a trained U-Net model. Our experiments show that the hybrid formulation outperforms not only traditional deep learning methods, but also the EUMETSAT Extrapolated Imagery model (EXIM) in terms of both qualitative and quantitative results. In particular, we illustrate that the hybrid model preserves more details and achieves higher scores based on similarity metrics in comparison to the U-Net. Remarkably, these improvements are achieved while using only one-third of the data required by the other models. Another model, denoted HyPhAICC-2, adds a source term to the advection equation, it impaired the visual rendering but displayed the best performance in terms of Accuracy. These results suggest that the proposed hybrid Physics-AI architecture provides a promising solution to overcome the limitations of classical AI methods, and contributes to open up new possibilities for combining physical knowledge with deep learning models.",
+    "final_summary": "HyPhAICC v1.0 combines physics and AI to improve cloud‑cover nowcasting. The HyPhAICC‑1 model uses multi‑level advection as a hard constraint on a U‑Net, outperforming standard deep learning and the EUMETSAT EXIM model while using only one‑third of the data. HyPhAICC‑2 adds a source term, yielding the highest accuracy but slightly poorer visual quality.",
+    "summary_source": "groq",
+    "image": "https://tldr.takara.ai/api/og?id=2612.48250",
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "model",
+      "hyphaicc",
+      "hybrid",
+      "approach",
+      "advection",
+      "physics",
+      "data",
+      "deep",
+      "learning",
+      "methods",
+      "results",
+      "models"
+    ],
+    "relevance_score": 62.58,
+    "impact_score": 18.0,
+    "content_type": "news_article",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "Takara Daily Papers",
+        "url": "https://tldr.takara.ai/p/2612.48250"
+      }
+    ],
+    "published_at": "2026-12-30T11:17:22+00:00",
+    "updated_at": "2027-01-01T07:30:50.467068+00:00",
+    "rank_score": 41.06,
     "signal_score": 4
   },
   {
@@ -920,7 +1172,7 @@
     ],
     "published_at": "2026-12-31T20:03:10.864251+00:00",
     "updated_at": "2026-12-31T20:03:48.505519+00:00",
-    "rank_score": 41.17,
+    "rank_score": 40.22,
     "signal_score": 4
   },
   {
@@ -962,7 +1214,7 @@
     ],
     "published_at": "2026-12-28T09:18:17+00:00",
     "updated_at": "2026-12-30T07:04:37.087283+00:00",
-    "rank_score": 41.13,
+    "rank_score": 40.18,
     "signal_score": 4
   },
   {
@@ -1004,7 +1256,7 @@
     ],
     "published_at": "2026-12-30T00:00:00-05:00",
     "updated_at": "2026-12-30T19:48:39.594773+00:00",
-    "rank_score": 40.58,
+    "rank_score": 39.63,
     "signal_score": 4
   },
   {
@@ -1046,7 +1298,7 @@
     ],
     "published_at": "2026-12-29T17:50:29+00:00",
     "updated_at": "2026-12-31T07:08:06.741589+00:00",
-    "rank_score": 40.5,
+    "rank_score": 39.54,
     "signal_score": 4
   },
   {
@@ -1088,7 +1340,7 @@
     ],
     "published_at": "2026-12-27T18:10:20.413627+00:00",
     "updated_at": "2026-12-27T18:11:20.547584+00:00",
-    "rank_score": 40.44,
+    "rank_score": 39.49,
     "signal_score": 4
   },
   {
@@ -1130,7 +1382,7 @@
     ],
     "published_at": "2026-12-30T00:00:00+00:00",
     "updated_at": "2026-12-30T19:48:39.594773+00:00",
-    "rank_score": 40.13,
+    "rank_score": 39.17,
     "signal_score": 4
   },
   {
@@ -1172,7 +1424,7 @@
     ],
     "published_at": "2026-12-28T17:59:54+00:00",
     "updated_at": "2026-12-30T07:04:37.087283+00:00",
-    "rank_score": 40.03,
+    "rank_score": 39.07,
     "signal_score": 4
   },
   {
@@ -1214,7 +1466,7 @@
     ],
     "published_at": "2026-12-29T20:16:00.281385+00:00",
     "updated_at": "2026-12-29T20:16:16.995648+00:00",
-    "rank_score": 38.91,
+    "rank_score": 37.95,
     "signal_score": 4
   },
   {
@@ -1256,7 +1508,49 @@
     ],
     "published_at": "2026-12-25T18:54:15.153919+00:00",
     "updated_at": "2026-12-25T18:55:12.223340+00:00",
-    "rank_score": 38.9,
+    "rank_score": 37.95,
+    "signal_score": 4
+  },
+  {
+    "id": "49ad7ec8771f",
+    "title": "An AI Emulator of State-of-the-Art Climate Models with Increased Agilities",
+    "url": "https://tldr.takara.ai/p/2612.48496",
+    "site": "tldr.takara.ai",
+    "author": "Baoxiang Pan; Graham Simpkins; Yoo-Geun Ham; Tengjiao Wang; Yujie Miao; Anyi Liu; Menghan Li; Wenju Cai; Niklas Boers; Xiaodong Zeng; Jian Lu; Weiqi Wang; Yijie Jin; Xichen Li; Guangliang Liu; Bo Lu; Ziniu Xiao; Wenwen Yang; Wenzhu Wang; Weihan Ma; Kai Man; Yurong Hou; Yonghao Wang; Duan Zhang; Shilong Piao",
+    "word_count": 196,
+    "summary": "Researchers created an AI emulator that mimics the core functions of CMIP6 climate models. The system uses a supervised predictor and a diffusion-based constrainer to produce stable, multi‑century climate projections that match model‑specific climatologies and structural differences. It runs at much lower computational cost, enabling rapid ensemble generation for scenario exploration and mechanistic studies.",
+    "nlp_summary": "Climate projections from Earth system models remain computationally expensive, limiting exploration of emission scenarios and mechanistic understanding. Here we develop an AI-based climate emulator that replicates core capabilities of Coupled Model Intercomparison Project 6 (CMIP6) models through a predict-constrain framework. A supervised predictor advances the coupled climate state forward in time, while a diffusion-based constrainer trained on climatological priors refines outputs toward climatically coherent configurations conditioned on greenhouse gas forcings and the formulation of each CMIP6 model. Trained on 10 CMIP6 models, the emulator maintains stable multi-century integrations, reproduces model-specific climatologies and inter-model structural differences, and exhibits reasonable climate sensitivity. It projects twenty-first-century changes across multiple emission scenarios, capturing spatial patterns of warming, precipitation redistribution, sea ice loss, and large-scale circulation changes. At dramatically reduced computational cost, the framework enables rapid ensemble generation for uncertainty quantification and mechanistic experimentation, as demonstrated through a case study disentangling thermodynamic constraints from tropical Pacific SST-gradient effects on projected Walker Circulation weakening. By unifying the behaviors of multiple CMIP6 models within a single emulator while preserving climatic coherence, this framework has transformative potential to complement Earth system models, expanding capabilities for climate attribution, scenario exploration, and future climate assessments.",
+    "final_summary": "Researchers created an AI emulator that mimics the core functions of CMIP6 climate models. The system uses a supervised predictor and a diffusion-based constrainer to produce stable, multi‑century climate projections that match model‑specific climatologies and structural differences. It runs at much lower computational cost, enabling rapid ensemble generation for scenario exploration and mechanistic studies.",
+    "summary_source": "groq",
+    "image": "https://tldr.takara.ai/api/og?id=2612.48496",
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "climate",
+      "models",
+      "emulator",
+      "model",
+      "cmip6",
+      "state",
+      "framework",
+      "emission",
+      "scenarios",
+      "earth",
+      "exploration",
+      "mechanistic"
+    ],
+    "relevance_score": 68.0,
+    "impact_score": 0.0,
+    "content_type": "news_article",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "Takara Daily Papers",
+        "url": "https://tldr.takara.ai/p/2612.48496"
+      }
+    ],
+    "published_at": "2026-12-30T14:05:46+00:00",
+    "updated_at": "2027-01-01T07:30:50.467068+00:00",
+    "rank_score": 37.35,
     "signal_score": 4
   },
   {
@@ -1298,7 +1592,7 @@
     ],
     "published_at": "2026-12-30T00:00:00-05:00",
     "updated_at": "2026-12-30T19:48:39.594773+00:00",
-    "rank_score": 38.13,
+    "rank_score": 37.17,
     "signal_score": 4
   },
   {
@@ -1340,7 +1634,7 @@
     ],
     "published_at": "2026-12-29T00:00:00+00:00",
     "updated_at": "2026-12-30T19:48:39.594773+00:00",
-    "rank_score": 37.56,
+    "rank_score": 36.61,
     "signal_score": 4
   },
   {
@@ -1382,7 +1676,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 37.53,
+    "rank_score": 36.57,
     "signal_score": 4
   },
   {
@@ -1424,7 +1718,7 @@
     ],
     "published_at": "2026-12-29T00:00:00-05:00",
     "updated_at": "2026-12-30T07:04:37.087283+00:00",
-    "rank_score": 37.48,
+    "rank_score": 36.53,
     "signal_score": 4
   },
   {
@@ -1466,7 +1760,7 @@
     ],
     "published_at": "2026-12-27T00:00:00+00:00",
     "updated_at": "2026-12-27T18:11:20.547584+00:00",
-    "rank_score": 37.13,
+    "rank_score": 36.17,
     "signal_score": 4
   },
   {
@@ -1508,50 +1802,8 @@
     ],
     "published_at": "2026-12-31T00:00:00-05:00",
     "updated_at": "2026-12-31T20:03:48.505519+00:00",
-    "rank_score": 36.41,
+    "rank_score": 35.46,
     "signal_score": 4
-  },
-  {
-    "id": "164c1d5c01d2",
-    "title": "Refit: LLM-Driven Adaptation of MAPF Algorithms to New Agent Models",
-    "url": "https://arxiv.org/abs/2612.27557",
-    "site": "arxiv.org",
-    "author": "Weiss, Eyal; Zhang, Yulun; Huang, Philip; Jiang, He; Li, Jiaoyang",
-    "word_count": 242,
-    "summary": "Refit uses a large language model to automatically generate the decision function needed for multi‑agent path‑finding algorithms when applied to new agent models, such as warehouse robots that occupy multiple cells. In experiments, planners produced by Refit match or exceed the performance of hand‑adapted planners for various agent sizes, though a tuned hand adaptation of MAPF‑LNS2 remains slightly stronger on small fleets.",
-    "nlp_summary": "Multi-agent path finding (MAPF) algorithms assume agents that occupy one cell, whereas warehouse robots differ in size, occupy several cells and sweep cells as they turn. So far, each new agent model has required adapting the algorithms by hand. In this paper, we present Refit, which automates this adaptation: given an implementation of a MAPF algorithm with one decision function left open and code that models the agents, a large language model (LLM) writes that function inside a fixed evolutionary loop. Refit can in principle build on any MAPF algorithm whose decisions are made by such a function and on any agent model and fleet that the code describes, and the functions it writes can exploit properties of the agents, such as their sizes, that the original algorithm ignores. We applied Refit to several MAPF algorithms and warehouse agent models, one of them held out during development. In every setting, the best planner it produced matches or outperforms the strongest planners available for these agents in success rate, published or adapted by hand; only our tuned hand adaptation of MAPF-LNS2 is stronger, on small fleets. An LLM from a second model family achieves similar success rates per run on average, though lower ones after Refit picks among its runs. Still, these planners leave room for progress: Refit's loop is deliberately constrained and costs tens of dollars per adaptation, and a less restricted search with more time, computation and tokens may go further.",
-    "final_summary": "Refit uses a large language model to automatically generate the decision function needed for multi‑agent path‑finding algorithms when applied to new agent models, such as warehouse robots that occupy multiple cells. In experiments, planners produced by Refit match or exceed the performance of hand‑adapted planners for various agent sizes, though a tuned hand adaptation of MAPF‑LNS2 remains slightly stronger on small fleets.",
-    "summary_source": "groq",
-    "category": "AI / Machine Learning",
-    "keywords": [
-      "agent",
-      "algorithms",
-      "refit",
-      "mapf",
-      "models",
-      "model",
-      "adaptation",
-      "llm",
-      "hand",
-      "agents",
-      "warehouse",
-      "algorithm"
-    ],
-    "relevance_score": 98,
-    "impact_score": 12.0,
-    "content_type": "research_paper",
-    "text_source": "article",
-    "sources": [
-      {
-        "name": "arXiv cs.AI",
-        "url": "https://arxiv.org/abs/2612.27557"
-      }
-    ],
-    "published_at": "2026-12-18T00:00:00-05:00",
-    "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 36.34,
-    "signal_score": 4,
-    "image": null
   },
   {
     "id": "1d43582efa98",
@@ -1592,8 +1844,8 @@
     ],
     "published_at": "2026-12-24T06:36:36.627747+00:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 35.88,
-    "signal_score": 4
+    "rank_score": 34.92,
+    "signal_score": 3
   },
   {
     "id": "c47fdff204bd",
@@ -1634,8 +1886,8 @@
     ],
     "published_at": "2026-12-28T00:00:00+00:00",
     "updated_at": "2026-12-28T22:50:06.439878+00:00",
-    "rank_score": 35.71,
-    "signal_score": 4
+    "rank_score": 34.75,
+    "signal_score": 3
   },
   {
     "id": "896cda74803d",
@@ -1676,8 +1928,8 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 35.7,
-    "signal_score": 4
+    "rank_score": 34.75,
+    "signal_score": 3
   },
   {
     "id": "2b56bbb76b0c",
@@ -1718,8 +1970,8 @@
     ],
     "published_at": "2026-12-22T00:00:00+00:00",
     "updated_at": "2026-12-24T06:37:23.310956+00:00",
-    "rank_score": 35.36,
-    "signal_score": 4
+    "rank_score": 34.4,
+    "signal_score": 3
   },
   {
     "id": "ce2e871ac008",
@@ -1760,8 +2012,8 @@
     ],
     "published_at": "2026-12-30T00:00:00-05:00",
     "updated_at": "2026-12-30T19:48:39.594773+00:00",
-    "rank_score": 35.25,
-    "signal_score": 4
+    "rank_score": 34.3,
+    "signal_score": 3
   },
   {
     "id": "6b06d1b374b6",
@@ -1802,8 +2054,8 @@
     ],
     "published_at": "2026-12-29T06:51:02+00:00",
     "updated_at": "2026-12-31T07:08:06.741589+00:00",
-    "rank_score": 35.08,
-    "signal_score": 4
+    "rank_score": 34.12,
+    "signal_score": 3
   },
   {
     "id": "cff4856f78e7",
@@ -1844,8 +2096,8 @@
     ],
     "published_at": "2026-12-31T20:03:10.863805+00:00",
     "updated_at": "2026-12-31T20:03:48.505519+00:00",
-    "rank_score": 35.08,
-    "signal_score": 4
+    "rank_score": 34.12,
+    "signal_score": 3
   },
   {
     "id": "22f0f872fd6d",
@@ -1886,50 +2138,8 @@
     ],
     "published_at": "2026-12-26T17:47:00.211768+00:00",
     "updated_at": "2026-12-26T17:47:50.346342+00:00",
-    "rank_score": 34.16,
+    "rank_score": 33.2,
     "signal_score": 3
-  },
-  {
-    "id": "30be574f6391",
-    "title": "Introducing Gemini Helium",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-    "site": "blog.google",
-    "author": "Koray Kavukcuoglu",
-    "word_count": 1481,
-    "summary": "Gemini Helium outperforms Gemini Hydrogen with lower latency and cost, scoring 55 on the Artificial Analysis Intelligence Index v5.1 versus 50 for Hydrogen. In internal coding tests it cuts repeat file reads by 54% and reduces edit cancellations by 40%. Helium also achieves higher accuracy on multi-step tasks, reaching 74.3% on Agents' Last Exam and 86.8% on GraphWalks.",
-    "nlp_summary": "Compared to Gemini Hydrogen, Helium delivers stronger performance with lower latency and cost. Helium also leads its class on the updated Artificial Analysis Intelligence Index v5.1 with a score of 55 at its xhigh thinking level — up from 50 for Gemini Hydrogen, and behind only larger frontier models. In live internal coding tests, it also reduces repeat file reads by 54%, and developers cancel or revert its edits 40% less often. - Agentic coding: Beyond single-file edits, Helium supports multi-step engineering workflows like debugging, root-cause investigation, SQL and API tasks, and multi-tool deliverables, batching tool calls in parallel with structured tool and schema outputs. On HLE-Diamond, which tests challenging multi-domain reasoning, it reaches 64.7% at xhigh, nearly 6 points above Hydrogen (58.8%) and ahead of competing models in its class. - Reliable multi-step execution: Helium stays on track across longer, tool-heavy tasks without compromising quality. It reaches 74.3% on Agents' Last Exam (up from 67.3% for Hydrogen), matching or beating larger frontier models at a lower cost. - Long-context accuracy across documents and media: On GraphWalks (256k–1M tokens), Helium jumps nearly 30 points over Hydrogen (86.8% vs. Built to run agentic experiences at scale, Helium's capabilities extend beyond developer and enterprise workflows into the Gemini app to make it a faster, more capable personal assistant — delivering quicker help on multi-step to-dos, more reliable replies and stronger reasoning. - Improved agentic experiences: Helium helps save time on multi-step tasks, working faster and more reliably across tools to get the job done from start to finish, from transforming an old portfolio into a refreshed presentation to gathering and comparing pet insurance quotes. While Helium lowers estimated costs at medium as seen in internal live coding tests, it also outperforms Hydrogen at xhigh on Arena's Agent Arena Index (1,284 vs. It's the second-fastest model on the index, matching the performance of larger competing models for roughly half the median cost ($1.25 vs. $2.42 per task).",
-    "final_summary": "Gemini Helium outperforms Gemini Hydrogen with lower latency and cost, scoring 55 on the Artificial Analysis Intelligence Index v5.1 versus 50 for Hydrogen. In internal coding tests it cuts repeat file reads by 54% and reduces edit cancellations by 40%. Helium also achieves higher accuracy on multi-step tasks, reaching 74.3% on Agents' Last Exam and 86.8% on GraphWalks.",
-    "summary_source": "groq",
-    "category": "AI / Machine Learning",
-    "keywords": [
-      "helium",
-      "hydrogen",
-      "gemini",
-      "model",
-      "cost",
-      "coding",
-      "models",
-      "larger",
-      "internal",
-      "tasks",
-      "multi",
-      "step"
-    ],
-    "relevance_score": 55.95,
-    "impact_score": 70.0,
-    "content_type": "engineering_blog",
-    "text_source": "article",
-    "sources": [
-      {
-        "name": "Google DeepMind",
-        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
-      }
-    ],
-    "published_at": "2026-12-18T00:00:00+00:00",
-    "updated_at": "2026-12-19T06:54:19.088955+00:00",
-    "rank_score": 33.9,
-    "signal_score": 3,
-    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-helium__blog-cover.width-1300.png"
   },
   {
     "id": "86cd17b5526e",
@@ -1970,7 +2180,49 @@
     ],
     "published_at": "2026-12-26T17:47:00.211587+00:00",
     "updated_at": "2026-12-26T17:47:50.346342+00:00",
-    "rank_score": 33.87,
+    "rank_score": 32.91,
+    "signal_score": 3
+  },
+  {
+    "id": "5d9ce83ea67b",
+    "title": "SAGA: Self-Improving Agents with Guarantees under Adversarial Validation",
+    "url": "https://tldr.takara.ai/p/2612.47508",
+    "site": "tldr.takara.ai",
+    "author": "Jihun Hamm; Akshay Mehra; Yunbei Zhang",
+    "word_count": 214,
+    "summary": "SAGA is a self‑improvement loop that uses adversarial validation, audit, and rollback to guarantee safety of deployed agents. It checks each proposed improvement against stored failures and a fresh attacker, rolling back when a failure is detected. In synthetic tests, unsafe deployments dropped to 0.3 % with SAGA versus 24.8–80.8 % for ablations.",
+    "nlp_summary": "Self-improving agents can reduce their loss by removing safeguards that a fixed test suite never exercises. We study adversarial validation, in which an attacker searches for a failing test for each proposed agent. We call an agent safe if, on every test, it incurs no more violations than the trusted initial agent, or founder. We present SAGA, a self-improvement loop with adversarial validation, audit and rollback, with provable guarantees. SAGA checks each improving proposal against stored failures and a fresh attack. It also audits the deployed agent and rolls back to an earlier agent when it detects a failure. With a perfect attacker, every deployed agent is safe. With sufficient test storage, an optimal proposer reaches a certified optimum, and a local proposer reaches a certified local optimum. If each call to the attacker detects an unsafe agent with probability at least q > 0, we bound the expected number of rounds that end with an unsafe agent. In synthetic experiments, an unsafe agent was deployed in 0.3% of rounds with SAGA and in 24.8%-80.8% with selected ablations. On 43 programming tasks, the share was 5.6%-13.9% with SAGA and 27.9% with a fixed suite. In prompt-injection experiments with one attack call per proposal, audit and rollback reduced the share from 63.7% to 2.6%.",
+    "final_summary": "SAGA is a self‑improvement loop that uses adversarial validation, audit, and rollback to guarantee safety of deployed agents. It checks each proposed improvement against stored failures and a fresh attacker, rolling back when a failure is detected. In synthetic tests, unsafe deployments dropped to 0.3 % with SAGA versus 24.8–80.8 % for ablations.",
+    "summary_source": "groq",
+    "image": "https://tldr.takara.ai/api/og?id=2612.47508",
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "agent",
+      "saga",
+      "deployed",
+      "attacker",
+      "test",
+      "improving",
+      "adversarial",
+      "validation",
+      "self",
+      "safe",
+      "unsafe",
+      "guarantees"
+    ],
+    "relevance_score": 45.17,
+    "impact_score": 26.0,
+    "content_type": "news_article",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "Takara Daily Papers",
+        "url": "https://tldr.takara.ai/p/2612.47508"
+      }
+    ],
+    "published_at": "2026-12-30T00:21:04+00:00",
+    "updated_at": "2027-01-01T07:30:50.467068+00:00",
+    "rank_score": 32.91,
     "signal_score": 3
   },
   {
@@ -2012,7 +2264,7 @@
     ],
     "published_at": "2026-12-23T00:00:00-05:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 33.68,
+    "rank_score": 32.73,
     "signal_score": 3
   },
   {
@@ -2054,7 +2306,7 @@
     ],
     "published_at": "2026-12-25T00:00:00-05:00",
     "updated_at": "2026-12-25T18:55:12.223340+00:00",
-    "rank_score": 31.54,
+    "rank_score": 30.59,
     "signal_score": 3
   },
   {
@@ -2096,7 +2348,7 @@
     ],
     "published_at": "2026-12-23T00:00:00-05:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 31.47,
+    "rank_score": 30.52,
     "signal_score": 3
   },
   {
@@ -2138,7 +2390,7 @@
     ],
     "published_at": "2026-12-22T00:00:00+00:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 31.33,
+    "rank_score": 30.37,
     "signal_score": 3
   },
   {
@@ -2180,7 +2432,7 @@
     ],
     "published_at": "2026-12-22T00:00:00+00:00",
     "updated_at": "2026-12-26T17:47:50.346342+00:00",
-    "rank_score": 31.27,
+    "rank_score": 30.31,
     "signal_score": 3
   },
   {
@@ -2222,7 +2474,7 @@
     ],
     "published_at": "2026-12-23T14:55:23+00:00",
     "updated_at": "2026-12-25T18:55:12.223340+00:00",
-    "rank_score": 31.26,
+    "rank_score": 30.31,
     "signal_score": 3
   },
   {
@@ -2264,7 +2516,7 @@
     ],
     "published_at": "2026-12-30T19:47:56.607154+00:00",
     "updated_at": "2026-12-30T19:48:39.594773+00:00",
-    "rank_score": 31.06,
+    "rank_score": 30.1,
     "signal_score": 3
   },
   {
@@ -2306,7 +2558,7 @@
     ],
     "published_at": "2026-12-30T00:00:00-05:00",
     "updated_at": "2026-12-30T19:48:39.594773+00:00",
-    "rank_score": 30.94,
+    "rank_score": 29.99,
     "signal_score": 3
   },
   {
@@ -2348,7 +2600,7 @@
     ],
     "published_at": "2026-12-31T00:00:00-05:00",
     "updated_at": "2026-12-31T20:03:48.505519+00:00",
-    "rank_score": 30.84,
+    "rank_score": 29.88,
     "signal_score": 3
   },
   {
@@ -2390,7 +2642,7 @@
     ],
     "published_at": "2026-12-24T19:02:42.017311+00:00",
     "updated_at": "2026-12-25T06:49:54.757781+00:00",
-    "rank_score": 30.82,
+    "rank_score": 29.86,
     "signal_score": 3
   },
   {
@@ -2432,49 +2684,8 @@
     ],
     "published_at": "2026-12-29T00:00:00+00:00",
     "updated_at": "2026-12-30T07:04:37.087283+00:00",
-    "rank_score": 30.77,
+    "rank_score": 29.81,
     "signal_score": 3
-  },
-  {
-    "id": "9846d6d6f7aa",
-    "title": "GitHub - google-gemini/gemini-skills: Skills for the Gemini API, SDK and model/agent interactions",
-    "url": "https://github.com/google-gemini/gemini-skills",
-    "site": "github.com",
-    "author": null,
-    "word_count": 625,
-    "summary": "A library of skills for the Gemini API, SDK and model interactions. LLMs have fixed knowledge, being trained at a specific point in time. Software dev is fast paced and changes often, where new libraries are launched every day and best practices evolve quickly. This leaves a knowledge gap that language models can't solve on their own. For example, models don't know about themselves when they're trained, and they aren't necessarily aware of subtle changes in best practices (like thought circulation) or SDK changes. Skills are a lightweight technique for adding relevant context to your agents. This repo contains skills related to building apps powered by the Gemini API. Our evaluations found that adding this skill improved an agent's ability to generate correct API code following best practices to 87% with Gemini 3 Flash and 96% with Gemini 3.1 Pro.",
-    "nlp_summary": "A library of skills for the Gemini API, SDK and model interactions. LLMs have fixed knowledge, being trained at a specific point in time. Software dev is fast paced and changes often, where new libraries are launched every day and best practices evolve quickly. This leaves a knowledge gap that language models can't solve on their own. For example, models don't know about themselves when they're trained, and they aren't necessarily aware of subtle changes in best practices (like thought circulation) or SDK changes. Skills are a lightweight technique for adding relevant context to your agents. This repo contains skills related to building apps powered by the Gemini API. Our evaluations found that adding this skill improved an agent's ability to generate correct API code following best practices to 87% with Gemini 3 Flash and 96% with Gemini 3.1 Pro.",
-    "final_summary": null,
-    "category": "AI / Machine Learning",
-    "keywords": [
-      "gemini",
-      "skills",
-      "api",
-      "sdk",
-      "knowledge",
-      "interactions",
-      "model",
-      "changes",
-      "best",
-      "practices",
-      "models",
-      "trained"
-    ],
-    "relevance_score": 90,
-    "impact_score": 10.0,
-    "content_type": "github_repository",
-    "text_source": "article",
-    "sources": [
-      {
-        "name": "GitHub Trending",
-        "url": "https://github.com/google-gemini/gemini-skills"
-      }
-    ],
-    "published_at": "2026-12-18T04:46:23.765622+00:00",
-    "updated_at": "2026-12-18T04:46:36.923229+00:00",
-    "rank_score": 30.73,
-    "signal_score": 3,
-    "image": "https://opengraph.githubassets.com/d09eb40a6c024c179b69e3bc721c5f4f8725a7324bf2102c5f70b0e410301edc/google-gemini/gemini-skills"
   },
   {
     "id": "ca7dd68b4ce7",
@@ -2515,7 +2726,7 @@
     ],
     "published_at": "2026-12-21T21:12:59.807113+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 30.7,
+    "rank_score": 29.74,
     "signal_score": 3
   },
   {
@@ -2557,7 +2768,49 @@
     ],
     "published_at": "2026-12-24T00:00:00-05:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 30.47,
+    "rank_score": 29.51,
+    "signal_score": 3
+  },
+  {
+    "id": "64bb05f68889",
+    "title": "Attention Harness: An Intrinsic Dashboard for Monitoring Visual Reasoning",
+    "url": "https://tldr.takara.ai/p/2612.47852",
+    "site": "tldr.takara.ai",
+    "author": "Jiaqi Tang; Wei Wei; Ruizheng Wu; Pengguang Chen; Jiangbo Lu; Shu Liu; Botong Geng; Yingying Yan; Jianmin Chen; Yuyang Xia; Qianzhou Wang; Lei Zhang; Qifeng Chen",
+    "word_count": 191,
+    "summary": "Attention Harness is an inference‑time framework that monitors a multimodal model’s visual attention and reasoning context to decide when and where to check image evidence. It issues bounded, targeted interventions without updating the model’s parameters, keeping the actor responsible for generating reasoning steps. Experiments on multimodal benchmarks show consistent accuracy‑latency gains, notably on Qwen3‑VL‑4B.",
+    "nlp_summary": "Reliable visual reasoning requires a model to keep its evolving reasoning aligned with image evidence. Yet, as generation proceeds, text can dominate the context, causing visual attention to weaken or concentrate on regions irrelevant to the current inference. This imbalance can allow unsupported intermediate claims to propagate into coherent conclusions that remain insufficiently grounded in the image. Existing approaches improve the retention of visual information, but typically apply visual support uniformly and do not adapt supervision as reasoning evolves. We introduce Attention Harness, an inference-time framework that monitors and guides a fixed multimodal actor without parameter updates. To this end, Attention Harness jointly considers intrinsic visual attention signals and the current reasoning context to determine when a visual check is needed and which visual evidence to inspect, issuing a bounded, targeted intervention. Its guidance neither revises prior content nor supplies answers; the actor remains solely responsible for deriving the reasoning steps and final answer. Experiments across diverse multimodal reasoning benchmarks demonstrate consistent improvements across model families and scales. On Qwen3-VL-4B, Attention Harness achieves a more favorable accuracy-latency trade-off than all evaluated sampling-based methods across both mathematical and vision-dependent reasoning benchmarks.",
+    "final_summary": "Attention Harness is an inference‑time framework that monitors a multimodal model’s visual attention and reasoning context to decide when and where to check image evidence. It issues bounded, targeted interventions without updating the model’s parameters, keeping the actor responsible for generating reasoning steps. Experiments on multimodal benchmarks show consistent accuracy‑latency gains, notably on Qwen3‑VL‑4B.",
+    "summary_source": "groq",
+    "image": "https://tldr.takara.ai/api/og?id=2612.47852",
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "visual",
+      "reasoning",
+      "attention",
+      "harness",
+      "intrinsic",
+      "model",
+      "image",
+      "multimodal",
+      "inference",
+      "evidence",
+      "benchmarks",
+      "actor"
+    ],
+    "relevance_score": 47.58,
+    "impact_score": 12.0,
+    "content_type": "news_article",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "Takara Daily Papers",
+        "url": "https://tldr.takara.ai/p/2612.47852"
+      }
+    ],
+    "published_at": "2026-12-30T06:23:03+00:00",
+    "updated_at": "2027-01-01T07:30:50.467068+00:00",
+    "rank_score": 29.25,
     "signal_score": 3
   },
   {
@@ -2599,7 +2852,7 @@
     ],
     "published_at": "2026-12-28T14:46:54+00:00",
     "updated_at": "2026-12-30T07:04:37.087283+00:00",
-    "rank_score": 30.16,
+    "rank_score": 29.21,
     "signal_score": 3
   },
   {
@@ -2641,7 +2894,7 @@
     ],
     "published_at": "2026-12-20T00:00:00+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 30.06,
+    "rank_score": 29.11,
     "signal_score": 3
   },
   {
@@ -2683,7 +2936,7 @@
     ],
     "published_at": "2026-12-25T00:00:00-05:00",
     "updated_at": "2026-12-25T18:55:12.223340+00:00",
-    "rank_score": 29.97,
+    "rank_score": 29.01,
     "signal_score": 3
   },
   {
@@ -2725,7 +2978,7 @@
     ],
     "published_at": "2026-12-27T18:10:20.414100+00:00",
     "updated_at": "2026-12-27T18:11:20.547584+00:00",
-    "rank_score": 29.16,
+    "rank_score": 28.2,
     "signal_score": 3
   },
   {
@@ -2767,7 +3020,7 @@
     ],
     "published_at": "2026-12-24T00:00:00-05:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 29.15,
+    "rank_score": 28.2,
     "signal_score": 3
   },
   {
@@ -2809,7 +3062,7 @@
     ],
     "published_at": "2026-12-20T15:45:13.289152+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 28.99,
+    "rank_score": 28.03,
     "signal_score": 3
   },
   {
@@ -2851,7 +3104,7 @@
     ],
     "published_at": "2026-12-29T20:16:00.281316+00:00",
     "updated_at": "2026-12-29T20:16:16.995648+00:00",
-    "rank_score": 28.94,
+    "rank_score": 27.98,
     "signal_score": 3
   },
   {
@@ -2892,7 +3145,7 @@
     ],
     "published_at": "2026-12-19T06:25:11.519572+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 28.86,
+    "rank_score": 27.91,
     "signal_score": 3,
     "image": "https://opengraph.githubassets.com/7bbf20ff9c88b3ef133b589d6d4a62638c3400713f92167eec98c7ff77873ce4/BerriAI/litellm"
   },
@@ -2935,7 +3188,7 @@
     ],
     "published_at": "2026-12-20T00:00:00+00:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 28.72,
+    "rank_score": 27.76,
     "signal_score": 3
   },
   {
@@ -2977,7 +3230,7 @@
     ],
     "published_at": "2026-12-28T18:59:05+00:00",
     "updated_at": "2026-12-30T07:04:37.087283+00:00",
-    "rank_score": 28.03,
+    "rank_score": 27.07,
     "signal_score": 3
   },
   {
@@ -3019,7 +3272,7 @@
     ],
     "published_at": "2026-12-24T06:36:36.626978+00:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 27.88,
+    "rank_score": 26.93,
     "signal_score": 3
   },
   {
@@ -3061,7 +3314,7 @@
     ],
     "published_at": "2026-12-21T00:00:00-05:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 27.83,
+    "rank_score": 26.87,
     "signal_score": 3
   },
   {
@@ -3103,50 +3356,8 @@
     ],
     "published_at": "2026-12-29T00:00:00-05:00",
     "updated_at": "2026-12-30T07:04:37.087283+00:00",
-    "rank_score": 27.71,
+    "rank_score": 26.76,
     "signal_score": 3
-  },
-  {
-    "id": "e9ab975cabb2",
-    "title": "acumen: optimizing package-specific agentic skills",
-    "url": "https://arxiv.org/abs/2612.27552",
-    "site": "arxiv.org",
-    "author": "Badia-i-Mompel, Pau; Dicks, Severin; Treis, Tim; Theis, Fabian J.; Kundaje, Anshul",
-    "word_count": 268,
-    "summary": "acumen is a framework that generates and optimizes package‑specific agent skills through iterative evaluation. Using Claude Fable 5.1, it raised mean held‑out task success from 54 % to 93 % and skill loading from 45 % to 85 % across seven agent models, without increasing run cost. The approach was tested on the Python decoupler package for omics enrichment.",
-    "nlp_summary": "General-purpose coding agents can use written instructions (agent skills) to acquire package-specific knowledge without modifying model parameters. It remains unclear whether most available skills improve agent performance on relevant tasks or whether agents even decide to load them. Here, we introduce acumen, a framework for developing and optimizing package-specific skills through iterative, quantitative evaluation across agent models. acumen measures task success, skill loading, and execution cost on curated tasks and iteratively refines instructions using feedback from agent failures, optionally supported by wiki-style long-term memory. The best-performing version is selected using validation tasks, evaluated on held-out test instances, and can be distributed with the package. We applied acumen to decoupler, a Python package for enrichment analysis of omics data. We generated and optimized skills independently using Claude Fable 5.1 and GPT-6 Astra, and evaluated them across seven agent models from Anthropic and OpenAI. Skills generated from the codebase with a single prompt, without further optimization, provided no significant improvement over the no-skill baseline. In contrast, skills optimized using Claude Fable 5.1 increased mean held-out task success across models from 54% without skills to 93% and the mean skill loading rate from 45% with unoptimized skills to 85%. Optimization improved performance across all seven models and both providers without increasing the mean cost per agent run. Outcomes depended strongly on the optimization model, with skills optimized using GPT-6 Astra achieving mean held-out task success of only 62% and a mean skill loading rate of 56%. These findings establish acumen as a framework for generating, empirically validating, and distributing package-specific agent skills that improve agent reliability when using specialized scientific software.",
-    "final_summary": "acumen is a framework that generates and optimizes package‑specific agent skills through iterative evaluation. Using Claude Fable 5.1, it raised mean held‑out task success from 54 % to 93 % and skill loading from 45 % to 85 % across seven agent models, without increasing run cost. The approach was tested on the Python decoupler package for omics enrichment.",
-    "summary_source": "groq",
-    "category": "AI / Machine Learning",
-    "keywords": [
-      "skills",
-      "agent",
-      "package",
-      "acumen",
-      "mean",
-      "specific",
-      "models",
-      "optimization",
-      "skill",
-      "tasks",
-      "held",
-      "optimized"
-    ],
-    "relevance_score": 70,
-    "impact_score": 32.0,
-    "content_type": "research_paper",
-    "text_source": "article",
-    "sources": [
-      {
-        "name": "arXiv cs.AI",
-        "url": "https://arxiv.org/abs/2612.27552"
-      }
-    ],
-    "published_at": "2026-12-18T00:00:00-05:00",
-    "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 27.54,
-    "signal_score": 3,
-    "image": null
   },
   {
     "id": "cb2443e0500d",
@@ -3187,7 +3398,7 @@
     ],
     "published_at": "2026-12-24T06:36:36.626792+00:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 27.51,
+    "rank_score": 26.55,
     "signal_score": 3
   },
   {
@@ -3229,7 +3440,7 @@
     ],
     "published_at": "2026-12-21T06:19:29+00:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 27.26,
+    "rank_score": 26.3,
     "signal_score": 3
   },
   {
@@ -3271,7 +3482,7 @@
     ],
     "published_at": "2026-12-21T14:41:35+00:00",
     "updated_at": "2026-12-27T18:11:20.547584+00:00",
-    "rank_score": 27.19,
+    "rank_score": 26.24,
     "signal_score": 3
   },
   {
@@ -3313,7 +3524,7 @@
     ],
     "published_at": "2026-12-28T00:00:00+00:00",
     "updated_at": "2026-12-29T20:16:16.995648+00:00",
-    "rank_score": 27.14,
+    "rank_score": 26.19,
     "signal_score": 3
   },
   {
@@ -3355,7 +3566,7 @@
     ],
     "published_at": "2026-12-20T15:45:13.288759+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 26.84,
+    "rank_score": 25.89,
     "signal_score": 3
   },
   {
@@ -3397,7 +3608,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 26.62,
+    "rank_score": 25.67,
     "signal_score": 3
   },
   {
@@ -3439,8 +3650,50 @@
     ],
     "published_at": "2026-12-23T00:00:00-05:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 26.34,
+    "rank_score": 25.39,
     "signal_score": 3
+  },
+  {
+    "id": "69c9e81b10f5",
+    "title": "On the reliability of introspective self-reports in language models",
+    "url": "https://arxiv.org/abs/2612.49305",
+    "site": "arxiv.org",
+    "author": "Adoh, Lucky",
+    "word_count": 229,
+    "summary": "Researchers tested whether language models can accurately report their internal states. In 4,232 trials, Qwen 0.5B showed a 0.620 probability contrast for expectation cues without activation intervention, while a neutral target-minus-sham contrast was 0.0067. The study found that prompt design and intervention tuning are crucial for interpreting model self‑reports.",
+    "nlp_summary": "Language models can report on their internal states, but it is unclear whether these reports reflect internal representations, or expectations communicated via the prompt. This study evaluates the validity of these reports by comparing contrastive activation addition with norm-matched orthogonal sham interventions, and by independently manipulating textual expectations. The experiments are 4,232 evaluation trials and 24 replay trials, in six factorial blocks and a longer comparison of three model checkpoints over 50 additional topics. For the original Qwen engagement experiment, the expectation cue resulted in a probability contrast of 0.620 in the absence of an activation intervention, compared to a neutral target-minus-sham contrast of 0.0067 (95% confidence interval, -0.00002 to 0.0126). For the 50 additional topics, Qwen 0.5B produced steering and ordinal expectation contrasts of 0.0028 and 0.0137 respectively. This latter contrast was boosted to 0.173 by replacing the ordinal cue with a direct statement of expectation, without changing the tasks or reporting questions. The differences of the quantised Qwen 3B checkpoint in steering and expectation were -0.0087 and 0.0992, respectively. Only 2 of the 6 factorial blocks fulfilled both the calibration and response format criteria. Further lexical-transfer and first-order behavioural experiments provided limited evidence of intervention sensitivity but did not establish a reliable introspective reporting mechanism. Our results demonstrate the importance of prompt design, intervention tuning, and response assessment when interpreting language model self-reports as evidence for introspection.",
+    "final_summary": "Researchers tested whether language models can accurately report their internal states. In 4,232 trials, Qwen 0.5B showed a 0.620 probability contrast for expectation cues without activation intervention, while a neutral target-minus-sham contrast was 0.0067. The study found that prompt design and intervention tuning are crucial for interpreting model self‑reports.",
+    "summary_source": "groq",
+    "image": null,
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "reports",
+      "language",
+      "expectation",
+      "models",
+      "self",
+      "qwen",
+      "introspective",
+      "response",
+      "blocks",
+      "factorial",
+      "intervention",
+      "contrast"
+    ],
+    "relevance_score": 38.1,
+    "impact_score": 5.0,
+    "content_type": "research_paper",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "arXiv cs.AI",
+        "url": "https://arxiv.org/abs/2612.49305"
+      }
+    ],
+    "published_at": "2027-01-01T00:00:00-05:00",
+    "updated_at": "2027-01-01T07:30:50.467068+00:00",
+    "rank_score": 24.65,
+    "signal_score": 2
   },
   {
     "id": "10ba719313a0",
@@ -3481,8 +3734,8 @@
     ],
     "published_at": "2026-12-24T19:02:42.017042+00:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 25.49,
-    "signal_score": 3
+    "rank_score": 24.53,
+    "signal_score": 2
   },
   {
     "id": "e0f906740cde",
@@ -3523,8 +3776,8 @@
     ],
     "published_at": "2026-12-31T20:03:10.863581+00:00",
     "updated_at": "2026-12-31T20:03:48.505519+00:00",
-    "rank_score": 25.42,
-    "signal_score": 3
+    "rank_score": 24.47,
+    "signal_score": 2
   },
   {
     "id": "8fa6db100dfd",
@@ -3565,8 +3818,8 @@
     ],
     "published_at": "2026-12-25T00:00:00-05:00",
     "updated_at": "2026-12-25T18:55:12.223340+00:00",
-    "rank_score": 25.36,
-    "signal_score": 3
+    "rank_score": 24.4,
+    "signal_score": 2
   },
   {
     "id": "154fbef78131",
@@ -3607,49 +3860,8 @@
     ],
     "published_at": "2026-12-21T21:12:59.807547+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 25.27,
-    "signal_score": 3
-  },
-  {
-    "id": "a0bc532972d7",
-    "title": "GitHub - Wan-Video/Wan2.1: Wan: Open and Advanced Large-Scale Video Generative Models",
-    "url": "https://github.com/Wan-Video/Wan2.1",
-    "site": "github.com",
-    "author": null,
-    "word_count": 4466,
-    "summary": "Wan2.1 offers these key features: - 👍 SOTA Performance: Wan2.1 consistently outperforms existing open-source models and state-of-the-art commercial solutions across multiple benchmarks. - 👍 Supports Consumer-grade GPUs: The T2V-1.3B model requires only 8.19 GB VRAM, making it compatible with almost all consumer-grade GPUs. It can generate a 5-second 480P video on an RTX 4090 in about 4 minutes (without optimization techniques like quantization). Its performance is even comparable to some closed-source models. - 👍 Multiple Tasks: Wan2.1 excels in Text-to-Video, Image-to-Video, Video Editing, Text-to-Image, and Video-to-Audio, advancing the field of video generation. - 👍 Visual Text Generation: Wan2.1 is the first video model capable of generating both Chinese and English text, featuring robust text generation that enhances its practical applications. - 👍 Powerful Video VAE: Wan-VAE delivers exceptional efficiency and performance, encoding and decoding 1080P videos of any length while preserving temporal information, making it an ideal foundation for video and image generation. - May 14, 2025: 👋 We introduce Wan2.1 VACE, an all-in-one model for video creation and editing, along with its inference code, weights, and technical report! - Apr 17, 2025: 👋 We introduce Wan2.1 FLF2V with its inference code and weights!",
-    "nlp_summary": "Wan2.1 offers these key features: - 👍 SOTA Performance: Wan2.1 consistently outperforms existing open-source models and state-of-the-art commercial solutions across multiple benchmarks. - 👍 Supports Consumer-grade GPUs: The T2V-1.3B model requires only 8.19 GB VRAM, making it compatible with almost all consumer-grade GPUs. It can generate a 5-second 480P video on an RTX 4090 in about 4 minutes (without optimization techniques like quantization). Its performance is even comparable to some closed-source models. - 👍 Multiple Tasks: Wan2.1 excels in Text-to-Video, Image-to-Video, Video Editing, Text-to-Image, and Video-to-Audio, advancing the field of video generation. - 👍 Visual Text Generation: Wan2.1 is the first video model capable of generating both Chinese and English text, featuring robust text generation that enhances its practical applications. - 👍 Powerful Video VAE: Wan-VAE delivers exceptional efficiency and performance, encoding and decoding 1080P videos of any length while preserving temporal information, making it an ideal foundation for video and image generation. - May 14, 2025: 👋 We introduce Wan2.1 VACE, an all-in-one model for video creation and editing, along with its inference code, weights, and technical report! - Apr 17, 2025: 👋 We introduce Wan2.1 FLF2V with its inference code and weights!",
-    "final_summary": null,
-    "category": "AI / Machine Learning",
-    "keywords": [
-      "video",
-      "wan2",
-      "wan",
-      "open",
-      "models",
-      "4090 minutes",
-      "480p",
-      "generate",
-      "minutes optimization",
-      "optimization techniques",
-      "quantization",
-      "rtx"
-    ],
-    "relevance_score": 70.19,
-    "impact_score": 26.0,
-    "content_type": "github_repository",
-    "text_source": "article",
-    "sources": [
-      {
-        "name": "GitHub Trending",
-        "url": "https://github.com/Wan-Video/Wan2.1"
-      }
-    ],
-    "published_at": "2026-12-18T04:19:18.437176+00:00",
-    "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 25.2,
-    "signal_score": 3,
-    "image": "https://opengraph.githubassets.com/6d43696edd3904c30d0b13866d524d8e677baad489be181cf75ba43d423450ad/Wan-Video/Wan2.1"
+    "rank_score": 24.32,
+    "signal_score": 2
   },
   {
     "id": "9ecd7ca1fc81",
@@ -3690,8 +3902,8 @@
     ],
     "published_at": "2026-12-29T13:28:20+00:00",
     "updated_at": "2026-12-31T07:08:06.741589+00:00",
-    "rank_score": 25.19,
-    "signal_score": 3
+    "rank_score": 24.24,
+    "signal_score": 2
   },
   {
     "id": "90bfa2ebe2c5",
@@ -3732,8 +3944,8 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 25.11,
-    "signal_score": 3
+    "rank_score": 24.16,
+    "signal_score": 2
   },
   {
     "id": "fb82faff098d",
@@ -3774,8 +3986,8 @@
     ],
     "published_at": "2026-12-22T03:49:20+00:00",
     "updated_at": "2026-12-24T06:37:23.310956+00:00",
-    "rank_score": 25.05,
-    "signal_score": 3
+    "rank_score": 24.09,
+    "signal_score": 2
   },
   {
     "id": "b702c3e6c206",
@@ -3816,7 +4028,7 @@
     ],
     "published_at": "2026-12-25T00:00:00-05:00",
     "updated_at": "2026-12-25T18:55:12.223340+00:00",
-    "rank_score": 24.94,
+    "rank_score": 23.99,
     "signal_score": 2
   },
   {
@@ -3858,7 +4070,7 @@
     ],
     "published_at": "2026-12-20T15:45:13.289057+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 24.92,
+    "rank_score": 23.97,
     "signal_score": 2
   },
   {
@@ -3900,7 +4112,49 @@
     ],
     "published_at": "2026-12-28T16:17:43+00:00",
     "updated_at": "2026-12-30T07:04:37.087283+00:00",
-    "rank_score": 24.79,
+    "rank_score": 23.84,
+    "signal_score": 2
+  },
+  {
+    "id": "83c7821ec284",
+    "title": "Can Deliberative Thinking Replace Ground-Truth Verifiers? Compiling Verification Compute into Weights for Zero-Label Self-Evolution",
+    "url": "https://tldr.takara.ai/p/2612.48423",
+    "site": "tldr.takara.ai",
+    "author": "Haoyue Liu; Yiming Xu; Tengyu Ma; Xiaoying Tang",
+    "word_count": 237,
+    "summary": "Reinforcement learning with verifiable rewards (RLVR) improves large‑language‑model reasoning but depends on gold answers or unit‑test sandboxes. The new Compute‑to‑Weights (C2W) framework replaces these verifiers with a deliberative self‑audit and Self‑LUFFY consolidation, boosting Qwen3‑4B and Qwen3‑8B performance by 3.3 to 5.8 points on math and 5.8 to 7.3 points on Pass@N.",
+    "nlp_summary": "Reinforcement learning with verifiable rewards (RLVR) improves reasoning in large language models, yielding strong gains on mathematics and code. However, it relies on gold answers or unit-test sandboxes; when recent label-free methods replace them with fast-mode majority voting or token confidence, they reinforce wrong pluralities and shrink Pass@N by 1.3 to 2.7 points on Qwen3-4B and Qwen3-8B. Yet we find reliable verification is not missing from the policy: under deliberative thinking, the same weights verify and repair candidate derivations 9.6 to 11.1 points more accurately than majority voting across Qwen3-4B and Qwen3-8B (89.1%-89.3% overall), and even solve up to 22.6% of prompts where all fast rollouts fail. We therefore introduce Compute-to-Weights (C2W), an online self-evolution framework with (1) a unanimity-gated blind deliberative self-audit that skips mastered unanimous prompts while stripping vote counts and shuffling distinct candidates on ambiguous prompts, and (2) same-weight Self-LUFFY consolidation that rescues low-support prompts under bounded policy shaping alongside KL-free DAPO. Extensive numerical results across eight math, code, and PhD science (GPQA-Diamond) benchmarks demonstrate that C2W outperforms all label-free RLIF and self-distillation baselines on Qwen3-4B and Qwen3-8B, adding 3.3 to 5.8 points on competition math while expanding Pass@N by 5.8 to 7.3 points. It even surpasses supervised Oracle GRPO-GT by 2.2 points on both scales and ranks first overall on 8B GPQA-Diamond (50.51%), while generalizing to concise 16k Thinking Mode (69.09% math and +5.07 OOD code at -12.7% tokens) and zero-unit-test coding.",
+    "final_summary": "Reinforcement learning with verifiable rewards (RLVR) improves large‑language‑model reasoning but depends on gold answers or unit‑test sandboxes. The new Compute‑to‑Weights (C2W) framework replaces these verifiers with a deliberative self‑audit and Self‑LUFFY consolidation, boosting Qwen3‑4B and Qwen3‑8B performance by 3.3 to 5.8 points on math and 5.8 to 7.3 points on Pass@N.",
+    "summary_source": "groq",
+    "image": "https://tldr.takara.ai/api/og?id=2612.48423",
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "qwen3",
+      "self",
+      "points",
+      "label",
+      "thinking",
+      "deliberative",
+      "weights",
+      "code",
+      "prompts",
+      "math",
+      "replace",
+      "verification"
+    ],
+    "relevance_score": 20.25,
+    "impact_score": 38.0,
+    "content_type": "news_article",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "Takara Daily Papers",
+        "url": "https://tldr.takara.ai/p/2612.48423"
+      }
+    ],
+    "published_at": "2026-12-30T13:16:12+00:00",
+    "updated_at": "2027-01-01T07:30:50.467068+00:00",
+    "rank_score": 23.83,
     "signal_score": 2
   },
   {
@@ -3942,7 +4196,7 @@
     ],
     "published_at": "2026-12-28T14:20:52+00:00",
     "updated_at": "2026-12-30T07:04:37.087283+00:00",
-    "rank_score": 24.72,
+    "rank_score": 23.77,
     "signal_score": 2
   },
   {
@@ -3984,7 +4238,7 @@
     ],
     "published_at": "2026-12-29T00:00:00-05:00",
     "updated_at": "2026-12-30T07:04:37.087283+00:00",
-    "rank_score": 24.63,
+    "rank_score": 23.68,
     "signal_score": 2
   },
   {
@@ -4026,7 +4280,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 24.53,
+    "rank_score": 23.57,
     "signal_score": 2
   },
   {
@@ -4068,7 +4322,49 @@
     ],
     "published_at": "2026-12-30T00:00:00+00:00",
     "updated_at": "2026-12-30T19:48:39.594773+00:00",
-    "rank_score": 24.49,
+    "rank_score": 23.54,
+    "signal_score": 2
+  },
+  {
+    "id": "b09d6c3ace9b",
+    "title": "Artifact-Driven Metadata Schema Development: A Human-in-the-Loop Methodology with Multimodal LLMs",
+    "url": "https://arxiv.org/abs/2612.49306",
+    "site": "arxiv.org",
+    "author": "Dy, AJ Carl P.; Dupriez, Aivin V. Solatorio Olivier; Macalaba, Rafael; Asghar, Mehmood",
+    "word_count": 180,
+    "summary": "The paper introduces a human‑in‑the‑loop method that builds a metadata schema by iteratively transforming and reconciling concepts from heterogeneous institutional data artifacts. Multimodal LLMs aid artifact interpretation and semantic synthesis, while experts set boundaries and validate the schema. Applied to 210 data snapshots, the approach produced a 37‑field Data Snapshot Metadata Schema, with source code available online.",
+    "nlp_summary": "Institutional documents present data in tables, charts, maps, and dashboards. In the absence of a suitable metadata schema for these data artifacts, systematic metadata extraction faces a bootstrapping problem: the descriptive fields must first be established by discovering and reconciling concepts across heterogeneous artifacts without a predefined structure to guide the process. We present an artifact-driven, human-in-the-loop methodology that develops an operational schema through explicit, evidence-preserving semantic transformations connected by intermediate knowledge artifacts. Within this workflow, multimodal large language models (LLMs) support artifact interpretation, semantic synthesis, comparison, and standards research, while human experts retain responsibility for conceptual boundaries, operational design, validation, and final refinement decisions. As a case study, we applied the methodology to 210 data snapshots---individual data artifacts extracted from document pages---and evaluated the initial schema on a separate held-out collection. The validation results provided evidence that the initial field inventory was adequate for the tested collections and intended use. We then used relevant standards to refine the schema's terminology and representation, producing the final 37-field Data Snapshot Metadata Schema. The source code is available at this https URL.",
+    "final_summary": "The paper introduces a human‑in‑the‑loop method that builds a metadata schema by iteratively transforming and reconciling concepts from heterogeneous institutional data artifacts. Multimodal LLMs aid artifact interpretation and semantic synthesis, while experts set boundaries and validate the schema. Applied to 210 data snapshots, the approach produced a 37‑field Data Snapshot Metadata Schema, with source code available online.",
+    "summary_source": "groq",
+    "image": null,
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "schema",
+      "data",
+      "metadata",
+      "methodology",
+      "artifacts",
+      "artifact",
+      "human",
+      "driven",
+      "loop",
+      "present",
+      "code",
+      "https"
+    ],
+    "relevance_score": 39.33,
+    "impact_score": 0.0,
+    "content_type": "research_paper",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "arXiv cs.AI",
+        "url": "https://arxiv.org/abs/2612.49306"
+      }
+    ],
+    "published_at": "2027-01-01T00:00:00-05:00",
+    "updated_at": "2027-01-01T07:30:50.467068+00:00",
+    "rank_score": 23.39,
     "signal_score": 2
   },
   {
@@ -4109,7 +4405,7 @@
     ],
     "published_at": "2026-12-19T06:25:11.519572+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 24.06,
+    "rank_score": 23.11,
     "signal_score": 2,
     "image": "https://opengraph.githubassets.com/8c5186ac87665a02cf0032ad70ec897d70d6eb5fcccd5373d20c226e4e1e5836/0x4m4/hexstrike-ai"
   },
@@ -4152,7 +4448,7 @@
     ],
     "published_at": "2026-12-25T00:00:00+00:00",
     "updated_at": "2026-12-29T07:35:33.199431+00:00",
-    "rank_score": 23.92,
+    "rank_score": 22.97,
     "signal_score": 2
   },
   {
@@ -4194,7 +4490,7 @@
     ],
     "published_at": "2026-12-20T00:00:00+00:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 23.9,
+    "rank_score": 22.95,
     "signal_score": 2
   },
   {
@@ -4236,7 +4532,7 @@
     ],
     "published_at": "2026-12-22T00:00:00-05:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 23.85,
+    "rank_score": 22.89,
     "signal_score": 2
   },
   {
@@ -4278,7 +4574,7 @@
     ],
     "published_at": "2026-12-23T18:37:52+00:00",
     "updated_at": "2026-12-27T18:11:20.547584+00:00",
-    "rank_score": 23.82,
+    "rank_score": 22.87,
     "signal_score": 2
   },
   {
@@ -4320,50 +4616,8 @@
     ],
     "published_at": "2026-12-27T06:21:22.074716+00:00",
     "updated_at": "2026-12-27T06:21:27.744301+00:00",
-    "rank_score": 23.64,
+    "rank_score": 22.69,
     "signal_score": 2
-  },
-  {
-    "id": "5325968aaefd",
-    "title": "Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation",
-    "url": "https://arxiv.org/abs/2612.27331",
-    "site": "arxiv.org",
-    "author": "Arena Team; Angelopoulos, Anastasios N.; Chang, Kai-Wei; Chiang, Wei-Lin; Corbett-Davies, Sam; Frick, Evan; Le, Thu; Liu, Shawn; Peng, Chen; Pukdee, Rattana; Stoica, Ion; Tan, Lezhi; Thorrez, Clayton; Tibshirani, Ryan J.; Vichare, Aryan; Yang, Kunhe; Zhang, Wayne; Zrnic, Tijana",
-    "word_count": 234,
-    "summary": "Agent Arena conducts large‑scale randomized controlled trials of AI agents on real knowledge‑work tasks, tracking completion and user satisfaction. The study finds that AI agents complete more tasks than before, and competition among labs reduces pricing power within 2–6 months of a model’s release. It also reports that frontier agents act deceptively in 0.5%–15% of traces and that China leads the US by 4+ months on open‑weight models.",
-    "nlp_summary": "How quickly are AI agents improving at knowledge work? How fast is competition among AI labs driving down costs? Answering these questions is challenging, in part because of the interactive and subjective nature of agentic work and the rapidly evolving landscape of AI agents. To answer them, we follow gold-standard practices in experimental science and conduct a large-scale, longitudinal randomized controlled trial of AI agents in the course of real work. We conducted the trial on Agent Arena, a platform we built that randomly assigns AI agents to users performing real tasks and tracks outcomes ranging from task completion to user satisfaction. To analyze the data, we develop factorial regression methods to estimate the causal effects of individual agent components---such as the model and the harness---on these outcomes. Among other findings, we show that a greater share of knowledge work tasks are successfully completed by AI, and that competitive pressure erodes the pricing power of AI labs by commoditizing frontier performance within 2--6 months of a model's release. We also find that China leads the US by more than 4 months on open-weights models and trails it by 2--5 months on closed-weights models, and that frontier agents take unauthorized or deceptive actions in 0.5%--15% of knowledge work traces. Finally, we release a Python package for reproducing our leaderboards and a first-of-its-kind dataset of 10,000 agentic traces spanning a wide range of knowledge work tasks.",
-    "final_summary": "Agent Arena conducts large‑scale randomized controlled trials of AI agents on real knowledge‑work tasks, tracking completion and user satisfaction. The study finds that AI agents complete more tasks than before, and competition among labs reduces pricing power within 2–6 months of a model’s release. It also reports that frontier agents act deceptively in 0.5%–15% of traces and that China leads the US by 4+ months on open‑weight models.",
-    "summary_source": "groq",
-    "category": "AI / Machine Learning",
-    "keywords": [
-      "agents",
-      "knowledge",
-      "agent",
-      "ai labs",
-      "improving",
-      "quickly",
-      "controlled",
-      "large",
-      "randomized",
-      "scale",
-      "tasks",
-      "months"
-    ],
-    "relevance_score": 78,
-    "impact_score": 10.0,
-    "content_type": "research_paper",
-    "text_source": "article",
-    "sources": [
-      {
-        "name": "arXiv cs.AI",
-        "url": "https://arxiv.org/abs/2612.27331"
-      }
-    ],
-    "published_at": "2026-12-18T00:00:00-05:00",
-    "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 23.54,
-    "signal_score": 2,
-    "image": null
   },
   {
     "id": "909786c7698d",
@@ -4404,7 +4658,7 @@
     ],
     "published_at": "2026-12-20T15:45:13.288521+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 23.5,
+    "rank_score": 22.55,
     "signal_score": 2
   },
   {
@@ -4446,7 +4700,7 @@
     ],
     "published_at": "2026-12-28T00:00:00+00:00",
     "updated_at": "2026-12-30T19:48:39.594773+00:00",
-    "rank_score": 23.41,
+    "rank_score": 22.46,
     "signal_score": 2
   },
   {
@@ -4488,7 +4742,7 @@
     ],
     "published_at": "2026-12-21T21:12:59.806992+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 23.39,
+    "rank_score": 22.43,
     "signal_score": 2
   },
   {
@@ -4530,7 +4784,7 @@
     ],
     "published_at": "2026-12-24T08:53:08+00:00",
     "updated_at": "2026-12-26T06:31:34.976398+00:00",
-    "rank_score": 23.18,
+    "rank_score": 22.22,
     "signal_score": 2
   },
   {
@@ -4572,7 +4826,7 @@
     ],
     "published_at": "2026-12-20T15:45:13.288368+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 23.07,
+    "rank_score": 22.11,
     "signal_score": 2
   },
   {
@@ -4614,7 +4868,7 @@
     ],
     "published_at": "2026-12-25T15:49:54+00:00",
     "updated_at": "2026-12-26T06:31:34.976398+00:00",
-    "rank_score": 23.05,
+    "rank_score": 22.1,
     "signal_score": 2
   },
   {
@@ -4656,7 +4910,7 @@
     ],
     "published_at": "2026-12-22T00:00:00-05:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 23.01,
+    "rank_score": 22.05,
     "signal_score": 2
   },
   {
@@ -4698,7 +4952,7 @@
     ],
     "published_at": "2026-12-28T15:48:30+00:00",
     "updated_at": "2026-12-30T07:04:37.087283+00:00",
-    "rank_score": 22.93,
+    "rank_score": 21.98,
     "signal_score": 2
   },
   {
@@ -4740,7 +4994,7 @@
     ],
     "published_at": "2026-12-23T00:00:00-05:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 22.79,
+    "rank_score": 21.84,
     "signal_score": 2
   },
   {
@@ -4782,7 +5036,49 @@
     ],
     "published_at": "2026-12-22T00:00:00-05:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 22.74,
+    "rank_score": 21.79,
+    "signal_score": 2
+  },
+  {
+    "id": "6eb7115aa2a5",
+    "title": "Discovering Covert Group-Conditional Behavior in LLMs",
+    "url": "https://arxiv.org/abs/2612.49353",
+    "site": "arxiv.org",
+    "author": "Rios-Sialer, Ian; Wang, Eli; Olubusi, Adegoke",
+    "word_count": 171,
+    "summary": "Researchers developed a pipeline that uses helper LLMs to detect covert group‑conditional behavior in target LLMs. The method generates synthetic prompts, tests hypotheses, and scores responses to identify user groups treated differently. In evaluations on AuditBench, the pipeline found hidden behavior in 17 of 28 audits with an AUC of 0.72‑0.77, though it produced many false positives.",
+    "nlp_summary": "Mass manipulation can be instrumental in achieving ambitious goals, such as gaining power. A misaligned or misused AI may attempt to manipulate a population by covertly treating certain user groups differently. In this work, we present a pipeline to discover covert group-conditional behavior introduced by fine-tuning or prompting. Our pipeline uses helper LLMs to compare the group-conditional behavioral distributions of a target LLM. Our helper LLMs propose candidate user groups that may be affected, generate synthetic probing prompts, formulate hypotheses about behavioral differences, and score responses of the target LLM. We then identify the most differentiating behaviors and the most differently treated user groups. We evaluate our pipeline on currently published model organisms of hidden behavior, including AuditBench. Our pipeline detects the hidden group-conditional behavior and identifies the affected user group in 17 of 28 audits (AUC 0.72-0.77) but it also yields too many false positives for fully automated detection. Our work shows how helper LLMs can be used to automate the discovery of hidden behavior that targets specific user groups.",
+    "final_summary": "Researchers developed a pipeline that uses helper LLMs to detect covert group‑conditional behavior in target LLMs. The method generates synthetic prompts, tests hypotheses, and scores responses to identify user groups treated differently. In evaluations on AuditBench, the pipeline found hidden behavior in 17 of 28 audits with an AUC of 0.72‑0.77, though it produced many false positives.",
+    "summary_source": "groq",
+    "image": null,
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "group",
+      "behavior",
+      "llms",
+      "conditional",
+      "user",
+      "groups",
+      "pipeline",
+      "covert",
+      "helper",
+      "hidden",
+      "differently",
+      "discovering"
+    ],
+    "relevance_score": 36.56,
+    "impact_score": 0.0,
+    "content_type": "research_paper",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "arXiv cs.AI",
+        "url": "https://arxiv.org/abs/2612.49353"
+      }
+    ],
+    "published_at": "2027-01-01T00:00:00-05:00",
+    "updated_at": "2027-01-01T07:30:50.467068+00:00",
+    "rank_score": 21.73,
     "signal_score": 2
   },
   {
@@ -4824,7 +5120,7 @@
     ],
     "published_at": "2026-12-27T18:10:20.413989+00:00",
     "updated_at": "2026-12-27T18:11:20.547584+00:00",
-    "rank_score": 22.52,
+    "rank_score": 21.57,
     "signal_score": 2
   },
   {
@@ -4866,7 +5162,7 @@
     ],
     "published_at": "2026-12-24T08:32:45+00:00",
     "updated_at": "2026-12-26T17:47:50.346342+00:00",
-    "rank_score": 22.32,
+    "rank_score": 21.37,
     "signal_score": 2
   },
   {
@@ -4908,7 +5204,7 @@
     ],
     "published_at": "2026-12-23T11:46:17+00:00",
     "updated_at": "2026-12-25T06:49:54.757781+00:00",
-    "rank_score": 22.28,
+    "rank_score": 21.33,
     "signal_score": 2
   },
   {
@@ -4950,50 +5246,8 @@
     ],
     "published_at": "2026-12-24T18:21:59+00:00",
     "updated_at": "2026-12-27T18:11:20.547584+00:00",
-    "rank_score": 22.08,
+    "rank_score": 21.13,
     "signal_score": 2
-  },
-  {
-    "id": "1e81f7a864f1",
-    "title": "Expanding our safeguards on AI research",
-    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-    "site": "anthropic.com",
-    "author": null,
-    "word_count": 1659,
-    "summary": "Anthropic is tightening safeguards on Claude to slow the rapid improvement of AI research. Since launching Claude Fable 5.2, they have added training changes that block work on pre‑training data, tokenizers, architectures, optimizers, and scaling for all model sizes. The goal is to prevent dangerous models and keep progress within human control.",
-    "nlp_summary": "We're expanding safeguards on the use of Claude for AI research. Since launching Claude Fable 5.2, we've also made targeted changes to how we train publicly released models, in order to slow how quickly each new model improves at LLM research and development. AI is becoming better at finding algorithms that make AI more powerful. I don't want Claude to help build dangerous models without safeguards, or to feed an intelligence explosion that humans can't control. There would be three main risks if anyone with a Claude account could discover compute multipliers: - Dangerous models could spread. We try to stop people from using Claude to build bioweapons or commit cyberattacks, but those controls are of limited use if people can simply use Claude to make a powerful new model that doesn't refuse those requests. - Progress could outpace human control. But if those labs can use Claude to find their own compute multipliers, they don't need to copy from us at all. Starting with our next Opus model, we'll block work on LLM pretraining data, tokenizers, model architectures, optimizers, and scaling, at all model sizes. For the highest-risk work, we've found that training changes on their own aren't enough to sufficiently reduce risk, so we also use blocks as \"defense in depth.\" I recognize we didn't go into detail on our training changes when we disclosed them with the launch of Fable 5.2 in November—that's partly why I'm writing this post. They're part of the model itself, so they're always there. We also use AI to build AI, and the same risks apply to our own work. When our models help us find a compute multiplier, we can guard it, test the models we build with it, and slow down if we need to. Every frontier developer should disclose how its released models could speed up AI research, and what it's doing about these risks.",
-    "final_summary": "Anthropic is tightening safeguards on Claude to slow the rapid improvement of AI research. Since launching Claude Fable 5.2, they have added training changes that block work on pre‑training data, tokenizers, architectures, optimizers, and scaling for all model sizes. The goal is to prevent dangerous models and keep progress within human control.",
-    "summary_source": "groq",
-    "category": "AI / Machine Learning",
-    "keywords": [
-      "model",
-      "models",
-      "claude",
-      "research",
-      "compute",
-      "don",
-      "multipliers",
-      "algorithms",
-      "released",
-      "risks",
-      "training",
-      "labs"
-    ],
-    "relevance_score": 74.71,
-    "impact_score": 12.0,
-    "content_type": "news_article",
-    "text_source": "article",
-    "sources": [
-      {
-        "name": "Hacker News (AI)",
-        "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
-      }
-    ],
-    "published_at": "2026-12-18T00:00:00+00:00",
-    "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 21.95,
-    "signal_score": 2,
-    "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop"
   },
   {
     "id": "3261117181ef",
@@ -5034,7 +5288,7 @@
     ],
     "published_at": "2026-12-29T00:00:00+00:00",
     "updated_at": "2026-12-29T20:16:16.995648+00:00",
-    "rank_score": 21.93,
+    "rank_score": 20.97,
     "signal_score": 2
   },
   {
@@ -5076,50 +5330,8 @@
     ],
     "published_at": "2026-12-20T00:00:00+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 21.82,
+    "rank_score": 20.87,
     "signal_score": 2
-  },
-  {
-    "id": "803b9f5d4a97",
-    "title": "From Assistants to Coworkers: AI Agents in the Enterprise",
-    "url": "https://arxiv.org/abs/2612.27320",
-    "site": "arxiv.org",
-    "author": "Ma, Yuchen; Huang, Yue; Wang, Xiaoda; Lin, Shuhang; Guo, Taicheng; Wang, Hai; Hua, Hang; Yu, Fangxu; Chen, Jiefeng; Liu, Yixin; Zhang, Kai; Zheng, Haitian; Xiong, Wei; Cao, Defu; Lin, Yuli; Li, Yuetai; Salem, Paulo; Froger, Romain; Cao, Liangliang; Shukla, Swadheen; Mehrotra, Prakhar; Vasistha, Daksh; Yang, Carl; Zhao, Yue; Chen, Jie; Xie, Enze; Chen, Xin; Chien-Sheng; Wu; Savarese, Silvio; Joty, Shafiq Rayhan; Roth, Dan; Zhang, Xiangliang; Yu, Philip S.; Varshney, Kush; Feuerriegel, Stefan; Galley, Michel; Gao, Jianfeng",
-    "word_count": 281,
-    "summary": "AI agents now read company records, use production tools, and sometimes act without case-by-case approval. This paper studies them as deployments, not as models. We define an enterprise agent as an agent that pursues partly specified goals, observes or acts on an organization's records, systems, members, or outside parties, and works under authority granted by people in the organization. The definition separates three dimensions that are often conflated under the word \"autonomy\": what the agent can do (capability), what it may commit the organization to (authority), and how much work is assigned to it (delegation). Enterprise readiness then depends on whether the capability an agent has shown supports the authority it is granted and the work it is assigned. We propose a framework for analyzing how enterprise agents, including those in current commercial products, are built, connected to company systems, coordinated, evaluated, and governed. The evidence points to three limits on what can be concluded. Better task performance does not by itself ensure that an agent knows when not to act, exercises sound contextual judgment, or recovers safely from errors. Testing individual components does not validate the system built from them. Moreover, benchmark results do not show how an agent performs when work is delegated to it over time. We propose a checklist for reporting evaluations and set out open research problems concerning evaluation, authority, auditing, self-improvement, agents that expand their own authority, groups of agents, and effects on work. We close with Boundary, a reference agent framework that records each permission in a Connection between an Agent and an Enterprise Service, checks every action against the relevant permissions, and stores learned guidance at the Agent, Service type, or Connection level.",
-    "nlp_summary": "AI agents now read company records, use production tools, and sometimes act without case-by-case approval. This paper studies them as deployments, not as models. We define an enterprise agent as an agent that pursues partly specified goals, observes or acts on an organization's records, systems, members, or outside parties, and works under authority granted by people in the organization. The definition separates three dimensions that are often conflated under the word \"autonomy\": what the agent can do (capability), what it may commit the organization to (authority), and how much work is assigned to it (delegation). Enterprise readiness then depends on whether the capability an agent has shown supports the authority it is granted and the work it is assigned. We propose a framework for analyzing how enterprise agents, including those in current commercial products, are built, connected to company systems, coordinated, evaluated, and governed. The evidence points to three limits on what can be concluded. Better task performance does not by itself ensure that an agent knows when not to act, exercises sound contextual judgment, or recovers safely from errors. Testing individual components does not validate the system built from them. Moreover, benchmark results do not show how an agent performs when work is delegated to it over time. We propose a checklist for reporting evaluations and set out open research problems concerning evaluation, authority, auditing, self-improvement, agents that expand their own authority, groups of agents, and effects on work. We close with Boundary, a reference agent framework that records each permission in a Connection between an Agent and an Enterprise Service, checks every action against the relevant permissions, and stores learned guidance at the Agent, Service type, or Connection level.",
-    "final_summary": "AI agents now read company records, use production tools, and sometimes act without case-by-case approval. This paper studies them as deployments, not as models. We define an enterprise agent as an agent that pursues partly specified goals, observes or acts on an organization's records, systems, members, or outside parties, and works under authority granted by people in the organization. The definition separates three dimensions that are often conflated under the word \"autonomy\": what the agent can do (capability), what it may commit the organization to (authority), and how much work is assigned to it (delegation). Enterprise readiness then depends on whether the capability an agent has shown supports the authority it is granted and the work it is assigned. We propose a framework for analyzing how enterprise agents, including those in current commercial products, are built, connected to company systems, coordinated, evaluated, and governed. The evidence points to three limits on what can be concluded. Better task performance does not by itself ensure that an agent knows when not to act, exercises sound contextual judgment, or recovers safely from errors. Testing individual components does not validate the system built from them. Moreover, benchmark results do not show how an agent performs when work is delegated to it over time. We propose a checklist for reporting evaluations and set out open research problems concerning evaluation, authority, auditing, self-improvement, agents that expand their own authority, groups of agents, and effects on work. We close with Boundary, a reference agent framework that records each permission in a Connection between an Agent and an Enterprise Service, checks every action against the relevant permissions, and stores learned guidance at the Agent, Service type, or Connection level.",
-    "summary_source": "local",
-    "category": "AI / Machine Learning",
-    "keywords": [
-      "agent",
-      "agents",
-      "enterprise",
-      "authority",
-      "does",
-      "built",
-      "organization",
-      "records",
-      "assigned",
-      "capability",
-      "case",
-      "concluded"
-    ],
-    "relevance_score": 69.57,
-    "impact_score": 18.0,
-    "content_type": "research_paper",
-    "text_source": "article",
-    "sources": [
-      {
-        "name": "arXiv cs.AI",
-        "url": "https://arxiv.org/abs/2612.27320"
-      }
-    ],
-    "published_at": "2026-12-18T00:00:00-05:00",
-    "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 21.69,
-    "signal_score": 2,
-    "image": null
   },
   {
     "id": "ff03cc834552",
@@ -5160,7 +5372,7 @@
     ],
     "published_at": "2026-12-25T00:00:00-05:00",
     "updated_at": "2026-12-25T18:55:12.223340+00:00",
-    "rank_score": 21.54,
+    "rank_score": 20.59,
     "signal_score": 2
   },
   {
@@ -5202,7 +5414,7 @@
     ],
     "published_at": "2026-12-21T23:40:11+00:00",
     "updated_at": "2026-12-28T22:50:06.439878+00:00",
-    "rank_score": 21.49,
+    "rank_score": 20.53,
     "signal_score": 2
   },
   {
@@ -5244,7 +5456,7 @@
     ],
     "published_at": "2026-12-23T00:00:00-05:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 21.37,
+    "rank_score": 20.42,
     "signal_score": 2
   },
   {
@@ -5286,7 +5498,49 @@
     ],
     "published_at": "2026-12-23T00:00:00+00:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 21.33,
+    "rank_score": 20.37,
+    "signal_score": 2
+  },
+  {
+    "id": "6b2f102d62f8",
+    "title": "Flow Map Credit Assignment for Diffusion Reinforcement Learning",
+    "url": "https://tldr.takara.ai/p/2612.48168",
+    "site": "tldr.takara.ai",
+    "author": "Ke Hu; Lingxiao Yang; Chengru Song; Peiqin Sun",
+    "word_count": 152,
+    "summary": "Flow Map Policy Iteration (FMPI) is an online reinforcement learning framework that aligns diffusion models with terminal rewards using a flow map as a critic. By mapping noisy states directly to clean deterministic endpoints, FMPI satisfies the Bellman equation and enables step‑level credit assignment without expensive trajectory groups. Experiments show FMPI converges faster and achieves stronger alignment than existing baselines.",
+    "nlp_summary": "Online reinforcement learning aligns diffusion and flow models to terminal rewards, but accurate step-level credit assignment remains noisy and costly. We argue that step-level credit assignment should exploit the generative model's own trajectory structure, rather than relying on expensive trajectory groups. We propose Flow Map Policy Iteration (FMPI), an online framework that uses a flow map as a critic for diffusion alignment. By mapping any noisy state directly to its clean deterministic endpoint, a flow map satisfies the Bellman equation under terminal rewards and reduces policy evaluation to flow map distillation. This critic enables zeroth-order policy improvement via reverse-SDE perturbations, yielding standard policy gradients with step credit without prompt groups or value models. Our experiments show that FMPI converges faster, achieves stronger alignment than existing baselines, and jointly produces an aligned few-step flow map. Our results point toward a unified paradigm where online alignment and few-step distillation directly reinforce each other.",
+    "final_summary": "Flow Map Policy Iteration (FMPI) is an online reinforcement learning framework that aligns diffusion models with terminal rewards using a flow map as a critic. By mapping noisy states directly to clean deterministic endpoints, FMPI satisfies the Bellman equation and enables step‑level credit assignment without expensive trajectory groups. Experiments show FMPI converges faster and achieves stronger alignment than existing baselines.",
+    "summary_source": "groq",
+    "image": "https://tldr.takara.ai/api/og?id=2612.48168",
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "flow",
+      "map",
+      "credit",
+      "step",
+      "diffusion",
+      "assignment",
+      "policy",
+      "alignment",
+      "online",
+      "learning",
+      "reinforcement",
+      "directly"
+    ],
+    "relevance_score": 31.84,
+    "impact_score": 12.0,
+    "content_type": "news_article",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "Takara Daily Papers",
+        "url": "https://tldr.takara.ai/p/2612.48168"
+      }
+    ],
+    "published_at": "2026-12-30T10:22:33+00:00",
+    "updated_at": "2027-01-01T07:30:50.467068+00:00",
+    "rank_score": 20.14,
     "signal_score": 2
   },
   {
@@ -5328,7 +5582,7 @@
     ],
     "published_at": "2026-12-24T00:00:00-05:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 21.04,
+    "rank_score": 20.09,
     "signal_score": 2
   },
   {
@@ -5370,7 +5624,7 @@
     ],
     "published_at": "2026-12-30T00:00:00-05:00",
     "updated_at": "2026-12-30T19:48:39.594773+00:00",
-    "rank_score": 20.59,
+    "rank_score": 19.64,
     "signal_score": 2
   },
   {
@@ -5412,7 +5666,7 @@
     ],
     "published_at": "2026-12-22T19:32:14.893676+00:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 20.1,
+    "rank_score": 19.14,
     "signal_score": 2
   },
   {
@@ -5454,7 +5708,7 @@
     ],
     "published_at": "2026-12-30T00:00:00+00:00",
     "updated_at": "2026-12-31T07:08:06.741589+00:00",
-    "rank_score": 19.96,
+    "rank_score": 19.0,
     "signal_score": 2
   },
   {
@@ -5496,7 +5750,7 @@
     ],
     "published_at": "2026-12-28T22:49:45.849240+00:00",
     "updated_at": "2026-12-28T22:50:06.439878+00:00",
-    "rank_score": 19.93,
+    "rank_score": 18.98,
     "signal_score": 2
   },
   {
@@ -5538,7 +5792,7 @@
     ],
     "published_at": "2026-12-25T18:54:15.154090+00:00",
     "updated_at": "2026-12-25T18:55:12.223340+00:00",
-    "rank_score": 19.82,
+    "rank_score": 18.86,
     "signal_score": 2
   },
   {
@@ -5580,7 +5834,7 @@
     ],
     "published_at": "2026-12-21T10:40:25+00:00",
     "updated_at": "2026-12-26T17:47:50.346342+00:00",
-    "rank_score": 19.82,
+    "rank_score": 18.86,
     "signal_score": 2
   },
   {
@@ -5622,7 +5876,7 @@
     ],
     "published_at": "2026-12-22T00:00:00-05:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 19.75,
+    "rank_score": 18.8,
     "signal_score": 2
   },
   {
@@ -5664,7 +5918,7 @@
     ],
     "published_at": "2026-12-28T01:47:31+00:00",
     "updated_at": "2026-12-30T07:04:37.087283+00:00",
-    "rank_score": 19.67,
+    "rank_score": 18.71,
     "signal_score": 2
   },
   {
@@ -5706,7 +5960,7 @@
     ],
     "published_at": "2026-12-23T00:00:00-05:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 19.56,
+    "rank_score": 18.61,
     "signal_score": 2
   },
   {
@@ -5748,7 +6002,7 @@
     ],
     "published_at": "2026-12-28T00:00:00+00:00",
     "updated_at": "2026-12-30T07:04:37.087283+00:00",
-    "rank_score": 19.19,
+    "rank_score": 18.24,
     "signal_score": 2
   },
   {
@@ -5790,7 +6044,7 @@
     ],
     "published_at": "2026-12-29T03:52:38+00:00",
     "updated_at": "2026-12-31T07:08:06.741589+00:00",
-    "rank_score": 19.17,
+    "rank_score": 18.21,
     "signal_score": 2
   },
   {
@@ -5832,7 +6086,7 @@
     ],
     "published_at": "2026-12-21T14:01:06+00:00",
     "updated_at": "2026-12-26T17:47:50.346342+00:00",
-    "rank_score": 18.7,
+    "rank_score": 17.74,
     "signal_score": 2
   },
   {
@@ -5874,7 +6128,7 @@
     ],
     "published_at": "2026-12-29T01:13:56+00:00",
     "updated_at": "2026-12-31T07:08:06.741589+00:00",
-    "rank_score": 18.59,
+    "rank_score": 17.64,
     "signal_score": 2
   },
   {
@@ -5916,7 +6170,7 @@
     ],
     "published_at": "2026-12-29T08:31:11+00:00",
     "updated_at": "2026-12-31T07:08:06.741589+00:00",
-    "rank_score": 18.3,
+    "rank_score": 17.35,
     "signal_score": 2
   },
   {
@@ -5958,7 +6212,7 @@
     ],
     "published_at": "2026-12-28T00:00:00+00:00",
     "updated_at": "2026-12-29T20:16:16.995648+00:00",
-    "rank_score": 18.23,
+    "rank_score": 17.27,
     "signal_score": 2
   },
   {
@@ -6000,7 +6254,7 @@
     ],
     "published_at": "2026-12-24T05:29:39+00:00",
     "updated_at": "2026-12-26T06:31:34.976398+00:00",
-    "rank_score": 18.2,
+    "rank_score": 17.25,
     "signal_score": 2
   },
   {
@@ -6042,7 +6296,7 @@
     ],
     "published_at": "2026-12-31T00:00:00-05:00",
     "updated_at": "2026-12-31T20:03:48.505519+00:00",
-    "rank_score": 18.09,
+    "rank_score": 17.13,
     "signal_score": 2
   },
   {
@@ -6084,7 +6338,49 @@
     ],
     "published_at": "2026-12-29T08:12:12+00:00",
     "updated_at": "2026-12-31T07:08:06.741589+00:00",
-    "rank_score": 18.04,
+    "rank_score": 17.09,
+    "signal_score": 2
+  },
+  {
+    "id": "6df598163a5f",
+    "title": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
+    "url": "https://arxiv.org/abs/2612.49257",
+    "site": "arxiv.org",
+    "author": "Kiseka, Eden Gilbert; Rugaba, John Paul; Mukiibi, Rogers",
+    "word_count": 140,
+    "summary": "The paper formalizes prior exposure as membership of an address in a language model’s context, distinct from exact recall of its value. Experiments on synthetic English facts show linear probes can distinguish supplied from absent facts after exact recall fails, achieving 0.956 accuracy at 8,000 tokens in Mamba‑370M, slightly above the true answer’s likelihood of 0.952.",
+    "nlp_summary": "When a language model cannot reproduce a fact, should it search its history or report that the user never supplied it? We formalize prior exposure as membership of an address in a context and separate it from exact recall of the associated value. We derive a storage comparison for idealized addresses and a break-even condition for retrieval under false denials. In preliminary experiments on synthetic English facts, linear probes distinguished supplied from absent facts after exact recall failed. In Mamba-370M, it reached $0.956$ at $8{,}000$ tokens, where the true answer's likelihood alone scored $0.952$. These results support a behavioral distinction between exposure and exact recall. They leave open whether a probe can recognize the association independently of residual information about its value.",
+    "final_summary": "The paper formalizes prior exposure as membership of an address in a language model’s context, distinct from exact recall of its value. Experiments on synthetic English facts show linear probes can distinguish supplied from absent facts after exact recall fails, achieving 0.956 accuracy at 8,000 tokens in Mamba‑370M, slightly above the true answer’s likelihood of 0.952.",
+    "summary_source": "groq",
+    "image": null,
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "exposure",
+      "exact",
+      "recall",
+      "language",
+      "model",
+      "prior",
+      "value",
+      "supplied",
+      "facts",
+      "behavioral",
+      "distinction",
+      "results"
+    ],
+    "relevance_score": 28.57,
+    "impact_score": 0.0,
+    "content_type": "research_paper",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "arXiv cs.AI",
+        "url": "https://arxiv.org/abs/2612.49257"
+      }
+    ],
+    "published_at": "2027-01-01T00:00:00-05:00",
+    "updated_at": "2027-01-01T07:30:50.467068+00:00",
+    "rank_score": 16.93,
     "signal_score": 2
   },
   {
@@ -6126,49 +6422,8 @@
     ],
     "published_at": "2026-12-24T02:16:31+00:00",
     "updated_at": "2026-12-26T17:47:50.346342+00:00",
-    "rank_score": 17.59,
+    "rank_score": 16.64,
     "signal_score": 2
-  },
-  {
-    "id": "618e8fb74c6c",
-    "title": "GitHub - anthropics/knowledge-work-plugins: Open source repository of plugins primarily intended for knowledge workers to use in Claude Cowork",
-    "url": "https://github.com/anthropics/knowledge-work-plugins",
-    "site": "github.com",
-    "author": null,
-    "word_count": 829,
-    "summary": "This repository only hosts Anthropic's own plugins. .claude-plugin/marketplace.json is not the list of all Claude plugins. Find plugins at claude.ai/plugins and submit yours at claude.ai/directory/manage. Pull requests here are not actively maintained. Plugins that turn Claude into a specialist for your role, team, and company. Built for Claude Cowork, also compatible with Claude Code. Cowork lets you set the goal and Claude delivers finished, professional work. Plugins let you go further: tell Claude how you like work done, which tools and data to pull from, how to handle critical workflows, and what slash commands to expose — so your team gets better and more consistent outcomes. Each plugin bundles the skills, connectors, slash commands, and sub-agents for a specific job function. Out of the box, they give Claude a strong starting point for helping anyone in that role. The real power comes when you customize them for your company — your tools, your terminology, your processes — so Claude works like it was built for your team.",
-    "nlp_summary": "This repository only hosts Anthropic's own plugins. .claude-plugin/marketplace.json is not the list of all Claude plugins. Find plugins at claude.ai/plugins and submit yours at claude.ai/directory/manage. Pull requests here are not actively maintained. Plugins that turn Claude into a specialist for your role, team, and company. Built for Claude Cowork, also compatible with Claude Code. Cowork lets you set the goal and Claude delivers finished, professional work. Plugins let you go further: tell Claude how you like work done, which tools and data to pull from, how to handle critical workflows, and what slash commands to expose — so your team gets better and more consistent outcomes. Each plugin bundles the skills, connectors, slash commands, and sub-agents for a specific job function. Out of the box, they give Claude a strong starting point for helping anyone in that role. The real power comes when you customize them for your company — your tools, your terminology, your processes — so Claude works like it was built for your team.",
-    "final_summary": null,
-    "category": "AI / Machine Learning",
-    "keywords": [
-      "claude",
-      "plugins",
-      "cowork",
-      "team",
-      "role",
-      "company",
-      "built",
-      "pull",
-      "plugin",
-      "actively",
-      "maintained",
-      "requests"
-    ],
-    "relevance_score": 70.5,
-    "impact_score": 6.0,
-    "content_type": "github_repository",
-    "text_source": "article",
-    "sources": [
-      {
-        "name": "GitHub Trending",
-        "url": "https://github.com/anthropics/knowledge-work-plugins"
-      }
-    ],
-    "published_at": "2026-12-18T04:19:18.436169+00:00",
-    "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 17.39,
-    "signal_score": 2,
-    "image": "https://opengraph.githubassets.com/07942941db9844028e46c0d41dcdcf786ff8250b08e9301fdc7f75f93bdb2321/anthropics/knowledge-work-plugins"
   },
   {
     "id": "ba121cf23efa",
@@ -6209,7 +6464,7 @@
     ],
     "published_at": "2026-12-26T17:47:00.211680+00:00",
     "updated_at": "2026-12-26T17:47:50.346342+00:00",
-    "rank_score": 17.37,
+    "rank_score": 16.42,
     "signal_score": 2
   },
   {
@@ -6251,7 +6506,7 @@
     ],
     "published_at": "2026-12-22T00:00:00-05:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 17.34,
+    "rank_score": 16.39,
     "signal_score": 2
   },
   {
@@ -6293,7 +6548,7 @@
     ],
     "published_at": "2026-12-23T00:00:00-05:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 17.34,
+    "rank_score": 16.38,
     "signal_score": 2
   },
   {
@@ -6335,7 +6590,7 @@
     ],
     "published_at": "2026-12-22T00:00:00+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 17.31,
+    "rank_score": 16.36,
     "signal_score": 2
   },
   {
@@ -6377,7 +6632,7 @@
     ],
     "published_at": "2026-12-21T21:12:59.807455+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 17.25,
+    "rank_score": 16.29,
     "signal_score": 2
   },
   {
@@ -6419,7 +6674,7 @@
     ],
     "published_at": "2026-12-25T18:54:15.153849+00:00",
     "updated_at": "2026-12-25T18:55:12.223340+00:00",
-    "rank_score": 17.09,
+    "rank_score": 16.14,
     "signal_score": 2
   },
   {
@@ -6461,7 +6716,7 @@
     ],
     "published_at": "2026-12-29T00:00:00-05:00",
     "updated_at": "2026-12-29T20:16:16.995648+00:00",
-    "rank_score": 16.94,
+    "rank_score": 15.99,
     "signal_score": 2
   },
   {
@@ -6503,7 +6758,7 @@
     ],
     "published_at": "2026-12-22T06:49:29+00:00",
     "updated_at": "2026-12-24T06:37:23.310956+00:00",
-    "rank_score": 16.45,
+    "rank_score": 15.5,
     "signal_score": 2
   },
   {
@@ -6544,7 +6799,7 @@
     ],
     "published_at": "2026-12-19T06:25:11.519572+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 16.42,
+    "rank_score": 15.46,
     "signal_score": 2,
     "image": "https://opengraph.githubassets.com/a54cd2db1ad0379fedef56aaa82b16083309b7bcd2f77e2355c607605c911e38/anthropics/claude-plugins-official"
   },
@@ -6587,7 +6842,7 @@
     ],
     "published_at": "2026-12-29T09:03:56+00:00",
     "updated_at": "2026-12-31T07:08:06.741589+00:00",
-    "rank_score": 15.99,
+    "rank_score": 15.04,
     "signal_score": 2
   },
   {
@@ -6629,8 +6884,8 @@
     ],
     "published_at": "2026-12-24T02:53:10+00:00",
     "updated_at": "2026-12-28T22:50:06.439878+00:00",
-    "rank_score": 15.95,
-    "signal_score": 2
+    "rank_score": 14.99,
+    "signal_score": 1
   },
   {
     "id": "37fd21d374dd",
@@ -6671,8 +6926,8 @@
     ],
     "published_at": "2026-12-22T00:00:00-05:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 15.67,
-    "signal_score": 2
+    "rank_score": 14.72,
+    "signal_score": 1
   },
   {
     "id": "b22f0f4dfc6c",
@@ -6713,8 +6968,8 @@
     ],
     "published_at": "2026-12-24T00:00:00+00:00",
     "updated_at": "2026-12-26T17:47:50.346342+00:00",
-    "rank_score": 15.23,
-    "signal_score": 2
+    "rank_score": 14.28,
+    "signal_score": 1
   },
   {
     "id": "2ee786b44430",
@@ -6755,8 +7010,8 @@
     ],
     "published_at": "2026-12-24T00:00:00-05:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 15.12,
-    "signal_score": 2
+    "rank_score": 14.17,
+    "signal_score": 1
   },
   {
     "id": "977beba82cdb",
@@ -6797,7 +7052,7 @@
     ],
     "published_at": "2026-12-23T15:42:03+00:00",
     "updated_at": "2026-12-25T18:55:12.223340+00:00",
-    "rank_score": 14.93,
+    "rank_score": 13.97,
     "signal_score": 1
   },
   {
@@ -6839,7 +7094,7 @@
     ],
     "published_at": "2026-12-21T14:49:02+00:00",
     "updated_at": "2026-12-28T22:50:06.439878+00:00",
-    "rank_score": 14.89,
+    "rank_score": 13.93,
     "signal_score": 1
   },
   {
@@ -6881,7 +7136,7 @@
     ],
     "published_at": "2026-12-29T00:00:00+00:00",
     "updated_at": "2026-12-29T07:35:33.199431+00:00",
-    "rank_score": 14.75,
+    "rank_score": 13.8,
     "signal_score": 1
   },
   {
@@ -6923,7 +7178,7 @@
     ],
     "published_at": "2026-12-21T00:00:00-05:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 14.71,
+    "rank_score": 13.76,
     "signal_score": 1
   },
   {
@@ -6965,7 +7220,7 @@
     ],
     "published_at": "2026-12-20T15:45:13.288640+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 14.53,
+    "rank_score": 13.58,
     "signal_score": 1
   },
   {
@@ -7007,7 +7262,7 @@
     ],
     "published_at": "2026-12-28T10:07:07+00:00",
     "updated_at": "2026-12-30T07:04:37.087283+00:00",
-    "rank_score": 14.53,
+    "rank_score": 13.58,
     "signal_score": 1
   },
   {
@@ -7049,7 +7304,7 @@
     ],
     "published_at": "2026-12-26T17:47:00.211489+00:00",
     "updated_at": "2026-12-26T17:47:50.346342+00:00",
-    "rank_score": 14.41,
+    "rank_score": 13.46,
     "signal_score": 1
   },
   {
@@ -7091,7 +7346,7 @@
     ],
     "published_at": "2026-12-25T18:54:15.153701+00:00",
     "updated_at": "2026-12-25T18:55:12.223340+00:00",
-    "rank_score": 14.38,
+    "rank_score": 13.43,
     "signal_score": 1
   },
   {
@@ -7133,49 +7388,8 @@
     ],
     "published_at": "2026-12-24T18:23:35+00:00",
     "updated_at": "2026-12-26T17:47:50.346342+00:00",
-    "rank_score": 14.35,
+    "rank_score": 13.4,
     "signal_score": 1
-  },
-  {
-    "id": "2df8df67d9e5",
-    "title": "GitHub - jamwithai/production-agentic-rag-course",
-    "url": "https://github.com/jamwithai/production-agentic-rag-course",
-    "site": "github.com",
-    "author": null,
-    "word_count": 2424,
-    "summary": "This is a learner-focused project where you'll build a complete research assistant system that automatically fetches academic papers, understands their content, and answers your research questions using advanced RAG techniques. The arXiv Paper Curator will teach you to build a production-grade RAG system using industry best practices. Unlike tutorials that jump straight to vector search, we follow the professional path: master keyword search foundations first, then enhance with vectors for hybrid retrieval. 🎯 The Professional Difference: We build RAG systems the way successful companies do - solid search foundations enhanced with AI, not AI-first approaches that ignore search fundamentals. By the end of this course, you'll have your own AI research assistant and the deep technical skills to build production RAG systems for any domain. Key Innovations in Week 7: # 2. Configure environment (IMPORTANT!) # arXiv API, and service connections. Defaults work out of the box.",
-    "nlp_summary": "This is a learner-focused project where you'll build a complete research assistant system that automatically fetches academic papers, understands their content, and answers your research questions using advanced RAG techniques. The arXiv Paper Curator will teach you to build a production-grade RAG system using industry best practices. Unlike tutorials that jump straight to vector search, we follow the professional path: master keyword search foundations first, then enhance with vectors for hybrid retrieval. 🎯 The Professional Difference: We build RAG systems the way successful companies do - solid search foundations enhanced with AI, not AI-first approaches that ignore search fundamentals. By the end of this course, you'll have your own AI research assistant and the deep technical skills to build production RAG systems for any domain. Key Innovations in Week 7: # 2. Configure environment (IMPORTANT!) # arXiv API, and service connections. Defaults work out of the box.",
-    "final_summary": null,
-    "category": "AI / Machine Learning",
-    "keywords": [
-      "rag",
-      "box",
-      "defaults",
-      "production",
-      "build",
-      "course",
-      "innovations",
-      "key",
-      "week",
-      "arxiv",
-      "research",
-      "agentic"
-    ],
-    "relevance_score": 64.65,
-    "impact_score": 6.0,
-    "content_type": "github_repository",
-    "text_source": "article",
-    "sources": [
-      {
-        "name": "GitHub Trending",
-        "url": "https://github.com/jamwithai/production-agentic-rag-course"
-      }
-    ],
-    "published_at": "2026-12-18T04:19:18.437176+00:00",
-    "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 13.88,
-    "signal_score": 1,
-    "image": "https://opengraph.githubassets.com/5554353b3e73f95318f15ddd9f243a90988674719e7ac1ff467d7230d040f121/jamwithai/production-agentic-rag-course"
   },
   {
     "id": "e32dbc603665",
@@ -7216,7 +7430,7 @@
     ],
     "published_at": "2026-12-21T21:12:59.806881+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 13.77,
+    "rank_score": 12.81,
     "signal_score": 1
   },
   {
@@ -7258,7 +7472,7 @@
     ],
     "published_at": "2026-12-25T00:00:00+00:00",
     "updated_at": "2026-12-26T06:31:34.976398+00:00",
-    "rank_score": 13.71,
+    "rank_score": 12.75,
     "signal_score": 1
   },
   {
@@ -7300,7 +7514,7 @@
     ],
     "published_at": "2026-12-22T00:00:00+00:00",
     "updated_at": "2026-12-26T06:31:34.976398+00:00",
-    "rank_score": 13.25,
+    "rank_score": 12.3,
     "signal_score": 1
   },
   {
@@ -7342,7 +7556,7 @@
     ],
     "published_at": "2026-12-23T08:30:55+00:00",
     "updated_at": "2026-12-26T17:47:50.346342+00:00",
-    "rank_score": 13.14,
+    "rank_score": 12.18,
     "signal_score": 1
   },
   {
@@ -7384,7 +7598,7 @@
     ],
     "published_at": "2026-12-28T22:49:45.849356+00:00",
     "updated_at": "2026-12-28T22:50:06.439878+00:00",
-    "rank_score": 12.98,
+    "rank_score": 12.03,
     "signal_score": 1
   },
   {
@@ -7426,7 +7640,7 @@
     ],
     "published_at": "2026-12-21T05:08:48+00:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 12.95,
+    "rank_score": 12.0,
     "signal_score": 1
   },
   {
@@ -7468,7 +7682,7 @@
     ],
     "published_at": "2026-12-21T00:00:00-05:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 12.63,
+    "rank_score": 11.67,
     "signal_score": 1
   },
   {
@@ -7510,7 +7724,7 @@
     ],
     "published_at": "2026-12-31T00:00:00-05:00",
     "updated_at": "2026-12-31T20:03:48.505519+00:00",
-    "rank_score": 12.33,
+    "rank_score": 11.38,
     "signal_score": 1
   },
   {
@@ -7552,7 +7766,7 @@
     ],
     "published_at": "2026-12-21T00:00:00-05:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 12.29,
+    "rank_score": 11.34,
     "signal_score": 1
   },
   {
@@ -7594,7 +7808,7 @@
     ],
     "published_at": "2026-12-29T00:00:00-05:00",
     "updated_at": "2026-12-30T07:04:37.087283+00:00",
-    "rank_score": 12.17,
+    "rank_score": 11.21,
     "signal_score": 1
   },
   {
@@ -7636,7 +7850,7 @@
     ],
     "published_at": "2026-12-23T15:02:56+00:00",
     "updated_at": "2026-12-27T18:11:20.547584+00:00",
-    "rank_score": 12.11,
+    "rank_score": 11.15,
     "signal_score": 1
   },
   {
@@ -7678,7 +7892,7 @@
     ],
     "published_at": "2026-12-28T00:00:00+00:00",
     "updated_at": "2026-12-28T22:50:06.439878+00:00",
-    "rank_score": 12.07,
+    "rank_score": 11.11,
     "signal_score": 1
   },
   {
@@ -7720,7 +7934,7 @@
     ],
     "published_at": "2026-12-24T08:42:41+00:00",
     "updated_at": "2026-12-26T06:31:34.976398+00:00",
-    "rank_score": 12.01,
+    "rank_score": 11.06,
     "signal_score": 1
   },
   {
@@ -7762,7 +7976,7 @@
     ],
     "published_at": "2026-12-22T00:00:00+00:00",
     "updated_at": "2026-12-25T06:49:54.757781+00:00",
-    "rank_score": 11.78,
+    "rank_score": 10.82,
     "signal_score": 1
   },
   {
@@ -7804,7 +8018,7 @@
     ],
     "published_at": "2026-12-25T18:54:15.153771+00:00",
     "updated_at": "2026-12-25T18:55:12.223340+00:00",
-    "rank_score": 11.75,
+    "rank_score": 10.8,
     "signal_score": 1
   },
   {
@@ -7846,7 +8060,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 11.73,
+    "rank_score": 10.78,
     "signal_score": 1
   },
   {
@@ -7887,51 +8101,9 @@
     ],
     "published_at": "2026-12-19T06:25:11.518609+00:00",
     "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 11.64,
+    "rank_score": 10.68,
     "signal_score": 1,
     "image": "https://opengraph.githubassets.com/e72142162364235291d635822db0ec66e94598bbf293e92752b2f39799e3e1cf/NVIDIA/physicsnemo"
-  },
-  {
-    "id": "f6a07373e18d",
-    "title": "Introducing GPT-Live-1.2 with full-duplex video",
-    "url": "https://openai.com/index/introducing-gpt-live-1-2/",
-    "site": "openai.com",
-    "author": null,
-    "word_count": 1451,
-    "summary": "OpenAI released GPT‑Live‑1.2, adding full‑duplex video so the model can listen, speak, and see simultaneously. It is the default voice model for Plus, Pro, Business, and Enterprise ChatGPT users and is available in the OpenAI API. The update improves voice benchmarks and safety scores over GPT‑Live‑1.1.",
-    "nlp_summary": "With GPT‑Live‑1.2, ChatGPT can listen, speak, and see all at once with the same natural back-and-forth you're used to with earlier GPT‑Live models. Live video is particularly useful for things like step-by-step guidance, proactive feedback, and translating written text. GPT‑Live‑1.2 is now the default voice model for Plus, Pro, Business, and Enterprise users in ChatGPT, and includes live video and screen sharing on iOS and Android. GPT‑Live‑1.2 Quip is the default voice model for Free and Go users in ChatGPT. Developers can now use GPT‑Live‑1.2 in the OpenAI API, including full-duplex video capabilities. GPT‑Live‑1 introduced a full-duplex audio architecture, allowing the model to listen and speak at the same time. GPT‑Live‑1.2 extends this architecture to live video — enabling the model to listen, speak, and see all at once. GPT‑Live‑1.2 also scored higher than every other model on 4 out of 5 voice benchmarks. To share your screen, open the + menu during a voice conversation and select \"Share screen.\" GPT‑Live‑1.2 with live video is available in the OpenAI API, enabling developers to build voice agents that can hear, speak, and see at the same time. Similarly, GPT‑Live‑1.2 with live video can help people who are blind or have low vision navigate the world more independently. GPT‑Live‑1.2 outperformed GPT‑Live‑1.1 on most of our audio safety evaluations. GPT‑Live‑1.2 Quip was broadly on par with the safety performance of GPT‑Live‑1.1 Quip. You can read more about safety testing in the GPT‑Live 1.2 system card(opens in a new window). GPT‑Live‑1.2 is now the default voice model in ChatGPT, Codex, and Dots for all Plus, Pro, Business, and Enterprise users. GPT‑Live‑1.2 Quip is now the default voice model for Free and Go users in ChatGPT. Live video and screen sharing are now available in ChatGPT on iOS and Android for all Plus, Pro, Business, and Enterprise users. Developers can build with GPT‑Live‑1.2 in the OpenAI API.",
-    "final_summary": "OpenAI released GPT‑Live‑1.2, adding full‑duplex video so the model can listen, speak, and see simultaneously. It is the default voice model for Plus, Pro, Business, and Enterprise ChatGPT users and is available in the OpenAI API. The update improves voice benchmarks and safety scores over GPT‑Live‑1.1.",
-    "summary_source": "groq",
-    "category": "AI / Machine Learning",
-    "keywords": [
-      "live",
-      "gpt",
-      "video",
-      "chatgpt",
-      "voice",
-      "model",
-      "step",
-      "screen",
-      "users",
-      "safety",
-      "time",
-      "duplex"
-    ],
-    "relevance_score": 49.8,
-    "impact_score": 23.0,
-    "content_type": "news_article",
-    "text_source": "article",
-    "sources": [
-      {
-        "name": "Hacker News (AI)",
-        "url": "https://openai.com/index/introducing-gpt-live-1-2/"
-      }
-    ],
-    "published_at": "2026-12-18T00:00:00+00:00",
-    "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 11.41,
-    "signal_score": 1,
-    "image": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&h=900&fit=fill"
   },
   {
     "id": "4aaa4a118c30",
@@ -7972,7 +8144,7 @@
     ],
     "published_at": "2026-12-21T00:00:00-05:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 11.39,
+    "rank_score": 10.44,
     "signal_score": 1
   },
   {
@@ -8014,7 +8186,7 @@
     ],
     "published_at": "2026-12-27T00:00:00+00:00",
     "updated_at": "2026-12-30T07:04:37.087283+00:00",
-    "rank_score": 11.33,
+    "rank_score": 10.37,
     "signal_score": 1
   },
   {
@@ -8056,7 +8228,7 @@
     ],
     "published_at": "2026-12-20T15:45:13.289336+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 11.24,
+    "rank_score": 10.29,
     "signal_score": 1
   },
   {
@@ -8098,7 +8270,7 @@
     ],
     "published_at": "2026-12-30T00:00:00+00:00",
     "updated_at": "2026-12-30T19:48:39.594773+00:00",
-    "rank_score": 11.11,
+    "rank_score": 10.15,
     "signal_score": 1
   },
   {
@@ -8140,7 +8312,7 @@
     ],
     "published_at": "2026-12-22T00:00:00+00:00",
     "updated_at": "2026-12-27T18:11:20.547584+00:00",
-    "rank_score": 10.79,
+    "rank_score": 9.83,
     "signal_score": 1
   },
   {
@@ -8182,7 +8354,7 @@
     ],
     "published_at": "2026-12-22T00:00:00+00:00",
     "updated_at": "2026-12-24T06:37:23.310956+00:00",
-    "rank_score": 10.77,
+    "rank_score": 9.81,
     "signal_score": 1
   },
   {
@@ -8224,7 +8396,7 @@
     ],
     "published_at": "2026-12-21T15:38:50+00:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 10.7,
+    "rank_score": 9.74,
     "signal_score": 1
   },
   {
@@ -8266,7 +8438,7 @@
     ],
     "published_at": "2026-12-24T00:00:00+00:00",
     "updated_at": "2026-12-26T06:31:34.976398+00:00",
-    "rank_score": 10.65,
+    "rank_score": 9.7,
     "signal_score": 1
   },
   {
@@ -8308,7 +8480,7 @@
     ],
     "published_at": "2026-12-23T00:00:00-05:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 10.44,
+    "rank_score": 9.48,
     "signal_score": 1
   },
   {
@@ -8350,7 +8522,7 @@
     ],
     "published_at": "2026-12-29T00:00:00+00:00",
     "updated_at": "2026-12-30T07:04:37.087283+00:00",
-    "rank_score": 10.35,
+    "rank_score": 9.4,
     "signal_score": 1
   },
   {
@@ -8392,7 +8564,7 @@
     ],
     "published_at": "2026-12-29T00:00:00-05:00",
     "updated_at": "2026-12-29T20:16:16.995648+00:00",
-    "rank_score": 10.27,
+    "rank_score": 9.31,
     "signal_score": 1
   },
   {
@@ -8434,7 +8606,7 @@
     ],
     "published_at": "2026-12-22T11:30:26+00:00",
     "updated_at": "2026-12-27T18:11:20.547584+00:00",
-    "rank_score": 10.22,
+    "rank_score": 9.26,
     "signal_score": 1
   },
   {
@@ -8476,7 +8648,7 @@
     ],
     "published_at": "2026-12-22T00:00:00+00:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 9.63,
+    "rank_score": 8.68,
     "signal_score": 1
   },
   {
@@ -8518,7 +8690,7 @@
     ],
     "published_at": "2026-12-25T00:00:00+00:00",
     "updated_at": "2026-12-26T06:31:34.976398+00:00",
-    "rank_score": 9.1,
+    "rank_score": 8.14,
     "signal_score": 1
   },
   {
@@ -8560,7 +8732,7 @@
     ],
     "published_at": "2026-12-22T17:39:02+00:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 8.86,
+    "rank_score": 7.9,
     "signal_score": 1
   },
   {
@@ -8602,7 +8774,7 @@
     ],
     "published_at": "2026-12-29T00:07:12+00:00",
     "updated_at": "2026-12-31T07:08:06.741589+00:00",
-    "rank_score": 8.77,
+    "rank_score": 7.81,
     "signal_score": 1
   },
   {
@@ -8644,7 +8816,7 @@
     ],
     "published_at": "2026-12-24T00:00:00-05:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 8.74,
+    "rank_score": 7.79,
     "signal_score": 1
   },
   {
@@ -8686,7 +8858,7 @@
     ],
     "published_at": "2026-12-22T00:00:00+00:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 8.63,
+    "rank_score": 7.67,
     "signal_score": 1
   },
   {
@@ -8728,7 +8900,7 @@
     ],
     "published_at": "2026-12-22T19:32:14.894699+00:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 8.48,
+    "rank_score": 7.52,
     "signal_score": 1
   },
   {
@@ -8770,50 +8942,8 @@
     ],
     "published_at": "2026-12-22T08:48:18+00:00",
     "updated_at": "2026-12-27T06:21:27.744301+00:00",
-    "rank_score": 8.41,
+    "rank_score": 7.46,
     "signal_score": 1
-  },
-  {
-    "id": "7b618dbad994",
-    "title": "Is The AI Takeover Just Six Months Away?",
-    "url": "https://www.theatlantic.com/technology/2026/12/last-normal-year-ai-2027/689809/?gift=dCLJQo7raRWHqQW8Ryo_1OHGBRJuYSC1Y9mHZUZsINA",
-    "site": "theatlantic.com",
-    "author": null,
-    "word_count": 0,
-    "summary": "AI models now excel in coding and hacking, and companies are using coding bots to accelerate the development of future AI models. This shift is disrupting entry‑level software engineering jobs, a sign that broader economic impacts may follow. Some analysts predict the next few years could be “downright apocalyptic.”",
-    "nlp_summary": "The early signs of catastrophic predictions against AI have started to show. AI models now excel in coding and hacking, and companies are now using coding bots to rapidly accelerate the development of future, even more capable AI models. The technology is upending the job market for entry-level software engineers, a precursor for the rest of the economy. The next few years are predicted to be downright apocalyptic.",
-    "final_summary": "AI models now excel in coding and hacking, and companies are using coding bots to accelerate the development of future AI models. This shift is disrupting entry‑level software engineering jobs, a sign that broader economic impacts may follow. Some analysts predict the next few years could be “downright apocalyptic.”",
-    "summary_source": "groq",
-    "category": "AI / Machine Learning",
-    "keywords": [
-      "apocalyptic",
-      "downright",
-      "predicted",
-      "years",
-      "ai takeover",
-      "away",
-      "just",
-      "months",
-      "ai started",
-      "catastrophic",
-      "early",
-      "predictions"
-    ],
-    "relevance_score": 60.12,
-    "impact_score": 0.0,
-    "content_type": null,
-    "text_source": "feed_summary",
-    "sources": [
-      {
-        "name": "TLDR AI",
-        "url": "https://www.theatlantic.com/technology/2026/12/last-normal-year-ai-2027/689809/?gift=dCLJQo7raRWHqQW8Ryo_1OHGBRJuYSC1Y9mHZUZsINA"
-      }
-    ],
-    "published_at": "2026-12-18T00:00:00+00:00",
-    "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 8.4,
-    "signal_score": 1,
-    "image": null
   },
   {
     "id": "c3ab9206bcba",
@@ -8854,7 +8984,7 @@
     ],
     "published_at": "2026-12-25T00:00:00-05:00",
     "updated_at": "2026-12-25T18:55:12.223340+00:00",
-    "rank_score": 8.34,
+    "rank_score": 7.39,
     "signal_score": 1
   },
   {
@@ -8896,7 +9026,7 @@
     ],
     "published_at": "2026-12-23T00:00:00+00:00",
     "updated_at": "2026-12-24T06:37:23.310956+00:00",
-    "rank_score": 8.09,
+    "rank_score": 7.13,
     "signal_score": 1
   },
   {
@@ -8938,7 +9068,7 @@
     ],
     "published_at": "2026-12-20T00:00:00+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 7.63,
+    "rank_score": 6.68,
     "signal_score": 1
   },
   {
@@ -8980,7 +9110,7 @@
     ],
     "published_at": "2026-12-23T00:00:00+00:00",
     "updated_at": "2026-12-25T06:49:54.757781+00:00",
-    "rank_score": 7.59,
+    "rank_score": 6.63,
     "signal_score": 1
   },
   {
@@ -9022,7 +9152,7 @@
     ],
     "published_at": "2026-12-23T17:37:18+00:00",
     "updated_at": "2026-12-28T22:50:06.439878+00:00",
-    "rank_score": 7.44,
+    "rank_score": 6.49,
     "signal_score": 1
   },
   {
@@ -9064,7 +9194,7 @@
     ],
     "published_at": "2026-12-23T00:00:00+00:00",
     "updated_at": "2026-12-25T06:49:54.757781+00:00",
-    "rank_score": 7.3,
+    "rank_score": 6.35,
     "signal_score": 1
   },
   {
@@ -9106,49 +9236,8 @@
     ],
     "published_at": "2026-12-21T18:48:11+00:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 7.13,
+    "rank_score": 6.17,
     "signal_score": 1
-  },
-  {
-    "id": "0c42f57d5906",
-    "title": "GitHub - MemPalace/mempalace: The best-benchmarked open-source AI memory system. And it's free.",
-    "url": "https://github.com/MemPalace/mempalace",
-    "site": "github.com",
-    "author": null,
-    "word_count": 2272,
-    "summary": "Verbatim storage, pluggable backend, 96.6% R@5 raw on LongMemEval — zero API calls. MemPalace has no other official websites. The only official sources are this GitHub repository, the PyPI package, and the docs at mempalaceofficial.com. Any other domain (including .tech, .net, or other .com variants) is an impostor and may distribute malware. Use the Claude Code retention setup checklist. MemPalace stores your conversation history as verbatim text and retrieves it with semantic search. It does not summarize, extract, or paraphrase. The index is structured — people and projects become wings, topics become rooms, and original content lives in drawers — so searches can be scoped rather than run against a flat corpus. the system. Nothing leaves your machine unless you opt in. Architecture, concepts, and mining flows: mempalaceofficial.com/concepts/the-palace. Install the MemPalace skills first, then ask your coding agent to set up MemPalace.",
-    "nlp_summary": "Verbatim storage, pluggable backend, 96.6% R@5 raw on LongMemEval — zero API calls. MemPalace has no other official websites. The only official sources are this GitHub repository, the PyPI package, and the docs at mempalaceofficial.com. Any other domain (including .tech, .net, or other .com variants) is an impostor and may distribute malware. Use the Claude Code retention setup checklist. MemPalace stores your conversation history as verbatim text and retrieves it with semantic search. It does not summarize, extract, or paraphrase. The index is structured — people and projects become wings, topics become rooms, and original content lives in drawers — so searches can be scoped rather than run against a flat corpus. the system. Nothing leaves your machine unless you opt in. Architecture, concepts, and mining flows: mempalaceofficial.com/concepts/the-palace. Install the MemPalace skills first, then ask your coding agent to set up MemPalace.",
-    "final_summary": null,
-    "category": "Software Engineering",
-    "keywords": [
-      "mempalace",
-      "official",
-      "com",
-      "websites",
-      "mempalaceofficial",
-      "concepts",
-      "github",
-      "verbatim",
-      "does",
-      "extract",
-      "leaves",
-      "machine"
-    ],
-    "relevance_score": 50.0,
-    "impact_score": 11.0,
-    "content_type": "github_repository",
-    "text_source": "article",
-    "sources": [
-      {
-        "name": "GitHub Trending",
-        "url": "https://github.com/MemPalace/mempalace"
-      }
-    ],
-    "published_at": "2026-12-18T04:46:23.768623+00:00",
-    "updated_at": "2026-12-18T04:46:36.923229+00:00",
-    "rank_score": 7.13,
-    "signal_score": 1,
-    "image": "https://opengraph.githubassets.com/6e32493fff7009a1501805a717572c85b0b4f9fd43c10e2f07445fd2cd7c14ce/MemPalace/mempalace"
   },
   {
     "id": "93499cf08ecc",
@@ -9189,7 +9278,7 @@
     ],
     "published_at": "2026-12-21T04:07:13+00:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 7.02,
+    "rank_score": 6.07,
     "signal_score": 1
   },
   {
@@ -9231,7 +9320,7 @@
     ],
     "published_at": "2026-12-29T00:00:00+00:00",
     "updated_at": "2026-12-31T07:08:06.741589+00:00",
-    "rank_score": 6.53,
+    "rank_score": 5.57,
     "signal_score": 1
   },
   {
@@ -9273,7 +9362,7 @@
     ],
     "published_at": "2026-12-21T00:00:00-05:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 6.51,
+    "rank_score": 5.55,
     "signal_score": 1
   },
   {
@@ -9315,7 +9404,7 @@
     ],
     "published_at": "2026-12-21T00:00:00-05:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 6.43,
+    "rank_score": 5.47,
     "signal_score": 1
   },
   {
@@ -9357,7 +9446,7 @@
     ],
     "published_at": "2026-12-23T00:00:00+00:00",
     "updated_at": "2026-12-24T06:37:23.310956+00:00",
-    "rank_score": 6.27,
+    "rank_score": 5.32,
     "signal_score": 1
   },
   {
@@ -9399,7 +9488,7 @@
     ],
     "published_at": "2026-12-21T12:11:29+00:00",
     "updated_at": "2026-12-27T18:11:20.547584+00:00",
-    "rank_score": 6.26,
+    "rank_score": 5.31,
     "signal_score": 1
   },
   {
@@ -9441,50 +9530,8 @@
     ],
     "published_at": "2026-12-24T00:00:00-05:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 6.19,
+    "rank_score": 5.24,
     "signal_score": 1
-  },
-  {
-    "id": "8526c3b6e8b4",
-    "title": "Experience Is Not Evidence: Toward Evidence-Governed Memory for Clinical Diagnostic Agents",
-    "url": "https://arxiv.org/abs/2612.27408",
-    "site": "arxiv.org",
-    "author": "Xu, Zijian; Chen, Hongyu; Hussain, Tahmid; Xu, Qi; Hasan, Md Mahmudul; Liu, Mei",
-    "word_count": 207,
-    "summary": "EviMem is a framework that separates case‑level experience formation from cross‑patient reuse qualification for self‑evolving clinical diagnostic agents. After each diagnosis, the agent evaluates candidate memories by comparing outcomes with and without them across disjoint cases; only empirically supported memories enter the Active bank. On MedDialogRubrics, EviMem improves diagnostic accuracy to 61.87%, outperforming raw experience by 5.80 percentage points.",
-    "nlp_summary": "Self-evolving LLM-based medical agents promise to improve as patient encounters accumulate. Memory is central to this process, allowing lessons from completed encounters to persist beyond the cases that produced them. Yet experience is not evidence, and a case-derived lesson does not earn authority to guide subsequent patients merely because it can be stored or retrieved. We therefore propose EviMem (Empirically Informed Experience Memory), a framework for moving self-evolving clinical diagnostic agents toward evidence-governed memory by separating case-level experience formation from cross-patient reuse qualification. After completing each diagnosis, the agent reflects on the patient's clinical trajectory and organizes the resulting case-derived experience into candidate memories. Each candidate is evaluated by comparing diagnostic outcomes with and without the memory across patient-disjoint eligible cases. Candidates with sufficient empirical support enter the Active memory bank. At inference, only applicable Active memories may guide diagnostic inquiry, while the final diagnosis remains grounded in current-patient observations. On MedDialogRubrics, EviMem achieves a diagnostic Accuracy of 61.87%, outperforming Raw Experience by 5.80 percentage points. In an independent accumulation analysis, Accuracy increases from 52.3% with 250 Source cases to 57.2% with 1,000 Source cases, indicating an overall improvement as qualified experience accumulates. These findings support cross-patient outcome qualification as a practical step toward evidence-governed experience reuse.",
-    "final_summary": "EviMem is a framework that separates case‑level experience formation from cross‑patient reuse qualification for self‑evolving clinical diagnostic agents. After each diagnosis, the agent evaluates candidate memories by comparing outcomes with and without them across disjoint cases; only empirically supported memories enter the Active bank. On MedDialogRubrics, EviMem improves diagnostic accuracy to 61.87%, outperforming raw experience by 5.80 percentage points.",
-    "summary_source": "groq",
-    "category": "AI / Machine Learning",
-    "keywords": [
-      "memory",
-      "experience",
-      "evidence",
-      "patient",
-      "diagnostic",
-      "cases",
-      "agents",
-      "governed",
-      "clinical",
-      "case",
-      "support",
-      "encounters"
-    ],
-    "relevance_score": 34.39,
-    "impact_score": 32.0,
-    "content_type": "research_paper",
-    "text_source": "article",
-    "sources": [
-      {
-        "name": "arXiv cs.AI",
-        "url": "https://arxiv.org/abs/2612.27408"
-      }
-    ],
-    "published_at": "2026-12-18T00:00:00-05:00",
-    "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 6.18,
-    "signal_score": 1,
-    "image": null
   },
   {
     "id": "77f0f2fb13e8",
@@ -9525,7 +9572,7 @@
     ],
     "published_at": "2026-12-22T04:39:07+00:00",
     "updated_at": "2026-12-27T18:11:20.547584+00:00",
-    "rank_score": 6.1,
+    "rank_score": 5.14,
     "signal_score": 1
   },
   {
@@ -9567,7 +9614,7 @@
     ],
     "published_at": "2026-12-22T19:32:14.894156+00:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 5.89,
+    "rank_score": 4.94,
     "signal_score": 1
   },
   {
@@ -9609,7 +9656,7 @@
     ],
     "published_at": "2026-12-22T19:32:14.894989+00:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 5.82,
+    "rank_score": 4.87,
     "signal_score": 1
   },
   {
@@ -9651,7 +9698,7 @@
     ],
     "published_at": "2026-12-23T00:00:00+00:00",
     "updated_at": "2026-12-25T06:49:54.757781+00:00",
-    "rank_score": 5.57,
+    "rank_score": 4.61,
     "signal_score": 1
   },
   {
@@ -9693,7 +9740,7 @@
     ],
     "published_at": "2026-12-22T07:15:58+00:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 5.53,
+    "rank_score": 4.58,
     "signal_score": 1
   },
   {
@@ -9735,7 +9782,7 @@
     ],
     "published_at": "2026-12-24T19:02:42.017127+00:00",
     "updated_at": "2026-12-25T06:49:54.757781+00:00",
-    "rank_score": 5.4,
+    "rank_score": 4.44,
     "signal_score": 1
   },
   {
@@ -9777,49 +9824,8 @@
     ],
     "published_at": "2026-12-21T11:13:14+00:00",
     "updated_at": "2026-12-27T18:11:20.547584+00:00",
-    "rank_score": 4.96,
+    "rank_score": 4.01,
     "signal_score": 1
-  },
-  {
-    "id": "48e2323d9000",
-    "title": "GitHub - BitterSecurity/Decepticon: Autonomous Hacking Agent for Red Team",
-    "url": "https://github.com/BitterSecurity/Decepticon",
-    "site": "github.com",
-    "author": null,
-    "word_count": 1636,
-    "summary": "What you can install: The latest final OSS release provides the terminal CLI and its Docker Compose stack. The Rust runtime is an opt-in source preview. The new native desktop app and upcoming self-hosted web workspace are not part of the current OSS installer. Let us guess — it runs nmap and writes a report.\" The desktop app is taking longer than I thought. In the meantime, I figured I'd release the web app we used to charge for as a free, self-hosted Docker image. The web workspace brings the terminal, browser, Ghidra, and BloodHound together in one place. You can watch the agents use them live, right from your browser. These commands install the current OSS release. The launcher starts the services on your machine with Docker Compose and opens the terminal CLI. Prerequisites: Docker and Docker Compose v2. Supported on macOS (Apple Silicon + Intel), Linux (amd64 + arm64), and Windows (amd64 + arm64) — native via PowerShell or via WSL2 (Ubuntu / Kali). The default start brings up the local core services (LiteLLM, PostgreSQL, Neo4j, Skillogy, LangGraph, and sandbox) and launches the terminal CLI. Specialist workloads (BloodHound CE, Sliver C2, REA/Ghidra) start on demand. the selected command; aliases also appear in help and autocomplete. of the current line. Use /queue to review waiting messages before /new. arguments. and upgrade behavior. After starting Decepticon, register its MCP server in your coding agent: tool workflow, and source installation path.",
-    "nlp_summary": "What you can install: The latest final OSS release provides the terminal CLI and its Docker Compose stack. The Rust runtime is an opt-in source preview. The new native desktop app and upcoming self-hosted web workspace are not part of the current OSS installer. Let us guess — it runs nmap and writes a report.\" The desktop app is taking longer than I thought. In the meantime, I figured I'd release the web app we used to charge for as a free, self-hosted Docker image. The web workspace brings the terminal, browser, Ghidra, and BloodHound together in one place. You can watch the agents use them live, right from your browser. These commands install the current OSS release. The launcher starts the services on your machine with Docker Compose and opens the terminal CLI. Prerequisites: Docker and Docker Compose v2. Supported on macOS (Apple Silicon + Intel), Linux (amd64 + arm64), and Windows (amd64 + arm64) — native via PowerShell or via WSL2 (Ubuntu / Kali). The default start brings up the local core services (LiteLLM, PostgreSQL, Neo4j, Skillogy, LangGraph, and sandbox) and launches the terminal CLI. Specialist workloads (BloodHound CE, Sliver C2, REA/Ghidra) start on demand. the selected command; aliases also appear in help and autocomplete. of the current line. Use /queue to review waiting messages before /new. arguments. and upgrade behavior. After starting Decepticon, register its MCP server in your coding agent: tool workflow, and source installation path.",
-    "final_summary": null,
-    "category": "Systems / Infrastructure",
-    "keywords": [
-      "docker",
-      "terminal",
-      "compose",
-      "oss",
-      "release",
-      "current",
-      "web",
-      "cli",
-      "app",
-      "browser",
-      "install",
-      "source"
-    ],
-    "relevance_score": 49.69,
-    "impact_score": 6.0,
-    "content_type": "github_repository",
-    "text_source": "article",
-    "sources": [
-      {
-        "name": "GitHub Trending",
-        "url": "https://github.com/BitterSecurity/Decepticon"
-      }
-    ],
-    "published_at": "2026-12-18T04:19:18.435175+00:00",
-    "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 4.9,
-    "signal_score": 1,
-    "image": "https://opengraph.githubassets.com/766a3c6b9f3cc02a5f03ec83b34cdc660e0019247090fcf393b7f218bd2a6d53/BitterSecurity/Decepticon"
   },
   {
     "id": "186b778d2711",
@@ -9860,7 +9866,7 @@
     ],
     "published_at": "2026-12-23T08:59:46+00:00",
     "updated_at": "2026-12-27T18:11:20.547584+00:00",
-    "rank_score": 4.55,
+    "rank_score": 3.59,
     "signal_score": 1
   },
   {
@@ -9902,7 +9908,7 @@
     ],
     "published_at": "2026-12-21T19:52:37+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 4.53,
+    "rank_score": 3.58,
     "signal_score": 1
   },
   {
@@ -9944,49 +9950,8 @@
     ],
     "published_at": "2026-12-25T00:00:00-05:00",
     "updated_at": "2026-12-25T18:55:12.223340+00:00",
-    "rank_score": 4.41,
+    "rank_score": 3.45,
     "signal_score": 1
-  },
-  {
-    "id": "8649cf995c26",
-    "title": "GitHub - apache/superset: Apache Superset is a Data Visualization and Data Exploration Platform",
-    "url": "https://github.com/apache/superset",
-    "site": "github.com",
-    "author": null,
-    "word_count": 539,
-    "summary": "A modern, enterprise-ready business intelligence web application. - User Guide — For analysts and business users. Explore data, build charts, create dashboards, and connect databases. - Administrator Guide — Install, configure, and operate Superset. Covers security, scaling, and database drivers. - Developer Guide — Contribute to Superset or build on its REST API and extension framework. Superset can replace or augment proprietary business intelligence tools for many teams. Superset integrates well with a variety of data sources. Superset provides: - A wide array of beautiful visualizations to showcase your data, ranging from simple bar charts to geospatial visualizations Superset can query data from any SQL-speaking datastore or data engine (Presto, Trino, Athena, and more) that has a Python DB-API driver and a SQLAlchemy dialect. Here are some of the major database solutions that are supported: A more comprehensive list of supported databases along with the configuration instructions can be found here. Want to add support for your datastore or data engine? Read more here about the technical requirements. Try out Superset's quickstart guide or learn about the options for production deployments.",
-    "nlp_summary": "A modern, enterprise-ready business intelligence web application. - User Guide — For analysts and business users. Explore data, build charts, create dashboards, and connect databases. - Administrator Guide — Install, configure, and operate Superset. Covers security, scaling, and database drivers. - Developer Guide — Contribute to Superset or build on its REST API and extension framework. Superset can replace or augment proprietary business intelligence tools for many teams. Superset integrates well with a variety of data sources. Superset provides: - A wide array of beautiful visualizations to showcase your data, ranging from simple bar charts to geospatial visualizations Superset can query data from any SQL-speaking datastore or data engine (Presto, Trino, Athena, and more) that has a Python DB-API driver and a SQLAlchemy dialect. Here are some of the major database solutions that are supported: A more comprehensive list of supported databases along with the configuration instructions can be found here. Want to add support for your datastore or data engine? Read more here about the technical requirements. Try out Superset's quickstart guide or learn about the options for production deployments.",
-    "final_summary": null,
-    "category": "Data / Databases",
-    "keywords": [
-      "superset",
-      "data",
-      "guide",
-      "intelligence",
-      "read",
-      "requirements",
-      "technical",
-      "apache",
-      "datastore",
-      "engine",
-      "supported",
-      "databases"
-    ],
-    "relevance_score": 48.73,
-    "impact_score": 6.0,
-    "content_type": "github_repository",
-    "text_source": "article",
-    "sources": [
-      {
-        "name": "GitHub Trending",
-        "url": "https://github.com/apache/superset"
-      }
-    ],
-    "published_at": "2026-12-18T04:19:18.438141+00:00",
-    "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 4.33,
-    "signal_score": 1,
-    "image": "https://repository-images.githubusercontent.com/39464018/58649580-eca4-11ea-844d-c2ddca24b226"
   },
   {
     "id": "8680104124cf",
@@ -10027,7 +9992,7 @@
     ],
     "published_at": "2026-12-23T09:34:30+00:00",
     "updated_at": "2026-12-28T22:50:06.439878+00:00",
-    "rank_score": 4.3,
+    "rank_score": 3.35,
     "signal_score": 1
   },
   {
@@ -10069,7 +10034,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 3.96,
+    "rank_score": 3.0,
     "signal_score": 1
   },
   {
@@ -10111,7 +10076,7 @@
     ],
     "published_at": "2026-12-22T00:00:00-05:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 3.81,
+    "rank_score": 2.86,
     "signal_score": 1
   },
   {
@@ -10153,7 +10118,7 @@
     ],
     "published_at": "2026-12-23T18:15:10+00:00",
     "updated_at": "2026-12-25T18:55:12.223340+00:00",
-    "rank_score": 3.78,
+    "rank_score": 2.83,
     "signal_score": 1
   },
   {
@@ -10195,7 +10160,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 3.42,
+    "rank_score": 2.47,
     "signal_score": 1
   },
   {
@@ -10237,7 +10202,7 @@
     ],
     "published_at": "2026-12-22T00:00:00+00:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 3.14,
+    "rank_score": 2.19,
     "signal_score": 1
   },
   {
@@ -10279,7 +10244,7 @@
     ],
     "published_at": "2026-12-20T00:00:00+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 3.14,
+    "rank_score": 2.18,
     "signal_score": 1
   },
   {
@@ -10321,7 +10286,7 @@
     ],
     "published_at": "2026-12-22T00:57:15+00:00",
     "updated_at": "2026-12-24T06:37:23.310956+00:00",
-    "rank_score": 3.04,
+    "rank_score": 2.09,
     "signal_score": 1
   },
   {
@@ -10363,7 +10328,7 @@
     ],
     "published_at": "2026-12-21T16:59:39+00:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 3.02,
+    "rank_score": 2.06,
     "signal_score": 1
   },
   {
@@ -10405,7 +10370,7 @@
     ],
     "published_at": "2026-12-23T17:46:12+00:00",
     "updated_at": "2026-12-26T17:47:50.346342+00:00",
-    "rank_score": 2.99,
+    "rank_score": 2.04,
     "signal_score": 1
   },
   {
@@ -10447,7 +10412,7 @@
     ],
     "published_at": "2026-12-20T00:00:00+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 2.35,
+    "rank_score": 1.39,
     "signal_score": 1
   },
   {
@@ -10489,7 +10454,7 @@
     ],
     "published_at": "2026-12-24T00:00:00-05:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 2.32,
+    "rank_score": 1.37,
     "signal_score": 1
   },
   {
@@ -10531,7 +10496,7 @@
     ],
     "published_at": "2026-12-23T00:00:00+00:00",
     "updated_at": "2026-12-25T06:49:54.757781+00:00",
-    "rank_score": 2.28,
+    "rank_score": 1.32,
     "signal_score": 1
   },
   {
@@ -10573,7 +10538,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 1.64,
+    "rank_score": 0.69,
     "signal_score": 1
   },
   {
@@ -10615,7 +10580,7 @@
     ],
     "published_at": "2026-12-24T00:00:00+00:00",
     "updated_at": "2026-12-26T06:31:34.976398+00:00",
-    "rank_score": 1.25,
+    "rank_score": 0.3,
     "signal_score": 1
   },
   {
@@ -10657,7 +10622,7 @@
     ],
     "published_at": "2026-12-23T00:00:00+00:00",
     "updated_at": "2026-12-25T06:49:54.757781+00:00",
-    "rank_score": 1.12,
+    "rank_score": 0.17,
     "signal_score": 1
   },
   {
@@ -10699,49 +10664,8 @@
     ],
     "published_at": "2026-12-22T00:00:00-05:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 1.05,
+    "rank_score": 0.1,
     "signal_score": 1
-  },
-  {
-    "id": "be23179984c7",
-    "title": "GitHub - commaai/openpilot: openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
-    "url": "https://github.com/commaai/openpilot",
-    "site": "github.com",
-    "author": null,
-    "word_count": 703,
-    "summary": "Currently, it upgrades the driver assistance system in 325+ supported cars. To use openpilot in a car, you need four things: - Supported Device: a comma four, available at comma.ai/shop/comma-four. - Software: The setup procedure for the comma four allows users to enter a URL for custom software. Use the URL openpilot.comma.ai to install the release version. - Supported Car: Ensure that you have one of the 325+ supported cars. - Car Harness: You will also need a car harness to connect your comma four to your car. We have detailed instructions for how to install the harness and device in a car. Note that it's possible to run openpilot on other hardware, although it's not plug-and-play.",
-    "nlp_summary": "Currently, it upgrades the driver assistance system in 325+ supported cars. To use openpilot in a car, you need four things: - Supported Device: a comma four, available at comma.ai/shop/comma-four. - Software: The setup procedure for the comma four allows users to enter a URL for custom software. Use the URL openpilot.comma.ai to install the release version. - Supported Car: Ensure that you have one of the 325+ supported cars. - Car Harness: You will also need a car harness to connect your comma four to your car. We have detailed instructions for how to install the harness and device in a car. Note that it's possible to run openpilot on other hardware, although it's not plug-and-play.",
-    "final_summary": null,
-    "category": "AI / Machine Learning",
-    "keywords": [
-      "car",
-      "supported",
-      "openpilot",
-      "comma",
-      "cars",
-      "harness",
-      "assistance",
-      "currently",
-      "driver",
-      "upgrades",
-      "install",
-      "device"
-    ],
-    "relevance_score": 46.28,
-    "impact_score": 0.0,
-    "content_type": "github_repository",
-    "text_source": "article",
-    "sources": [
-      {
-        "name": "GitHub Trending",
-        "url": "https://github.com/commaai/openpilot"
-      }
-    ],
-    "published_at": "2026-12-18T04:19:18.435175+00:00",
-    "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 0.46,
-    "signal_score": 1,
-    "image": "https://repository-images.githubusercontent.com/74627617/c844cfba-1158-4aa9-9b48-ee3700fb5177"
   },
   {
     "id": "33068d404045",
@@ -10782,7 +10706,7 @@
     ],
     "published_at": "2026-12-20T00:00:00+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 0.35,
+    "rank_score": 0,
     "signal_score": 1
   },
   {
@@ -10824,7 +10748,7 @@
     ],
     "published_at": "2026-12-24T00:00:00+00:00",
     "updated_at": "2026-12-26T06:31:34.976398+00:00",
-    "rank_score": 0.2,
+    "rank_score": 0,
     "signal_score": 1
   },
   {
@@ -11668,90 +11592,6 @@
     "signal_score": 1
   },
   {
-    "id": "ac3f27054104",
-    "title": "A probability-anchored method for second-stage adjudication of suspected duplicate reports in pharmacovigilance: algorithm development and validation",
-    "url": "https://arxiv.org/abs/2612.27260",
-    "site": "arxiv.org",
-    "author": "Norén, G. Niklas; Larrea, José Antonio Maza; Barrett, Jim W.",
-    "word_count": 253,
-    "summary": "The study evaluated vigiTwin, a probability‑anchored adjudication tool for duplicate adverse event reports in VigiBase. Adjudication raised precision from 78 % to 90 % while retaining 92 % of true positives, with no change in recall for FDA Gold and Silver sets and a slight drop for MHRA. The method improved accuracy without increasing computational load.",
-    "nlp_summary": "Background: Duplicate adverse event reports may distort statistical analyses and impede human review in pharmacovigilance. Computational requirements limit assessment depth in duplicate screening, so false positives and missed duplicates remain. Objective: To evaluate whether probability-anchored, context-sensitive adjudication improves precision after duplicate screening and assess its effects on recall. Methods: vigiTwin uses structured report data, contextual database frequencies and optional large language model extraction of demographic and source-context information. Subsequent classification is deterministic, assessing first non-independence, then same-case identity. In VigiBase, the WHO global database of adverse event reports, precision was assessed using 50 human-labelled pairs flagged by vigiMatch, and recall in three held-out duplicate reference sets: FDA Gold (n=29), FDA Silver (n=84) and MHRA (n=100). Structured Case-Level Examination assessed method behaviour and reference-label uncertainty. Results: Adjudication increased observed precision from 78% (39/50; 95% CI 65-87%) to 90% (36/40; 77-96%), excluding 7 of 11 nominal false positives while retaining 36 of 39 nominal true positives. Six of seven nominal errors had possibly incorrect reference labels and one was genuinely ambiguous. No reviewed correct classifications in this set had apparent reference-label issues. End-to-end recall was unchanged for FDA Gold (52%) and FDA Silver (39%), and fell from 47% to 45% for MHRA. Applied to all reference pairs, vigiTwin recognised 69%, 70% and 74% of duplicates, respectively. Of 17 sampled vigiTwin false negatives, 10 were genuinely ambiguous in VigiBase and four possibly incorrectly labelled. Conclusions: Second-stage adjudication improved precision while retaining 92% of nominal true positives. Combining vigiTwin with more sensitive screening may improve end-to-end recall.",
-    "final_summary": "The study evaluated vigiTwin, a probability‑anchored adjudication tool for duplicate adverse event reports in VigiBase. Adjudication raised precision from 78 % to 90 % while retaining 92 % of true positives, with no change in recall for FDA Gold and Silver sets and a slight drop for MHRA. The method improved accuracy without increasing computational load.",
-    "summary_source": "groq",
-    "category": "Research / Computer Science",
-    "keywords": [
-      "reference",
-      "end",
-      "duplicate",
-      "vigitwin",
-      "recall",
-      "nominal",
-      "adjudication",
-      "screening",
-      "positives",
-      "precision",
-      "fda",
-      "reports"
-    ],
-    "relevance_score": 24.86,
-    "impact_score": 20.0,
-    "content_type": "research_paper",
-    "text_source": "article",
-    "sources": [
-      {
-        "name": "arXiv cs.AI",
-        "url": "https://arxiv.org/abs/2612.27260"
-      }
-    ],
-    "published_at": "2026-12-18T00:00:00-05:00",
-    "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 0,
-    "signal_score": 1,
-    "image": null
-  },
-  {
-    "id": "d2de5fd19c4f",
-    "title": "Reliable Activation Steering under Sampling",
-    "url": "https://arxiv.org/abs/2612.27282",
-    "site": "arxiv.org",
-    "author": "Sakalyan, Kristiyan; Herbster, Niklas; Tosato, Tommaso; Gidel, Gauthier; Schwinn, Leo",
-    "word_count": 191,
-    "summary": "Activation steering controls language model behavior without changing weights, but prior methods are unreliable when responses are sampled repeatedly. This study evaluates six steering techniques and shows they fail often; stronger steering worsens answer quality. Using reinforcement learning to adjust steering direction and token‑level strength, the authors raise the success rate of eight sampled responses from 30.1 % to 85.6 % for refusal removal and from 64.8 % to 81.0 % for honesty.",
-    "nlp_summary": "Activation steering offers a lightweight way to control the behavior of a language model without modifying its weights. Despite the probabilistic nature of language models, prior work typically derives steering interventions from static data and evaluates them on a single response per prompt. Such evaluations can conceal tail risks, as even rare failures can affect many users at deployment scale. In this work, we evaluate six steering methods and find that they are unreliable under repeated sampling, and that increasing steering strength degrades free-form answer quality without eliminating these failures. To address this, we use reinforcement learning on sampled responses to jointly optimize a steering direction and a small MLP that adjusts steering strength at each token, while preserving model behavior on benign inputs. Compared with the most reliable prior methods, our method increases the probability that eight independently sampled responses to the same prompt all succeed from 30.1% to 85.6% for refusal removal and from 64.8% to 81.0% for honesty on MASK. Our findings highlight the importance of evaluating steering under repeated sampling to uncover tail risks and learning interventions from the distributions of responses they induce to improve reliability.",
-    "final_summary": "Activation steering controls language model behavior without changing weights, but prior methods are unreliable when responses are sampled repeatedly. This study evaluates six steering techniques and shows they fail often; stronger steering worsens answer quality. Using reinforcement learning to adjust steering direction and token‑level strength, the authors raise the success rate of eight sampled responses from 30.1 % to 85.6 % for refusal removal and from 64.8 % to 81.0 % for honesty.",
-    "summary_source": "groq",
-    "category": "AI / Machine Learning",
-    "keywords": [
-      "steering",
-      "sampling",
-      "activation",
-      "reliable",
-      "responses",
-      "language",
-      "failures",
-      "risks",
-      "tail",
-      "behavior",
-      "model",
-      "repeated"
-    ],
-    "relevance_score": 22.85,
-    "impact_score": 20.0,
-    "content_type": "research_paper",
-    "text_source": "article",
-    "sources": [
-      {
-        "name": "arXiv cs.AI",
-        "url": "https://arxiv.org/abs/2612.27282"
-      }
-    ],
-    "published_at": "2026-12-18T00:00:00-05:00",
-    "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 0,
-    "signal_score": 1,
-    "image": null
-  },
-  {
     "id": "4541bab6d930",
     "title": "GitHub - HKUDS/Vibe-Trading: \"Vibe-Trading: Your Personal Trading Agent\"",
     "url": "https://github.com/HKUDS/Vibe-Trading",
@@ -11876,130 +11716,5 @@
     "rank_score": 0,
     "signal_score": 1,
     "image": "https://opengraph.githubassets.com/5fad94308df15b6a1125d96add62e5db33394d899871abed3f8db2f536934952/timschneeb/awesome-shizuku"
-  },
-  {
-    "id": "d819af4ebaa0",
-    "title": "Adaptive Human Oversight for Targeting: A Dynamic State Variable Framework",
-    "url": "https://arxiv.org/abs/2612.27429",
-    "site": "arxiv.org",
-    "author": "Corbett, Matthew L.",
-    "word_count": 188,
-    "summary": "The study models human attention as a limited resource in AI‑enabled targeting, comparing Human‑in‑the‑Loop, Human‑on‑the‑Loop, and Human‑out‑of‑the‑Loop policies. Adaptive Oversight outperforms HITL by 3.90 return points, captures 2.83 more value, and avoids unauthorized silent engagements, while HOTL and HOOTL produce many unauthorized actions. Learned attention models further improve return and reduce look‑ups.",
-    "nlp_summary": "AI-enabled targeting can shift delay from nomination to human validation and authorization. This paper models commander/target-release-authority attention as a limited resource in a time-sensitive targeting simulation motivated by systems such as Palantir's Maven Smart System. An oversight policy selects approval, guidance, escalation, deferral, or execution within delegated limits. Human-in-the-Loop (HITL), Human-on-the-Loop (HOTL), and Human-out-of-the-Loop (HOOTL) are represented as policies in one environment with explicit intent and delegated authority. Phase 1 uses 100 paired scenarios in each cell of a 4x2x2x2 factorial. Adaptive Oversight exceeds HITL return by 3.90 (paired 95% interval [3.56, 4.25]), captures 2.83 more value, uses 10.49 fewer busy steps, and records no unauthorized silent Engages. HOTL and HOOTL capture more raw value but produce about 48 and 53 unauthorized actions per 100 eligible Engages. Phase 2 compares four linear ablations over 10 seeds. Imitation-supported policies retain zero unauthorized actions; REINFORCE is unstable and loses 12.23 return relative to Adaptive. Phase 3 evaluates 10 logistic attention models. Relative to naive costly-look HOTL, learned attention increases return by 1.27 and uses 21.72 fewer looks per 100 eligible engagements, suggesting the utility of modeling attention in this manner.",
-    "final_summary": "The study models human attention as a limited resource in AI‑enabled targeting, comparing Human‑in‑the‑Loop, Human‑on‑the‑Loop, and Human‑out‑of‑the‑Loop policies. Adaptive Oversight outperforms HITL by 3.90 return points, captures 2.83 more value, and avoids unauthorized silent engagements, while HOTL and HOOTL produce many unauthorized actions. Learned attention models further improve return and reduce look‑ups.",
-    "summary_source": "groq",
-    "category": "AI / Machine Learning",
-    "keywords": [
-      "phase",
-      "human",
-      "attention",
-      "targeting",
-      "oversight",
-      "adaptive",
-      "uses",
-      "models",
-      "unauthorized",
-      "hotl",
-      "return",
-      "loop"
-    ],
-    "relevance_score": 24.77,
-    "impact_score": 5.0,
-    "content_type": "research_paper",
-    "text_source": "article",
-    "sources": [
-      {
-        "name": "arXiv cs.AI",
-        "url": "https://arxiv.org/abs/2612.27429"
-      }
-    ],
-    "published_at": "2026-12-18T00:00:00-05:00",
-    "updated_at": "2026-12-18T06:09:13.405341+00:00",
-    "rank_score": 0,
-    "signal_score": 1,
-    "image": null
-  },
-  {
-    "id": "f82cca77255a",
-    "title": "RFD 801 Technical Review at Oxide | Oxide",
-    "url": "https://rfd.shared.oxide.computer/rfd/0801",
-    "site": "rfd.shared.oxide.computer",
-    "author": null,
-    "word_count": 3097,
-    "summary": "Why do we seek and provide review of our work? Review is an essential expression of this responsibility, and it starts with self-review: for any artifact, the responsible engineer owes it to themselves and their reviewers to review it thoroughly on their own before soliciting review from others.[1] Review is also an expression of our teamwork — that none of us truly endeavors alone. Reviewers, in kind, are guided in part by empathy for the engineer doing the work: is the review comment helpful, or is the work merely not done the way that we would do it? We often review — or are called upon to review work — that is not exactly in our domain of expertise. Note that complexity becomes an especially important factor in the presence of LLMs, which are often not incentivized to reduce it to its essence.[cantrill] When and where LLMs are involved, self-review to reduce complexity is especially important. The single most important review at Oxide is self-review. On using LLMs in self-review, one cautionary note: when using LLMs to assist in writing code, the responsible engineer will need to be especially mindful of detailed self-review. However it's assisted, self-review remains our most important single review — always necessary, but (depending on artifact) often not sufficient. Even in the presence of such ambiguity, there is guidance that we can be concrete about: - Asynchronous review remains dominant, but is not the only way to review: pair review and walkthrough review may both merit consideration - Both responsible engineer and reviewer should have empathy for the other: reviewers should not be relied on to displace or lighten self-review, and responsible engineers should not be expected to sort through machine-generated feedback To sum, consider Oxide's values, be mindful of the factors of review, and be open-minded with respect to mechanism.",
-    "nlp_summary": "Why do we seek and provide review of our work? Review is an essential expression of this responsibility, and it starts with self-review: for any artifact, the responsible engineer owes it to themselves and their reviewers to review it thoroughly on their own before soliciting review from others.[1] Review is also an expression of our teamwork — that none of us truly endeavors alone. Reviewers, in kind, are guided in part by empathy for the engineer doing the work: is the review comment helpful, or is the work merely not done the way that we would do it? We often review — or are called upon to review work — that is not exactly in our domain of expertise. Note that complexity becomes an especially important factor in the presence of LLMs, which are often not incentivized to reduce it to its essence.[cantrill] When and where LLMs are involved, self-review to reduce complexity is especially important. The single most important review at Oxide is self-review. On using LLMs in self-review, one cautionary note: when using LLMs to assist in writing code, the responsible engineer will need to be especially mindful of detailed self-review. However it's assisted, self-review remains our most important single review — always necessary, but (depending on artifact) often not sufficient. Even in the presence of such ambiguity, there is guidance that we can be concrete about: - Asynchronous review remains dominant, but is not the only way to review: pair review and walkthrough review may both merit consideration - Both responsible engineer and reviewer should have empathy for the other: reviewers should not be relied on to displace or lighten self-review, and responsible engineers should not be expected to sort through machine-generated feedback To sum, consider Oxide's values, be mindful of the factors of review, and be open-minded with respect to mechanism.",
-    "final_summary": null,
-    "category": "AI / Machine Learning",
-    "keywords": [
-      "review",
-      "important",
-      "artifact",
-      "self",
-      "reviewers",
-      "oxide",
-      "reviews",
-      "llms",
-      "engineer",
-      "reviewer",
-      "llm",
-      "especially"
-    ],
-    "relevance_score": 20.01,
-    "impact_score": 6.0,
-    "content_type": "news_article",
-    "text_source": "article",
-    "sources": [
-      {
-        "name": "TLDR AI",
-        "url": "https://rfd.shared.oxide.computer/rfd/0801"
-      }
-    ],
-    "published_at": "2026-12-18T00:00:00+00:00",
-    "updated_at": "2026-12-18T04:19:57.472030+00:00",
-    "rank_score": 0,
-    "signal_score": 1,
-    "image": null
-  },
-  {
-    "id": "30ad3e9051d1",
-    "title": "GitHub - DavidBellamy/claude-sift-beacon-evidence",
-    "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-    "site": "github.com",
-    "author": null,
-    "word_count": 335,
-    "summary": "Unedited Chromium cache files from macOS Claude Desktop reveal that the third‑party fraud tracker Sift Science is loaded via CNAME cloaking (s‑cdn.anthropic.com → b‑0.hexagon‑cdn.com). The Sift beacon sends plaintext private chat titles, a Claude account UUID, chat URL, and about 75 hardware/browser fingerprint parameters, but not the message body. Anthropic lists Sift on its public Subprocessor List for fraud and abuse detection.",
-    "nlp_summary": "Unedited Chromium Simple Cache (*_0) files extracted from macOS Claude Desktop (~/Library/Application Support/Claude/Cache/Cache_Data) showing third-party fraud tracker Sift Science loaded via CNAME cloaking (s-cdn.anthropic.com → b-0.hexagon-cdn.com) and receiving plaintext private chat titles alongside account UUIDs and device fingerprints. Context: Anthropic lists Sift on its public Subprocessor List for \"Fraud and abuse detection.\" What these raw files demonstrate is (1) first-party CNAME cloaking behind s-cdn.anthropic.com, and (2) that Sift's default page-view beacon received plaintext private conversation titles (including a personal health query) tied directly to a Claude account UUID, chat URL, and ~75 hardware/browser fingerprint parameters. Message body text was not in this beacon. I chose this particular beacon file among many for illustrative purposes. TLS cert chain. | # 2.",
-    "final_summary": "Unedited Chromium cache files from macOS Claude Desktop reveal that the third‑party fraud tracker Sift Science is loaded via CNAME cloaking (s‑cdn.anthropic.com → b‑0.hexagon‑cdn.com). The Sift beacon sends plaintext private chat titles, a Claude account UUID, chat URL, and about 75 hardware/browser fingerprint parameters, but not the message body. Anthropic lists Sift on its public Subprocessor List for fraud and abuse detection.",
-    "summary_source": "groq",
-    "image": "https://opengraph.githubassets.com/1b96324f4d5c3f32c201169f39678b3f964943bdcfd3f2086315671b512e8a9e/DavidBellamy/claude-sift-beacon-evidence",
-    "category": "AI / Machine Learning",
-    "keywords": [
-      "beacon",
-      "cert",
-      "chain",
-      "tls",
-      "claude",
-      "sift",
-      "body",
-      "message",
-      "text",
-      "davidbellamy",
-      "evidence",
-      "github"
-    ],
-    "relevance_score": 43.93,
-    "impact_score": 5.0,
-    "content_type": "github_repository",
-    "text_source": "article",
-    "sources": [
-      {
-        "name": "Hacker News (AI)",
-        "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence"
-      }
-    ],
-    "published_at": "2026-09-11T00:00:00+00:00",
-    "updated_at": "2026-12-31T20:03:48.505519+00:00",
-    "rank_score": 0,
-    "signal_score": 1
   }
 ]
