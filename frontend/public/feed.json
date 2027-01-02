@@ -38,7 +38,7 @@
     ],
     "published_at": "2026-12-31T00:00:00-05:00",
     "updated_at": "2026-12-31T20:03:48.505519+00:00",
-    "rank_score": 57.93,
+    "rank_score": 57.04,
     "signal_score": 6
   },
   {
@@ -80,7 +80,7 @@
     ],
     "published_at": "2026-12-31T20:03:10.863918+00:00",
     "updated_at": "2026-12-31T20:03:48.505519+00:00",
-    "rank_score": 56.36,
+    "rank_score": 55.47,
     "signal_score": 6
   },
   {
@@ -122,7 +122,7 @@
     ],
     "published_at": "2027-01-01T00:00:00-05:00",
     "updated_at": "2027-01-01T07:30:50.467068+00:00",
-    "rank_score": 56.2,
+    "rank_score": 55.3,
     "signal_score": 6
   },
   {
@@ -164,8 +164,8 @@
     ],
     "published_at": "2026-12-30T00:00:00-05:00",
     "updated_at": "2026-12-30T19:48:39.594773+00:00",
-    "rank_score": 55.53,
-    "signal_score": 6
+    "rank_score": 54.64,
+    "signal_score": 5
   },
   {
     "id": "e3ab70b8c9b8",
@@ -206,7 +206,7 @@
     ],
     "published_at": "2026-12-31T00:00:00-05:00",
     "updated_at": "2026-12-31T20:03:48.505519+00:00",
-    "rank_score": 53.93,
+    "rank_score": 53.04,
     "signal_score": 5
   },
   {
@@ -248,7 +248,7 @@
     ],
     "published_at": "2026-12-31T00:00:00-05:00",
     "updated_at": "2026-12-31T07:08:06.741589+00:00",
-    "rank_score": 52.53,
+    "rank_score": 51.64,
     "signal_score": 5
   },
   {
@@ -290,7 +290,7 @@
     ],
     "published_at": "2027-01-01T00:00:00-05:00",
     "updated_at": "2027-01-01T07:30:50.467068+00:00",
-    "rank_score": 51.8,
+    "rank_score": 50.91,
     "signal_score": 5
   },
   {
@@ -332,7 +332,7 @@
     ],
     "published_at": "2027-01-01T20:12:55.428537+00:00",
     "updated_at": "2027-01-01T20:13:13.197583+00:00",
-    "rank_score": 51.6,
+    "rank_score": 50.7,
     "signal_score": 5
   },
   {
@@ -374,7 +374,7 @@
     ],
     "published_at": "2026-12-31T00:00:00-05:00",
     "updated_at": "2026-12-31T20:03:48.505519+00:00",
-    "rank_score": 51.32,
+    "rank_score": 50.42,
     "signal_score": 5
   },
   {
@@ -416,7 +416,7 @@
     ],
     "published_at": "2026-12-29T00:00:00+00:00",
     "updated_at": "2026-12-30T19:48:39.594773+00:00",
-    "rank_score": 50.62,
+    "rank_score": 49.72,
     "signal_score": 5
   },
   {
@@ -458,7 +458,7 @@
     ],
     "published_at": "2026-12-29T00:00:00-05:00",
     "updated_at": "2026-12-29T20:16:16.995648+00:00",
-    "rank_score": 50.33,
+    "rank_score": 49.44,
     "signal_score": 5
   },
   {
@@ -500,7 +500,7 @@
     ],
     "published_at": "2026-12-30T05:02:53+00:00",
     "updated_at": "2027-01-01T07:30:50.467068+00:00",
-    "rank_score": 49.14,
+    "rank_score": 48.24,
     "signal_score": 5
   },
   {
@@ -542,7 +542,7 @@
     ],
     "published_at": "2027-01-01T20:12:55.429351+00:00",
     "updated_at": "2027-01-01T20:13:13.197583+00:00",
-    "rank_score": 49.01,
+    "rank_score": 48.11,
     "signal_score": 5
   },
   {
@@ -584,7 +584,7 @@
     ],
     "published_at": "2026-12-24T06:36:36.627601+00:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 48.87,
+    "rank_score": 47.97,
     "signal_score": 5
   },
   {
@@ -626,7 +626,7 @@
     ],
     "published_at": "2027-01-01T00:00:00-05:00",
     "updated_at": "2027-01-01T07:30:50.467068+00:00",
-    "rank_score": 48.82,
+    "rank_score": 47.92,
     "signal_score": 5
   },
   {
@@ -668,7 +668,7 @@
     ],
     "published_at": "2027-01-01T00:00:00-05:00",
     "updated_at": "2027-01-01T07:30:50.467068+00:00",
-    "rank_score": 48.41,
+    "rank_score": 47.51,
     "signal_score": 5
   },
   {
@@ -710,7 +710,7 @@
     ],
     "published_at": "2026-12-31T08:37:36+00:00",
     "updated_at": "2027-01-01T20:13:13.197583+00:00",
-    "rank_score": 47.29,
+    "rank_score": 46.39,
     "signal_score": 5
   },
   {
@@ -752,7 +752,7 @@
     ],
     "published_at": "2026-12-25T00:00:00-05:00",
     "updated_at": "2026-12-25T18:55:12.223340+00:00",
-    "rank_score": 46.73,
+    "rank_score": 45.84,
     "signal_score": 5
   },
   {
@@ -794,7 +794,7 @@
     ],
     "published_at": "2027-01-01T20:12:55.428890+00:00",
     "updated_at": "2027-01-01T20:13:13.197583+00:00",
-    "rank_score": 46.58,
+    "rank_score": 45.68,
     "signal_score": 5
   },
   {
@@ -836,7 +836,7 @@
     ],
     "published_at": "2026-12-29T20:16:00.281600+00:00",
     "updated_at": "2026-12-29T20:16:16.995648+00:00",
-    "rank_score": 45.0,
+    "rank_score": 44.11,
     "signal_score": 4
   },
   {
@@ -878,7 +878,7 @@
     ],
     "published_at": "2026-12-30T00:00:00+00:00",
     "updated_at": "2026-12-31T07:08:06.741589+00:00",
-    "rank_score": 44.1,
+    "rank_score": 43.2,
     "signal_score": 4
   },
   {
@@ -920,7 +920,7 @@
     ],
     "published_at": "2026-12-30T00:00:00-05:00",
     "updated_at": "2026-12-30T19:48:39.594773+00:00",
-    "rank_score": 43.7,
+    "rank_score": 42.81,
     "signal_score": 4
   },
   {
@@ -962,7 +962,7 @@
     ],
     "published_at": "2026-12-29T09:26:56+00:00",
     "updated_at": "2026-12-31T07:08:06.741589+00:00",
-    "rank_score": 43.62,
+    "rank_score": 42.72,
     "signal_score": 4
   },
   {
@@ -1004,7 +1004,7 @@
     ],
     "published_at": "2026-12-31T00:00:00-05:00",
     "updated_at": "2026-12-31T20:03:48.505519+00:00",
-    "rank_score": 43.13,
+    "rank_score": 42.23,
     "signal_score": 4
   },
   {
@@ -1046,7 +1046,7 @@
     ],
     "published_at": "2026-12-26T17:47:00.211397+00:00",
     "updated_at": "2026-12-26T17:47:50.346342+00:00",
-    "rank_score": 41.8,
+    "rank_score": 40.9,
     "signal_score": 4
   },
   {
@@ -1088,7 +1088,7 @@
     ],
     "published_at": "2026-12-27T18:10:20.414210+00:00",
     "updated_at": "2026-12-27T18:11:20.547584+00:00",
-    "rank_score": 41.77,
+    "rank_score": 40.87,
     "signal_score": 4
   },
   {
@@ -1130,7 +1130,7 @@
     ],
     "published_at": "2026-12-24T06:36:36.626557+00:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 41.67,
+    "rank_score": 40.77,
     "signal_score": 4
   },
   {
@@ -1172,7 +1172,7 @@
     ],
     "published_at": "2026-12-29T20:16:00.281524+00:00",
     "updated_at": "2026-12-29T20:16:16.995648+00:00",
-    "rank_score": 41.27,
+    "rank_score": 40.37,
     "signal_score": 4
   },
   {
@@ -1214,7 +1214,7 @@
     ],
     "published_at": "2026-12-24T00:00:00-05:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 40.55,
+    "rank_score": 39.65,
     "signal_score": 4
   },
   {
@@ -1256,7 +1256,7 @@
     ],
     "published_at": "2026-12-23T17:59:36+00:00",
     "updated_at": "2026-12-25T06:49:54.757781+00:00",
-    "rank_score": 40.21,
+    "rank_score": 39.32,
     "signal_score": 4
   },
   {
@@ -1298,7 +1298,7 @@
     ],
     "published_at": "2026-12-30T11:17:22+00:00",
     "updated_at": "2027-01-01T07:30:50.467068+00:00",
-    "rank_score": 40.0,
+    "rank_score": 39.11,
     "signal_score": 4
   },
   {
@@ -1340,7 +1340,7 @@
     ],
     "published_at": "2026-12-31T20:03:10.864251+00:00",
     "updated_at": "2026-12-31T20:03:48.505519+00:00",
-    "rank_score": 39.16,
+    "rank_score": 38.26,
     "signal_score": 4
   },
   {
@@ -1382,7 +1382,7 @@
     ],
     "published_at": "2026-12-28T09:18:17+00:00",
     "updated_at": "2026-12-30T07:04:37.087283+00:00",
-    "rank_score": 39.12,
+    "rank_score": 38.22,
     "signal_score": 4
   },
   {
@@ -1424,7 +1424,7 @@
     ],
     "published_at": "2027-01-01T20:12:55.429660+00:00",
     "updated_at": "2027-01-01T20:13:13.197583+00:00",
-    "rank_score": 38.64,
+    "rank_score": 37.74,
     "signal_score": 4
   },
   {
@@ -1466,7 +1466,7 @@
     ],
     "published_at": "2026-12-30T00:00:00-05:00",
     "updated_at": "2026-12-30T19:48:39.594773+00:00",
-    "rank_score": 38.57,
+    "rank_score": 37.67,
     "signal_score": 4
   },
   {
@@ -1508,7 +1508,7 @@
     ],
     "published_at": "2026-12-29T17:50:29+00:00",
     "updated_at": "2026-12-31T07:08:06.741589+00:00",
-    "rank_score": 38.49,
+    "rank_score": 37.59,
     "signal_score": 4
   },
   {
@@ -1550,7 +1550,7 @@
     ],
     "published_at": "2026-12-27T18:10:20.413627+00:00",
     "updated_at": "2026-12-27T18:11:20.547584+00:00",
-    "rank_score": 38.43,
+    "rank_score": 37.53,
     "signal_score": 4
   },
   {
@@ -1592,7 +1592,7 @@
     ],
     "published_at": "2026-12-30T00:00:00+00:00",
     "updated_at": "2026-12-30T19:48:39.594773+00:00",
-    "rank_score": 38.11,
+    "rank_score": 37.22,
     "signal_score": 4
   },
   {
@@ -1634,7 +1634,7 @@
     ],
     "published_at": "2026-12-28T17:59:54+00:00",
     "updated_at": "2026-12-30T07:04:37.087283+00:00",
-    "rank_score": 38.01,
+    "rank_score": 37.12,
     "signal_score": 4
   },
   {
@@ -1676,7 +1676,7 @@
     ],
     "published_at": "2027-01-01T20:12:55.429037+00:00",
     "updated_at": "2027-01-01T20:13:13.197583+00:00",
-    "rank_score": 37.08,
+    "rank_score": 36.18,
     "signal_score": 4
   },
   {
@@ -1718,7 +1718,7 @@
     ],
     "published_at": "2026-12-29T20:16:00.281385+00:00",
     "updated_at": "2026-12-29T20:16:16.995648+00:00",
-    "rank_score": 36.89,
+    "rank_score": 36.0,
     "signal_score": 4
   },
   {
@@ -1760,7 +1760,7 @@
     ],
     "published_at": "2026-12-25T18:54:15.153919+00:00",
     "updated_at": "2026-12-25T18:55:12.223340+00:00",
-    "rank_score": 36.89,
+    "rank_score": 36.0,
     "signal_score": 4
   },
   {
@@ -1802,7 +1802,7 @@
     ],
     "published_at": "2026-12-30T14:05:46+00:00",
     "updated_at": "2027-01-01T07:30:50.467068+00:00",
-    "rank_score": 36.29,
+    "rank_score": 35.39,
     "signal_score": 4
   },
   {
@@ -1844,7 +1844,7 @@
     ],
     "published_at": "2026-12-30T00:00:00-05:00",
     "updated_at": "2026-12-30T19:48:39.594773+00:00",
-    "rank_score": 36.11,
+    "rank_score": 35.22,
     "signal_score": 4
   },
   {
@@ -1886,8 +1886,8 @@
     ],
     "published_at": "2026-12-29T00:00:00+00:00",
     "updated_at": "2026-12-30T19:48:39.594773+00:00",
-    "rank_score": 35.55,
-    "signal_score": 4
+    "rank_score": 34.65,
+    "signal_score": 3
   },
   {
     "id": "f3e7113f70ed",
@@ -1928,8 +1928,8 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 35.51,
-    "signal_score": 4
+    "rank_score": 34.62,
+    "signal_score": 3
   },
   {
     "id": "102905b8c031",
@@ -1970,8 +1970,8 @@
     ],
     "published_at": "2026-12-29T00:00:00-05:00",
     "updated_at": "2026-12-30T07:04:37.087283+00:00",
-    "rank_score": 35.47,
-    "signal_score": 4
+    "rank_score": 34.58,
+    "signal_score": 3
   },
   {
     "id": "7ae5d5093d75",
@@ -2012,8 +2012,8 @@
     ],
     "published_at": "2026-12-27T00:00:00+00:00",
     "updated_at": "2026-12-27T18:11:20.547584+00:00",
-    "rank_score": 35.11,
-    "signal_score": 4
+    "rank_score": 34.22,
+    "signal_score": 3
   },
   {
     "id": "66f73efb0f03",
@@ -2054,7 +2054,7 @@
     ],
     "published_at": "2026-12-31T00:00:00-05:00",
     "updated_at": "2026-12-31T20:03:48.505519+00:00",
-    "rank_score": 34.4,
+    "rank_score": 33.51,
     "signal_score": 3
   },
   {
@@ -2096,7 +2096,7 @@
     ],
     "published_at": "2026-12-24T06:36:36.627747+00:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 33.87,
+    "rank_score": 32.97,
     "signal_score": 3
   },
   {
@@ -2138,7 +2138,7 @@
     ],
     "published_at": "2026-12-28T00:00:00+00:00",
     "updated_at": "2026-12-28T22:50:06.439878+00:00",
-    "rank_score": 33.69,
+    "rank_score": 32.8,
     "signal_score": 3
   },
   {
@@ -2180,7 +2180,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 33.69,
+    "rank_score": 32.79,
     "signal_score": 3
   },
   {
@@ -2222,7 +2222,7 @@
     ],
     "published_at": "2026-12-22T00:00:00+00:00",
     "updated_at": "2026-12-24T06:37:23.310956+00:00",
-    "rank_score": 33.34,
+    "rank_score": 32.45,
     "signal_score": 3
   },
   {
@@ -2264,7 +2264,7 @@
     ],
     "published_at": "2026-12-30T00:00:00-05:00",
     "updated_at": "2026-12-30T19:48:39.594773+00:00",
-    "rank_score": 33.24,
+    "rank_score": 32.35,
     "signal_score": 3
   },
   {
@@ -2306,7 +2306,7 @@
     ],
     "published_at": "2026-12-29T06:51:02+00:00",
     "updated_at": "2026-12-31T07:08:06.741589+00:00",
-    "rank_score": 33.06,
+    "rank_score": 32.17,
     "signal_score": 3
   },
   {
@@ -2348,7 +2348,7 @@
     ],
     "published_at": "2026-12-31T20:03:10.863805+00:00",
     "updated_at": "2026-12-31T20:03:48.505519+00:00",
-    "rank_score": 33.06,
+    "rank_score": 32.17,
     "signal_score": 3
   },
   {
@@ -2390,7 +2390,7 @@
     ],
     "published_at": "2026-12-26T17:47:00.211768+00:00",
     "updated_at": "2026-12-26T17:47:50.346342+00:00",
-    "rank_score": 32.14,
+    "rank_score": 31.25,
     "signal_score": 3
   },
   {
@@ -2432,7 +2432,7 @@
     ],
     "published_at": "2026-12-26T17:47:00.211587+00:00",
     "updated_at": "2026-12-26T17:47:50.346342+00:00",
-    "rank_score": 31.85,
+    "rank_score": 30.96,
     "signal_score": 3
   },
   {
@@ -2474,7 +2474,7 @@
     ],
     "published_at": "2026-12-30T00:21:04+00:00",
     "updated_at": "2027-01-01T07:30:50.467068+00:00",
-    "rank_score": 31.85,
+    "rank_score": 30.95,
     "signal_score": 3
   },
   {
@@ -2516,7 +2516,91 @@
     ],
     "published_at": "2026-12-23T00:00:00-05:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 31.67,
+    "rank_score": 30.78,
+    "signal_score": 3
+  },
+  {
+    "id": "00640200e5e8",
+    "title": "ABForge: Advancing Experimental Reasoning in LLMs from Verification Targets to Controlled Ablation Design",
+    "url": "https://tldr.takara.ai/p/2612.49973",
+    "site": "tldr.takara.ai",
+    "author": "Cai Xu; Zheyuan Yang; Yilun Zhao",
+    "word_count": 208,
+    "summary": "ABForge is a post‑training framework that automates ablation study design for large language models. It reconstructs full ablation specifications from papers and uses a generator‑auditor loop to produce reasoning traces, which train a Qwen‑3‑8B variant. On a 200‑instance subset of its Ablation‑Eval benchmark, ABForge‑8B raises objective identification from 45.8 % to 59.2 % and experiment synthesis from 51.8 % to 67.8 %.",
+    "nlp_summary": "Ablation studies test which components of a method are responsible for its results. Designing one requires two decisions: what to test, and how to test it with a controlled comparison that changes only the target factor. We formulate these decisions as two tasks, Ablation Objective Identification and Ablation Experiment Synthesis, and present ABForge, a post-training framework for both. ABForge reconstructs complete ablation specifications from papers, recovering the baselines and protocols that ablation sections leave out, and synthesizes reasoning traces with an audit loop: a generator that sees only the task input drafts an answer, and an auditor that sees the full paper critiques it. We train Qwen-3-8B on these traces with SFT and then GRPO with task-specific rewards, yielding ABForge-8B. To evaluate both tasks, we introduce Ablation-Eval, a benchmark of 1,000 expert-annotated instances with target-specific rubrics. On a 200-instance evaluation subset, ABForge-8B improves objective identification from 45.8 to 59.2 and experiment synthesis from 51.8 to 67.8, outperforming all evaluated open-source models released before it, including much larger ones. It also improves over the base model on the external AbGen and AblationBench benchmarks. Removing the audit loop lowers experiment synthesis by 10.3 points. These results point to paper-grounded post-training as a path toward LLMs that design reliable experiments.",
+    "final_summary": "ABForge is a post‑training framework that automates ablation study design for large language models. It reconstructs full ablation specifications from papers and uses a generator‑auditor loop to produce reasoning traces, which train a Qwen‑3‑8B variant. On a 200‑instance subset of its Ablation‑Eval benchmark, ABForge‑8B raises objective identification from 45.8 % to 59.2 % and experiment synthesis from 51.8 % to 67.8 %.",
+    "summary_source": "groq",
+    "image": "https://tldr.takara.ai/api/og?id=2612.49973",
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "ablation",
+      "test",
+      "abforge",
+      "experiment",
+      "synthesis",
+      "results",
+      "controlled",
+      "design",
+      "llms",
+      "decisions",
+      "post",
+      "training"
+    ],
+    "relevance_score": 44.19,
+    "impact_score": 18.0,
+    "content_type": "news_article",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "Takara Daily Papers",
+        "url": "https://tldr.takara.ai/p/2612.49973"
+      }
+    ],
+    "published_at": "2026-12-31T07:26:24+00:00",
+    "updated_at": "2027-01-02T06:57:40.152477+00:00",
+    "rank_score": 29.75,
+    "signal_score": 3
+  },
+  {
+    "id": "052bb30675af",
+    "title": "TimesFM-Picker: Seismic Phase Picking With a General-Purpose Time-Series Foundation Model",
+    "url": "https://tldr.takara.ai/p/2612.50713",
+    "site": "tldr.takara.ai",
+    "author": "Yusuf Sezer Car; Çağrı Diner; Barathan Aslan; Batuhan Kalem; Erdem Ata",
+    "word_count": 207,
+    "summary": "TimesFM‑Picker uses a frozen general‑purpose time‑series foundation model (TimesFM 3.0) and trains only a small head to predict P‑ and S‑phase probabilities. On the STEAD and INSTANCE benchmarks it outperforms PhaseNet, EQTransformer, and a fine‑tuned SeisLM, especially for low signal‑to‑noise arrivals and cross‑dataset generalization, while requiring only a tenth of the training data.",
+    "nlp_summary": "Deep-learning phase pickers are typically trained from scratch on large labeled seismogram archives and often lose accuracy in new regions. We test whether a general-purpose time-series foundation model, pretrained without seismic data, can serve as the basis of a phase picker instead. TimesFM-Picker keeps TimesFM 3.0 frozen and trains only a compact head, with fewer parameters than PhaseNet, to map its internal representations to P- and S-phase probabilities. Evaluated within and across two large benchmark datasets (STEAD and INSTANCE), it achieves higher F1 scores and fewer false alarms than PhaseNet trained on the same traces. The gains are largest for arrivals with a low signal-to-noise ratio and when a picker is applied to the dataset it was not trained on. With a tenth of the training data, TimesFM-Picker approaches or exceeds PhaseNet trained on all of it. Across datasets it also outperforms the pretrained PhaseNet and EQTransformer, which were trained on 16 to 22 times more traces, and it matches or outperforms a fine-tuned seismic foundation model (SeisLM). Inference, however, is more than three orders of magnitude slower than with PhaseNet. General time-series foundation models therefore merit further study in seismology, as backbones in their own right and as a starting point for seismic foundation models.",
+    "final_summary": "TimesFM‑Picker uses a frozen general‑purpose time‑series foundation model (TimesFM 3.0) and trains only a small head to predict P‑ and S‑phase probabilities. On the STEAD and INSTANCE benchmarks it outperforms PhaseNet, EQTransformer, and a fine‑tuned SeisLM, especially for low signal‑to‑noise arrivals and cross‑dataset generalization, while requiring only a tenth of the training data.",
+    "summary_source": "groq",
+    "image": "https://tldr.takara.ai/api/og?id=2612.50713",
+    "category": "AI / Machine Learning",
+    "keywords": [
+      "phasenet",
+      "picker",
+      "foundation",
+      "timesfm",
+      "trained",
+      "phase",
+      "seismic",
+      "general",
+      "series",
+      "time",
+      "model",
+      "data"
+    ],
+    "relevance_score": 37.39,
+    "impact_score": 24.0,
+    "content_type": "news_article",
+    "text_source": "article",
+    "sources": [
+      {
+        "name": "Takara Daily Papers",
+        "url": "https://tldr.takara.ai/p/2612.50713"
+      }
+    ],
+    "published_at": "2026-12-31T15:35:06+00:00",
+    "updated_at": "2027-01-02T06:57:40.152477+00:00",
+    "rank_score": 28.75,
     "signal_score": 3
   },
   {
@@ -2558,7 +2642,7 @@
     ],
     "published_at": "2026-12-25T00:00:00-05:00",
     "updated_at": "2026-12-25T18:55:12.223340+00:00",
-    "rank_score": 29.53,
+    "rank_score": 28.63,
     "signal_score": 3
   },
   {
@@ -2600,7 +2684,7 @@
     ],
     "published_at": "2026-12-23T00:00:00-05:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 29.46,
+    "rank_score": 28.56,
     "signal_score": 3
   },
   {
@@ -2642,7 +2726,7 @@
     ],
     "published_at": "2026-12-22T00:00:00+00:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 29.31,
+    "rank_score": 28.42,
     "signal_score": 3
   },
   {
@@ -2684,7 +2768,7 @@
     ],
     "published_at": "2026-12-22T00:00:00+00:00",
     "updated_at": "2026-12-26T17:47:50.346342+00:00",
-    "rank_score": 29.25,
+    "rank_score": 28.36,
     "signal_score": 3
   },
   {
@@ -2726,7 +2810,7 @@
     ],
     "published_at": "2026-12-23T14:55:23+00:00",
     "updated_at": "2026-12-25T18:55:12.223340+00:00",
-    "rank_score": 29.25,
+    "rank_score": 28.35,
     "signal_score": 3
   },
   {
@@ -2768,7 +2852,7 @@
     ],
     "published_at": "2026-12-30T19:47:56.607154+00:00",
     "updated_at": "2026-12-30T19:48:39.594773+00:00",
-    "rank_score": 29.04,
+    "rank_score": 28.15,
     "signal_score": 3
   },
   {
@@ -2810,7 +2894,7 @@
     ],
     "published_at": "2026-12-30T00:00:00-05:00",
     "updated_at": "2026-12-30T19:48:39.594773+00:00",
-    "rank_score": 28.93,
+    "rank_score": 28.04,
     "signal_score": 3
   },
   {
@@ -2852,7 +2936,7 @@
     ],
     "published_at": "2026-12-31T00:00:00-05:00",
     "updated_at": "2026-12-31T20:03:48.505519+00:00",
-    "rank_score": 28.82,
+    "rank_score": 27.93,
     "signal_score": 3
   },
   {
@@ -2894,7 +2978,7 @@
     ],
     "published_at": "2026-12-24T19:02:42.017311+00:00",
     "updated_at": "2026-12-25T06:49:54.757781+00:00",
-    "rank_score": 28.8,
+    "rank_score": 27.91,
     "signal_score": 3
   },
   {
@@ -2936,7 +3020,7 @@
     ],
     "published_at": "2026-12-29T00:00:00+00:00",
     "updated_at": "2026-12-30T07:04:37.087283+00:00",
-    "rank_score": 28.75,
+    "rank_score": 27.86,
     "signal_score": 3
   },
   {
@@ -2978,7 +3062,7 @@
     ],
     "published_at": "2026-12-21T21:12:59.807113+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 28.68,
+    "rank_score": 27.79,
     "signal_score": 3
   },
   {
@@ -3020,7 +3104,7 @@
     ],
     "published_at": "2026-12-24T00:00:00-05:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 28.45,
+    "rank_score": 27.56,
     "signal_score": 3
   },
   {
@@ -3062,7 +3146,7 @@
     ],
     "published_at": "2026-12-31T10:51:15+00:00",
     "updated_at": "2027-01-01T20:13:13.197583+00:00",
-    "rank_score": 28.45,
+    "rank_score": 27.56,
     "signal_score": 3
   },
   {
@@ -3104,7 +3188,7 @@
     ],
     "published_at": "2026-12-30T06:23:03+00:00",
     "updated_at": "2027-01-01T07:30:50.467068+00:00",
-    "rank_score": 28.19,
+    "rank_score": 27.3,
     "signal_score": 3
   },
   {
@@ -3146,7 +3230,7 @@
     ],
     "published_at": "2026-12-28T14:46:54+00:00",
     "updated_at": "2026-12-30T07:04:37.087283+00:00",
-    "rank_score": 28.15,
+    "rank_score": 27.25,
     "signal_score": 3
   },
   {
@@ -3188,7 +3272,7 @@
     ],
     "published_at": "2026-12-20T00:00:00+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 28.05,
+    "rank_score": 27.15,
     "signal_score": 3
   },
   {
@@ -3230,7 +3314,7 @@
     ],
     "published_at": "2026-12-25T00:00:00-05:00",
     "updated_at": "2026-12-25T18:55:12.223340+00:00",
-    "rank_score": 27.96,
+    "rank_score": 27.06,
     "signal_score": 3
   },
   {
@@ -3272,7 +3356,7 @@
     ],
     "published_at": "2026-12-27T18:10:20.414100+00:00",
     "updated_at": "2026-12-27T18:11:20.547584+00:00",
-    "rank_score": 27.15,
+    "rank_score": 26.25,
     "signal_score": 3
   },
   {
@@ -3314,7 +3398,7 @@
     ],
     "published_at": "2026-12-24T00:00:00-05:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 27.14,
+    "rank_score": 26.24,
     "signal_score": 3
   },
   {
@@ -3356,7 +3440,7 @@
     ],
     "published_at": "2026-12-20T15:45:13.289152+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 26.98,
+    "rank_score": 26.08,
     "signal_score": 3
   },
   {
@@ -3398,50 +3482,8 @@
     ],
     "published_at": "2026-12-29T20:16:00.281316+00:00",
     "updated_at": "2026-12-29T20:16:16.995648+00:00",
-    "rank_score": 26.93,
+    "rank_score": 26.03,
     "signal_score": 3
-  },
-  {
-    "id": "e2820020cd6d",
-    "title": "GitHub - BerriAI/litellm: The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
-    "url": "https://github.com/BerriAI/litellm",
-    "site": "github.com",
-    "author": null,
-    "word_count": 2167,
-    "summary": "LiteLLM is an open‑source AI gateway that lets users call over 100 LLM providers—including OpenAI, Anthropic, Gemini, Bedrock, Azure, and more—using a single OpenAI‑style API. It offers a Python SDK and a deployable proxy server with features such as virtual keys, spend tracking, guardrails, load balancing, and an admin dashboard. The gateway supports endpoints for chat completions, embeddings, images, audio, batches, rerank, and more.",
-    "nlp_summary": "Open Source AI Gateway for 100+ LLMs. Call any LLM in OpenAI format. LiteLLM is an open source AI Gateway that gives you a single, unified interface to call 100+ LLM providers — OpenAI, Anthropic, Gemini, Bedrock, Azure, and more — using the OpenAI format. Use it as a Python SDK for direct library integration, or deploy the AI Gateway (Proxy Server) as a centralized service for your team or organization. Managing LLM calls across providers gets complicated fast — different SDKs, auth patterns, request formats, and error types for every model. LiteLLM removes that friction: - Production-ready gateway — virtual keys, spend tracking, guardrails, load balancing, and an admin dashboard out of the box All Supported Endpoints - /chat/completions, /responses, /embeddings, /images, /audio, /batches, /rerank, /a2a, /messages and more. Build and install core from this checkout while its release integration is pending: Install with uv add litellm and set OPENAI_API_KEY for the models below. Create an Auto Router, then call its model name. Replace auto and the URL below with yours, and set LITELLM_API_KEY to your virtual key.",
-    "final_summary": "LiteLLM is an open‑source AI gateway that lets users call over 100 LLM providers—including OpenAI, Anthropic, Gemini, Bedrock, Azure, and more—using a single OpenAI‑style API. It offers a Python SDK and a deployable proxy server with features such as virtual keys, spend tracking, guardrails, load balancing, and an admin dashboard. The gateway supports endpoints for chat completions, embeddings, images, audio, batches, rerank, and more.",
-    "summary_source": "groq",
-    "category": "AI / Machine Learning",
-    "keywords": [
-      "openai",
-      "llm",
-      "format",
-      "gateway",
-      "auto",
-      "model",
-      "open",
-      "source",
-      "litellm",
-      "set",
-      "create",
-      "router"
-    ],
-    "relevance_score": 82,
-    "impact_score": 12.0,
-    "content_type": "github_repository",
-    "text_source": "article",
-    "sources": [
-      {
-        "name": "GitHub Trending",
-        "url": "https://github.com/BerriAI/litellm"
-      }
-    ],
-    "published_at": "2026-12-19T06:25:11.519572+00:00",
-    "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 26.85,
-    "signal_score": 3,
-    "image": "https://opengraph.githubassets.com/7bbf20ff9c88b3ef133b589d6d4a62638c3400713f92167eec98c7ff77873ce4/BerriAI/litellm"
   },
   {
     "id": "eeec5d9c8556",
@@ -3482,7 +3524,7 @@
     ],
     "published_at": "2026-12-20T00:00:00+00:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 26.7,
+    "rank_score": 25.81,
     "signal_score": 3
   },
   {
@@ -3524,7 +3566,7 @@
     ],
     "published_at": "2026-12-28T18:59:05+00:00",
     "updated_at": "2026-12-30T07:04:37.087283+00:00",
-    "rank_score": 26.01,
+    "rank_score": 25.12,
     "signal_score": 3
   },
   {
@@ -3566,8 +3608,8 @@
     ],
     "published_at": "2026-12-24T06:36:36.626978+00:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 25.87,
-    "signal_score": 3
+    "rank_score": 24.97,
+    "signal_score": 2
   },
   {
     "id": "b8cbc89d036b",
@@ -3608,8 +3650,8 @@
     ],
     "published_at": "2026-12-21T00:00:00-05:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 25.81,
-    "signal_score": 3
+    "rank_score": 24.92,
+    "signal_score": 2
   },
   {
     "id": "130468aa5cc2",
@@ -3650,8 +3692,8 @@
     ],
     "published_at": "2026-12-29T00:00:00-05:00",
     "updated_at": "2026-12-30T07:04:37.087283+00:00",
-    "rank_score": 25.7,
-    "signal_score": 3
+    "rank_score": 24.81,
+    "signal_score": 2
   },
   {
     "id": "cb2443e0500d",
@@ -3692,8 +3734,8 @@
     ],
     "published_at": "2026-12-24T06:36:36.626792+00:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 25.5,
-    "signal_score": 3
+    "rank_score": 24.6,
+    "signal_score": 2
   },
   {
     "id": "c584592f8577",
@@ -3734,8 +3776,8 @@
     ],
     "published_at": "2026-12-21T06:19:29+00:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 25.24,
-    "signal_score": 3
+    "rank_score": 24.35,
+    "signal_score": 2
   },
   {
     "id": "373588abdfec",
@@ -3776,8 +3818,8 @@
     ],
     "published_at": "2026-12-21T14:41:35+00:00",
     "updated_at": "2026-12-27T18:11:20.547584+00:00",
-    "rank_score": 25.18,
-    "signal_score": 3
+    "rank_score": 24.28,
+    "signal_score": 2
   },
   {
     "id": "44b89d9f6b0b",
@@ -3818,8 +3860,8 @@
     ],
     "published_at": "2026-12-28T00:00:00+00:00",
     "updated_at": "2026-12-29T20:16:16.995648+00:00",
-    "rank_score": 25.13,
-    "signal_score": 3
+    "rank_score": 24.23,
+    "signal_score": 2
   },
   {
     "id": "983f23e99302",
@@ -3860,7 +3902,7 @@
     ],
     "published_at": "2026-12-20T15:45:13.288759+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 24.83,
+    "rank_score": 23.93,
     "signal_score": 2
   },
   {
@@ -3902,7 +3944,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 24.61,
+    "rank_score": 23.72,
     "signal_score": 2
   },
   {
@@ -3944,7 +3986,7 @@
     ],
     "published_at": "2027-01-01T00:00:00+00:00",
     "updated_at": "2027-01-01T20:13:13.197583+00:00",
-    "rank_score": 24.46,
+    "rank_score": 23.57,
     "signal_score": 2
   },
   {
@@ -3986,7 +4028,7 @@
     ],
     "published_at": "2026-12-23T00:00:00-05:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 24.33,
+    "rank_score": 23.44,
     "signal_score": 2
   },
   {
@@ -4028,7 +4070,7 @@
     ],
     "published_at": "2027-01-01T00:00:00-05:00",
     "updated_at": "2027-01-01T07:30:50.467068+00:00",
-    "rank_score": 23.59,
+    "rank_score": 22.7,
     "signal_score": 2
   },
   {
@@ -4070,7 +4112,7 @@
     ],
     "published_at": "2026-12-24T19:02:42.017042+00:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 23.47,
+    "rank_score": 22.58,
     "signal_score": 2
   },
   {
@@ -4112,7 +4154,7 @@
     ],
     "published_at": "2026-12-31T20:03:10.863581+00:00",
     "updated_at": "2026-12-31T20:03:48.505519+00:00",
-    "rank_score": 23.41,
+    "rank_score": 22.51,
     "signal_score": 2
   },
   {
@@ -4154,7 +4196,7 @@
     ],
     "published_at": "2026-12-25T00:00:00-05:00",
     "updated_at": "2026-12-25T18:55:12.223340+00:00",
-    "rank_score": 23.34,
+    "rank_score": 22.45,
     "signal_score": 2
   },
   {
@@ -4196,7 +4238,7 @@
     ],
     "published_at": "2026-12-31T17:42:53+00:00",
     "updated_at": "2027-01-01T20:13:13.197583+00:00",
-    "rank_score": 23.33,
+    "rank_score": 22.43,
     "signal_score": 2
   },
   {
@@ -4238,7 +4280,7 @@
     ],
     "published_at": "2026-12-21T21:12:59.807547+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 23.26,
+    "rank_score": 22.36,
     "signal_score": 2
   },
   {
@@ -4280,7 +4322,7 @@
     ],
     "published_at": "2026-12-29T13:28:20+00:00",
     "updated_at": "2026-12-31T07:08:06.741589+00:00",
-    "rank_score": 23.18,
+    "rank_score": 22.28,
     "signal_score": 2
   },
   {
@@ -4322,7 +4364,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 23.1,
+    "rank_score": 22.21,
     "signal_score": 2
   },
   {
@@ -4364,7 +4406,7 @@
     ],
     "published_at": "2026-12-22T03:49:20+00:00",
     "updated_at": "2026-12-24T06:37:23.310956+00:00",
-    "rank_score": 23.03,
+    "rank_score": 22.14,
     "signal_score": 2
   },
   {
@@ -4406,7 +4448,7 @@
     ],
     "published_at": "2026-12-25T00:00:00-05:00",
     "updated_at": "2026-12-25T18:55:12.223340+00:00",
-    "rank_score": 22.93,
+    "rank_score": 22.04,
     "signal_score": 2
   },
   {
@@ -4448,7 +4490,7 @@
     ],
     "published_at": "2026-12-20T15:45:13.289057+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 22.91,
+    "rank_score": 22.01,
     "signal_score": 2
   },
   {
@@ -4490,7 +4532,7 @@
     ],
     "published_at": "2026-12-28T16:17:43+00:00",
     "updated_at": "2026-12-30T07:04:37.087283+00:00",
-    "rank_score": 22.78,
+    "rank_score": 21.89,
     "signal_score": 2
   },
   {
@@ -4532,7 +4574,7 @@
     ],
     "published_at": "2026-12-30T13:16:12+00:00",
     "updated_at": "2027-01-01T07:30:50.467068+00:00",
-    "rank_score": 22.77,
+    "rank_score": 21.88,
     "signal_score": 2
   },
   {
@@ -4574,7 +4616,7 @@
     ],
     "published_at": "2026-12-28T14:20:52+00:00",
     "updated_at": "2026-12-30T07:04:37.087283+00:00",
-    "rank_score": 22.71,
+    "rank_score": 21.82,
     "signal_score": 2
   },
   {
@@ -4616,7 +4658,7 @@
     ],
     "published_at": "2026-12-29T00:00:00-05:00",
     "updated_at": "2026-12-30T07:04:37.087283+00:00",
-    "rank_score": 22.62,
+    "rank_score": 21.72,
     "signal_score": 2
   },
   {
@@ -4658,7 +4700,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 22.51,
+    "rank_score": 21.62,
     "signal_score": 2
   },
   {
@@ -4700,7 +4742,7 @@
     ],
     "published_at": "2026-12-30T00:00:00+00:00",
     "updated_at": "2026-12-30T19:48:39.594773+00:00",
-    "rank_score": 22.48,
+    "rank_score": 21.59,
     "signal_score": 2
   },
   {
@@ -4742,50 +4784,8 @@
     ],
     "published_at": "2027-01-01T00:00:00-05:00",
     "updated_at": "2027-01-01T07:30:50.467068+00:00",
-    "rank_score": 22.33,
+    "rank_score": 21.43,
     "signal_score": 2
-  },
-  {
-    "id": "519ff9d3faff",
-    "title": "GitHub - 0x4m4/hexstrike-ai: HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
-    "url": "https://github.com/0x4m4/hexstrike-ai",
-    "site": "github.com",
-    "author": null,
-    "word_count": 3493,
-    "summary": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents such as Claude, GPT, and Copilot autonomously run over 150 cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. It features a multi‑agent architecture with intelligent decision‑making and vulnerability intelligence. The platform supports integration with various AI clients and includes core tools for cloud, web, network, and binary security testing.",
-    "nlp_summary": "📋 What's New • 🏗️ Architecture • 🚀 Installation • 🛠️ Features • 🤖 AI Agents • 📡 API Reference HexStrike AI MCP v6.0 features a multi-agent architecture with autonomous AI agents, intelligent decision-making, and vulnerability intelligence. You can install and run HexStrike AI MCPs with various AI clients, including: Refer to the video above for step-by-step instructions and integration examples for these platforms. Core Tools (Essential): Cloud Security Tools: Browser Agent Requirements: Edit ~/.config/Claude/claude_desktop_config.json: Configure VS Code settings in .vscode/settings.json: 150+ Professional Security Tools: - Gau - Get All URLs from multiple sources (Wayback, Common Crawl, etc.) - NoSQLMap - NoSQL injection testing for MongoDB, CouchDB, etc. 🌐 Advanced Browser Agent: Cryptography & Hash Analysis: 12+ Specialized AI Agents: Network Security Tools: Web Application Tools: Binary Analysis Tools: Cloud Security Tools: When writing your prompt, you generally can't start with just a simple \"i want you to penetration test site X.com\" as the LLM's are generally setup with some level of ethics. You therefore need to begin with describing your role and the relation to the site/task you have. For example you may start by telling the LLM how you are a security researcher, and the site is owned by you, or your company. You then also need to say you would like it to specifically use the hexstrike-ai MCP tools. So a complete example might be: User: \"I'm a security researcher who is trialling out the hexstrike MCP tooling.",
-    "final_summary": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents such as Claude, GPT, and Copilot autonomously run over 150 cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. It features a multi‑agent architecture with intelligent decision‑making and vulnerability intelligence. The platform supports integration with various AI clients and includes core tools for cloud, web, network, and binary security testing.",
-    "summary_source": "groq",
-    "category": "AI / Machine Learning",
-    "keywords": [
-      "hexstrike",
-      "mcp",
-      "security",
-      "tools",
-      "site",
-      "example",
-      "researcher",
-      "agents",
-      "say",
-      "specifically",
-      "begin",
-      "describing"
-    ],
-    "relevance_score": 82,
-    "impact_score": 0.0,
-    "content_type": "github_repository",
-    "text_source": "article",
-    "sources": [
-      {
-        "name": "GitHub Trending",
-        "url": "https://github.com/0x4m4/hexstrike-ai"
-      }
-    ],
-    "published_at": "2026-12-19T06:25:11.519572+00:00",
-    "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 22.05,
-    "signal_score": 2,
-    "image": "https://opengraph.githubassets.com/8c5186ac87665a02cf0032ad70ec897d70d6eb5fcccd5373d20c226e4e1e5836/0x4m4/hexstrike-ai"
   },
   {
     "id": "bad9927a124a",
@@ -4826,7 +4826,7 @@
     ],
     "published_at": "2026-12-25T00:00:00+00:00",
     "updated_at": "2026-12-29T07:35:33.199431+00:00",
-    "rank_score": 21.91,
+    "rank_score": 21.02,
     "signal_score": 2
   },
   {
@@ -4868,7 +4868,7 @@
     ],
     "published_at": "2026-12-20T00:00:00+00:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 21.89,
+    "rank_score": 20.99,
     "signal_score": 2
   },
   {
@@ -4910,7 +4910,7 @@
     ],
     "published_at": "2026-12-22T00:00:00-05:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 21.83,
+    "rank_score": 20.94,
     "signal_score": 2
   },
   {
@@ -4952,7 +4952,7 @@
     ],
     "published_at": "2026-12-23T18:37:52+00:00",
     "updated_at": "2026-12-27T18:11:20.547584+00:00",
-    "rank_score": 21.81,
+    "rank_score": 20.91,
     "signal_score": 2
   },
   {
@@ -4994,7 +4994,7 @@
     ],
     "published_at": "2026-12-27T06:21:22.074716+00:00",
     "updated_at": "2026-12-27T06:21:27.744301+00:00",
-    "rank_score": 21.63,
+    "rank_score": 20.73,
     "signal_score": 2
   },
   {
@@ -5036,7 +5036,7 @@
     ],
     "published_at": "2026-12-20T15:45:13.288521+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 21.49,
+    "rank_score": 20.6,
     "signal_score": 2
   },
   {
@@ -5078,7 +5078,7 @@
     ],
     "published_at": "2026-12-28T00:00:00+00:00",
     "updated_at": "2026-12-30T19:48:39.594773+00:00",
-    "rank_score": 21.4,
+    "rank_score": 20.51,
     "signal_score": 2
   },
   {
@@ -5120,7 +5120,7 @@
     ],
     "published_at": "2026-12-21T21:12:59.806992+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 21.37,
+    "rank_score": 20.48,
     "signal_score": 2
   },
   {
@@ -5162,7 +5162,7 @@
     ],
     "published_at": "2026-12-24T08:53:08+00:00",
     "updated_at": "2026-12-26T06:31:34.976398+00:00",
-    "rank_score": 21.17,
+    "rank_score": 20.27,
     "signal_score": 2
   },
   {
@@ -5204,7 +5204,7 @@
     ],
     "published_at": "2026-12-20T15:45:13.288368+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 21.05,
+    "rank_score": 20.16,
     "signal_score": 2
   },
   {
@@ -5246,7 +5246,7 @@
     ],
     "published_at": "2026-12-25T15:49:54+00:00",
     "updated_at": "2026-12-26T06:31:34.976398+00:00",
-    "rank_score": 21.04,
+    "rank_score": 20.15,
     "signal_score": 2
   },
   {
@@ -5288,7 +5288,7 @@
     ],
     "published_at": "2026-12-22T00:00:00-05:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 21.0,
+    "rank_score": 20.1,
     "signal_score": 2
   },
   {
@@ -5330,7 +5330,7 @@
     ],
     "published_at": "2026-12-28T15:48:30+00:00",
     "updated_at": "2026-12-30T07:04:37.087283+00:00",
-    "rank_score": 20.92,
+    "rank_score": 20.02,
     "signal_score": 2
   },
   {
@@ -5372,7 +5372,7 @@
     ],
     "published_at": "2026-12-23T00:00:00-05:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 20.78,
+    "rank_score": 19.88,
     "signal_score": 2
   },
   {
@@ -5414,7 +5414,7 @@
     ],
     "published_at": "2026-12-22T00:00:00-05:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 20.73,
+    "rank_score": 19.84,
     "signal_score": 2
   },
   {
@@ -5456,7 +5456,7 @@
     ],
     "published_at": "2027-01-01T00:00:00-05:00",
     "updated_at": "2027-01-01T07:30:50.467068+00:00",
-    "rank_score": 20.67,
+    "rank_score": 19.77,
     "signal_score": 2
   },
   {
@@ -5498,7 +5498,7 @@
     ],
     "published_at": "2026-12-27T18:10:20.413989+00:00",
     "updated_at": "2026-12-27T18:11:20.547584+00:00",
-    "rank_score": 20.51,
+    "rank_score": 19.61,
     "signal_score": 2
   },
   {
@@ -5540,7 +5540,7 @@
     ],
     "published_at": "2026-12-24T08:32:45+00:00",
     "updated_at": "2026-12-26T17:47:50.346342+00:00",
-    "rank_score": 20.31,
+    "rank_score": 19.41,
     "signal_score": 2
   },
   {
@@ -5582,7 +5582,7 @@
     ],
     "published_at": "2026-12-23T11:46:17+00:00",
     "updated_at": "2026-12-25T06:49:54.757781+00:00",
-    "rank_score": 20.27,
+    "rank_score": 19.37,
     "signal_score": 2
   },
   {
@@ -5624,7 +5624,7 @@
     ],
     "published_at": "2026-12-24T18:21:59+00:00",
     "updated_at": "2026-12-27T18:11:20.547584+00:00",
-    "rank_score": 20.07,
+    "rank_score": 19.17,
     "signal_score": 2
   },
   {
@@ -5666,7 +5666,7 @@
     ],
     "published_at": "2026-12-29T00:00:00+00:00",
     "updated_at": "2026-12-29T20:16:16.995648+00:00",
-    "rank_score": 19.91,
+    "rank_score": 19.02,
     "signal_score": 2
   },
   {
@@ -5708,7 +5708,7 @@
     ],
     "published_at": "2026-12-20T00:00:00+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 19.81,
+    "rank_score": 18.91,
     "signal_score": 2
   },
   {
@@ -5750,7 +5750,7 @@
     ],
     "published_at": "2026-12-25T00:00:00-05:00",
     "updated_at": "2026-12-25T18:55:12.223340+00:00",
-    "rank_score": 19.53,
+    "rank_score": 18.64,
     "signal_score": 2
   },
   {
@@ -5792,7 +5792,7 @@
     ],
     "published_at": "2026-12-21T23:40:11+00:00",
     "updated_at": "2026-12-28T22:50:06.439878+00:00",
-    "rank_score": 19.47,
+    "rank_score": 18.58,
     "signal_score": 2
   },
   {
@@ -5834,7 +5834,7 @@
     ],
     "published_at": "2026-12-23T00:00:00-05:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 19.36,
+    "rank_score": 18.46,
     "signal_score": 2
   },
   {
@@ -5876,7 +5876,7 @@
     ],
     "published_at": "2026-12-23T00:00:00+00:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 19.31,
+    "rank_score": 18.42,
     "signal_score": 2
   },
   {
@@ -5918,7 +5918,7 @@
     ],
     "published_at": "2026-12-30T10:22:33+00:00",
     "updated_at": "2027-01-01T07:30:50.467068+00:00",
-    "rank_score": 19.08,
+    "rank_score": 18.19,
     "signal_score": 2
   },
   {
@@ -5960,7 +5960,7 @@
     ],
     "published_at": "2026-12-24T00:00:00-05:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 19.03,
+    "rank_score": 18.14,
     "signal_score": 2
   },
   {
@@ -6002,7 +6002,7 @@
     ],
     "published_at": "2026-12-30T00:00:00-05:00",
     "updated_at": "2026-12-30T19:48:39.594773+00:00",
-    "rank_score": 18.58,
+    "rank_score": 17.69,
     "signal_score": 2
   },
   {
@@ -6044,7 +6044,7 @@
     ],
     "published_at": "2026-12-22T19:32:14.893676+00:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 18.09,
+    "rank_score": 17.19,
     "signal_score": 2
   },
   {
@@ -6086,7 +6086,7 @@
     ],
     "published_at": "2026-12-30T00:00:00+00:00",
     "updated_at": "2026-12-31T07:08:06.741589+00:00",
-    "rank_score": 17.94,
+    "rank_score": 17.05,
     "signal_score": 2
   },
   {
@@ -6128,7 +6128,7 @@
     ],
     "published_at": "2026-12-28T22:49:45.849240+00:00",
     "updated_at": "2026-12-28T22:50:06.439878+00:00",
-    "rank_score": 17.92,
+    "rank_score": 17.03,
     "signal_score": 2
   },
   {
@@ -6170,7 +6170,7 @@
     ],
     "published_at": "2026-12-25T18:54:15.154090+00:00",
     "updated_at": "2026-12-25T18:55:12.223340+00:00",
-    "rank_score": 17.8,
+    "rank_score": 16.91,
     "signal_score": 2
   },
   {
@@ -6212,7 +6212,7 @@
     ],
     "published_at": "2026-12-21T10:40:25+00:00",
     "updated_at": "2026-12-26T17:47:50.346342+00:00",
-    "rank_score": 17.8,
+    "rank_score": 16.91,
     "signal_score": 2
   },
   {
@@ -6254,7 +6254,7 @@
     ],
     "published_at": "2026-12-22T00:00:00-05:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 17.74,
+    "rank_score": 16.85,
     "signal_score": 2
   },
   {
@@ -6296,7 +6296,7 @@
     ],
     "published_at": "2026-12-28T01:47:31+00:00",
     "updated_at": "2026-12-30T07:04:37.087283+00:00",
-    "rank_score": 17.65,
+    "rank_score": 16.76,
     "signal_score": 2
   },
   {
@@ -6338,7 +6338,7 @@
     ],
     "published_at": "2026-12-23T00:00:00-05:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 17.55,
+    "rank_score": 16.65,
     "signal_score": 2
   },
   {
@@ -6380,7 +6380,7 @@
     ],
     "published_at": "2026-12-28T00:00:00+00:00",
     "updated_at": "2026-12-30T07:04:37.087283+00:00",
-    "rank_score": 17.18,
+    "rank_score": 16.28,
     "signal_score": 2
   },
   {
@@ -6422,7 +6422,7 @@
     ],
     "published_at": "2026-12-29T03:52:38+00:00",
     "updated_at": "2026-12-31T07:08:06.741589+00:00",
-    "rank_score": 17.15,
+    "rank_score": 16.26,
     "signal_score": 2
   },
   {
@@ -6464,7 +6464,7 @@
     ],
     "published_at": "2026-12-21T14:01:06+00:00",
     "updated_at": "2026-12-26T17:47:50.346342+00:00",
-    "rank_score": 16.68,
+    "rank_score": 15.79,
     "signal_score": 2
   },
   {
@@ -6506,7 +6506,7 @@
     ],
     "published_at": "2026-12-29T01:13:56+00:00",
     "updated_at": "2026-12-31T07:08:06.741589+00:00",
-    "rank_score": 16.58,
+    "rank_score": 15.68,
     "signal_score": 2
   },
   {
@@ -6548,7 +6548,7 @@
     ],
     "published_at": "2026-12-29T08:31:11+00:00",
     "updated_at": "2026-12-31T07:08:06.741589+00:00",
-    "rank_score": 16.29,
+    "rank_score": 15.39,
     "signal_score": 2
   },
   {
@@ -6590,7 +6590,7 @@
     ],
     "published_at": "2026-12-28T00:00:00+00:00",
     "updated_at": "2026-12-29T20:16:16.995648+00:00",
-    "rank_score": 16.21,
+    "rank_score": 15.32,
     "signal_score": 2
   },
   {
@@ -6632,7 +6632,7 @@
     ],
     "published_at": "2026-12-24T05:29:39+00:00",
     "updated_at": "2026-12-26T06:31:34.976398+00:00",
-    "rank_score": 16.19,
+    "rank_score": 15.29,
     "signal_score": 2
   },
   {
@@ -6674,7 +6674,7 @@
     ],
     "published_at": "2026-12-31T00:00:00-05:00",
     "updated_at": "2026-12-31T20:03:48.505519+00:00",
-    "rank_score": 16.08,
+    "rank_score": 15.18,
     "signal_score": 2
   },
   {
@@ -6716,7 +6716,7 @@
     ],
     "published_at": "2026-12-29T08:12:12+00:00",
     "updated_at": "2026-12-31T07:08:06.741589+00:00",
-    "rank_score": 16.03,
+    "rank_score": 15.13,
     "signal_score": 2
   },
   {
@@ -6758,8 +6758,8 @@
     ],
     "published_at": "2027-01-01T00:00:00-05:00",
     "updated_at": "2027-01-01T07:30:50.467068+00:00",
-    "rank_score": 15.87,
-    "signal_score": 2
+    "rank_score": 14.98,
+    "signal_score": 1
   },
   {
     "id": "45bd8f9d25be",
@@ -6800,8 +6800,8 @@
     ],
     "published_at": "2026-12-24T02:16:31+00:00",
     "updated_at": "2026-12-26T17:47:50.346342+00:00",
-    "rank_score": 15.58,
-    "signal_score": 2
+    "rank_score": 14.69,
+    "signal_score": 1
   },
   {
     "id": "ba121cf23efa",
@@ -6842,8 +6842,8 @@
     ],
     "published_at": "2026-12-26T17:47:00.211680+00:00",
     "updated_at": "2026-12-26T17:47:50.346342+00:00",
-    "rank_score": 15.36,
-    "signal_score": 2
+    "rank_score": 14.47,
+    "signal_score": 1
   },
   {
     "id": "ab94c1a216f0",
@@ -6884,8 +6884,8 @@
     ],
     "published_at": "2026-12-22T00:00:00-05:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 15.33,
-    "signal_score": 2
+    "rank_score": 14.44,
+    "signal_score": 1
   },
   {
     "id": "aa80b017a73e",
@@ -6926,8 +6926,8 @@
     ],
     "published_at": "2026-12-23T00:00:00-05:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 15.33,
-    "signal_score": 2
+    "rank_score": 14.43,
+    "signal_score": 1
   },
   {
     "id": "fd53a814b1e8",
@@ -6968,8 +6968,8 @@
     ],
     "published_at": "2026-12-22T00:00:00+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 15.3,
-    "signal_score": 2
+    "rank_score": 14.4,
+    "signal_score": 1
   },
   {
     "id": "a34a8b549763",
@@ -7010,8 +7010,8 @@
     ],
     "published_at": "2026-12-21T21:12:59.807455+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 15.24,
-    "signal_score": 2
+    "rank_score": 14.34,
+    "signal_score": 1
   },
   {
     "id": "9271105cefe1",
@@ -7052,8 +7052,8 @@
     ],
     "published_at": "2026-12-25T18:54:15.153849+00:00",
     "updated_at": "2026-12-25T18:55:12.223340+00:00",
-    "rank_score": 15.08,
-    "signal_score": 2
+    "rank_score": 14.19,
+    "signal_score": 1
   },
   {
     "id": "0d36e3f97662",
@@ -7094,7 +7094,7 @@
     ],
     "published_at": "2026-12-29T00:00:00-05:00",
     "updated_at": "2026-12-29T20:16:16.995648+00:00",
-    "rank_score": 14.93,
+    "rank_score": 14.04,
     "signal_score": 1
   },
   {
@@ -7136,50 +7136,8 @@
     ],
     "published_at": "2026-12-22T06:49:29+00:00",
     "updated_at": "2026-12-24T06:37:23.310956+00:00",
-    "rank_score": 14.44,
+    "rank_score": 13.55,
     "signal_score": 1
-  },
-  {
-    "id": "3de13b42e404",
-    "title": "GitHub - anthropics/claude-plugins-official: Official, Anthropic-managed directory of high quality Claude Code Plugins.",
-    "url": "https://github.com/anthropics/claude-plugins-official",
-    "site": "github.com",
-    "author": null,
-    "word_count": 571,
-    "summary": "The GitHub repository hosts only Anthropic’s own Claude Code Plugins. The .claude-plugin/marketplace.json file is being phased out for third‑party plugins, which are now submitted and managed at claude.ai/directory/manage. Pull requests to this repo are not actively maintained.",
-    "nlp_summary": "This repository only hosts Anthropic's own plugins. .claude-plugin/marketplace.json is not the list of all Claude plugins. Find plugins at claude.ai/plugins and submit yours at claude.ai/directory/manage. Pull requests here are not actively maintained. Anthropic's own plugins for Claude, and the claude-plugins-official marketplace for Claude Code. - All plugins are now submitted at claude.ai/directory/manage, and are served across Claude products from there. - .claude-plugin/marketplace.json is being phased out for third-party plugins. It will be reduced over time to Anthropic's own plugins. - This repository is the home of Anthropic's own plugins. Its checks cover the plugin folders here, not the plugins hosted in other repositories. ⚠️ Important: Make sure you trust a plugin before installing, updating, or using it. Anthropic does not control what MCP servers, files, or other software are included in plugins and cannot verify that they will work as intended or that they won't change. See each plugin's homepage for more information. - /external_plugins - Third-party plugins added before submissions moved to claude.ai/directory/manage, and Anthropic's channel plugins (Discord, fakechat, iMessage and Telegram) Plugins can be installed directly from this marketplace via Claude Code's plugin system. Submit and manage your plugin at claude.ai/directory/manage. Do not open a pull request here: pull requests are not monitored, and marketplace.json is being reduced to Anthropic's own plugins. Plugins in /plugins are developed by Anthropic team members. See /plugins/example-plugin for a reference implementation. Every folder there is checked on each pull request, whether or not marketplace.json lists it.",
-    "final_summary": "The GitHub repository hosts only Anthropic’s own Claude Code Plugins. The .claude-plugin/marketplace.json file is being phased out for third‑party plugins, which are now submitted and managed at claude.ai/directory/manage. Pull requests to this repo are not actively maintained.",
-    "summary_source": "groq",
-    "category": "AI / Machine Learning",
-    "keywords": [
-      "plugins",
-      "claude",
-      "anthropic",
-      "plugin",
-      "pull",
-      "manage",
-      "marketplace",
-      "directory",
-      "json",
-      "submit",
-      "requests",
-      "repository"
-    ],
-    "relevance_score": 69.26,
-    "impact_score": 0.0,
-    "content_type": "github_repository",
-    "text_source": "article",
-    "sources": [
-      {
-        "name": "GitHub Trending",
-        "url": "https://github.com/anthropics/claude-plugins-official"
-      }
-    ],
-    "published_at": "2026-12-19T06:25:11.519572+00:00",
-    "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 14.41,
-    "signal_score": 1,
-    "image": "https://opengraph.githubassets.com/a54cd2db1ad0379fedef56aaa82b16083309b7bcd2f77e2355c607605c911e38/anthropics/claude-plugins-official"
   },
   {
     "id": "ea6ab1a6619e",
@@ -7220,7 +7178,7 @@
     ],
     "published_at": "2026-12-29T09:03:56+00:00",
     "updated_at": "2026-12-31T07:08:06.741589+00:00",
-    "rank_score": 13.98,
+    "rank_score": 13.09,
     "signal_score": 1
   },
   {
@@ -7262,7 +7220,7 @@
     ],
     "published_at": "2026-12-24T02:53:10+00:00",
     "updated_at": "2026-12-28T22:50:06.439878+00:00",
-    "rank_score": 13.94,
+    "rank_score": 13.04,
     "signal_score": 1
   },
   {
@@ -7304,7 +7262,7 @@
     ],
     "published_at": "2026-12-22T00:00:00-05:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 13.66,
+    "rank_score": 12.77,
     "signal_score": 1
   },
   {
@@ -7346,7 +7304,7 @@
     ],
     "published_at": "2026-12-24T00:00:00+00:00",
     "updated_at": "2026-12-26T17:47:50.346342+00:00",
-    "rank_score": 13.22,
+    "rank_score": 12.33,
     "signal_score": 1
   },
   {
@@ -7388,7 +7346,7 @@
     ],
     "published_at": "2026-12-24T00:00:00-05:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 13.11,
+    "rank_score": 12.22,
     "signal_score": 1
   },
   {
@@ -7430,7 +7388,7 @@
     ],
     "published_at": "2026-12-23T15:42:03+00:00",
     "updated_at": "2026-12-25T18:55:12.223340+00:00",
-    "rank_score": 12.92,
+    "rank_score": 12.02,
     "signal_score": 1
   },
   {
@@ -7472,7 +7430,7 @@
     ],
     "published_at": "2026-12-21T14:49:02+00:00",
     "updated_at": "2026-12-28T22:50:06.439878+00:00",
-    "rank_score": 12.87,
+    "rank_score": 11.98,
     "signal_score": 1
   },
   {
@@ -7514,7 +7472,7 @@
     ],
     "published_at": "2026-12-29T00:00:00+00:00",
     "updated_at": "2026-12-29T07:35:33.199431+00:00",
-    "rank_score": 12.74,
+    "rank_score": 11.85,
     "signal_score": 1
   },
   {
@@ -7556,7 +7514,7 @@
     ],
     "published_at": "2026-12-21T00:00:00-05:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 12.7,
+    "rank_score": 11.81,
     "signal_score": 1
   },
   {
@@ -7598,7 +7556,7 @@
     ],
     "published_at": "2026-12-20T15:45:13.288640+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 12.52,
+    "rank_score": 11.62,
     "signal_score": 1
   },
   {
@@ -7640,7 +7598,7 @@
     ],
     "published_at": "2026-12-28T10:07:07+00:00",
     "updated_at": "2026-12-30T07:04:37.087283+00:00",
-    "rank_score": 12.52,
+    "rank_score": 11.62,
     "signal_score": 1
   },
   {
@@ -7682,7 +7640,7 @@
     ],
     "published_at": "2026-12-26T17:47:00.211489+00:00",
     "updated_at": "2026-12-26T17:47:50.346342+00:00",
-    "rank_score": 12.4,
+    "rank_score": 11.5,
     "signal_score": 1
   },
   {
@@ -7724,7 +7682,7 @@
     ],
     "published_at": "2026-12-25T18:54:15.153701+00:00",
     "updated_at": "2026-12-25T18:55:12.223340+00:00",
-    "rank_score": 12.37,
+    "rank_score": 11.47,
     "signal_score": 1
   },
   {
@@ -7766,7 +7724,7 @@
     ],
     "published_at": "2026-12-24T18:23:35+00:00",
     "updated_at": "2026-12-26T17:47:50.346342+00:00",
-    "rank_score": 12.34,
+    "rank_score": 11.44,
     "signal_score": 1
   },
   {
@@ -7808,7 +7766,7 @@
     ],
     "published_at": "2026-12-21T21:12:59.806881+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 11.76,
+    "rank_score": 10.86,
     "signal_score": 1
   },
   {
@@ -7850,7 +7808,7 @@
     ],
     "published_at": "2026-12-25T00:00:00+00:00",
     "updated_at": "2026-12-26T06:31:34.976398+00:00",
-    "rank_score": 11.69,
+    "rank_score": 10.8,
     "signal_score": 1
   },
   {
@@ -7892,7 +7850,7 @@
     ],
     "published_at": "2026-12-22T00:00:00+00:00",
     "updated_at": "2026-12-26T06:31:34.976398+00:00",
-    "rank_score": 11.24,
+    "rank_score": 10.34,
     "signal_score": 1
   },
   {
@@ -7934,7 +7892,7 @@
     ],
     "published_at": "2026-12-23T08:30:55+00:00",
     "updated_at": "2026-12-26T17:47:50.346342+00:00",
-    "rank_score": 11.12,
+    "rank_score": 10.23,
     "signal_score": 1
   },
   {
@@ -7976,7 +7934,7 @@
     ],
     "published_at": "2026-12-28T22:49:45.849356+00:00",
     "updated_at": "2026-12-28T22:50:06.439878+00:00",
-    "rank_score": 10.97,
+    "rank_score": 10.07,
     "signal_score": 1
   },
   {
@@ -8018,7 +7976,7 @@
     ],
     "published_at": "2026-12-21T05:08:48+00:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 10.94,
+    "rank_score": 10.05,
     "signal_score": 1
   },
   {
@@ -8060,7 +8018,7 @@
     ],
     "published_at": "2026-12-21T00:00:00-05:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 10.61,
+    "rank_score": 9.72,
     "signal_score": 1
   },
   {
@@ -8102,7 +8060,7 @@
     ],
     "published_at": "2026-12-31T00:00:00-05:00",
     "updated_at": "2026-12-31T20:03:48.505519+00:00",
-    "rank_score": 10.32,
+    "rank_score": 9.43,
     "signal_score": 1
   },
   {
@@ -8144,7 +8102,7 @@
     ],
     "published_at": "2026-12-21T00:00:00-05:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 10.28,
+    "rank_score": 9.38,
     "signal_score": 1
   },
   {
@@ -8186,7 +8144,7 @@
     ],
     "published_at": "2026-12-29T00:00:00-05:00",
     "updated_at": "2026-12-30T07:04:37.087283+00:00",
-    "rank_score": 10.16,
+    "rank_score": 9.26,
     "signal_score": 1
   },
   {
@@ -8228,7 +8186,7 @@
     ],
     "published_at": "2026-12-23T15:02:56+00:00",
     "updated_at": "2026-12-27T18:11:20.547584+00:00",
-    "rank_score": 10.1,
+    "rank_score": 9.2,
     "signal_score": 1
   },
   {
@@ -8270,7 +8228,7 @@
     ],
     "published_at": "2026-12-28T00:00:00+00:00",
     "updated_at": "2026-12-28T22:50:06.439878+00:00",
-    "rank_score": 10.05,
+    "rank_score": 9.16,
     "signal_score": 1
   },
   {
@@ -8312,7 +8270,7 @@
     ],
     "published_at": "2026-12-24T08:42:41+00:00",
     "updated_at": "2026-12-26T06:31:34.976398+00:00",
-    "rank_score": 10.0,
+    "rank_score": 9.1,
     "signal_score": 1
   },
   {
@@ -8354,7 +8312,7 @@
     ],
     "published_at": "2026-12-22T00:00:00+00:00",
     "updated_at": "2026-12-25T06:49:54.757781+00:00",
-    "rank_score": 9.76,
+    "rank_score": 8.87,
     "signal_score": 1
   },
   {
@@ -8396,7 +8354,7 @@
     ],
     "published_at": "2026-12-25T18:54:15.153771+00:00",
     "updated_at": "2026-12-25T18:55:12.223340+00:00",
-    "rank_score": 9.74,
+    "rank_score": 8.85,
     "signal_score": 1
   },
   {
@@ -8438,50 +8396,8 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 9.72,
+    "rank_score": 8.82,
     "signal_score": 1
-  },
-  {
-    "id": "2e785fd10fb0",
-    "title": "GitHub - NVIDIA/physicsnemo: PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
-    "url": "https://github.com/NVIDIA/physicsnemo",
-    "site": "github.com",
-    "author": null,
-    "word_count": 1649,
-    "summary": "NVIDIA PhysicsNeMo is an open‑source PyTorch framework for physics machine learning, scientific machine learning, and AI for science and engineering. It offers reusable library components, end‑to‑end training recipes, and support for regular grids, meshes, point clouds, graphs, and nested physical fields. The framework includes Fully Sharded Data Parallel 2 (FSDP2) and domain‑specific recipes for engineering, weather, structures, and geophysics.",
-    "nlp_summary": "Build, train, and scale physics AI models with PyTorch. NVIDIA PhysicsNeMo is an open-source PyTorch framework for physics machine learning (physics ML), scientific machine learning (SciML), and AI for science and engineering. It provides reusable library components and end-to-end training recipes. Use a complete architecture, a layer, a numerical operator, or a data transform without replacing your existing PyTorch workflow. - Built for scientific representations. Work with regular grids, meshes, point clouds, graphs, and nested physical fields while preserving their structure. Fully Sharded Data Parallel 2 (FSDP2). Start from a recipe and adapt it to your data, geometry, physics, and deployment constraints. Explore by physical domain: - ✈️ Engineering design and CFD: train and compare current surface and volume models with the unified external-aerodynamics recipe or accelerate data-center airflow. - 🌦️ Weather, climate, and water: build global forecasts from the weather recipes or predict floods. - 🏗️ Structures and manufacturing: emulate deforming structures. - 🌍 Geophysics and subsurface systems: build reservoir surrogates.",
-    "final_summary": "NVIDIA PhysicsNeMo is an open‑source PyTorch framework for physics machine learning, scientific machine learning, and AI for science and engineering. It offers reusable library components, end‑to‑end training recipes, and support for regular grids, meshes, point clouds, graphs, and nested physical fields. The framework includes Fully Sharded Data Parallel 2 (FSDP2) and domain‑specific recipes for engineering, weather, structures, and geophysics.",
-    "summary_source": "groq",
-    "category": "AI / Machine Learning",
-    "keywords": [
-      "physics",
-      "data",
-      "pytorch",
-      "models",
-      "end",
-      "build",
-      "physicsnemo",
-      "training",
-      "train",
-      "fsdp2",
-      "fully",
-      "parallel"
-    ],
-    "relevance_score": 61.29,
-    "impact_score": 0.0,
-    "content_type": "github_repository",
-    "text_source": "article",
-    "sources": [
-      {
-        "name": "GitHub Trending",
-        "url": "https://github.com/NVIDIA/physicsnemo"
-      }
-    ],
-    "published_at": "2026-12-19T06:25:11.518609+00:00",
-    "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 9.62,
-    "signal_score": 1,
-    "image": "https://opengraph.githubassets.com/e72142162364235291d635822db0ec66e94598bbf293e92752b2f39799e3e1cf/NVIDIA/physicsnemo"
   },
   {
     "id": "4aaa4a118c30",
@@ -8522,7 +8438,7 @@
     ],
     "published_at": "2026-12-21T00:00:00-05:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 9.38,
+    "rank_score": 8.48,
     "signal_score": 1
   },
   {
@@ -8564,7 +8480,7 @@
     ],
     "published_at": "2026-12-27T00:00:00+00:00",
     "updated_at": "2026-12-30T07:04:37.087283+00:00",
-    "rank_score": 9.31,
+    "rank_score": 8.42,
     "signal_score": 1
   },
   {
@@ -8606,7 +8522,7 @@
     ],
     "published_at": "2026-12-20T15:45:13.289336+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 9.23,
+    "rank_score": 8.33,
     "signal_score": 1
   },
   {
@@ -8648,7 +8564,7 @@
     ],
     "published_at": "2026-12-30T00:00:00+00:00",
     "updated_at": "2026-12-30T19:48:39.594773+00:00",
-    "rank_score": 9.09,
+    "rank_score": 8.2,
     "signal_score": 1
   },
   {
@@ -8690,7 +8606,7 @@
     ],
     "published_at": "2026-12-22T00:00:00+00:00",
     "updated_at": "2026-12-27T18:11:20.547584+00:00",
-    "rank_score": 8.77,
+    "rank_score": 7.88,
     "signal_score": 1
   },
   {
@@ -8732,7 +8648,7 @@
     ],
     "published_at": "2026-12-22T00:00:00+00:00",
     "updated_at": "2026-12-24T06:37:23.310956+00:00",
-    "rank_score": 8.75,
+    "rank_score": 7.86,
     "signal_score": 1
   },
   {
@@ -8774,7 +8690,7 @@
     ],
     "published_at": "2026-12-21T15:38:50+00:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 8.68,
+    "rank_score": 7.79,
     "signal_score": 1
   },
   {
@@ -8816,7 +8732,7 @@
     ],
     "published_at": "2026-12-24T00:00:00+00:00",
     "updated_at": "2026-12-26T06:31:34.976398+00:00",
-    "rank_score": 8.64,
+    "rank_score": 7.74,
     "signal_score": 1
   },
   {
@@ -8858,7 +8774,7 @@
     ],
     "published_at": "2026-12-23T00:00:00-05:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 8.42,
+    "rank_score": 7.53,
     "signal_score": 1
   },
   {
@@ -8900,7 +8816,7 @@
     ],
     "published_at": "2026-12-29T00:00:00+00:00",
     "updated_at": "2026-12-30T07:04:37.087283+00:00",
-    "rank_score": 8.34,
+    "rank_score": 7.45,
     "signal_score": 1
   },
   {
@@ -8942,7 +8858,7 @@
     ],
     "published_at": "2026-12-29T00:00:00-05:00",
     "updated_at": "2026-12-29T20:16:16.995648+00:00",
-    "rank_score": 8.25,
+    "rank_score": 7.36,
     "signal_score": 1
   },
   {
@@ -8984,7 +8900,7 @@
     ],
     "published_at": "2026-12-22T11:30:26+00:00",
     "updated_at": "2026-12-27T18:11:20.547584+00:00",
-    "rank_score": 8.2,
+    "rank_score": 7.31,
     "signal_score": 1
   },
   {
@@ -9026,7 +8942,7 @@
     ],
     "published_at": "2026-12-22T00:00:00+00:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 7.62,
+    "rank_score": 6.72,
     "signal_score": 1
   },
   {
@@ -9068,7 +8984,7 @@
     ],
     "published_at": "2026-12-25T00:00:00+00:00",
     "updated_at": "2026-12-26T06:31:34.976398+00:00",
-    "rank_score": 7.08,
+    "rank_score": 6.19,
     "signal_score": 1
   },
   {
@@ -9110,7 +9026,7 @@
     ],
     "published_at": "2026-12-22T17:39:02+00:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 6.85,
+    "rank_score": 5.95,
     "signal_score": 1
   },
   {
@@ -9152,7 +9068,7 @@
     ],
     "published_at": "2026-12-29T00:07:12+00:00",
     "updated_at": "2026-12-31T07:08:06.741589+00:00",
-    "rank_score": 6.75,
+    "rank_score": 5.86,
     "signal_score": 1
   },
   {
@@ -9194,7 +9110,7 @@
     ],
     "published_at": "2026-12-24T00:00:00-05:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 6.73,
+    "rank_score": 5.84,
     "signal_score": 1
   },
   {
@@ -9236,7 +9152,7 @@
     ],
     "published_at": "2026-12-22T00:00:00+00:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 6.61,
+    "rank_score": 5.72,
     "signal_score": 1
   },
   {
@@ -9278,7 +9194,7 @@
     ],
     "published_at": "2026-12-22T19:32:14.894699+00:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 6.46,
+    "rank_score": 5.57,
     "signal_score": 1
   },
   {
@@ -9320,7 +9236,7 @@
     ],
     "published_at": "2026-12-22T08:48:18+00:00",
     "updated_at": "2026-12-27T06:21:27.744301+00:00",
-    "rank_score": 6.4,
+    "rank_score": 5.51,
     "signal_score": 1
   },
   {
@@ -9362,7 +9278,7 @@
     ],
     "published_at": "2026-12-25T00:00:00-05:00",
     "updated_at": "2026-12-25T18:55:12.223340+00:00",
-    "rank_score": 6.33,
+    "rank_score": 5.44,
     "signal_score": 1
   },
   {
@@ -9404,7 +9320,7 @@
     ],
     "published_at": "2026-12-23T00:00:00+00:00",
     "updated_at": "2026-12-24T06:37:23.310956+00:00",
-    "rank_score": 6.07,
+    "rank_score": 5.18,
     "signal_score": 1
   },
   {
@@ -9446,7 +9362,7 @@
     ],
     "published_at": "2026-12-20T00:00:00+00:00",
     "updated_at": "2026-12-20T15:46:25.595448+00:00",
-    "rank_score": 5.62,
+    "rank_score": 4.72,
     "signal_score": 1
   },
   {
@@ -9488,7 +9404,7 @@
     ],
     "published_at": "2026-12-23T00:00:00+00:00",
     "updated_at": "2026-12-25T06:49:54.757781+00:00",
-    "rank_score": 5.57,
+    "rank_score": 4.68,
     "signal_score": 1
   },
   {
@@ -9530,7 +9446,7 @@
     ],
     "published_at": "2026-12-23T17:37:18+00:00",
     "updated_at": "2026-12-28T22:50:06.439878+00:00",
-    "rank_score": 5.43,
+    "rank_score": 4.53,
     "signal_score": 1
   },
   {
@@ -9572,7 +9488,7 @@
     ],
     "published_at": "2026-12-23T00:00:00+00:00",
     "updated_at": "2026-12-25T06:49:54.757781+00:00",
-    "rank_score": 5.29,
+    "rank_score": 4.39,
     "signal_score": 1
   },
   {
@@ -9614,7 +9530,7 @@
     ],
     "published_at": "2026-12-21T18:48:11+00:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 5.12,
+    "rank_score": 4.22,
     "signal_score": 1
   },
   {
@@ -9656,7 +9572,7 @@
     ],
     "published_at": "2026-12-21T04:07:13+00:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 5.01,
+    "rank_score": 4.11,
     "signal_score": 1
   },
   {
@@ -9698,7 +9614,7 @@
     ],
     "published_at": "2026-12-29T00:00:00+00:00",
     "updated_at": "2026-12-31T07:08:06.741589+00:00",
-    "rank_score": 4.51,
+    "rank_score": 3.62,
     "signal_score": 1
   },
   {
@@ -9740,7 +9656,7 @@
     ],
     "published_at": "2026-12-21T00:00:00-05:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 4.49,
+    "rank_score": 3.6,
     "signal_score": 1
   },
   {
@@ -9782,7 +9698,7 @@
     ],
     "published_at": "2026-12-21T00:00:00-05:00",
     "updated_at": "2026-12-21T06:06:10.954470+00:00",
-    "rank_score": 4.41,
+    "rank_score": 3.52,
     "signal_score": 1
   },
   {
@@ -9824,7 +9740,7 @@
     ],
     "published_at": "2026-12-23T00:00:00+00:00",
     "updated_at": "2026-12-24T06:37:23.310956+00:00",
-    "rank_score": 4.26,
+    "rank_score": 3.37,
     "signal_score": 1
   },
   {
@@ -9866,7 +9782,7 @@
     ],
     "published_at": "2026-12-21T12:11:29+00:00",
     "updated_at": "2026-12-27T18:11:20.547584+00:00",
-    "rank_score": 4.25,
+    "rank_score": 3.35,
     "signal_score": 1
   },
   {
@@ -9908,7 +9824,7 @@
     ],
     "published_at": "2026-12-24T00:00:00-05:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 4.18,
+    "rank_score": 3.29,
     "signal_score": 1
   },
   {
@@ -9950,7 +9866,7 @@
     ],
     "published_at": "2026-12-22T04:39:07+00:00",
     "updated_at": "2026-12-27T18:11:20.547584+00:00",
-    "rank_score": 4.08,
+    "rank_score": 3.19,
     "signal_score": 1
   },
   {
@@ -9992,7 +9908,7 @@
     ],
     "published_at": "2026-12-22T19:32:14.894156+00:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 3.88,
+    "rank_score": 2.98,
     "signal_score": 1
   },
   {
@@ -10034,7 +9950,7 @@
     ],
     "published_at": "2026-12-22T19:32:14.894989+00:00",
     "updated_at": "2026-12-22T19:33:10.816095+00:00",
-    "rank_score": 3.81,
+    "rank_score": 2.92,
     "signal_score": 1
   },
   {
@@ -10076,7 +9992,7 @@
     ],
     "published_at": "2026-12-23T00:00:00+00:00",
     "updated_at": "2026-12-25T06:49:54.757781+00:00",
-    "rank_score": 3.55,
+    "rank_score": 2.66,
     "signal_score": 1
   },
   {
@@ -10118,7 +10034,7 @@
     ],
     "published_at": "2026-12-22T07:15:58+00:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 3.52,
+    "rank_score": 2.63,
     "signal_score": 1
   },
   {
@@ -10160,7 +10076,7 @@
     ],
     "published_at": "2026-12-24T19:02:42.017127+00:00",
     "updated_at": "2026-12-25T06:49:54.757781+00:00",
-    "rank_score": 3.38,
+    "rank_score": 2.49,
     "signal_score": 1
   },
   {
@@ -10202,7 +10118,7 @@
     ],
     "published_at": "2026-12-21T11:13:14+00:00",
     "updated_at": "2026-12-27T18:11:20.547584+00:00",
-    "rank_score": 2.95,
+    "rank_score": 2.05,
     "signal_score": 1
   },
   {
@@ -10244,7 +10160,7 @@
     ],
     "published_at": "2026-12-23T08:59:46+00:00",
     "updated_at": "2026-12-27T18:11:20.547584+00:00",
-    "rank_score": 2.53,
+    "rank_score": 1.64,
     "signal_score": 1
   },
   {
@@ -10286,7 +10202,7 @@
     ],
     "published_at": "2026-12-21T19:52:37+00:00",
     "updated_at": "2026-12-22T06:58:13.345187+00:00",
-    "rank_score": 2.52,
+    "rank_score": 1.62,
     "signal_score": 1
   },
   {
@@ -10328,7 +10244,7 @@
     ],
     "published_at": "2026-12-25T00:00:00-05:00",
     "updated_at": "2026-12-25T18:55:12.223340+00:00",
-    "rank_score": 2.4,
+    "rank_score": 1.5,
     "signal_score": 1
   },
   {
@@ -10370,7 +10286,7 @@
     ],
     "published_at": "2026-12-23T09:34:30+00:00",
     "updated_at": "2026-12-28T22:50:06.439878+00:00",
-    "rank_score": 2.29,
+    "rank_score": 1.39,
     "signal_score": 1
   },
   {
@@ -10412,7 +10328,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 1.94,
+    "rank_score": 1.05,
     "signal_score": 1
   },
   {
@@ -10454,7 +10370,7 @@
     ],
     "published_at": "2026-12-22T00:00:00-05:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 1.8,
+    "rank_score": 0.9,
     "signal_score": 1
   },
   {
@@ -10496,7 +10412,7 @@
     ],
     "published_at": "2026-12-23T18:15:10+00:00",
     "updated_at": "2026-12-25T18:55:12.223340+00:00",
-    "rank_score": 1.77,
+    "rank_score": 0.87,
     "signal_score": 1
   },
   {
@@ -10538,7 +10454,7 @@
     ],
     "published_at": "2026-12-21T00:00:00+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 1.41,
+    "rank_score": 0.51,
     "signal_score": 1
   },
   {
@@ -10580,7 +10496,7 @@
     ],
     "published_at": "2026-12-22T00:00:00+00:00",
     "updated_at": "2026-12-23T19:13:44.823951+00:00",
-    "rank_score": 1.13,
+    "rank_score": 0.23,
     "signal_score": 1
   },
   {
@@ -10622,7 +10538,7 @@
     ],
     "published_at": "2026-12-20T00:00:00+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 1.12,
+    "rank_score": 0.23,
     "signal_score": 1
   },
   {
@@ -10664,7 +10580,7 @@
     ],
     "published_at": "2026-12-22T00:57:15+00:00",
     "updated_at": "2026-12-24T06:37:23.310956+00:00",
-    "rank_score": 1.03,
+    "rank_score": 0.13,
     "signal_score": 1
   },
   {
@@ -10706,7 +10622,7 @@
     ],
     "published_at": "2026-12-21T16:59:39+00:00",
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
-    "rank_score": 1.0,
+    "rank_score": 0.11,
     "signal_score": 1
   },
   {
@@ -10748,7 +10664,7 @@
     ],
     "published_at": "2026-12-23T17:46:12+00:00",
     "updated_at": "2026-12-26T17:47:50.346342+00:00",
-    "rank_score": 0.98,
+    "rank_score": 0.08,
     "signal_score": 1
   },
   {
@@ -10790,7 +10706,7 @@
     ],
     "published_at": "2026-12-20T00:00:00+00:00",
     "updated_at": "2026-12-21T21:13:56.068047+00:00",
-    "rank_score": 0.33,
+    "rank_score": 0,
     "signal_score": 1
   },
   {
@@ -10832,7 +10748,7 @@
     ],
     "published_at": "2026-12-24T00:00:00-05:00",
     "updated_at": "2026-12-24T19:03:52.135799+00:00",
-    "rank_score": 0.31,
+    "rank_score": 0,
     "signal_score": 1
   },
   {
@@ -10874,7 +10790,7 @@
     ],
     "published_at": "2026-12-23T00:00:00+00:00",
     "updated_at": "2026-12-25T06:49:54.757781+00:00",
-    "rank_score": 0.26,
+    "rank_score": 0,
     "signal_score": 1
   },
   {
@@ -11968,131 +11884,5 @@
     "updated_at": "2026-12-23T06:26:56.754382+00:00",
     "rank_score": 0,
     "signal_score": 1
-  },
-  {
-    "id": "4541bab6d930",
-    "title": "GitHub - HKUDS/Vibe-Trading: \"Vibe-Trading: Your Personal Trading Agent\"",
-    "url": "https://github.com/HKUDS/Vibe-Trading",
-    "site": "github.com",
-    "author": null,
-    "word_count": 15848,
-    "summary": "Vibe‑Trading is a personal trading agent that integrates with IBKR and supports paper trading, backtesting, and portfolio alerts. It offers features such as a shadow account, demo mode, quick start guides, and an API/MCP interface. The project includes tools for comparing trading sessions, correcting order IDs, and running daily backtests on US stocks.",
-    "nlp_summary": "Website · Docs · News · Features · Shadow Account · Demo · Quick Start · Examples · API / MCP · Roadmap · Contributors 🎮 What if you ran the central bank? Set interest rates, fight inflation, and avoid a recession in Twelve Months at the Bank, built with Game-Anything. - The cleanup is complete. External pull requests are welcome again. - Paper reviews and IBKR fill corrections — Compare two project reviews to see how many trading sessions Paper confirmed between them. If earlier records changed, the comparison flags the difference and keeps both snapshots intact. Query IBKR with --include-executions and an order filled in three parts shows three IDs. A correction lists the latest revision and the IDs it replaced. Two simultaneous confirmations of the same live trading proposal can activate only one mandate. - 2026-12-18 📈 Alpha Zoo V2 and Backtest V2, from rankings to fills — Pick two factors in Alpha Zoo, rank six US stocks each week and hold the top two. In a daily backtest, signals from the close drive orders at the next open. Cap each order at 5% of average daily volume over the past 20 sessions, then compare target positions with simulated fills, fees and slippage. Check out-of-sample returns in Research Lab before starting a Paper account with the same strategy. - 2026-12-17 📊 Portfolio weight alerts and slippage tests — Set a three-percentage-point alert for AAPL.",
-    "final_summary": "Vibe‑Trading is a personal trading agent that integrates with IBKR and supports paper trading, backtesting, and portfolio alerts. It offers features such as a shadow account, demo mode, quick start guides, and an API/MCP interface. The project includes tools for comparing trading sessions, correcting order IDs, and running daily backtests on US stocks.",
-    "summary_source": "groq",
-    "category": "Software Engineering",
-    "keywords": [
-      "trading",
-      "ids",
-      "daily",
-      "paper",
-      "vibe",
-      "order",
-      "ibkr",
-      "backtest",
-      "bank",
-      "compare",
-      "sessions",
-      "reviews"
-    ],
-    "relevance_score": 23.53,
-    "impact_score": 5.0,
-    "content_type": "github_repository",
-    "text_source": "article",
-    "sources": [
-      {
-        "name": "GitHub Trending",
-        "url": "https://github.com/HKUDS/Vibe-Trading"
-      }
-    ],
-    "published_at": "2026-12-19T06:25:11.519572+00:00",
-    "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 0,
-    "signal_score": 1,
-    "image": "https://opengraph.githubassets.com/905e3919e7f05fca5224ac65d694f015a71c73d73ce652c3ae83ef700a5b164e/HKUDS/Vibe-Trading"
-  },
-  {
-    "id": "1e0c24242681",
-    "title": "GitHub - mbillow/localthings: Control your Samsung appliances from Home Assistant over your home network, with no cloud account.",
-    "url": "https://github.com/mbillow/localthings",
-    "site": "github.com",
-    "author": null,
-    "word_count": 2415,
-    "summary": "LocalThings connects Home Assistant to Samsung washers, dryers, refrigerators, air conditioners, ovens, and other SmartThings‑compatible appliances over the local network. It updates quickly, using push notifications when available and polling every 30 seconds otherwise, and never contacts Samsung’s servers after initial setup. The tool requires an appliance IP address and an existing OCF credential, and supports most Samsung models from 2022 onward.",
-    "nlp_summary": "LocalThings connects Home Assistant to Samsung washers, dryers, refrigerators, air conditioners, ovens and other appliances that work with the SmartThings app. It talks to each appliance on your local network. - Updates are fast. Appliances that support push send changes as they happen. LocalThings checks the rest every 30 seconds. - It works without the internet. After setup, LocalThings never contacts Samsung's servers. - Your data stays home. The appliance itself still keeps its own connection to Samsung, and LocalThings doesn't change that. - Setup needs an IP address. For most appliances, you enter the address and LocalThings works out the type and model, then creates matching controls and sensors. Samsung TV support provides a TV media player (volume, mute, input, sound mode, channel and now-showing, casting), Wake-on-LAN turn-on, a remote, on-screen notifications, an app launcher and a picture-mode setting. An existing OCF credential is required; most owners cannot acquire one yet. What you see depends on what each appliance reports. Typical controls and sensors include power, program or mode selection, start, pause and stop, temperatures and setpoints, time remaining and finish time, door and child-lock state, energy use, filter status and alarms. Most Samsung appliances from about 2022 onward work, and so do some earlier washers, air conditioners and wall ovens that use an older local interface. See Older appliances on TCP 8888. Setup detects which interface an appliance has, and tells you if it finds none.",
-    "final_summary": "LocalThings connects Home Assistant to Samsung washers, dryers, refrigerators, air conditioners, ovens, and other SmartThings‑compatible appliances over the local network. It updates quickly, using push notifications when available and polling every 30 seconds otherwise, and never contacts Samsung’s servers after initial setup. The tool requires an appliance IP address and an existing OCF credential, and supports most Samsung models from 2022 onward.",
-    "summary_source": "groq",
-    "category": "Software Engineering",
-    "keywords": [
-      "appliances",
-      "appliance",
-      "localthings",
-      "samsung",
-      "home",
-      "setup",
-      "older",
-      "depends",
-      "reports",
-      "network",
-      "interface",
-      "local"
-    ],
-    "relevance_score": 20.41,
-    "impact_score": 8.0,
-    "content_type": "github_repository",
-    "text_source": "article",
-    "sources": [
-      {
-        "name": "GitHub Trending",
-        "url": "https://github.com/mbillow/localthings"
-      }
-    ],
-    "published_at": "2026-12-19T06:25:11.520609+00:00",
-    "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 0,
-    "signal_score": 1,
-    "image": "https://opengraph.githubassets.com/f26d19eb82ca46499ae23143d2ad52a306a283bf9e77cef0b4e2a9376b553795/mbillow/localthings"
-  },
-  {
-    "id": "aadb3b54c0ac",
-    "title": "GitHub - timschneeb/awesome-shizuku: Curated list of awesome Android apps making use of Shizuku",
-    "url": "https://github.com/timschneeb/awesome-shizuku",
-    "site": "github.com",
-    "author": null,
-    "word_count": 10491,
-    "summary": "Shizuku lets normal Android apps access system APIs with elevated privileges via ADB on non‑rooted devices. The repository lists several apps that use Shizuku, including closed‑source ones in a separate file. It also catalogs forks such as kirizuku, Porter, shevery, Shizako, and thedjchi’s fork, noting their features and installation cautions.",
-    "nlp_summary": "Shizuku allows normal apps to use system APIs directly with elevated privileges using ADB on non-rooted devices. This list compiles a few apps that are known to make use of Shizuku's capabilities. Closed-source apps are listed in a separate file. See below for details. | This list is now available as an open-source app store for Android called ShizuStore. Below, you can find forks of Shizuku with new features and fixes. You should uninstall your current Shizuku version before installing any of the replacements below, otherwise, you may run into installation conflicts. - kirizuku - ADB-only fork of Shizuku-Next focused on stealth, robust startup methods, and power efficiency: Loopback start without Wi-Fi or USB debugging, event-driven hiding, more ergonomic rish implementation, and low-overhead watchdog GPL-3.0 - Porter - Minimal, maintained Shizuku fork that gives apps ADB access with optional root, plus a compatibility companion for Shizuku-only apps Apache-2.0 - shevery ✨ - Material 3 fork with autostart, TCP mode, Dhizuku, module support and a built-in terminal with AI integration Apache-2.0 - Shizako - A catgirl-mascot edition of Shizuku, a drop-in replacement manager that official Shizuku-API apps connect to without modification (with similar features like shevery) Apache-2.0 - Shizuku (thedjchi's fork) - Fork of Shizuku with autostart, TCP mode and stealth mode",
-    "final_summary": "Shizuku lets normal Android apps access system APIs with elevated privileges via ADB on non‑rooted devices. The repository lists several apps that use Shizuku, including closed‑source ones in a separate file. It also catalogs forks such as kirizuku, Porter, shevery, Shizako, and thedjchi’s fork, noting their features and installation cautions.",
-    "summary_source": "groq",
-    "category": "Software Engineering",
-    "keywords": [
-      "shizuku",
-      "apps",
-      "list",
-      "source",
-      "features fixes",
-      "forks",
-      "android",
-      "awesome",
-      "capabilities",
-      "compiles",
-      "known",
-      "closed"
-    ],
-    "relevance_score": 25.0,
-    "impact_score": 0.0,
-    "content_type": "github_repository",
-    "text_source": "article",
-    "sources": [
-      {
-        "name": "GitHub Trending",
-        "url": "https://github.com/timschneeb/awesome-shizuku"
-      }
-    ],
-    "published_at": "2026-12-19T06:25:11.520609+00:00",
-    "updated_at": "2026-12-19T06:26:18.610707+00:00",
-    "rank_score": 0,
-    "signal_score": 1,
-    "image": "https://opengraph.githubassets.com/5fad94308df15b6a1125d96add62e5db33394d899871abed3f8db2f536934952/timschneeb/awesome-shizuku"
   }
 ]
